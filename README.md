@@ -1,8 +1,8 @@
 <!-- START -->
 ## 📊 Engineering Dashboard
 
-![Total logs](https://img.shields.io/badge/logs-19-2563eb?style=flat-square)
-![Current streak](https://img.shields.io/badge/current%20streak-19%20days-16a34a?style=flat-square)
+![Total logs](https://img.shields.io/badge/logs-20-2563eb?style=flat-square)
+![Current streak](https://img.shields.io/badge/current%20streak-20%20days-16a34a?style=flat-square)
 
 Public engineering journal — experiments, shipped work, lessons, and next steps.
 
@@ -10,6 +10,7 @@ Public engineering journal — experiments, shipped work, lessons, and next step
 
 | Date (UTC) | Highlight | Tags |
 |---|---|---|
+| [2026-11-30](logs/2026/11/2026-11-30.md) | Daily engineering log | — |
 | [2026-11-29](logs/2026/11/2026-11-29.md) | Daily engineering log | — |
 | [2026-11-28](logs/2026/11/2026-11-28.md) | Daily engineering log | — |
 | [2026-11-27](logs/2026/11/2026-11-27.md) | Daily engineering log | — |
@@ -19,7 +20,6 @@ Public engineering journal — experiments, shipped work, lessons, and next step
 | [2026-11-23](logs/2026/11/2026-11-23.md) | Daily engineering log | — |
 | [2026-11-22](logs/2026/11/2026-11-22.md) | Daily engineering log | — |
 | [2026-11-21](logs/2026/11/2026-11-21.md) | Daily engineering log | — |
-| [2026-11-20](logs/2026/11/2026-11-20.md) | Daily engineering log | — |
 
 ### Archive
 
