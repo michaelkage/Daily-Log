@@ -5,6 +5,7 @@ import { getNigeriaDayWindow } from "./lib/date.mjs";
 import { collectRepositoryActivity, discoverRepositories, parseRepositoryList, renderActivityBlock } from "./lib/activity.mjs";
 
 const config = getConfig();
+const api = Object.assign((path, options) => activityApi(path, options), { paginate: activityPaginate });
 const repository = process.env.GITHUB_REPOSITORY;
 if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) {
   throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
@@ -28,17 +29,25 @@ if (!entry) throw new Error("Daily entry does not exist: " + path);
 
 const results = [];
 const failures = [];
-for (const fullName of repositories) {
-  try {
-    const result = await collectRepositoryActivity(api, fullName, since, until);
-    if (result) results.push(result);
-    else console.log("Skipping " + fullName + ": no matching activity in the last 24 hours.");
-  } catch (error) {
-    const reason = String(error?.message ?? error).split("\n")[0].slice(0, 240);
-    failures.push({ repository: fullName, reason });
-    console.warn("Activity unavailable for " + fullName + ": " + reason);
+let nextRepository = 0;
+async function collectWorker() {
+  while (nextRepository < repositories.length) {
+    const fullName = repositories[nextRepository++];
+    try {
+      const result = await collectRepositoryActivity(api, fullName, since, until);
+      if (result) results.push(result);
+      else console.log("Skipping " + fullName + ": no matching activity in the last 24 hours.");
+    } catch (error) {
+      const reason = String(error?.message ?? error).split("\n")[0].slice(0, 240);
+      failures.push({ repository: fullName, reason });
+      console.warn("Activity unavailable for " + fullName + ": " + reason);
+    }
   }
 }
+await Promise.all(Array.from(
+  { length: Math.min(config.github.maxConcurrentRepositories, repositories.length) },
+  () => collectWorker(),
+));
 
 if (results.length === 0 && failures.length === repositories.length) {
   throw new Error(
