@@ -1,7 +1,8 @@
 import { getFile, getTree, putFile } from "./lib/github.mjs";
+import { getNigeriaDate } from "./lib/date.mjs";
 
 const now = new Date();
-const date = now.toISOString().slice(0, 10);
+const date = getNigeriaDate(now);
 const [year, month] = date.split("-");
 const path = `logs/${year}/${month}/${date}.md`;
 
