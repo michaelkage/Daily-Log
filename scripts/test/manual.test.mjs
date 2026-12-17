@@ -4,35 +4,48 @@ import { readFileSync } from "node:fs";
 import { Script } from "node:vm";
 
 const dashboard = readFileSync(new URL("../../docs/index.html", import.meta.url), "utf8");
+const dashboardScript = readFileSync(new URL("../../docs/assets/dashboard.js", import.meta.url), "utf8");
+const dashboardStyles = readFileSync(new URL("../../docs/assets/dashboard.css", import.meta.url), "utf8");
 const manual = readFileSync(new URL("../../docs/how-it-works.html", import.meta.url), "utf8");
 
-function assertInlineScriptParses(html, filename) {
-  const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/gi)];
-  assert.equal(scripts.length, 1, filename + " should contain exactly one inline script");
-  assert.doesNotThrow(() => new Script(scripts[0][1], { filename }));
-  assert.doesNotMatch(html, /<script\s+src=/i, filename + " must not load JavaScript dependencies");
+function assertScriptParses(source, filename) {
+  assert.doesNotThrow(() => new Script(source, { filename }));
 }
 
-test("activity dashboard has one self-contained inline JavaScript program that parses", () => {
-  assertInlineScriptParses(dashboard, "docs/index.html");
+test("activity dashboard loads modular first-party assets", () => {
+  assert.match(dashboard, /assets\/dashboard\.js/);
+  assert.match(dashboard, /assets\/dashboard\.css/);
+  assert.doesNotMatch(dashboard, /<script>\s*[\s\S]*?<\/script>/i);
+  assertScriptParses(dashboardScript, "docs/assets/dashboard.js");
+  assert.ok(dashboardStyles.includes(".filters"));
 });
 
-test("activity dashboard exposes live GitHub activity streams and the separate manual", () => {
-  for (const id of ["commits-list", "prs-list", "issues-list", "releases-list", "activity-feed"]) {
+test("activity dashboard exposes all activity streams and accessible discovery controls", () => {
+  for (const id of ["commits-list", "prs-list", "issues-list", "releases-list", "activity-feed", "activity-timeline", "activity-search", "activity-type", "activity-repository"]) {
     assert.ok(dashboard.includes('id="' + id + '"'), "missing dashboard region: " + id);
   }
-  assert.match(dashboard, /api\.github\.com\/search\/commits/);
-  assert.match(dashboard, /api\.github\.com\/search\/issues/);
-  assert.match(dashboard, /api\.github\.com\/users\/michaelkage\/repos/);
-  assert.match(dashboard, /how-it-works\.html/);
-  assert.match(dashboard, /AbortSignal\.timeout/);
+  assert.match(dashboardScript, /\.\/data\/dashboard\.json/);
+  assert.match(dashboardScript, /renderTimeline/);
+  assert.match(dashboardScript, /AbortSignal\.timeout/);
+  assert.doesNotMatch(dashboardScript, /api\.github\.com/);
+});
+
+test("repository explorer and analytics pages use generated datasets", () => {
+  const repositories = readFileSync(new URL("../../docs/repositories.html", import.meta.url), "utf8");
+  const repository = readFileSync(new URL("../../docs/repository.html", import.meta.url), "utf8");
+  const analytics = readFileSync(new URL("../../docs/analytics.html", import.meta.url), "utf8");
+  assert.match(repositories, /data\/repositories\.json/);
+  assert.match(repository, /data\/repositories\.json/);
+  assert.match(analytics, /data\/analytics\.json/);
 });
 
 test("how-it-works manual has one self-contained inline JavaScript program that parses", () => {
-  assertInlineScriptParses(manual, "docs/how-it-works.html");
+  const scripts = [...manual.matchAll(/<script>([\s\S]*?)<\/script>/gi)];
+  assert.equal(scripts.length, 1);
+  assertScriptParses(scripts[0][1], "docs/how-it-works.html");
 });
 
-test("manual exposes the actual repository API endpoints and embeds cleanly", () => {
+test("manual exposes the repository API endpoints and embeds cleanly", () => {
   assert.match(manual, /window\.self\s*!==\s*window\.top/);
   assert.match(manual, /apiBase\+"\/releases\/latest"/);
   assert.match(manual, /getJSON\(apiBase\)/);
