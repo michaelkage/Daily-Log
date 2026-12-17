@@ -49,12 +49,14 @@ if (results.length === 0 && failures.length === repositories.length) {
 
 const block = renderActivityBlock(results, failures);
 const structured = normalizeActivity(results, {
-  owner: config.account.owner,\n  window: { since, until, timezone: config.timezone },
-});\nstructured.collection = { repositories_scanned: repositories.length, repositories_with_activity: results.length, failures };
+  owner: config.account.owner,
+  window: { since, until, timezone: config.timezone },
+});
+structured.collection = { repositories_scanned: repositories.length, repositories_with_activity: results.length, failures };
 const dataPath = config.journal.structuredDataPath
   .replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);
 const existingData = await getFile(dataPath);
-await putFile(dataPath, JSON.stringify(structured, null, 2) + "\\n", "chore(data): snapshot activity for " + date, existingData?.sha);
+await putFile(dataPath, JSON.stringify(structured, null, 2) + "\n", "chore(data): snapshot activity for " + date, existingData?.sha);
 const pattern = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
 let content = entry.content;
 if (pattern.test(content)) content = content.replace(pattern, block);
