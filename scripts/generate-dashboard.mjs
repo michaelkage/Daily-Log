@@ -59,9 +59,9 @@ Fetch [latest.json](latest.json) for the latest highlight, entry URL, total log 
 
 ### Application architecture
 
-The automation publishes versioned activity snapshots under `data/activity/` and static dashboard datasets under `docs/data/`. The website reads these generated files rather than making fan-out requests to the unauthenticated GitHub API. The public pages include [Activity](https://michaelkage.github.io/Daily-Log/), [Repositories](https://michaelkage.github.io/Daily-Log/repositories.html), and [Analytics](https://michaelkage.github.io/Daily-Log/analytics.html).
+The automation publishes versioned activity snapshots under data/activity/ and static dashboard datasets under docs/data/. The website reads these generated files rather than making fan-out requests to the unauthenticated GitHub API. The public pages include [Activity](https://michaelkage.github.io/Daily-Log/), [Repositories](https://michaelkage.github.io/Daily-Log/repositories.html), and [Analytics](https://michaelkage.github.io/Daily-Log/analytics.html).
 
-Core settings live in [`daily-log.config.json`](daily-log.config.json). `Africa/Lagos` is the authoritative journal timezone.
+Core settings live in [daily-log.config.json](daily-log.config.json). Africa/Lagos is the authoritative journal timezone.
 
 ### Configuration
 
