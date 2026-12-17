@@ -1,4 +1,5 @@
 import { getFile, getTree, putFile } from "./lib/github.mjs";
+import { getNigeriaDate } from "./lib/date.mjs";
 
 const tree = await getTree();
 if (tree.truncated) throw new Error("Git tree response was truncated; refusing to publish an incomplete dashboard.");
@@ -13,8 +14,7 @@ const dates = [...new Set(entries.map((item) => item.date))];
 const total = dates.length;
 const dateSet = new Set(dates);
 let streak = 0;
-const cursor = new Date();
-cursor.setUTCHours(0, 0, 0, 0);
+const cursor = new Date(getNigeriaDate() + "T00:00:00.000Z");
 if (!dateSet.has(cursor.toISOString().slice(0, 10))) cursor.setUTCDate(cursor.getUTCDate() - 1);
 while (dateSet.has(cursor.toISOString().slice(0, 10))) {
   streak += 1;
