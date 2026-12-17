@@ -2,7 +2,7 @@ import { activityApi, activityPaginate, getFile, putFile } from "./lib/github.mj
 import { getConfig } from "./lib/config.mjs";
 import { getNigeriaDate, getZonedDayWindowForDate } from "./lib/date.mjs";
 import { collectRepositoryActivity, discoverRepositories, parseRepositoryList } from "./lib/activity.mjs";
-import { normalizeActivity } from "./lib/schema.mjs";
+import { normalizeActivity, preserveFailedRepositoryEvents } from "./lib/schema.mjs";
 
 const config = getConfig();
 const repository = process.env.GITHUB_REPOSITORY;
@@ -43,6 +43,7 @@ for (let offset = days - 1; offset >= 0; offset -= 1) {
   snapshot.collection = { repositories_scanned: repositories.length, repositories_with_activity: results.length, failures };
   const path = config.journal.structuredDataPath.replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);
   const existing = await getFile(path);
+  preserveFailedRepositoryEvents(snapshot, existing?.content, failures);
   await putFile(path, JSON.stringify(snapshot, null, 2) + "\n", "data(backfill): snapshot " + date, existing?.sha);
   written += snapshot.total_events;
   console.log(date + ": " + snapshot.total_events + " events across " + results.length + " active repositories.");
