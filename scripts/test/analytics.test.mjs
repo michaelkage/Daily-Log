@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { aggregateActivity } from "../lib/analytics.mjs";
+import { aggregateActivity, buildHistoricalTrends } from "../lib/analytics.mjs";
 
 test("aggregates event dimensions using the configured timezone", () => {
   const result = aggregateActivity([
@@ -30,4 +30,47 @@ test("ignores malformed events and breaks ties deterministically", () => {
 test("rejects invalid aggregation arguments", () => {
   assert.throws(() => aggregateActivity(null), /events must be an array/);
   assert.throws(() => aggregateActivity([], ""), /timezone/);
+});
+
+test("builds timezone-aware weekly and monthly periods with completed-period comparisons", () => {
+  const events = [
+    { occurred_at: "2026-11-30T23:30:00Z" },
+    { occurred_at: "2026-12-01T00:30:00Z" },
+    { occurred_at: "2026-12-07T12:00:00Z" },
+    { occurred_at: "2026-12-14T12:00:00Z" },
+    { occurred_at: "2026-12-17T12:00:00Z" },
+  ];
+  const result = buildHistoricalTrends(events, "Africa/Lagos", { from: "2026-11-30", to: "2026-12-17" });
+  assert.deepEqual(result.weekly.map(({ start, count, complete }) => ({ start, count, complete })), [
+    { start: "2026-11-30", count: 2, complete: true },
+    { start: "2026-12-07", count: 1, complete: true },
+    { start: "2026-12-14", count: 2, complete: false },
+  ]);
+  assert.deepEqual(result.monthly.map(({ start, count, complete }) => ({ start, count, complete })), [
+    { start: "2026-11-01", count: 1, complete: true },
+    { start: "2026-12-01", count: 4, complete: false },
+  ]);
+  assert.deepEqual(result.comparisons.week, {
+    current: { start: "2026-12-07", end: "2026-12-13", count: 1 },
+    previous: { start: "2026-11-30", end: "2026-12-06", count: 2 },
+    change: -1,
+    change_percent: -50,
+  });
+  assert.equal(result.comparisons.month, null);
+});
+
+test("period comparisons handle zero baselines and sparse activity", () => {
+  const result = buildHistoricalTrends([
+    { occurred_at: "2026-10-01T12:00:00Z" },
+    { occurred_at: "2026-12-01T12:00:00Z" },
+  ], "UTC", { from: "2026-10-01", to: "2026-12-31" });
+  assert.equal(result.monthly.length, 3);
+  assert.equal(result.comparisons.month.change, 1);
+  assert.equal(result.comparisons.month.change_percent, null);
+  assert.equal(result.weekly.every((period) => period.count >= 0), true);
+});
+
+test("rejects invalid historical trend ranges", () => {
+  assert.throws(() => buildHistoricalTrends([], "UTC", { from: "2026-02-30", to: "2026-03-01" }), /valid ordered/);
+  assert.throws(() => buildHistoricalTrends([], "UTC", { from: "2026-03-02", to: "2026-03-01" }), /valid ordered/);
 });
