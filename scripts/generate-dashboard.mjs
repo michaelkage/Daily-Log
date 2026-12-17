@@ -3,6 +3,7 @@ import { getNigeriaDate } from "./lib/date.mjs";
 import { getConfig } from "./lib/config.mjs";
 import { validateActivitySnapshot } from "./lib/validate.mjs";
 import { summarizeSnapshotQuality } from "./lib/quality.mjs";
+import { aggregateActivity } from "./lib/analytics.mjs";
 
 const config = getConfig();
 const tree = await getTree();
@@ -149,11 +150,8 @@ const events = validSnapshots.flatMap((snapshot) => snapshot.events)
   })
   .sort((a, b) => b.occurred_at.localeCompare(a.occurred_at));
 const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()];
-const byType = Object.fromEntries(["commit", "pull_request", "issue", "release"].map((type) => [type, uniqueEvents.filter((event) => event.type === type).length]));
-const byRepository = Object.entries(uniqueEvents.reduce((acc, event) => {
-  acc[event.repository] = (acc[event.repository] || 0) + 1;
-  return acc;
-}, {})).map(([repository, count]) => ({ repository, count })).sort((a, b) => b.count - a.count);
+const aggregates = aggregateActivity(uniqueEvents, config.timezone);
+const { by_type: byType, by_repository: byRepository } = aggregates;
 const dashboardPayload = {
   schema_version: 1,
   generated_at: new Date().toISOString(),
@@ -171,31 +169,7 @@ const analyticsPayload = {
   timezone: config.timezone,
   window: { from: windowStart, to: windowEnd },
   data_quality: dataQuality,
-  by_type: byType,
-  by_repository: byRepository,
-  by_day: [...uniqueEvents.reduce((map, event) => {
-    const day = eventDateFormatter.format(new Date(event.occurred_at));
-    map.set(day, (map.get(day) || 0) + 1);
-    return map;
-  }, new Map())].sort(([a], [b]) => a.localeCompare(b)).map(([date, count]) => ({ date, count })),
-  by_weekday: [...uniqueEvents.reduce((map, event) => {
-    const weekday = new Intl.DateTimeFormat("en-US", { timeZone: config.timezone, weekday: "long" }).format(new Date(event.occurred_at));
-    map.set(weekday, (map.get(weekday) || 0) + 1);
-    return map;
-  }, new Map())].map(([weekday, count]) => ({ weekday, count })).sort((a, b) => ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"].indexOf(a.weekday) - ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"].indexOf(b.weekday)),
-  by_hour: [...uniqueEvents.reduce((map, event) => {
-    const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: config.timezone, hour: "2-digit", hourCycle: "h23" }).format(new Date(event.occurred_at)));
-    map.set(hour, (map.get(hour) || 0) + 1);
-    return map;
-  }, new Map())].sort(([a], [b]) => a - b).map(([hour, count]) => ({ hour, count })),
-  by_repository_type: [...uniqueEvents.reduce((map, event) => {
-    const key = event.repository + "::" + event.type;
-    map.set(key, (map.get(key) || 0) + 1);
-    return map;
-  }, new Map())].map(([key, count]) => {
-    const separator = key.lastIndexOf("::");
-    return { repository: key.slice(0, separator), type: key.slice(separator + 2), count };
-  }),
+  ...aggregates,
 };
 for (const [path, payload, message] of [
   ["docs/data/dashboard.json", dashboardPayload, "docs: publish precomputed activity dashboard data"],
