@@ -146,7 +146,7 @@ const analyticsPayload = {
 };
 for (const [path, payload, message] of [
   ["docs/data/dashboard.json", dashboardPayload, "docs: publish precomputed activity dashboard data"],
-  ["docs/data/analytics.json", analyticsPayload, "docs: publish engineering analytics data"],
+  ["docs/data/analytics.json", analyticsPayload, "docs: publish engineering analytics data"],\n  ["docs/data/repositories.json", Object.fromEntries(byRepository.map((item) => [item.repository, { repository: item.repository, total_events: item.count, events: uniqueEvents.filter((event) => event.repository === item.repository) }])), "docs: publish repository activity profiles"],
 ]) {
   const current = await getFile(path);
   await putFile(path, JSON.stringify(payload, null, 2) + "\\n", message, current?.sha);
