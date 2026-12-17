@@ -1,7 +1,7 @@
-const REPOSITORY_PATTERN = /^[^/]+\/[^/]+$/;
+const REPOSITORY_PATTERN = /^[^/]+\\/[^/]+$/;
 
 export function parseRepositoryList(value = "") {
-  return [...new Set(String(value).split(/[\s,]+/).map((item) => item.trim()).filter(Boolean))];
+  return [...new Set(String(value).split(/[\\s,]+/).map((item) => item.trim()).filter(Boolean))];
 }
 
 export async function discoverRepositories(api, currentRepository, configuredRepositories = [], discoverAccount = false) {
@@ -21,8 +21,6 @@ export async function discoverRepositories(api, currentRepository, configuredRep
     }
   }
 
-  // The journal repository is the collector itself, not one of the user's other project repositories.
-  // It can still be added explicitly through GH_ACTIVITY_REPOS if desired.
   const repositories = [...new Set([...discovered.filter((item) => item !== currentRepository), ...configuredRepositories])];
   const invalid = repositories.filter((item) => !REPOSITORY_PATTERN.test(item));
   if (invalid.length) throw new Error("Invalid repository setting(s): " + invalid.join(", "));
@@ -31,33 +29,57 @@ export async function discoverRepositories(api, currentRepository, configuredRep
 
 export async function collectRepositoryActivity(api, fullName, since, until) {
   const [owner, name] = fullName.split("/");
-  const range = new URLSearchParams({
-    since: since.toISOString(),
-    until: until.toISOString(),
-    per_page: "100",
-  });
-  const commits = await api("/repos/" + owner + "/" + name + "/commits?" + range);
-  if (!Array.isArray(commits)) throw new Error("Commit endpoint returned an invalid response.");
+  const base = "/repos/" + owner + "/" + name;
+  const sinceIso = since.toISOString();
+  const untilIso = until.toISOString();
+  const inWindow = (value) => Boolean(value && value >= sinceIso && value <= untilIso);
 
-  const recentCommits = commits.filter((item) => {
-    const authored = item.commit?.author?.date;
-    const committed = item.commit?.committer?.date;
-    return [authored, committed].some((date) => date && date >= since.toISOString() && date <= until.toISOString());
-  });
-  // A repository is included only when it has at least one commit in the window.
-  if (recentCommits.length === 0) return null;
-
-  const [repository, pulls, releases] = await Promise.all([
-    api("/repos/" + owner + "/" + name),
-    api("/repos/" + owner + "/" + name + "/pulls?state=closed&sort=updated&direction=desc&per_page=100"),
-    api("/repos/" + owner + "/" + name + "/releases?per_page=100"),
+  const [repository, commits, pulls, issues, releases] = await Promise.all([
+    api(base),
+    api(base + "/commits?" + new URLSearchParams({ since: sinceIso, until: untilIso, per_page: "100" })),
+    api(base + "/pulls?state=all&sort=updated&direction=desc&per_page=100"),
+    api(base + "/issues?" + new URLSearchParams({ state: "all", since: sinceIso, sort: "updated", direction: "desc", per_page: "100" })),
+    api(base + "/releases?per_page=100"),
   ]);
-  const recentPulls = (Array.isArray(pulls) ? pulls : []).filter((item) =>
-    item.merged_at && item.merged_at >= since.toISOString() && item.merged_at <= until.toISOString()
-  );
-  const recentReleases = (Array.isArray(releases) ? releases : []).filter((item) =>
-    item.published_at && item.published_at >= since.toISOString() && item.published_at <= until.toISOString()
-  );
+  if (!Array.isArray(commits) || !Array.isArray(pulls) || !Array.isArray(issues) || !Array.isArray(releases)) {
+    throw new Error("One or more activity endpoints returned an invalid response.");
+  }
+
+  const recentCommits = commits.filter((item) =>
+    inWindow(item.commit?.author?.date) || inWindow(item.commit?.committer?.date)
+  ).map((item) => ({
+    sha: String(item.sha ?? "").slice(0, 7),
+    message: String(item.commit?.message ?? "").split("\\n")[0].replaceAll("\\r", ""),
+    author: item.commit?.author?.name ?? item.author?.login ?? "Unknown",
+    date: item.commit?.author?.date ?? item.commit?.committer?.date ?? "",
+    url: item.html_url ?? "https://github.com/" + fullName + "/commit/" + item.sha,
+  }));
+
+  const recentPulls = pulls.filter((item) => inWindow(item.updated_at)).map((item) => ({
+    number: item.number,
+    title: item.title,
+    state: item.merged_at && inWindow(item.merged_at) ? "merged" : item.state,
+    action: item.merged_at && inWindow(item.merged_at) ? "Merged" : "Updated",
+    url: item.html_url,
+    updatedAt: item.updated_at,
+  }));
+
+  const recentIssues = issues.filter((item) => !item.pull_request && inWindow(item.updated_at)).map((item) => ({
+    number: item.number,
+    title: item.title,
+    state: item.state,
+    action: inWindow(item.closed_at) ? "Closed" : inWindow(item.created_at) ? "Opened" : "Updated",
+    url: item.html_url,
+    updatedAt: item.updated_at,
+  }));
+
+  const recentReleases = releases.filter((item) => inWindow(item.published_at)).map((item) => ({
+    title: item.name || item.tag_name,
+    url: item.html_url,
+    publishedAt: item.published_at,
+  }));
+
+  if (!recentCommits.length && !recentPulls.length && !recentIssues.length && !recentReleases.length) return null;
 
   return {
     fullName,
@@ -67,15 +89,10 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
       defaultBranch: repository.default_branch ?? "",
       url: repository.html_url ?? "https://github.com/" + fullName,
     },
-    commits: recentCommits.map((item) => ({
-      sha: String(item.sha ?? "").slice(0, 7),
-      message: String(item.commit?.message ?? "").split("\n")[0].replaceAll("\r", ""),
-      author: item.commit?.author?.name ?? item.author?.login ?? "Unknown",
-      date: item.commit?.author?.date ?? item.commit?.committer?.date ?? "",
-      url: item.html_url ?? "https://github.com/" + fullName + "/commit/" + item.sha,
-    })),
-    pulls: recentPulls.map((item) => ({ number: item.number, title: item.title, url: item.html_url })),
-    releases: recentReleases.map((item) => ({ title: item.name || item.tag_name, url: item.html_url })),
+    commits: recentCommits,
+    pulls: recentPulls,
+    issues: recentIssues,
+    releases: recentReleases,
   };
 }
 
@@ -86,37 +103,40 @@ export function renderActivityBlock(results, failures = []) {
   if (results.length) {
     activity = results.map((result) => {
       const meta = [result.repository.language, result.repository.defaultBranch ? "default branch: " + result.repository.defaultBranch : ""].filter(Boolean);
-      const description = result.repository.description ? "\n_" + escapeMarkdown(result.repository.description) + "_" : "";
+      const description = result.repository.description ? "\\n_" + escapeMarkdown(result.repository.description) + "_" : "";
       const commits = result.commits.map((item) =>
         "- Commit [" + item.sha + "](" + item.url + ") — " + escapeMarkdown(item.message) +
         " _(by " + escapeMarkdown(item.author) + (item.date ? ", " + item.date.replace("T", " ").replace("Z", " UTC") : "") + ")_"
       );
       const pulls = result.pulls.map((item) =>
-        "- Merged PR [#" + item.number + " " + escapeMarkdown(item.title) + "](" + item.url + ")"
+        "- " + item.action + " PR [#" + item.number + " " + escapeMarkdown(item.title) + "](" + item.url + ")"
+      );
+      const issues = result.issues.map((item) =>
+        "- " + item.action + " issue [#" + item.number + " " + escapeMarkdown(item.title) + "](" + item.url + ")"
       );
       const releases = result.releases.map((item) =>
-        "- Release [" + escapeMarkdown(item.title) + "](" + item.url + ")"
+        "- Published release [" + escapeMarkdown(item.title) + "](" + item.url + ")"
       );
       return "### [" + escapeMarkdown(result.fullName) + "](" + result.repository.url + ")" +
         (meta.length ? " · " + escapeMarkdown(meta.join(" · ")) : "") + description +
-        "\n" + [...commits, ...pulls, ...releases].join("\n");
-    }).join("\n\n");
+        "\\n" + [...commits, ...pulls, ...issues, ...releases].join("\\n");
+    }).join("\\n\\n");
   } else {
-    activity = "_No repositories had commits in the last 24 hours._";
+    activity = "_No GitHub activity was recorded in the collection window._";
   }
   if (failures.length) {
-    activity += "\n\n> ⚠️ Could not scan: " +
+    activity += "\\n\\n> ⚠️ Could not scan: " +
       failures.map((item) => escapeMarkdown(item.repository) + " (" + escapeMarkdown(item.reason) + ")").join("; ");
   }
-  return start + "\n## Shipped Today (GitHub activity)\n" + activity + "\n" + end;
+  return start + "\\n## Shipped Today (GitHub activity)\\n" + activity + "\\n" + end;
 }
 
 function escapeMarkdown(value) {
   return String(value)
-    .replaceAll("\\", "\\\\")
-    .replaceAll("[", "\\[")
-    .replaceAll("]", "\\]")
-    .replaceAll("(", "\\(")
-    .replaceAll(")", "\\)")
-    .replaceAll("|", "\\|");
+    .replaceAll("\\\\", "\\\\\\\\")
+    .replaceAll("[", "\\\\[")
+    .replaceAll("]", "\\\\]")
+    .replaceAll("(", "\\\\(")
+    .replaceAll(")", "\\\\)")
+    .replaceAll("|", "\\\\|");
 }
