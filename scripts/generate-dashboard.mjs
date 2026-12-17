@@ -39,7 +39,9 @@ const dashboard = `<!-- START -->
 ![Total logs](https://img.shields.io/badge/logs-${total}-2563eb?style=flat-square)
 ![Current streak](https://img.shields.io/badge/current%20streak-${streak}%20days-16a34a?style=flat-square)
 
-Public engineering journal — experiments, shipped work, lessons, and next steps.\n\nAutomated activity capture runs daily at 23:55 Africa/Lagos, grouping events by the Nigeria calendar day.
+Public engineering journal — experiments, shipped work, lessons, and next steps.
+
+Automated activity capture runs daily at 23:55 Africa/Lagos, grouping events by the Nigeria calendar day.
 
 ### Recent entries
 
@@ -158,7 +160,7 @@ for (const [path, payload, message] of [
   ["docs/data/repositories.json", Object.fromEntries(byRepository.map((item) => [item.repository, { repository: item.repository, total_events: item.count, events: uniqueEvents.filter((event) => event.repository === item.repository) }])), "docs: publish repository activity profiles"],
 ]) {
   const current = await getFile(path);
-  await putFile(path, JSON.stringify(payload, null, 2) + "\\n", message, current?.sha);
+  await putFile(path, JSON.stringify(payload, null, 2) + "\n", message, current?.sha);
 }
 
 console.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
