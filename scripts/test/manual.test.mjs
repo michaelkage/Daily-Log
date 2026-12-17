@@ -7,6 +7,8 @@ const dashboard = readFileSync(new URL("../../docs/index.html", import.meta.url)
 const dashboardScript = readFileSync(new URL("../../docs/assets/dashboard.js", import.meta.url), "utf8");
 const dashboardStyles = readFileSync(new URL("../../docs/assets/dashboard.css", import.meta.url), "utf8");
 const manual = readFileSync(new URL("../../docs/how-it-works.html", import.meta.url), "utf8");
+const dashboardGenerator = readFileSync(new URL("../generate-dashboard.mjs", import.meta.url), "utf8");
+const githubClient = readFileSync(new URL("../lib/github.mjs", import.meta.url), "utf8");
 
 function assertScriptParses(source, filename) {
   assert.doesNotThrow(() => new Script(source, { filename }));
@@ -64,4 +66,19 @@ test("simulation models the real archive path, issue fields, activity markers an
   assert.match(manual, /ACTIVITY:START/);
   assert.match(manual, /schema_version:1/);
   assert.match(manual, /no false empty-activity result is written/i);
+});
+
+test("dashboard generator writes real Markdown and valid JSON file endings", () => {
+  assert.match(dashboardGenerator, /next steps\.\n\nAutomated activity capture/);
+  assert.match(dashboardGenerator, /JSON\.stringify\(payload, null, 2\) \+ "\\n"/);
+  assert.doesNotMatch(dashboardGenerator, /next steps\\\\n\\\\nAutomated activity capture/);
+  assert.doesNotMatch(dashboardGenerator, /JSON\.stringify\(payload, null, 2\) \+ "\\\\n"/);
+});
+
+test("GitHub API ETag caching stores and reuses the response body safely", () => {
+  assert.match(githubClient, /const responseCache = new Map\(\)/);
+  assert.match(githubClient, /responseCache\.get\(url\)/);
+  assert.match(githubClient, /responseCache\.set\(url, \{ etag, data \}\)/);
+  assert.match(githubClient, /response\.status === 304[\s\S]*?cachedResponse\.data/);
+  assert.doesNotMatch(githubClient, /\betags\.(?:get|set)\(|\bcached\.data/);
 });
