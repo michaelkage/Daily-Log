@@ -15,6 +15,20 @@ export function getZonedDayWindow(now = new Date(), timeZone = TIME_ZONE) {
   return { date, since, until: new Date(now), timezone: timeZone };
 }
 export function getNigeriaDayWindow(now = new Date()) { return getZonedDayWindow(now, TIME_ZONE); }
+export function getZonedDayWindowForDate(date, timeZone = TIME_ZONE) {
+  if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(date)) throw new TypeError("date must use YYYY-MM-DD format.");
+  const [year, month, day] = date.split("-").map(Number);
+  const local = new Date(Date.UTC(year, month - 1, day));
+  if (local.toISOString().slice(0, 10) !== date) throw new TypeError("Invalid calendar date: " + date);
+  const next = new Date(local);
+  next.setUTCDate(next.getUTCDate() + 1);
+  return {
+    date,
+    since: zonedMidnight(local, timeZone),
+    until: new Date(zonedMidnight(next, timeZone).getTime() - 1),
+    timezone: timeZone,
+  };
+}
 export function getNigeriaWeekWindow(now = new Date()) {
   const [year, month, day] = getNigeriaDate(now).split("-").map(Number);
   const monday = new Date(Date.UTC(year, month - 1, day));
