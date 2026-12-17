@@ -10,7 +10,7 @@ if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) throw new Error("GITHUB_R
 const days = Number(process.env.BACKFILL_DAYS ?? 30);
 if (!Number.isInteger(days) || days < 1 || days > 365) throw new Error("BACKFILL_DAYS must be an integer between 1 and 365.");
 const api = Object.assign((path) => activityApi(path), { paginate: activityPaginate });
-const repositories = await discoverRepositories(api, repository, parseRepositoryList(process.env.GH_ACTIVITY_REPOS), Boolean(process.env.GH_ACTIVITY_TOKEN));
+const repositories = await discoverRepositories(api, repository, parseRepositoryList([...config.repositories, process.env.GH_ACTIVITY_REPOS ?? ""]), Boolean(process.env.GH_ACTIVITY_TOKEN));
 if (!repositories.length) throw new Error("No repositories are configured for historical backfill.");
 const today = getNigeriaDate();
 const [year, month, day] = today.split("-").map(Number);
