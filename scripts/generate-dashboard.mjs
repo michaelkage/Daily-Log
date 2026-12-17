@@ -112,6 +112,7 @@ function extractHighlight(markdown) {
   }
   return "";
 }
+// Keep README highlights useful even when the manual Shipped field is blank.
 function extractActivitySummary(markdown) {
   const match = markdown.match(/<!-- ACTIVITY:START -->([\s\S]*?)<!-- ACTIVITY:END -->/);
   if (!match) return "";
