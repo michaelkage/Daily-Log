@@ -37,7 +37,7 @@ const dashboard = `<!-- START -->
 ![Total logs](https://img.shields.io/badge/logs-${total}-2563eb?style=flat-square)
 ![Current streak](https://img.shields.io/badge/current%20streak-${streak}%20days-16a34a?style=flat-square)
 
-Public engineering journal — experiments, shipped work, lessons, and next steps.
+Public engineering journal — experiments, shipped work, lessons, and next steps.\n\nAutomated activity capture runs daily at 23:55 Africa/Lagos, grouping events by the Nigeria calendar day.
 
 ### Recent entries
 
