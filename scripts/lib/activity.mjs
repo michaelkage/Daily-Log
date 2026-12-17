@@ -48,7 +48,7 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
   const recentCommits = commits.filter((item) =>
     inWindow(item.commit?.author?.date) || inWindow(item.commit?.committer?.date)
   ).map((item) => ({
-    sha: String(item.sha ?? "").slice(0, 7),
+    sha: String(item.sha ?? ""),
     message: String(item.commit?.message ?? "").split("\n")[0].replaceAll("\r", ""),
     author: item.commit?.author?.name ?? item.author?.login ?? "Unknown",
     date: item.commit?.author?.date ?? item.commit?.committer?.date ?? "",
