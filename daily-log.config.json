@@ -25,7 +25,8 @@
   },
   "dashboard": {
     "publicDataPath": "docs/data",
-    "recentEntries": 90
+    "recentEntries": 90,
+    "freshnessThresholdHours": 36
   },
   "repositories": []
 }
