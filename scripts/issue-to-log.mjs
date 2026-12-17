@@ -1,8 +1,10 @@
 import { getFile, getIssue, putFile } from "./lib/github.mjs";
-import { getNigeriaDate } from "./lib/date.mjs";\nimport { getConfig } from "./lib/config.mjs";
+import { getNigeriaDate } from "./lib/date.mjs";
+import { getConfig } from "./lib/config.mjs";
 import { replaceMarkdownSection } from "./lib/markdown.mjs";
 
-const config = getConfig();\nconst number = Number(process.env.ISSUE_NUMBER);
+const config = getConfig();
+const number = Number(process.env.ISSUE_NUMBER);
 if (!Number.isInteger(number) || number < 1) throw new Error("ISSUE_NUMBER must be a positive integer.");
 
 const issue = await getIssue(number);
