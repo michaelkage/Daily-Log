@@ -158,7 +158,8 @@ for (const [path, payload, message] of [
   const current = await getFile(path);
   await putFile(path, JSON.stringify(payload, null, 2) + "\\n", message, current?.sha);
 }
-\nconsole.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
+
+console.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
 
 function extractHighlight(markdown) {
   const headings = ["Shipped", "What I Built", "Highlight"];
