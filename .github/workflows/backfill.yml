@@ -1,0 +1,39 @@
+name: Historical activity backfill
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Number of Lagos calendar days to backfill (1–365)
+        required: true
+        default: "30"
+        type: number
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-log-backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Backfill normalized activity snapshots
+        run: node scripts/backfill-activity.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_ACTIVITY_TOKEN: ${{ secrets.GH_ACTIVITY_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GH_ACTIVITY_REPOS: ${{ vars.GH_ACTIVITY_REPOS }}
+          BACKFILL_DAYS: ${{ inputs.days }}
+      - name: Rebuild dashboard and analytics
+        run: node scripts/generate-dashboard.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
