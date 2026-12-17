@@ -8,7 +8,7 @@
  const params=new URLSearchParams(location.search),name=params.get("repo")||"";
  const title=document.getElementById("title"),list=document.getElementById("events"),count=document.getElementById("count");
  const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
- if(!/^[^/]+\\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
+ if(!/^[^/]+\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
  try{
   const [repositoryResponse,dashboardResponse]=await Promise.all([fetch("./data/repositories.json"),fetch("./data/dashboard.json")]);
   if(!repositoryResponse.ok||!dashboardResponse.ok)throw new Error("Repository activity data unavailable");
