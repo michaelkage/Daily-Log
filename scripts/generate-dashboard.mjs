@@ -47,7 +47,7 @@ ${rows.length ? rows.map((item) => `| [${item.date}](${item.path}) | ${escapeCel
 
 ### Archive
 
-Browse the complete history in [logs/](logs/) and weekly reviews in [weekly/](weekly/).
+Browse the complete history in [logs/](logs/) and weekly reviews in [weekly/](weekly/). Monthly engineering reviews are archived in [monthly/](monthly/). Historical snapshots can be regenerated with the [backfill workflow](../../actions/workflows/backfill.yml).
 
 ### Portfolio integration
 
