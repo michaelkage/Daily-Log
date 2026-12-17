@@ -1,7 +1,9 @@
 import { getFile, getTree, putFile } from "./lib/github.mjs";
-import { getNigeriaDate } from "./lib/date.mjs";\nimport { getConfig } from "./lib/config.mjs";
+import { getNigeriaDate } from "./lib/date.mjs";
+import { getConfig } from "./lib/config.mjs";
 
-const config = getConfig();\nconst tree = await getTree();
+const config = getConfig();
+const tree = await getTree();
 if (tree.truncated) throw new Error("Git tree response was truncated; refusing to publish an incomplete dashboard.");
 const entries = (tree.tree ?? [])
   .map((item) => {
