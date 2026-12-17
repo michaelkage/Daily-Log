@@ -1,8 +1,11 @@
-import { activityApi, activityPaginate, getFile, putFile } from "./lib/github.mjs";\nimport { getConfig } from "./lib/config.mjs";\nimport { normalizeActivity } from "./lib/schema.mjs";
+import { activityApi, activityPaginate, getFile, putFile } from "./lib/github.mjs";
+import { getConfig } from "./lib/config.mjs";
+import { normalizeActivity } from "./lib/schema.mjs";
 import { getNigeriaDayWindow } from "./lib/date.mjs";
 import { collectRepositoryActivity, discoverRepositories, parseRepositoryList, renderActivityBlock } from "./lib/activity.mjs";
 
-const config = getConfig();\nconst repository = process.env.GITHUB_REPOSITORY;
+const config = getConfig();
+const repository = process.env.GITHUB_REPOSITORY;
 if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) {
   throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
 }
@@ -44,7 +47,10 @@ if (results.length === 0 && failures.length === repositories.length) {
   );
 }
 
-const block = renderActivityBlock(results, failures);\nconst structured = normalizeActivity(results, {\n  owner: config.account.owner,\n  window: { since, until, timezone: config.timezone },\n});\nstructured.collection = { repositories_scanned: repositories.length, repositories_with_activity: results.length, failures };\nconst dataPath = config.journal.structuredDataPath\n  .replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);\nconst existingData = await getFile(dataPath);\nawait putFile(dataPath, JSON.stringify(structured, null, 2) + "\\n", "chore(data): snapshot activity for " + date, existingData?.sha);
+const block = renderActivityBlock(results, failures);
+const structured = normalizeActivity(results, {\n  owner: config.account.owner,\n  window: { since, until, timezone: config.timezone },\n});\nstructured.collection = { repositories_scanned: repositories.length, repositories_with_activity: results.length, failures };
+const dataPath = config.journal.structuredDataPath\n  .replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);
+const existingData = await getFile(dataPath);\nawait putFile(dataPath, JSON.stringify(structured, null, 2) + "\\n", "chore(data): snapshot activity for " + date, existingData?.sha);
 const pattern = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
 let content = entry.content;
 if (pattern.test(content)) content = content.replace(pattern, block);
