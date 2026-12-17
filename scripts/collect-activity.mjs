@@ -30,7 +30,7 @@ for (const fullName of repositories) {
   try {
     const result = await collectRepositoryActivity(api, fullName, since, until);
     if (result) results.push(result);
-    else console.log("Skipping " + fullName + ": no commits in the last 24 hours.");
+    else console.log("Skipping " + fullName + ": no matching activity in the last 24 hours.");
   } catch (error) {
     const reason = String(error?.message ?? error).split("\n")[0].slice(0, 240);
     failures.push({ repository: fullName, reason });
@@ -54,6 +54,6 @@ else content = content.trimEnd() + "\n\n" + block + "\n";
 await putFile(path, content, "chore(log): enrich " + date + " with repository activity", entry.sha);
 console.log(
   "Recorded " + results.length + " active repository/repositories; skipped " +
-  (repositories.length - results.length - failures.length) + " with no commits; " +
+  (repositories.length - results.length - failures.length) + " with no matching activity; " +
   failures.length + " scan failure(s)."
 );
