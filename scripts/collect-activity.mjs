@@ -10,7 +10,7 @@ if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) {
   throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
 }
 
-const configured = parseRepositoryList(process.env.GH_ACTIVITY_REPOS);
+const configured = parseRepositoryList([...config.repositories, process.env.GH_ACTIVITY_REPOS ?? ""]);
 const hasAccountToken = Boolean(process.env.GH_ACTIVITY_TOKEN);
 if (!hasAccountToken && configured.length === 0) {
   console.warn(
