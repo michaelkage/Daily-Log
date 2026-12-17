@@ -14,7 +14,7 @@ test("parses configured repositories without duplicates", () => {
   assert.deepEqual(parseRepositoryList("a/one, b/two\na/one"), ["a/one", "b/two"]);
 });
 
-test("account discovery paginates and excludes the journal repository", async () => {
+test("account discovery paginates and includes the journal repository", async () => {
   const calls = [];
   const api = async (path) => {
     calls.push(path);
@@ -25,8 +25,8 @@ test("account discovery paginates and excludes the journal repository", async ()
   };
   const repos = await discoverRepositories(api, "owner/daily-log", ["owner/extra"], true);
   assert.equal(calls.length, 2);
-  assert.equal(repos.length, 102);
-  assert.ok(!repos.includes("owner/daily-log"));
+  assert.equal(repos.length, 103);
+  assert.ok(repos.includes("owner/daily-log"));
   assert.ok(repos.includes("owner/last"));
   assert.ok(repos.includes("owner/extra"));
 });
