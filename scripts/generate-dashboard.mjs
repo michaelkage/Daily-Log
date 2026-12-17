@@ -103,7 +103,7 @@ console.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
 function extractHighlight(markdown) {
   const headings = ["Shipped", "What I Built", "Highlight"];
   for (const heading of headings) {
-    const pattern = new RegExp(`^###? [^\\n]*${heading}[^\\n]*\\n+([\s\S]*?)(?=^###? |^---|$)`, "im");
+    const pattern = new RegExp("^###? [^\\n]*" + heading + "[^\\n]*\\n+([\\s\\S]*?)(?=^###? |^---|$)", "im");
     const match = markdown.match(pattern);
     if (match) {
       const line = match[1].split("\n").map((item) => item.replace(/^\s*[-*]\s*/, "").trim()).find((item) => item && !item.startsWith("<!--"));
@@ -118,8 +118,8 @@ function extractActivitySummary(markdown) {
   const body = match[1];
   if (/No GitHub activity|No repositories had commits|No matching activity/i.test(body)) return "No GitHub activity recorded";
   const repositories = [...body.matchAll(/^### \[([^\]]+)\]/gm)].length;
-  const events = [...body.matchAll(/^\\s*- (?:Commit|Updated PR|Merged PR|Closed PR|Opened PR|Updated issue|Closed issue|Opened issue|Published release)/gm)].length;
-  return repositories ? `${repositories} repositories active · ${events} events` : "";
+  const events = [...body.matchAll(/^\s*- (?:Commit|Updated PR|Merged PR|Closed PR|Opened PR|Updated issue|Closed issue|Opened issue|Published release)/gm)].length;
+  return repositories ? repositories + " repositories active · " + events + " events" : "";
 }
 function escapeCell(value) {
   return String(value).replaceAll("|", "\\|").replaceAll("\n", " ");
