@@ -57,6 +57,12 @@ Fetch [latest.json](latest.json) for the latest highlight, entry URL, total log 
 
 [Open a Daily Log issue](../../issues/new?template=daily-log.yml) to record your progress without editing Markdown by hand.
 
+### Application architecture
+
+The automation publishes versioned activity snapshots under `data/activity/` and static dashboard datasets under `docs/data/`. The website reads these generated files rather than making fan-out requests to the unauthenticated GitHub API. The public pages include [Activity](https://michaelkage.github.io/Daily-Log/), [Repositories](https://michaelkage.github.io/Daily-Log/repositories.html), and [Analytics](https://michaelkage.github.io/Daily-Log/analytics.html).
+
+Core settings live in [`daily-log.config.json`](daily-log.config.json). `Africa/Lagos` is the authoritative journal timezone.
+
 ### Configuration
 
 Set the repository variable \`GH_ACTIVITY_REPOS\` to a comma- or newline-separated list of \`owner/repository\` names to include activity from other repositories. For private or cross-repository access, add a \`GH_ACTIVITY_TOKEN\` Actions secret with read access to those repositories. Without it, activity collection uses the workflow's repository-scoped token.
