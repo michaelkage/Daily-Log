@@ -2,7 +2,8 @@
 (function(){
 "use strict";
 const $=id=>document.getElementById(id);
-let dashboardEvents=[];\nlet timelineLimit=25;
+let dashboardEvents=[];
+let timelineLimit=25;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const date=s=>{if(!s)return"";const d=new Date(s);return Number.isNaN(d.valueOf())?"":new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(d)};
 const empty=(el,msg)=>{el.innerHTML='<li class="empty">'+esc(msg)+'</li>'};
@@ -56,7 +57,8 @@ async function loadDashboard(){
   const payload=await response.json();
   if(payload.schema_version!==1||!Array.isArray(payload.events))throw new Error("Unsupported dashboard data format");
   const events=payload.events;
-  dashboardEvents=events;\n  populateRepositoryFilter(events);
+  dashboardEvents=events;
+  populateRepositoryFilter(events);
   renderTimeline();
   const commits=events.filter(x=>x.type==="commit");
   const prs=events.filter(x=>x.type==="pull_request");
