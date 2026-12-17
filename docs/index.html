@@ -571,7 +571,7 @@ node --test scripts/test/*.test.mjs</code></div>
   async function loadActivity(){
     const feed=$("activity-feed");
     try{
-      const response=await fetch("./activity.json?ts="+Date.now(),{cache:"no-store",headers:{Accept:"application/json"}});
+      const response=await fetch("./activity.json?ts="+Date.now(),{cache:"no-store",headers:{Accept:"application/json"},signal:AbortSignal.timeout(10000)});
       if(!response.ok)throw new Error("Activity feed returned HTTP "+response.status);
       const payload=await response.json();
       $("activity-date").textContent=payload.date?"Activity for "+payload.date+" · generated "+formatDate(payload.generated_at):"No daily activity published yet.";
@@ -638,7 +638,7 @@ node --test scripts/test/*.test.mjs</code></div>
     return(n/1048576).toFixed(1)+" MB";
   };
   async function getJSON(url){
-    const response=await fetch(url,{headers:{Accept:"application/vnd.github+json"},cache:"no-store"});
+    const response=await fetch(url,{headers:{Accept:"application/vnd.github+json"},cache:"no-store",signal:AbortSignal.timeout(10000)});
     const remaining=response.headers.get("x-ratelimit-remaining");
     const limit=response.headers.get("x-ratelimit-limit");
     if(remaining!==null)$("api-limit").textContent=remaining+" / "+(limit||"60")+" requests";
@@ -659,7 +659,7 @@ node --test scripts/test/*.test.mjs</code></div>
       return;
     }
     $("repo-name").textContent=repo;
-    status("Fetching /repos/"+repo+", /releases/latest and latest commit…");
+    status("Fetching /repos/"+repo+", /releases/latest and latest commit (10-second timeout)…");
     const requests=await Promise.allSettled([
       getJSON(apiBase),
       getJSON(apiBase+"/releases/latest"),
@@ -709,7 +709,7 @@ node --test scripts/test/*.test.mjs</code></div>
     const releaseLabel=release.status==="fulfilled"?(release.value.tag_name||release.value.name||"release"):(release.reason.status===404?"no published release":"release status unknown");
     const commitLabel=commit.status==="fulfilled"&&commit.value.length?commit.value[0].sha.slice(0,7):"commit unknown";
     $("build-meta").textContent="HEAD "+commitLabel+" · "+releaseLabel;
-    status(failures.length?failures.length+" of 3 GitHub API requests failed. Details are shown above.":"GitHub repository, latest release and latest commit loaded successfully.",failures.length>0);
+    status(failures.length?failures.length+" of 3 GitHub API requests failed or timed out. Details are shown above.":"GitHub repository, latest release and latest commit loaded successfully.",failures.length>0);
   }
   $("refresh-api").addEventListener("click",loadGitHub);
   loadGitHub();
