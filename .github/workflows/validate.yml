@@ -31,5 +31,9 @@ jobs:
           while IFS= read -r file; do
             node --check "$file"
           done < <(find scripts -type f -name '*.mjs' -print)
+      - name: Validate application configuration
+        run: node -e "JSON.parse(require('node:fs').readFileSync('daily-log.config.json', 'utf8'))"
+      - name: Check dashboard JavaScript
+        run: node --check docs/assets/dashboard.js
       - name: Run unit tests
         run: node --test scripts/test/*.test.mjs
