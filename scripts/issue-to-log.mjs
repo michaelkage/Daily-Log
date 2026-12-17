@@ -9,7 +9,7 @@ const issue = await getIssue(number);
 const body = typeof issue.body === "string" ? issue.body : "";
 const dateMatch = body.match(/^### Log date \(UTC\)\s*\r?\n+([^\r\n]+)/m);
 const requestedDate = dateMatch?.[1]?.trim();
-const date = /^\d{4}-\d{2}-\d{2}$/.test(requestedDate ?? "") ? requestedDate : new Date().toISOString().slice(0, 10);
+const date = /^\d{4}-\d{2}-\d{2}$/.test(requestedDate ?? "") ? requestedDate : getNigeriaDate();
 const parsed = new Date(date + "T00:00:00Z");
 if (Number.isNaN(parsed.valueOf()) || parsed.toISOString().slice(0, 10) !== date) {
   throw new Error("Invalid log date: " + date);
