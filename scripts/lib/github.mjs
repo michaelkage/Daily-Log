@@ -10,7 +10,7 @@ if (!token || !repository) throw new Error("GITHUB_TOKEN and GITHUB_REPOSITORY a
 const [owner, repo] = repository.split("/");
 if (!owner || !repo) throw new Error("Invalid GITHUB_REPOSITORY: " + repository);
 
-const etags = new Map();
+const responseCache = new Map();
 const MAX_ATTEMPTS = 5;
 const REQUEST_TIMEOUT_MS = config.github.requestTimeoutMs;
 
@@ -39,7 +39,7 @@ export async function api(path, options = {}, accessToken = token) {
       await delay(backoff(attempt));
       continue;
     }
-    if (response.status === 304) return null;
+    if (response.status === 304) {\n      if (!cached) throw new Error("GitHub returned 304 without a cached response for " + path);\n      return cached.data;\n    }
     if (response.ok) {
       const etag = response.headers.get("etag");
       if (etag && !options.method) etags.set(url, etag);
