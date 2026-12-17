@@ -88,7 +88,7 @@ const latestPayload = {
 const latestFile = await getFile("latest.json");
 await putFile("latest.json", `${JSON.stringify(latestPayload, null, 2)}\n`, "docs: publish machine-readable latest log", latestFile?.sha);
 const latestMarkdown = latest ? await getFile(latest.path) : null;
-const activityMatch = latestMarkdown?.content.match(/<!-- ACTIVITY:START -->[\\s\\S]*?<!-- ACTIVITY:END -->/);
+const activityMatch = latestMarkdown?.content.match(/<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/);
 const activityPayload = {
   schema_version: 1,
   generated_at: new Date().toISOString(),
@@ -97,13 +97,13 @@ const activityPayload = {
   markdown: activityMatch?.[0] ?? null,
 };
 const activityFile = await getFile("docs/activity.json");
-await putFile("docs/activity.json", `${JSON.stringify(activityPayload, null, 2)}\\n`, "docs: publish live activity feed", activityFile?.sha);
+await putFile("docs/activity.json", `${JSON.stringify(activityPayload, null, 2)}\n`, "docs: publish live activity feed", activityFile?.sha);
 console.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
 
 function extractHighlight(markdown) {
   const headings = ["Shipped", "What I Built", "Highlight"];
   for (const heading of headings) {
-    const pattern = new RegExp(`^###? [^\\n]*${heading}[^\\n]*\\n+([\\s\\S]*?)(?=^###? |^---|$)`, "im");
+    const pattern = new RegExp(`^###? [^\\n]*${heading}[^\\n]*\\n+([\s\S]*?)(?=^###? |^---|$)`, "im");
     const match = markdown.match(pattern);
     if (match) {
       const line = match[1].split("\n").map((item) => item.replace(/^\s*[-*]\s*/, "").trim()).find((item) => item && !item.startsWith("<!--"));
@@ -113,11 +113,11 @@ function extractHighlight(markdown) {
   return "";
 }
 function extractActivitySummary(markdown) {
-  const match = markdown.match(/<!-- ACTIVITY:START -->([\\s\\S]*?)<!-- ACTIVITY:END -->/);
+  const match = markdown.match(/<!-- ACTIVITY:START -->([\s\S]*?)<!-- ACTIVITY:END -->/);
   if (!match) return "";
   const body = match[1];
   if (/No GitHub activity|No repositories had commits|No matching activity/i.test(body)) return "No GitHub activity recorded";
-  const repositories = [...body.matchAll(/^### \\[([^\\]]+)\\]/gm)].length;
+  const repositories = [...body.matchAll(/^### \[([^\]]+)\]/gm)].length;
   const events = [...body.matchAll(/^\\s*- (?:Commit|Updated PR|Merged PR|Closed PR|Opened PR|Updated issue|Closed issue|Opened issue|Published release)/gm)].length;
   return repositories ? `${repositories} repositories active · ${events} events` : "";
 }
