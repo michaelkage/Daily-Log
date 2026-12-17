@@ -31,10 +31,21 @@ const snapshots = await Promise.all(paths.map(async (path) => {
   if (!snapshot) return null;
   try { return JSON.parse(snapshot.content); } catch { return null; }
 }));
-const events = snapshots.filter(Boolean).flatMap((item) => Array.isArray(item.events) ? item.events : []);
+const eventsById = new Map();
+for (const snapshot of snapshots.filter(Boolean)) {
+  for (const event of Array.isArray(snapshot.events) ? snapshot.events : []) {
+    if (!event?.id || !event.repository || !event.occurred_at || !Number.isFinite(Date.parse(event.occurred_at))) continue;
+    eventsById.set(event.id, event);
+  }
+}
+const events = [...eventsById.values()];
 const counts = Object.fromEntries(["commit", "pull_request", "issue", "release"].map((type) =>
   [type, events.filter((event) => event.type === type).length]));
-const repositories = [...new Set(events.map((event) => event.repository))].sort();
+const repositoryCounts = Object.entries(events.reduce((map, event) => {
+  map[event.repository] = (map[event.repository] || 0) + 1;
+  return map;
+}, {})).sort((a, b) => b[1] - a[1]);
+const repositories = repositoryCounts.map(([name]) => name);
 const highlights = entries.filter(Boolean).map(({ path, content }) => {
   const date = path.match(/(\d{4}-\d{2}-\d{2})\.md$/)[1];
   const match = content.match(/^###? (?:Shipped|Highlight)[^\n]*\n+([\s\S]*?)(?=^###? |^---|$)/im);
@@ -56,7 +67,7 @@ const content = [
   "",
   "## Active repositories",
   "",
-  repositories.length ? repositories.map((name) => "- [" + name + "](https://github.com/" + name + ")").join("\n") : "_No repository activity was captured._",
+  repositories.length ? repositoryCounts.map(([name, count]) => "- [" + name + "](https://github.com/" + name + ") — " + count + " events").join("\n") : "_No repository activity was captured._",
   "",
   "## Daily highlights",
   "",
@@ -70,4 +81,4 @@ const content = [
 const path = "monthly/" + label + ".md";
 const existing = await getFile(path);
 await putFile(path, content, "docs(monthly): publish " + label + " engineering review", existing?.sha);
-console.log("Published " + path + " from " + entries.filter(Boolean).length + " daily entries and " + events.length + " structured events.");
+console.log("Published " + path + " from " + entries.filter(Boolean).length + " daily entries and " + events.length + " unique structured events.");
