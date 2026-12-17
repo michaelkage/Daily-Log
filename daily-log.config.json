@@ -1,6 +1,8 @@
 {
   "schema_version": 1,
-  "account": { "owner": "michaelkage" },
+  "account": {
+    "owner": "michaelkage"
+  },
   "timezone": "Africa/Lagos",
   "github": {
     "requestTimeoutMs": 20000,
@@ -10,7 +12,12 @@
   "collection": {
     "includeOwnedRepositories": true,
     "includeCollaborations": true,
-    "activityTypes": ["commit", "pull_request", "issue", "release"]
+    "activityTypes": [
+      "commit",
+      "pull_request",
+      "issue",
+      "release"
+    ]
   },
   "journal": {
     "archivePath": "logs/{year}/{month}/{date}.md",
@@ -18,6 +25,7 @@
   },
   "dashboard": {
     "publicDataPath": "docs/data",
-    "recentEntries": 30
-  }
+    "recentEntries": 90
+  },
+  "repositories": []
 }
