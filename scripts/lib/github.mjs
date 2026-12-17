@@ -25,8 +25,8 @@ export async function api(path, options = {}, accessToken = token) {
       ...(options.body ? { "Content-Type": "application/json" } : {}),
       ...options.headers,
     };
-    const cachedEtag = options.method ? null : etags.get(url);
-    if (cachedEtag && !headers["If-None-Match"]) headers["If-None-Match"] = cachedEtag;
+    const cachedResponse = options.method ? null : responseCache.get(url);
+    if (cachedResponse?.etag && !headers["If-None-Match"]) headers["If-None-Match"] = cachedResponse.etag;
     let response;
     try {
       response = await fetch(url, {
@@ -40,14 +40,15 @@ export async function api(path, options = {}, accessToken = token) {
       continue;
     }
     if (response.status === 304) {
-      if (!cached) throw new Error("GitHub returned 304 without a cached response for " + path);
-      return cached.data;
+      if (!cachedResponse) throw new Error("GitHub returned 304 without a cached response for " + path);
+      return cachedResponse.data;
     }
     if (response.ok) {
-      const etag = response.headers.get("etag");
-      if (etag && !options.method) etags.set(url, etag);
       if (response.status === 204) return null;
-      return response.json();
+      const data = await response.json();
+      const etag = response.headers.get("etag");
+      if (etag && !options.method) responseCache.set(url, { etag, data });
+      return data;
     }
     const remaining = response.headers.get("x-ratelimit-remaining");
     const reset = Number(response.headers.get("x-ratelimit-reset"));
