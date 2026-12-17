@@ -1,6 +1,7 @@
 import { getFile, getTree, putFile } from "./lib/github.mjs";
 import { getNigeriaDate } from "./lib/date.mjs";
 import { getConfig } from "./lib/config.mjs";
+import { validateActivitySnapshot } from "./lib/validate.mjs";
 
 const config = getConfig();
 const tree = await getTree();
@@ -121,7 +122,11 @@ const snapshots = await Promise.all(windowEntries.map(async (entry) => {
   if (!snapshot) return null;
   try {
     const payload = JSON.parse(snapshot.content);
-    if (payload.schema_version !== 1 || !Array.isArray(payload.events)) return null;
+    const validation = validateActivitySnapshot(payload);
+    if (!validation.valid) {
+      console.warn("Skipping invalid activity snapshot: " + snapshotPath + " — " + validation.errors.join("; "));
+      return null;
+    }
     return payload;
   } catch {
     console.warn("Skipping invalid activity snapshot: " + snapshotPath);
