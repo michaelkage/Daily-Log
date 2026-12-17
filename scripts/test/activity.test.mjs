@@ -7,18 +7,20 @@ import {
   renderActivityBlock,
 } from "../lib/activity.mjs";
 
-const since = new Date("2026-11-10T00:00:00.000Z");
-const until = new Date("2026-11-11T00:00:00.000Z");
+const since = new Date("2026-12-16T00:00:00.000Z");
+const until = new Date("2026-12-17T00:00:00.000Z");
 
-test("repository list accepts commas and newlines and removes duplicates", () => {
+test("parses configured repositories without duplicates", () => {
   assert.deepEqual(parseRepositoryList("a/one, b/two\na/one"), ["a/one", "b/two"]);
 });
 
-test("account discovery paginates and combines discovered and configured repositories", async () => {
+test("account discovery paginates and excludes the journal repository", async () => {
   const calls = [];
   const api = async (path) => {
     calls.push(path);
-    if (new URL("https://example.test" + path).searchParams.get("page") === "1") return Array.from({ length: 100 }, (_, i) => ({ full_name: "owner/repo-" + i }));
+    if (new URL("https://example.test" + path).searchParams.get("page") === "1") {
+      return Array.from({ length: 100 }, (_, i) => ({ full_name: "owner/repo-" + i }));
+    }
     return [{ full_name: "owner/last" }];
   };
   const repos = await discoverRepositories(api, "owner/daily-log", ["owner/extra"], true);
@@ -29,47 +31,69 @@ test("account discovery paginates and combines discovered and configured reposit
   assert.ok(repos.includes("owner/extra"));
 });
 
-test("repositories without commits are skipped without requesting other details", async () => {
+test("captures PR, issue and release activity even when there are no commits", async () => {
   const calls = [];
-  const api = async (path) => { calls.push(path); return []; };
-  const result = await collectRepositoryActivity(api, "owner/quiet", since, until);
-  assert.equal(result, null);
-  assert.equal(calls.length, 1);
-  assert.match(calls[0], /\/commits\?/);
-});
-
-test("active repository captures commit details and related merged PRs and releases", async () => {
   const api = async (path) => {
-    if (path.includes("/commits?")) return [{
-      sha: "abcdef123456",
-      html_url: "https://github.com/owner/app/commit/abcdef",
-      commit: { message: "Ship feature", author: { name: "Dev", date: "2026-11-10T12:00:00Z" } },
-    }];
-    if (path === "/repos/owner/app") return {
-      description: "A useful app", language: "JavaScript", default_branch: "main", html_url: "https://github.com/owner/app",
+    calls.push(path);
+    if (path === "/repos/acme/project") return {
+      description: "A project", language: "JavaScript", default_branch: "main",
+      html_url: "https://github.com/acme/project",
     };
+    if (path.includes("/commits?")) return [];
     if (path.includes("/pulls?")) return [{
-      number: 4, title: "Feature PR", html_url: "https://github.com/owner/app/pull/4", merged_at: "2026-11-10T13:00:00Z",
+      number: 7, title: "Ship feature", state: "closed",
+      merged_at: "2026-12-16T12:00:00.000Z", updated_at: "2026-12-16T12:00:00.000Z",
+      html_url: "https://github.com/acme/project/pull/7",
+    }];
+    if (path.includes("/issues?")) return [{
+      number: 9, title: "Track regression", state: "open",
+      created_at: "2026-12-16T13:00:00.000Z", updated_at: "2026-12-16T13:00:00.000Z",
+      html_url: "https://github.com/acme/project/issues/9",
     }];
     if (path.includes("/releases?")) return [{
-      name: "v1.0", tag_name: "v1.0", html_url: "https://github.com/owner/app/releases/tag/v1.0", published_at: "2026-11-10T14:00:00Z",
+      name: "v1.2.0", tag_name: "v1.2.0", published_at: "2026-12-16T14:00:00.000Z",
+      html_url: "https://github.com/acme/project/releases/tag/v1.2.0",
     }];
-    throw new Error("Unexpected request " + path);
+    throw new Error("Unexpected API path: " + path);
   };
-  const result = await collectRepositoryActivity(api, "owner/app", since, until);
-  assert.equal(result.commits.length, 1);
-  assert.equal(result.commits[0].sha, "abcdef1");
+
+  const result = await collectRepositoryActivity(api, "acme/project", since, until);
+  assert.equal(result.commits.length, 0);
   assert.equal(result.pulls.length, 1);
+  assert.equal(result.pulls[0].action, "Merged");
+  assert.equal(result.issues.length, 1);
+  assert.equal(result.issues[0].action, "Opened");
   assert.equal(result.releases.length, 1);
-  const markdown = renderActivityBlock([result]);
-  assert.match(markdown, /owner\/app/);
-  assert.match(markdown, /Ship feature/);
-  assert.match(markdown, /Feature PR/);
-  assert.match(markdown, /v1\.0/);
+  assert.ok(calls.some((path) => path.includes("/issues?")));
 });
 
-test("empty activity says no repositories had commits and reports scan failures", () => {
-  const markdown = renderActivityBlock([], [{ repository: "owner/private", reason: "403 denied" }]);
-  assert.match(markdown, /No repositories had commits/);
-  assert.match(markdown, /owner\/private/);
+test("ignores activity outside the requested time window", async () => {
+  const api = async (path) => {
+    if (path === "/repos/acme/quiet") return { html_url: "https://github.com/acme/quiet" };
+    if (path.includes("/commits?")) return [];
+    if (path.includes("/pulls?")) return [];
+    if (path.includes("/issues?")) return [];
+    if (path.includes("/releases?")) return [{
+      name: "old", published_at: "2026-12-15T23:59:59.000Z",
+      html_url: "https://github.com/acme/quiet/releases/tag/old",
+    }];
+    throw new Error("Unexpected API path: " + path);
+  };
+  assert.equal(await collectRepositoryActivity(api, "acme/quiet", since, until), null);
+});
+
+test("renders all activity types and partial scan failures", () => {
+  const markdown = renderActivityBlock([{
+    fullName: "acme/project",
+    repository: { language: "JavaScript", defaultBranch: "main", description: "", url: "https://github.com/acme/project" },
+    commits: [{ sha: "abc1234", message: "Fix parser", author: "Dev", date: "2026-12-16T10:00:00Z", url: "https://github.com/acme/project/commit/abc1234" }],
+    pulls: [{ number: 7, title: "Ship it", action: "Merged", url: "https://github.com/acme/project/pull/7" }],
+    issues: [{ number: 9, title: "Regression", action: "Opened", url: "https://github.com/acme/project/issues/9" }],
+    releases: [{ title: "v1.2.0", url: "https://github.com/acme/project/releases/tag/v1.2.0" }],
+  }], [{ repository: "acme/private", reason: "Forbidden" }]);
+
+  for (const expected of ["Commit", "Merged PR", "Opened issue", "Published release", "acme/private"]) {
+    assert.ok(markdown.includes(expected), "missing " + expected);
+  }
+  assert.match(markdown, /<!-- ACTIVITY:START -->[\s\S]*<!-- ACTIVITY:END -->/);
 });
