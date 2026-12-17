@@ -174,10 +174,28 @@ const analyticsPayload = {
   by_type: byType,
   by_repository: byRepository,
   by_day: [...uniqueEvents.reduce((map, event) => {
-    const day = event.occurred_at.slice(0, 10);
+    const day = eventDateFormatter.format(new Date(event.occurred_at));
     map.set(day, (map.get(day) || 0) + 1);
     return map;
   }, new Map())].sort(([a], [b]) => a.localeCompare(b)).map(([date, count]) => ({ date, count })),
+  by_weekday: [...uniqueEvents.reduce((map, event) => {
+    const weekday = new Intl.DateTimeFormat("en-US", { timeZone: config.timezone, weekday: "long" }).format(new Date(event.occurred_at));
+    map.set(weekday, (map.get(weekday) || 0) + 1);
+    return map;
+  }, new Map())].map(([weekday, count]) => ({ weekday, count })).sort((a, b) => ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"].indexOf(a.weekday) - ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"].indexOf(b.weekday)),
+  by_hour: [...uniqueEvents.reduce((map, event) => {
+    const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: config.timezone, hour: "2-digit", hourCycle: "h23" }).format(new Date(event.occurred_at)));
+    map.set(hour, (map.get(hour) || 0) + 1);
+    return map;
+  }, new Map())].sort(([a], [b]) => a - b).map(([hour, count]) => ({ hour, count })),
+  by_repository_type: [...uniqueEvents.reduce((map, event) => {
+    const key = event.repository + "::" + event.type;
+    map.set(key, (map.get(key) || 0) + 1);
+    return map;
+  }, new Map())].map(([key, count]) => {
+    const separator = key.lastIndexOf("::");
+    return { repository: key.slice(0, separator), type: key.slice(separator + 2), count };
+  }),
 };
 for (const [path, payload, message] of [
   ["docs/data/dashboard.json", dashboardPayload, "docs: publish precomputed activity dashboard data"],
