@@ -6,7 +6,7 @@ import { normalizeActivity } from "./lib/schema.mjs";
 
 const config = getConfig();
 const repository = process.env.GITHUB_REPOSITORY;
-if (!repository || !/^[^/]+\\/[^/]+$/.test(repository)) throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
+if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
 const days = Number(process.env.BACKFILL_DAYS ?? 30);
 if (!Number.isInteger(days) || days < 1 || days > 365) throw new Error("BACKFILL_DAYS must be an integer between 1 and 365.");
 const api = Object.assign((path) => activityApi(path), { paginate: activityPaginate });
