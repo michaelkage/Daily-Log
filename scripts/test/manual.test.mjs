@@ -10,6 +10,7 @@ const manual = readFileSync(new URL("../../docs/how-it-works.html", import.meta.
 const dashboardGenerator = readFileSync(new URL("../generate-dashboard.mjs", import.meta.url), "utf8");
 const githubClient = readFileSync(new URL("../lib/github.mjs", import.meta.url), "utf8");
 const activityCollector = readFileSync(new URL("../collect-activity.mjs", import.meta.url), "utf8");
+const monthlyGenerator = readFileSync(new URL("../monthly-summary.mjs", import.meta.url), "utf8");
 
 function assertScriptParses(source, filename) {
   assert.doesNotThrow(() => new Script(source, { filename }));
@@ -90,4 +91,19 @@ test("scheduled activity collector wires the authenticated API and respects conc
   assert.match(activityCollector, /await Promise\.all\(Array\.from\(/);
   assert.match(activityCollector, /const api = Object\.assign/);
   assert.match(activityCollector, /discoverRepositories\(api,/);
+});
+
+test("dashboard analytics use a rolling Lagos calendar window and deduplicate events", () => {
+  assert.match(dashboardGenerator, /windowStartDate\.setUTCDate\(windowStartDate\.getUTCDate\(\) - \(config\.dashboard\.recentEntries - 1\)\)/);
+  assert.match(dashboardGenerator, /entry\.date >= windowStart && entry\.date <= windowEnd/);
+  assert.match(dashboardGenerator, /eventDateFormatter = new Intl\.DateTimeFormat\("en-CA", \{[\s\S]*?timeZone: config\.timezone/);
+  assert.match(dashboardGenerator, /new Map\(events\.map\(\(event\) => \[event\.id, event\]\)\)/);
+  assert.match(dashboardGenerator, /window: \{ days: config\.dashboard\.recentEntries, from: windowStart, to: windowEnd, timezone: config\.timezone \}/);
+});
+
+test("monthly review metrics deduplicate events and rank repositories by unique activity", () => {
+  assert.match(monthlyGenerator, /const eventsById = new Map\(\)/);
+  assert.match(monthlyGenerator, /eventsById\.set\(event\.id, event\)/);
+  assert.match(monthlyGenerator, /repositoryCounts = Object\.entries\(events\.reduce/);
+  assert.match(monthlyGenerator, /unique structured events/);
 });
