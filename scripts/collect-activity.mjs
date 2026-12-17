@@ -1,4 +1,5 @@
 import { activityApi as api, getFile, putFile } from "./lib/github.mjs";
+import { getNigeriaDayWindow } from "./lib/date.mjs";
 import { collectRepositoryActivity, discoverRepositories, parseRepositoryList, renderActivityBlock } from "./lib/activity.mjs";
 
 const repository = process.env.GITHUB_REPOSITORY;
@@ -16,9 +17,7 @@ if (!hasAccountToken && configured.length === 0) {
 }
 
 const repositories = await discoverRepositories(api, repository, configured, hasAccountToken);
-const until = new Date();
-const since = new Date(until.getTime() - 24 * 60 * 60 * 1000);
-const date = until.toISOString().slice(0, 10);
+const { date, since, until } = getNigeriaDayWindow();
 const [year, month] = date.split("-");
 const path = "logs/" + year + "/" + month + "/" + date + ".md";
 const entry = await getFile(path);
