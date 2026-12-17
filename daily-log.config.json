@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "account": { "owner": "michaelkage" },
+  "timezone": "Africa/Lagos",
+  "github": {
+    "requestTimeoutMs": 20000,
+    "maxConcurrentRepositories": 4,
+    "maxPagesPerEndpoint": 100
+  },
+  "collection": {
+    "includeOwnedRepositories": true,
+    "includeCollaborations": true,
+    "activityTypes": ["commit", "pull_request", "issue", "release"]
+  },
+  "journal": {
+    "archivePath": "logs/{year}/{month}/{date}.md",
+    "structuredDataPath": "data/activity/{year}/{month}/{date}.json"
+  },
+  "dashboard": {
+    "publicDataPath": "docs/data",
+    "recentEntries": 30
+  }
+}
