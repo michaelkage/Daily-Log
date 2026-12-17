@@ -582,18 +582,18 @@ node --test scripts/test/*.test.mjs</code></div>
       const lines=payload.markdown.split(/\\r?\\n/);
       let current=null;
       for(const line of lines){
-        const heading=line.match(/^### \\[([^\\]]+)\\]\\((https?:\\/\\/[^)]+)\\)(.*)$/);
+        const heading=line.match(/^### \[([^\]]+)\]\((https?:\/\/[^)]+)\)(.*)$/);
         if(heading){
           current=document.createElement("article");current.className="activity-repo";
           const title=document.createElement("h3");const link=document.createElement("a");link.href=heading[2];link.target="_blank";link.rel="noopener noreferrer";link.textContent=heading[1];title.append(link);current.append(title);
-          const meta=document.createElement("p");meta.textContent=heading[3].replace(/^\\s*[·•]\\s*/,"");current.append(meta);
+          const meta=document.createElement("p");meta.textContent=heading[3].replace(/^\s*[·•]\s*/,"");current.append(meta);
           const list=document.createElement("ul");list.className="activity-items";current.append(list);feed.append(current);continue;
         }
         if(!current)continue;
         if(line.startsWith("_")&&line.endsWith("_")){const desc=document.createElement("p");desc.textContent=line.slice(1,-1);current.insertBefore(desc,current.querySelector(".activity-items"));continue;}
-        const item=line.match(/^\\s*-\\s+(.+)$/);
+        const item=line.match(/^\s*-\s+(.+)$/);
         if(item){
-          const li=document.createElement("li");const mdLink=item[1].match(/^(.+?) \\[([^\\]]+)\\]\\((https?:\\/\\/[^)]+)\\)(.*)$/);
+          const li=document.createElement("li");const mdLink=item[1].match(/^(.+?) \[([^\]]+)\]\((https?:\/\/[^)]+)\)(.*)$/);
           if(mdLink){li.append(document.createTextNode(mdLink[1]));const a=document.createElement("a");a.href=mdLink[3];a.target="_blank";a.rel="noopener noreferrer";a.textContent=mdLink[2];li.append(a,document.createTextNode(mdLink[4]));}
           else li.textContent=item[1];
           current.querySelector(".activity-items").append(li);
