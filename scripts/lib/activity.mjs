@@ -21,7 +21,7 @@ export async function discoverRepositories(api, currentRepository, configuredRep
     }
   }
 
-  const repositories = [...new Set([...discovered.filter((item) => item !== currentRepository), ...configuredRepositories])];
+  const repositories = [...new Set([currentRepository, ...discovered.filter((item) => item !== currentRepository), ...configuredRepositories])];
   const invalid = repositories.filter((item) => !REPOSITORY_PATTERN.test(item));
   if (invalid.length) throw new Error("Invalid repository setting(s): " + invalid.join(", "));
   return repositories;
