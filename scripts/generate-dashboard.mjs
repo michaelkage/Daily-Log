@@ -109,7 +109,12 @@ const activityPayload = {
 const activityFile = await getFile("docs/activity.json");
 await putFile("docs/activity.json", `${JSON.stringify(activityPayload, null, 2)}\n`, "docs: publish live activity feed", activityFile?.sha);
 
-const snapshots = await Promise.all(entries.slice(0, config.dashboard.recentEntries).map(async (entry) => {
+const windowEnd = getNigeriaDate();
+const windowStartDate = new Date(windowEnd + "T00:00:00.000Z");
+windowStartDate.setUTCDate(windowStartDate.getUTCDate() - (config.dashboard.recentEntries - 1));
+const windowStart = windowStartDate.toISOString().slice(0, 10);
+const windowEntries = entries.filter((entry) => entry.date >= windowStart && entry.date <= windowEnd);
+const snapshots = await Promise.all(windowEntries.map(async (entry) => {
   const [year, month] = entry.date.split("-");
   const snapshotPath = "data/activity/" + year + "/" + month + "/" + entry.date + ".json";
   const snapshot = await getFile(snapshotPath);
@@ -124,8 +129,15 @@ const snapshots = await Promise.all(entries.slice(0, config.dashboard.recentEntr
   }
 }));
 const validSnapshots = snapshots.filter(Boolean);
+const windowStartInstant = new Date(windowStart + "T00:00:00.000Z");
+const windowEndDate = new Date(windowEnd + "T00:00:00.000Z");
+windowEndDate.setUTCDate(windowEndDate.getUTCDate() + 1);
 const events = validSnapshots.flatMap((snapshot) => snapshot.events)
-  .filter((event) => event && typeof event.id === "string" && typeof event.occurred_at === "string")
+  .filter((event) => {
+    if (!event || typeof event.id !== "string" || typeof event.occurred_at !== "string") return false;
+    const timestamp = Date.parse(event.occurred_at);
+    return Number.isFinite(timestamp) && timestamp >= windowStartInstant.getTime() && timestamp < windowEndDate.getTime();
+  })
   .sort((a, b) => b.occurred_at.localeCompare(a.occurred_at));
 const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()];
 const byType = Object.fromEntries(["commit", "pull_request", "issue", "release"].map((type) => [type, uniqueEvents.filter((event) => event.type === type).length]));
@@ -137,7 +149,7 @@ const dashboardPayload = {
   schema_version: 1,
   generated_at: new Date().toISOString(),
   owner: process.env.GITHUB_REPOSITORY?.split("/")[0] ?? "michaelkage",
-  window: { days: 90, from: validSnapshots.at(-1)?.window?.since ?? null, to: validSnapshots[0]?.window?.until ?? null },
+  window: { days: config.dashboard.recentEntries, from: windowStart, to: windowEnd, timezone: config.timezone },
   counts: { total: uniqueEvents.length, ...byType },
   by_repository: byRepository,
   events: uniqueEvents.slice(0, 500),
@@ -145,7 +157,9 @@ const dashboardPayload = {
 const analyticsPayload = {
   schema_version: 1,
   generated_at: dashboardPayload.generated_at,
-  window_days: 90,
+  window_days: config.dashboard.recentEntries,
+  timezone: config.timezone,
+  window: { from: windowStart, to: windowEnd },
   by_type: byType,
   by_repository: byRepository,
   by_day: [...uniqueEvents.reduce((map, event) => {
