@@ -105,9 +105,8 @@ async function loadActivity(){
    const item=line.match(/^\s*-\s+(.+)$/);
    if(item){const li=document.createElement("li");const m=item[1].match(/^(.+?) \[([^\]]+)\]\((https?:\/\/[^)]+)\)(.*)$/);if(m){li.append(document.createTextNode(m[1]));const a=document.createElement("a");a.href=m[3];a.target="_blank";a.rel="noopener noreferrer";a.textContent=m[2];li.append(a,document.createTextNode(m[4]))}else li.textContent=item[1];current.querySelector("ul").append(li)}
   }
-  $("repo-count").textContent=feed.querySelectorAll(".repo").length;
   if(!feed.children.length)feed.innerHTML='<div class="empty">No repository activity was recorded in the latest daily capture.</div>';
- }catch(e){feed.innerHTML='<div class="empty error">Could not load the daily activity feed: '+esc(e.message)+'</div>';$("activity-date").textContent="Daily feed unavailable";$("repo-count").textContent="—"}
+ }catch(e){feed.innerHTML='<div class="empty error">Could not load the daily activity feed: '+esc(e.message)+'</div>';$("activity-date").textContent="Daily feed unavailable"}
 }
 $("activity-search").addEventListener("input",()=>{timelineLimit=25;renderTimeline()});
 $("activity-type").addEventListener("change",()=>{timelineLimit=25;renderTimeline()});
