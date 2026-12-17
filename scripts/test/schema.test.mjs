@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { normalizeActivity, ACTIVITY_SCHEMA_VERSION } from "../lib/schema.mjs";
+import { normalizeActivity, ACTIVITY_SCHEMA_VERSION, preserveFailedRepositoryEvents } from "../lib/schema.mjs";
 
 test("normalizes all supported GitHub activity types with stable identifiers", () => {
   const result = normalizeActivity([{
@@ -46,4 +46,34 @@ test("retains distinct issue and pull request update events across days", () => 
     ],
   }], base);
   assert.equal(result.total_events, 4);
+});
+
+test("preserves prior events only for repositories that failed a partial collection", () => {
+  const snapshot = {
+    schema_version: ACTIVITY_SCHEMA_VERSION,
+    total_events: 1,
+    events: [{ id: "owner/ok:commit:new", repository: "owner/ok", occurred_at: "2026-12-17T12:00:00Z" }],
+  };
+  const previous = {
+    schema_version: ACTIVITY_SCHEMA_VERSION,
+    events: [
+      { id: "owner/failed:commit:old", repository: "owner/failed", occurred_at: "2026-12-16T12:00:00Z" },
+      { id: "owner/ok:commit:stale", repository: "owner/ok", occurred_at: "2026-12-15T12:00:00Z" },
+    ],
+  };
+  const result = preserveFailedRepositoryEvents(snapshot, JSON.stringify(previous), [
+    { repository: "owner/failed", reason: "rate limited" },
+  ]);
+  assert.deepEqual(result.events.map((event) => event.id), [
+    "owner/ok:commit:new",
+    "owner/failed:commit:old",
+  ]);
+  assert.equal(result.total_events, 2);
+});
+
+test("does not import prior events when previous snapshot data is invalid", () => {
+  const snapshot = { schema_version: ACTIVITY_SCHEMA_VERSION, total_events: 0, events: [] };
+  assert.equal(preserveFailedRepositoryEvents(snapshot, "{invalid", [
+    { repository: "owner/failed", reason: "network error" },
+  ]).total_events, 0);
 });
