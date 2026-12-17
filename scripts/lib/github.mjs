@@ -67,7 +67,7 @@ function backoff(attempt) {
   return Math.min(1000 * 2 ** Math.max(0, attempt - 1), 30000) + Math.floor(Math.random() * 250);
 }
 
-export async function paginate(path, accessToken = token, maxPages = 100) {
+export async function paginate(path, accessToken = token, maxPages = config.github.maxPagesPerEndpoint) {
   const output = [];
   for (let page = 1; page <= maxPages; page += 1) {
     const separator = path.includes("?") ? "&" : "?";
