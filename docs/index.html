@@ -121,6 +121,7 @@ td code,code{font-family:var(--mono);font-size:.95em;background:var(--soft);padd
 .release-assets a{font-size:10px;display:flex;justify-content:space-between;gap:10px;border-top:1px dotted var(--line);padding-top:5px}
 .api-status{font-size:9px;color:var(--stone);margin-top:9px}
 .api-status.error{color:var(--red)}
+.activity-meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--stone);font-size:9px;margin:0 0 12px}.activity-feed{display:grid;gap:10px}.activity-repo{border:1px solid var(--line);padding:12px}.activity-repo h3{margin:0 0 5px}.activity-repo h3 a{text-decoration:none}.activity-repo p{font-size:9px;color:var(--stone);margin:0 0 8px}.activity-items{list-style:none;padding:0;margin:0;display:grid;gap:5px}.activity-items li{font-size:10px;padding-top:5px;border-top:1px dotted var(--line)}.activity-empty{border:1px dashed var(--line);padding:16px;color:var(--stone);font-size:10px}.activity-loading{color:var(--stone);font-size:10px}
 .command{border:1px solid var(--line);background:#eeebe3;padding:10px 12px;margin:8px 0 13px;overflow:auto}
 .command code{background:none;padding:0;font-size:10px;white-space:pre}
 .copy{float:right;border:1px solid var(--line);background:transparent;padding:4px 7px;font-size:8px;text-transform:uppercase}
@@ -138,7 +139,7 @@ td code,code{font-family:var(--mono);font-size:.95em;background:var(--soft);padd
   <div class="shell masthead-row">
     <div class="wordmark">MK / <span>Daily-Log</span></div>
     <nav class="nav" aria-label="Manual sections">
-      <a href="#manual">Manual</a><a href="#architecture">Architecture</a><a href="#workflows">Workflows</a><a href="#constraints">Constraints</a><a href="#release">GitHub wire</a>
+      <a href="#manual">Manual</a><a href="#activity">Activity</a><a href="#architecture">Architecture</a><a href="#workflows">Workflows</a><a href="#constraints">Constraints</a><a href="#release">GitHub wire</a>
     </nav>
   </div>
 </header>
@@ -158,6 +159,15 @@ td code,code{font-family:var(--mono);font-size:.95em;background:var(--soft);padd
       <b>Node.js 22 · GitHub Actions</b>
       <span>Public repository · no package dependencies</span>
     </div>
+  </section>
+
+  <section class="section" id="activity">
+    <div class="section-head">
+      <div><div class="eyebrow">Live feed / automated capture</div><h2>What shipped recently.</h2></div>
+      <p>Automatically collected from your GitHub repositories. Refreshed whenever the daily workflow runs.</p>
+    </div>
+    <div class="activity-meta"><span id="activity-date">Latest activity: loading…</span><a id="activity-source" href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Open daily log ↗</a></div>
+    <div class="activity-feed" id="activity-feed" aria-live="polite"><div class="activity-loading">Loading the latest activity…</div></div>
   </section>
 
   <section class="panel" aria-labelledby="demo-title">
@@ -557,6 +567,45 @@ node --test scripts/test/*.test.mjs</code></div>
   }));
   render();
 
+
+  async function loadActivity(){
+    const feed=$("activity-feed");
+    try{
+      const response=await fetch("./activity.json?ts="+Date.now(),{cache:"no-store",headers:{Accept:"application/json"}});
+      if(!response.ok)throw new Error("Activity feed returned HTTP "+response.status);
+      const payload=await response.json();
+      $("activity-date").textContent=payload.date?"Activity for "+payload.date+" · generated "+formatDate(payload.generated_at):"No daily activity published yet.";
+      if(payload.source_url){$("activity-source").href=payload.source_url;$("activity-source").hidden=false;}
+      else $("activity-source").hidden=true;
+      feed.replaceChildren();
+      if(!payload.markdown){const empty=document.createElement("div");empty.className="activity-empty";empty.textContent="No activity has been published yet. The feed will populate after the next successful daily run.";feed.append(empty);return;}
+      const lines=payload.markdown.split(/\\r?\\n/);
+      let current=null;
+      for(const line of lines){
+        const heading=line.match(/^### \\[([^\\]]+)\\]\\((https?:\\/\\/[^)]+)\\)(.*)$/);
+        if(heading){
+          current=document.createElement("article");current.className="activity-repo";
+          const title=document.createElement("h3");const link=document.createElement("a");link.href=heading[2];link.target="_blank";link.rel="noopener noreferrer";link.textContent=heading[1];title.append(link);current.append(title);
+          const meta=document.createElement("p");meta.textContent=heading[3].replace(/^\\s*[·•]\\s*/,"");current.append(meta);
+          const list=document.createElement("ul");list.className="activity-items";current.append(list);feed.append(current);continue;
+        }
+        if(!current)continue;
+        if(line.startsWith("_")&&line.endsWith("_")){const desc=document.createElement("p");desc.textContent=line.slice(1,-1);current.insertBefore(desc,current.querySelector(".activity-items"));continue;}
+        const item=line.match(/^\\s*-\\s+(.+)$/);
+        if(item){
+          const li=document.createElement("li");const mdLink=item[1].match(/^(.+?) \\[([^\\]]+)\\]\\((https?:\\/\\/[^)]+)\\)(.*)$/);
+          if(mdLink){li.append(document.createTextNode(mdLink[1]));const a=document.createElement("a");a.href=mdLink[3];a.target="_blank";a.rel="noopener noreferrer";a.textContent=mdLink[2];li.append(a,document.createTextNode(mdLink[4]));}
+          else li.textContent=item[1];
+          current.querySelector(".activity-items").append(li);
+        }
+      }
+      if(!feed.children.length){const empty=document.createElement("div");empty.className="activity-empty";empty.textContent="The latest daily log has no recorded GitHub activity.";feed.append(empty);}
+    }catch(error){
+      feed.replaceChildren();const message=document.createElement("div");message.className="activity-empty";message.textContent="Could not load the activity feed: "+error.message;feed.append(message);
+      $("activity-date").textContent="Activity feed unavailable";
+    }
+  }
+
   function detectRepository(){
     const host=window.location.hostname.toLowerCase();
     const parts=window.location.pathname.split("/").filter(Boolean).map(decodeURIComponent);
@@ -664,6 +713,7 @@ node --test scripts/test/*.test.mjs</code></div>
   }
   $("refresh-api").addEventListener("click",loadGitHub);
   loadGitHub();
+  loadActivity();
 })();
 </script>
 </body>
