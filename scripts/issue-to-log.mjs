@@ -1,4 +1,4 @@
-import { getFile, getIssue, putFile } from "./lib/github.mjs";
+import { getFile, getIssue, putFile } from "./lib/github.mjs";\nimport { getNigeriaDate } from "./lib/date.mjs";
 import { replaceMarkdownSection } from "./lib/markdown.mjs";
 
 const number = Number(process.env.ISSUE_NUMBER);
