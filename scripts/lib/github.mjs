@@ -39,7 +39,8 @@ export async function api(path, options = {}, accessToken = token) {
       await delay(backoff(attempt));
       continue;
     }
-    if (response.status === 304) {\n      if (!cached) throw new Error("GitHub returned 304 without a cached response for " + path);\n      return cached.data;\n    }
+    if (response.status === 304) {
+      if (!cached) throw new Error("GitHub returned 304 without a cached response for " + path);\n      return cached.data;\n    }
     if (response.ok) {
       const etag = response.headers.get("etag");
       if (etag && !options.method) etags.set(url, etag);
