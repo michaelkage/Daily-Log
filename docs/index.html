@@ -60,7 +60,7 @@ async function loadGitHub(){
  let success=0;
  for(let i=0;i<results.length;i++){
   const r=results[i],key=endpoints[i][0],el=$(key==="commits"?"commits-list":key==="prs"?"prs-list":"issues-list");
-  if(r.status==="fulfilled"){const data=r.value[1];listItems(el,data.items||[],key==="prs"?"pull requests":key);$(key==="commit-count"?"commit-count":key==="prs"?"pr-count":"issue-count").textContent=(data.items||[]).length;success++}
+  if(r.status==="fulfilled"){const data=r.value[1];listItems(el,data.items||[],key==="prs"?"pull requests":key);$(key==="commits"?"commit-count":key==="prs"?"pr-count":"issue-count").textContent=(data.items||[]).length;success++}
   else{empty(el,"Could not load "+key+": "+r.reason.message);$(key==="commits"?"commit-count":key==="prs"?"pr-count":"issue-count").textContent="—"}
  }
  $("sync-state").textContent=success===3?"All activity streams connected":success+" of 3 streams connected";
