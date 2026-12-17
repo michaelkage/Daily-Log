@@ -7,9 +7,9 @@ export function normalizeActivity(results, { owner, generatedAt = new Date().toI
   for (const result of results) {
     const repository = result.fullName;
     for (const item of result.commits ?? []) events.push(record("commit", repository, item.sha, item.message, item.date, item.author, item.url, { sha: item.sha }));
-    for (const item of result.pulls ?? []) events.push(record("pull_request", repository, String(item.number), item.title, item.updatedAt, item.actor, item.url, { number: item.number, action: item.action }));
-    for (const item of result.issues ?? []) events.push(record("issue", repository, String(item.number), item.title, item.updatedAt, item.actor, item.url, { number: item.number, action: item.action }));
-    for (const item of result.releases ?? []) events.push(record("release", repository, item.tagName ?? item.title, item.title, item.publishedAt, item.author, item.url, { tag_name: item.tagName }));
+    for (const item of result.pulls ?? []) events.push(record("pull_request", repository, String(item.number) + ":" + String(item.updatedAt ?? ""), item.title, item.updatedAt, item.actor, item.url, { number: item.number, action: item.action }));
+    for (const item of result.issues ?? []) events.push(record("issue", repository, String(item.number) + ":" + String(item.updatedAt ?? ""), item.title, item.updatedAt, item.actor, item.url, { number: item.number, action: item.action }));
+    for (const item of result.releases ?? []) events.push(record("release", repository, String(item.tagName ?? item.title) + ":" + String(item.publishedAt ?? ""), item.title, item.publishedAt, item.author, item.url, { tag_name: item.tagName }));
   }
   const unique = new Map();
   for (const event of events) {
