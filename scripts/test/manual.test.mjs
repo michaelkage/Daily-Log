@@ -9,6 +9,7 @@ const dashboardStyles = readFileSync(new URL("../../docs/assets/dashboard.css", 
 const manual = readFileSync(new URL("../../docs/how-it-works.html", import.meta.url), "utf8");
 const dashboardGenerator = readFileSync(new URL("../generate-dashboard.mjs", import.meta.url), "utf8");
 const githubClient = readFileSync(new URL("../lib/github.mjs", import.meta.url), "utf8");
+const activityCollector = readFileSync(new URL("../collect-activity.mjs", import.meta.url), "utf8");
 
 function assertScriptParses(source, filename) {
   assert.doesNotThrow(() => new Script(source, { filename }));
@@ -81,4 +82,11 @@ test("GitHub API ETag caching stores and reuses the response body safely", () =>
   assert.match(githubClient, /responseCache\.set\(url, \{ etag, data \}\)/);
   assert.match(githubClient, /response\.status === 304[\s\S]*?cachedResponse\.data/);
   assert.doesNotMatch(githubClient, /\betags\.(?:get|set)\(|\bcached\.data/);
+});
+
+test("scheduled activity collector wires the authenticated API and respects concurrency limits", () => {
+  assert.match(activityCollector, /Object\.assign\(\(path, options\) => activityApi\(path, options\), \{ paginate: activityPaginate \}\)/);
+  assert.match(activityCollector, /Math\.min\(config\.github\.maxConcurrentRepositories, repositories\.length\)/);
+  assert.match(activityCollector, /await Promise\.all\(Array\.from\(/);
+  assert.doesNotMatch(activityCollector, /discoverRepositories\(api/);
 });
