@@ -1,7 +1,7 @@
 import { getFile, getTree, putFile } from "./lib/github.mjs";
-import { getNigeriaDate } from "./lib/date.mjs";
+import { getNigeriaDate } from "./lib/date.mjs";\nimport { getConfig } from "./lib/config.mjs";
 
-const tree = await getTree();
+const config = getConfig();\nconst tree = await getTree();
 if (tree.truncated) throw new Error("Git tree response was truncated; refusing to publish an incomplete dashboard.");
 const entries = (tree.tree ?? [])
   .map((item) => {
@@ -105,7 +105,7 @@ const activityPayload = {
 const activityFile = await getFile("docs/activity.json");
 await putFile("docs/activity.json", `${JSON.stringify(activityPayload, null, 2)}\n`, "docs: publish live activity feed", activityFile?.sha);
 
-const snapshots = await Promise.all(entries.slice(0, 90).map(async (entry) => {
+const snapshots = await Promise.all(entries.slice(0, config.dashboard.recentEntries).map(async (entry) => {
   const [year, month] = entry.date.split("-");
   const snapshotPath = "data/activity/" + year + "/" + month + "/" + entry.date + ".json";
   const snapshot = await getFile(snapshotPath);
