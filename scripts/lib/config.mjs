@@ -23,7 +23,7 @@ export function getConfig() {
     journal: { ...defaults.journal, ...file.journal },
     dashboard: { ...defaults.dashboard, ...file.dashboard },
   };
-  if (!Number.isInteger(cached.github.requestTimeoutMs) || cached.github.requestTimeoutMs < 1000) throw new Error("github.requestTimeoutMs must be at least 1000.");
+  if (!Array.isArray(cached.repositories) || cached.repositories.some((item) => typeof item !== "string" || !/^[^/]+\\/[^/]+$/.test(item))) throw new Error("repositories must contain owner/repository strings.");\n  if (!Number.isInteger(cached.github.requestTimeoutMs) || cached.github.requestTimeoutMs < 1000) throw new Error("github.requestTimeoutMs must be at least 1000.");
   if (!Number.isInteger(cached.github.maxConcurrentRepositories) || cached.github.maxConcurrentRepositories < 1) throw new Error("github.maxConcurrentRepositories must be positive.");
   if (!Number.isInteger(cached.github.maxPagesPerEndpoint) || cached.github.maxPagesPerEndpoint < 1) throw new Error("github.maxPagesPerEndpoint must be positive.");
   new Intl.DateTimeFormat("en", { timeZone: cached.timezone });
