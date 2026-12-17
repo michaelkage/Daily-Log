@@ -62,7 +62,7 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
       start: periodStart,
       end: periodEnd,
       count: countDays(counts, periodStart, periodEnd),
-      complete: periodEnd <= to,
+      complete: periodStart >= from && periodEnd <= to,
     });
   }
 
