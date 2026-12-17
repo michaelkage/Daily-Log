@@ -2,6 +2,7 @@ import { getFile, getTree, putFile } from "./lib/github.mjs";
 import { getNigeriaDate } from "./lib/date.mjs";
 import { getConfig } from "./lib/config.mjs";
 import { validateActivitySnapshot } from "./lib/validate.mjs";
+import { summarizeSnapshotQuality } from "./lib/quality.mjs";
 
 const config = getConfig();
 const tree = await getTree();
@@ -133,7 +134,8 @@ const snapshots = await Promise.all(windowEntries.map(async (entry) => {
     return null;
   }
 }));
-const validSnapshots = snapshots.filter(Boolean);
+const validSnapshots = snapshots.filter(Boolean).map((snapshot, index) => ({ ...snapshot, date: windowEntries[index]?.date }));
+const dataQuality = summarizeSnapshotQuality(windowEntries.map((entry) => entry.date), validSnapshots, { now: new Date(), freshnessThresholdHours: config.dashboard.freshnessThresholdHours });
 const eventDateFormatter = new Intl.DateTimeFormat("en-CA", {
   timeZone: config.timezone, year: "numeric", month: "2-digit", day: "2-digit",
 });
@@ -160,6 +162,7 @@ const dashboardPayload = {
   counts: { total: uniqueEvents.length, ...byType },
   by_repository: byRepository,
   events: uniqueEvents.slice(0, 500),
+  data_quality: dataQuality,
 };
 const analyticsPayload = {
   schema_version: 1,
@@ -167,6 +170,7 @@ const analyticsPayload = {
   window_days: config.dashboard.recentEntries,
   timezone: config.timezone,
   window: { from: windowStart, to: windowEnd },
+  data_quality: dataQuality,
   by_type: byType,
   by_repository: byRepository,
   by_day: [...uniqueEvents.reduce((map, event) => {
