@@ -98,7 +98,60 @@ const activityPayload = {
 };
 const activityFile = await getFile("docs/activity.json");
 await putFile("docs/activity.json", `${JSON.stringify(activityPayload, null, 2)}\n`, "docs: publish live activity feed", activityFile?.sha);
-console.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
+
+const snapshots = await Promise.all(entries.slice(0, 90).map(async (entry) => {
+  const [year, month] = entry.date.split("-");
+  const snapshotPath = "data/activity/" + year + "/" + month + "/" + entry.date + ".json";
+  const snapshot = await getFile(snapshotPath);
+  if (!snapshot) return null;
+  try {
+    const payload = JSON.parse(snapshot.content);
+    if (payload.schema_version !== 1 || !Array.isArray(payload.events)) return null;
+    return payload;
+  } catch {
+    console.warn("Skipping invalid activity snapshot: " + snapshotPath);
+    return null;
+  }
+}));
+const validSnapshots = snapshots.filter(Boolean);
+const events = validSnapshots.flatMap((snapshot) => snapshot.events)
+  .filter((event) => event && typeof event.id === "string" && typeof event.occurred_at === "string")
+  .sort((a, b) => b.occurred_at.localeCompare(a.occurred_at));
+const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()];
+const byType = Object.fromEntries(["commit", "pull_request", "issue", "release"].map((type) => [type, uniqueEvents.filter((event) => event.type === type).length]));
+const byRepository = Object.entries(uniqueEvents.reduce((acc, event) => {
+  acc[event.repository] = (acc[event.repository] || 0) + 1;
+  return acc;
+}, {})).map(([repository, count]) => ({ repository, count })).sort((a, b) => b.count - a.count);
+const dashboardPayload = {
+  schema_version: 1,
+  generated_at: new Date().toISOString(),
+  owner: process.env.GITHUB_REPOSITORY?.split("/")[0] ?? "michaelkage",
+  window: { days: 90, from: validSnapshots.at(-1)?.window?.since ?? null, to: validSnapshots[0]?.window?.until ?? null },
+  counts: { total: uniqueEvents.length, ...byType },
+  by_repository: byRepository,
+  events: uniqueEvents.slice(0, 500),
+};
+const analyticsPayload = {
+  schema_version: 1,
+  generated_at: dashboardPayload.generated_at,
+  window_days: 90,
+  by_type: byType,
+  by_repository: byRepository,
+  by_day: [...uniqueEvents.reduce((map, event) => {
+    const day = event.occurred_at.slice(0, 10);
+    map.set(day, (map.get(day) || 0) + 1);
+    return map;
+  }, new Map())].sort(([a], [b]) => a.localeCompare(b)).map(([date, count]) => ({ date, count })),
+};
+for (const [path, payload, message] of [
+  ["docs/data/dashboard.json", dashboardPayload, "docs: publish precomputed activity dashboard data"],
+  ["docs/data/analytics.json", analyticsPayload, "docs: publish engineering analytics data"],
+]) {
+  const current = await getFile(path);
+  await putFile(path, JSON.stringify(payload, null, 2) + "\\n", message, current?.sha);
+}
+\nconsole.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
 
 function extractHighlight(markdown) {
   const headings = ["Shipped", "What I Built", "Highlight"];
