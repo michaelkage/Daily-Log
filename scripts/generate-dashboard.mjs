@@ -26,7 +26,7 @@ const recent = await Promise.all(entries.slice(0, 10).map(async (entry) => {
   if (!file) return null;
   const highlight = extractHighlight(file.content);
   const tags = [...file.content.matchAll(/(?:^|\s)#([a-zA-Z0-9_-]+)/g)].map((match) => match[1]).slice(0, 4);
-  const label = highlight || "Daily engineering log";
+  const label = highlight || extractActivitySummary(file.content) || "Daily engineering log";
   return { date: entry.date, path: entry.path, highlight: label, tags };
 }));
 const rows = recent.filter(Boolean);
@@ -111,6 +111,15 @@ function extractHighlight(markdown) {
     }
   }
   return "";
+}
+function extractActivitySummary(markdown) {
+  const match = markdown.match(/<!-- ACTIVITY:START -->([\\s\\S]*?)<!-- ACTIVITY:END -->/);
+  if (!match) return "";
+  const body = match[1];
+  if (/No GitHub activity|No repositories had commits|No matching activity/i.test(body)) return "No GitHub activity recorded";
+  const repositories = [...body.matchAll(/^### \\[([^\\]]+)\\]/gm)].length;
+  const events = [...body.matchAll(/^\\s*- (?:Commit|Updated PR|Merged PR|Closed PR|Opened PR|Updated issue|Closed issue|Opened issue|Published release)/gm)].length;
+  return repositories ? `${repositories} repositories active · ${events} events` : "";
 }
 function escapeCell(value) {
   return String(value).replaceAll("|", "\\|").replaceAll("\n", " ");
