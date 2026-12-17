@@ -41,7 +41,7 @@ Public engineering journal — experiments, shipped work, lessons, and next step
 
 ### Recent entries
 
-| Date (UTC) | Highlight | Tags |
+| Date (Africa/Lagos) | Highlight | Tags |
 |---|---|---|
 ${rows.length ? rows.map((item) => `| [${item.date}](${item.path}) | ${escapeCell(item.highlight)} | ${item.tags.length ? item.tags.map((tag) => `\`#${tag}\``).join(" ") : "—"} |`).join("\n") : "| No entries yet | Your first log will appear here | — |"}
 
