@@ -1,7 +1,8 @@
 
 (function(){
 "use strict";
-const $=id=>document.getElementById(id);\nlet dashboardEvents=[];\nlet timelineLimit=25;
+const $=id=>document.getElementById(id);
+let dashboardEvents=[];\nlet timelineLimit=25;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const date=s=>{if(!s)return"";const d=new Date(s);return Number.isNaN(d.valueOf())?"":new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(d)};
 const empty=(el,msg)=>{el.innerHTML='<li class="empty">'+esc(msg)+'</li>'};
@@ -54,7 +55,9 @@ async function loadDashboard(){
   if(!response.ok)throw new Error("Published dashboard data returned HTTP "+response.status);
   const payload=await response.json();
   if(payload.schema_version!==1||!Array.isArray(payload.events))throw new Error("Unsupported dashboard data format");
-  const events=payload.events;\n  dashboardEvents=events;\n  populateRepositoryFilter(events);\n  renderTimeline();
+  const events=payload.events;
+  dashboardEvents=events;\n  populateRepositoryFilter(events);
+  renderTimeline();
   const commits=events.filter(x=>x.type==="commit");
   const prs=events.filter(x=>x.type==="pull_request");
   const issues=events.filter(x=>x.type==="issue");
@@ -101,5 +104,9 @@ async function loadActivity(){
   if(!feed.children.length)feed.innerHTML='<div class="empty">No repository activity was recorded in the latest daily capture.</div>';
  }catch(e){feed.innerHTML='<div class="empty error">Could not load the daily activity feed: '+esc(e.message)+'</div>';$("activity-date").textContent="Daily feed unavailable";$("repo-count").textContent="—"}
 }
-$("activity-search").addEventListener("input",()=>{timelineLimit=25;renderTimeline()});\n$("activity-type").addEventListener("change",()=>{timelineLimit=25;renderTimeline()});\n$("activity-repository").addEventListener("change",()=>{timelineLimit=25;renderTimeline()});\n$("load-more").addEventListener("click",()=>{timelineLimit+=25;renderTimeline()});\nloadDashboard();loadActivity();
+$("activity-search").addEventListener("input",()=>{timelineLimit=25;renderTimeline()});
+$("activity-type").addEventListener("change",()=>{timelineLimit=25;renderTimeline()});
+$("activity-repository").addEventListener("change",()=>{timelineLimit=25;renderTimeline()});
+$("load-more").addEventListener("click",()=>{timelineLimit+=25;renderTimeline()});
+loadDashboard();loadActivity();
 })();
