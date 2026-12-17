@@ -1,4 +1,4 @@
-import { getFile, getTree, putFile } from "./lib/github.mjs";
+import { getFile, getTree, putFile } from "./lib/github.mjs";\nimport { getNigeriaWeekWindow } from "./lib/date.mjs";
 
 const now = new Date();
 const monday = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
@@ -15,14 +15,14 @@ const paths = (tree.tree ?? []).map((item) => item.path)
   .filter((path) => /^logs\/\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.md$/.test(path))
   .filter((path) => {
     const date = path.match(/(\d{4}-\d{2}-\d{2})\.md$/)[1];
-    return date >= monday.toISOString().slice(0, 10) && date <= sunday.toISOString().slice(0, 10);
+    return date >= window.startDate && date <= window.endDate;
   })
   .sort();
 const parts = await Promise.all(paths.map(async (path) => {
   const file = await getFile(path);
   return file ? `## ${path.match(/(\d{4}-\d{2}-\d{2})\.md$/)[1]}\n\n${file.content.trim()}\n` : null;
 }));
-const content = `# Weekly Engineering Review — ${iso.year}-W${String(iso.week).padStart(2, "0")}\n\n**Period:** ${monday.toISOString().slice(0, 10)} to ${sunday.toISOString().slice(0, 10)} (UTC)\n\n${parts.filter(Boolean).join("\n---\n\n") || "_No daily entries were found for this week._"}\n`;
+const content = `# Weekly Engineering Review — ${iso.year}-W${String(iso.week).padStart(2, "0")}\n\n**Period:** ${window.startDate} to ${window.endDate} (${window.timezone})\n\n${parts.filter(Boolean).join("\n---\n\n") || "_No daily entries were found for this week._"}\n`;
 const existing = await getFile(weekPath);
 await putFile(weekPath, content, `docs(weekly): publish ${iso.year}-W${String(iso.week).padStart(2, "0")} review`, existing?.sha);
 console.log(`Published ${weekPath} from ${paths.length} daily entry/entries.`);
