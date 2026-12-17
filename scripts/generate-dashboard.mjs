@@ -129,14 +129,16 @@ const snapshots = await Promise.all(windowEntries.map(async (entry) => {
   }
 }));
 const validSnapshots = snapshots.filter(Boolean);
-const windowStartInstant = new Date(windowStart + "T00:00:00.000Z");
-const windowEndDate = new Date(windowEnd + "T00:00:00.000Z");
-windowEndDate.setUTCDate(windowEndDate.getUTCDate() + 1);
+const eventDateFormatter = new Intl.DateTimeFormat("en-CA", {
+  timeZone: config.timezone, year: "numeric", month: "2-digit", day: "2-digit",
+});
 const events = validSnapshots.flatMap((snapshot) => snapshot.events)
   .filter((event) => {
     if (!event || typeof event.id !== "string" || typeof event.occurred_at !== "string") return false;
     const timestamp = Date.parse(event.occurred_at);
-    return Number.isFinite(timestamp) && timestamp >= windowStartInstant.getTime() && timestamp < windowEndDate.getTime();
+    if (!Number.isFinite(timestamp)) return false;
+    const localDate = eventDateFormatter.format(new Date(timestamp));
+    return localDate >= windowStart && localDate <= windowEnd;
   })
   .sort((a, b) => b.occurred_at.localeCompare(a.occurred_at));
 const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()];
