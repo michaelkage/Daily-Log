@@ -128,13 +128,13 @@ const snapshots = await Promise.all(windowEntries.map(async (entry) => {
       console.warn("Skipping invalid activity snapshot: " + snapshotPath + " — " + validation.errors.join("; "));
       return null;
     }
-    return payload;
+    return { ...payload, date: entry.date };
   } catch {
     console.warn("Skipping invalid activity snapshot: " + snapshotPath);
     return null;
   }
 }));
-const validSnapshots = snapshots.filter(Boolean).map((snapshot, index) => ({ ...snapshot, date: windowEntries[index]?.date }));
+const validSnapshots = snapshots.filter(Boolean);
 const dataQuality = summarizeSnapshotQuality(windowEntries.map((entry) => entry.date), validSnapshots, { now: new Date(), freshnessThresholdHours: config.dashboard.freshnessThresholdHours });
 const eventDateFormatter = new Intl.DateTimeFormat("en-CA", {
   timeZone: config.timezone, year: "numeric", month: "2-digit", day: "2-digit",
