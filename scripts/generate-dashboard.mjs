@@ -87,6 +87,17 @@ const latestPayload = {
 };
 const latestFile = await getFile("latest.json");
 await putFile("latest.json", `${JSON.stringify(latestPayload, null, 2)}\n`, "docs: publish machine-readable latest log", latestFile?.sha);
+const latestMarkdown = latest ? await getFile(latest.path) : null;
+const activityMatch = latestMarkdown?.content.match(/<!-- ACTIVITY:START -->[\\s\\S]*?<!-- ACTIVITY:END -->/);
+const activityPayload = {
+  schema_version: 1,
+  generated_at: new Date().toISOString(),
+  date: latest?.date ?? null,
+  source_url: latest ? `https://github.com/${process.env.GITHUB_REPOSITORY}/blob/main/${latest.path}` : null,
+  markdown: activityMatch?.[0] ?? null,
+};
+const activityFile = await getFile("docs/activity.json");
+await putFile("docs/activity.json", `${JSON.stringify(activityPayload, null, 2)}\\n`, "docs: publish live activity feed", activityFile?.sha);
 console.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
 
 function extractHighlight(markdown) {
