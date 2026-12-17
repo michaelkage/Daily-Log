@@ -31,3 +31,19 @@ test("deduplicates records by stable source identity", () => {
   }], { owner: "owner", window: { since: new Date(0), until: new Date(), timezone: "UTC" } });
   assert.equal(result.total_events, 1);
 });
+
+test("retains distinct issue and pull request update events across days", () => {
+  const base = { owner: "owner", window: { since: new Date(0), until: new Date(), timezone: "UTC" } };
+  const result = normalizeActivity([{
+    fullName: "owner/repo",
+    pulls: [
+      { number: 4, title: "PR", updatedAt: "2026-12-16T10:00:00Z", url: "https://github.com/owner/repo/pull/4" },
+      { number: 4, title: "PR", updatedAt: "2026-12-17T10:00:00Z", url: "https://github.com/owner/repo/pull/4" },
+    ],
+    issues: [
+      { number: 8, title: "Issue", updatedAt: "2026-12-16T10:00:00Z", url: "https://github.com/owner/repo/issues/8" },
+      { number: 8, title: "Issue", updatedAt: "2026-12-17T10:00:00Z", url: "https://github.com/owner/repo/issues/8" },
+    ],
+  }], base);
+  assert.equal(result.total_events, 4);
+});
