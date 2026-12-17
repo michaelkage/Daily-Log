@@ -3,7 +3,7 @@ import { getNigeriaDate } from "./lib/date.mjs";
 import { getConfig } from "./lib/config.mjs";
 import { validateActivitySnapshot } from "./lib/validate.mjs";
 import { summarizeSnapshotQuality } from "./lib/quality.mjs";
-import { aggregateActivity } from "./lib/analytics.mjs";
+import { aggregateActivity, buildHistoricalTrends } from "./lib/analytics.mjs";
 
 const config = getConfig();
 const tree = await getTree();
@@ -151,6 +151,7 @@ const events = validSnapshots.flatMap((snapshot) => snapshot.events)
   .sort((a, b) => b.occurred_at.localeCompare(a.occurred_at));
 const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()];
 const aggregates = aggregateActivity(uniqueEvents, config.timezone);
+const historicalTrends = buildHistoricalTrends(uniqueEvents, config.timezone, { from: windowStart, to: windowEnd });
 const { by_type: byType, by_repository: byRepository } = aggregates;
 const dashboardPayload = {
   schema_version: 1,
@@ -170,6 +171,7 @@ const analyticsPayload = {
   window: { from: windowStart, to: windowEnd },
   data_quality: dataQuality,
   ...aggregates,
+  historical_trends: historicalTrends,
 };
 for (const [path, payload, message] of [
   ["docs/data/dashboard.json", dashboardPayload, "docs: publish precomputed activity dashboard data"],
