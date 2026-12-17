@@ -36,3 +36,30 @@ function record(type, repository, sourceId, title, occurredAt, actor, url, metad
     metadata,
   };
 }
+
+/**
+ * Retain the last known events for repositories that failed during a partial sync.
+ * Successful repositories are replaced by the current snapshot; failed ones are carried forward.
+ */
+export function preserveFailedRepositoryEvents(snapshot, previousContent, failures = []) {
+  const failedRepositories = new Set(failures.map((failure) => failure.repository).filter(Boolean));
+  if (!failedRepositories.size || typeof previousContent !== "string") return snapshot;
+
+  let previous;
+  try {
+    previous = JSON.parse(previousContent);
+  } catch {
+    return snapshot;
+  }
+  if (previous?.schema_version !== ACTIVITY_SCHEMA_VERSION || !Array.isArray(previous.events)) return snapshot;
+
+  const events = new Map((snapshot.events ?? []).filter((event) => event?.id).map((event) => [event.id, event]));
+  for (const event of previous.events) {
+    if (event?.id && failedRepositories.has(event.repository) && !events.has(event.id)) {
+      events.set(event.id, event);
+    }
+  }
+  snapshot.events = [...events.values()].sort((a, b) => b.occurred_at.localeCompare(a.occurred_at));
+  snapshot.total_events = snapshot.events.length;
+  return snapshot;
+}
