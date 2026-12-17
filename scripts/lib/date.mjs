@@ -16,7 +16,7 @@ export function getZonedDayWindow(now = new Date(), timeZone = TIME_ZONE) {
 }
 export function getNigeriaDayWindow(now = new Date()) { return getZonedDayWindow(now, TIME_ZONE); }
 export function getZonedDayWindowForDate(date, timeZone = TIME_ZONE) {
-  if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(date)) throw new TypeError("date must use YYYY-MM-DD format.");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new TypeError("date must use YYYY-MM-DD format.");
   const [year, month, day] = date.split("-").map(Number);
   const local = new Date(Date.UTC(year, month - 1, day));
   if (local.toISOString().slice(0, 10) !== date) throw new TypeError("Invalid calendar date: " + date);
