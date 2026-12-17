@@ -1,10 +1,10 @@
 import { getFile, getTree, putFile } from "./lib/github.mjs";
-import { getNigeriaDate } from "./lib/date.mjs";
+import { getNigeriaDate } from "./lib/date.mjs";\nimport { getConfig } from "./lib/config.mjs";
 
-const now = new Date();
+const config = getConfig();\nconst now = new Date();
 const date = getNigeriaDate(now);
 const [year, month] = date.split("-");
-const path = `logs/${year}/${month}/${date}.md`;
+const path = config.journal.archivePath.replace("{year}", year).replace("{month}", month).replace("{date}", date);
 
 const existing = await getFile(path);
 if (existing) {
