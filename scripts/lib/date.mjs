@@ -1,20 +1,48 @@
-const TIME_ZONE = "Africa/Lagos";
+import { getConfig } from "./config.mjs";
+const TIME_ZONE = getConfig().timezone;
 
-export function getNigeriaDate(now = new Date()) {
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: TIME_ZONE,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-  }).formatToParts(now);
+export function getDateInTimeZone(now = new Date(), timeZone = TIME_ZONE) {
+  const parts = new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
   const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
   return values.year + "-" + values.month + "-" + values.day;
 }
-
-export function getNigeriaDayWindow(now = new Date()) {
-  const date = getNigeriaDate(now);
+export function getNigeriaDate(now = new Date()) { return getDateInTimeZone(now, TIME_ZONE); }
+export function getZonedDayWindow(now = new Date(), timeZone = TIME_ZONE) {
+  const date = getDateInTimeZone(now, timeZone);
   const [year, month, day] = date.split("-").map(Number);
-  // Nigeria uses UTC+1 year-round. Convert local midnight to its UTC instant.
-  const since = new Date(Date.UTC(year, month - 1, day) - 60 * 60 * 1000);
-  return { date, since, until: new Date(now) };
+  const localMidnight = new Date(Date.UTC(year, month - 1, day));
+  const since = new Date(localMidnight.getTime() - zoneOffsetAt(localMidnight, timeZone));
+  return { date, since, until: new Date(now), timezone: timeZone };
+}
+export function getNigeriaDayWindow(now = new Date()) { return getZonedDayWindow(now, TIME_ZONE); }
+export function getNigeriaWeekWindow(now = new Date()) {
+  const [year, month, day] = getNigeriaDate(now).split("-").map(Number);
+  const monday = new Date(Date.UTC(year, month - 1, day));
+  monday.setUTCDate(monday.getUTCDate() - ((monday.getUTCDay() + 6) % 7));
+  const sunday = new Date(monday);
+  sunday.setUTCDate(sunday.getUTCDate() + 6);
+  const nextMonday = new Date(monday);
+  nextMonday.setUTCDate(nextMonday.getUTCDate() + 7);
+  const start = zonedMidnight(monday, TIME_ZONE);
+  const end = zonedMidnight(nextMonday, TIME_ZONE);
+  return {
+    since: start, until: end,
+    startDate: monday.toISOString().slice(0, 10),
+    endDate: sunday.toISOString().slice(0, 10),
+    timezone: TIME_ZONE,
+  };
+}
+function zonedMidnight(utcDate, timeZone) {
+  const localDate = new Date(Date.UTC(utcDate.getUTCFullYear(), utcDate.getUTCMonth(), utcDate.getUTCDate()));
+  return new Date(localDate.getTime() - zoneOffsetAt(localDate, timeZone));
+}
+function zoneOffsetAt(date, timeZone) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone, year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
+  }).formatToParts(date);
+  const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
+  const asUtc = Date.UTC(Number(values.year), Number(values.month) - 1, Number(values.day),
+    Number(values.hour), Number(values.minute), Number(values.second));
+  return asUtc - date.getTime();
 }
