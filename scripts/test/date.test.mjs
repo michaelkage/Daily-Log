@@ -20,3 +20,13 @@ test("manual runs collect from local midnight through the current instant", () =
   assert.equal(window.since.toISOString(), "2026-12-16T23:00:00.000Z");
   assert.equal(window.until.toISOString(), "2026-12-17T08:06:00.000Z");
 });
+
+test("weekly boundaries follow the configured Lagos calendar", async () => {
+  const { getNigeriaWeekWindow } = await import("../lib/date.mjs");
+  const window = getNigeriaWeekWindow(new Date("2026-12-17T08:00:00.000Z"));
+  assert.equal(window.startDate, "2026-12-14");
+  assert.equal(window.endDate, "2026-12-20");
+  assert.equal(window.since.toISOString(), "2026-12-13T23:00:00.000Z");
+  assert.equal(window.until.toISOString(), "2026-12-20T23:00:00.000Z");
+  assert.equal(window.timezone, "Africa/Lagos");
+});
