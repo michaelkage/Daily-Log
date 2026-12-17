@@ -17,7 +17,10 @@ test("activity dashboard loads modular first-party assets", () => {
   assert.match(dashboard, /assets\/dashboard\.css/);
   assert.doesNotMatch(dashboard, /<script>\s*[\s\S]*?<\/script>/i);
   assertScriptParses(dashboardScript, "docs/assets/dashboard.js");
-  assert.ok(dashboardStyles.includes(".filters"));\n  assert.ok(dashboardStyles.includes(":focus-visible"));\n  assert.ok(dashboardStyles.includes("prefers-color-scheme:dark"));\n  assert.ok(dashboardStyles.includes("prefers-reduced-motion:reduce"));
+  assert.ok(dashboardStyles.includes(".filters"));
+  assert.ok(dashboardStyles.includes(":focus-visible"));
+  assert.ok(dashboardStyles.includes("prefers-color-scheme:dark"));
+  assert.ok(dashboardStyles.includes("prefers-reduced-motion:reduce"));
 });
 
 test("activity dashboard exposes all activity streams and accessible discovery controls", () => {
