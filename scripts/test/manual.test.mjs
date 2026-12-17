@@ -88,5 +88,6 @@ test("scheduled activity collector wires the authenticated API and respects conc
   assert.match(activityCollector, /Object\.assign\(\(path, options\) => activityApi\(path, options\), \{ paginate: activityPaginate \}\)/);
   assert.match(activityCollector, /Math\.min\(config\.github\.maxConcurrentRepositories, repositories\.length\)/);
   assert.match(activityCollector, /await Promise\.all\(Array\.from\(/);
-  assert.doesNotMatch(activityCollector, /discoverRepositories\(api/);
+  assert.match(activityCollector, /const api = Object\.assign/);
+  assert.match(activityCollector, /discoverRepositories\(api,/);
 });
