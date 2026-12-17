@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <meta name="description" content="Daily-Log — a live, automated view of recent GitHub commits, pull requests, issues, releases and engineering activity.">
 <title>Daily-Log — GitHub activity</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,7 +13,7 @@
 </head>
 <body>
 <header><div class="shell head"><div class="brand">MK / <span>Daily-Log</span></div><nav aria-label="Main navigation"><a href="#activity">Activity</a><a href="#commits">Commits</a><a href="./repositories.html">Repositories</a><a href="./analytics.html">Analytics</a><a href="#pull-requests">Pull requests</a><a href="./how-it-works.html">How it works ↗</a><a href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Repository ↗</a></nav></div></header>
-<main class="shell">
+<main class="shell" id="main-content">
 <div class="topline"><span><strong><i style="color:var(--green)">●</i> Published activity snapshot</strong> · public repositories</span><span id="updated">Connecting to GitHub…</span></div>
 <section class="hero"><div><div class="eyebrow">Engineering journal / activity overview</div><h1>What’s moving<span>.</span></h1><p>The latest commits, pull requests, issues, releases and recorded engineering activity across Michael’s public GitHub work. A generated activity snapshot, refreshed automatically by GitHub Actions.</p></div><div class="hero-side"><span class="eyebrow">Activity owner</span><b><a href="https://github.com/michaelkage" target="_blank" rel="noopener noreferrer">@michaelkage</a></b><span id="sync-state">Loading recent events…</span></div></section>
 <section class="stats" aria-label="Activity totals"><div class="stat"><small>Commits shown</small><strong id="commit-count">—</strong></div><div class="stat"><small>Pull requests shown</small><strong id="pr-count">—</strong></div><div class="stat"><small>Issues shown</small><strong id="issue-count">—</strong></div><div class="stat"><small>Repositories in feed</small><strong id="repo-count">—</strong></div></section>
