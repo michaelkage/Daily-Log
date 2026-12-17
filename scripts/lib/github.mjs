@@ -53,7 +53,7 @@ export async function api(path, options = {}, accessToken = token) {
     const reset = Number(response.headers.get("x-ratelimit-reset"));
     const retryAfter = Number(response.headers.get("retry-after"));
     const retryable = response.status === 429 || response.status >= 500 ||
-      (response.status === 403 && remaining === "0");
+      (response.status === 403 && (remaining === "0" || retryAfter > 0));
     const detail = (await response.text()).slice(0, 1200);
     if (!retryable || attempt++ >= MAX_ATTEMPTS - 1) {
       throw new Error("GitHub API " + response.status + " " + path + ": " + detail);
