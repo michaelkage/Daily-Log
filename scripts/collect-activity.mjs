@@ -1,6 +1,6 @@
 import { activityApi, activityPaginate, getFile, putFile } from "./lib/github.mjs";
 import { getConfig } from "./lib/config.mjs";
-import { normalizeActivity } from "./lib/schema.mjs";
+import { normalizeActivity, preserveFailedRepositoryEvents } from "./lib/schema.mjs";
 import { getNigeriaDayWindow } from "./lib/date.mjs";
 import { collectRepositoryActivity, discoverRepositories, parseRepositoryList, renderActivityBlock } from "./lib/activity.mjs";
 
@@ -65,6 +65,7 @@ structured.collection = { repositories_scanned: repositories.length, repositorie
 const dataPath = config.journal.structuredDataPath
   .replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);
 const existingData = await getFile(dataPath);
+preserveFailedRepositoryEvents(structured, existingData?.content, failures);
 await putFile(dataPath, JSON.stringify(structured, null, 2) + "\n", "chore(data): snapshot activity for " + date, existingData?.sha);
 const pattern = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
 let content = entry.content;
