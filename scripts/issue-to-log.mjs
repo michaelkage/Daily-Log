@@ -1,8 +1,8 @@
 import { getFile, getIssue, putFile } from "./lib/github.mjs";
-import { getNigeriaDate } from "./lib/date.mjs";
+import { getNigeriaDate } from "./lib/date.mjs";\nimport { getConfig } from "./lib/config.mjs";
 import { replaceMarkdownSection } from "./lib/markdown.mjs";
 
-const number = Number(process.env.ISSUE_NUMBER);
+const config = getConfig();\nconst number = Number(process.env.ISSUE_NUMBER);
 if (!Number.isInteger(number) || number < 1) throw new Error("ISSUE_NUMBER must be a positive integer.");
 
 const issue = await getIssue(number);
@@ -16,7 +16,7 @@ if (Number.isNaN(parsed.valueOf()) || parsed.toISOString().slice(0, 10) !== date
 }
 
 const [year, month] = date.split("-");
-const path = "logs/" + year + "/" + month + "/" + date + ".md";
+const path = config.journal.archivePath.replace("{year}", year).replace("{month}", month).replace("{date}", date);
 const fields = Object.fromEntries(["Shipped", "Learned", "Blockers", "Tomorrow"].map((label) => {
   const escaped = label.replace(/[.*+?^{}()|[\]\\]/g, "\\$&").replaceAll("$", "\\$");
   const pattern = new RegExp("^### " + escaped + "\\s*\\r?\\n+([\\s\\S]*?)(?=^### |$(?![\\s\\S]))", "m");
