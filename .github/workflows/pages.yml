@@ -1,4 +1,4 @@
-name: Deploy product manual to GitHub Pages
+name: Deploy Daily-Log website to GitHub Pages
 
 on:
   push:
@@ -27,7 +27,7 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload documentation artifact
+      - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs
