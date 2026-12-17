@@ -72,11 +72,14 @@ async function loadDashboard(){
   $("pr-count").textContent=prs.length;
   $("issue-count").textContent=issues.length;
   $("repo-count").textContent=(payload.by_repository||[]).length;
+  const quality=payload.data_quality||{};
   const generated=new Date(payload.generated_at);
   const age=Date.now()-generated.getTime();
-  const stale=!Number.isFinite(age)||age>36*60*60*1000;
-  $("sync-state").textContent=stale?"Snapshot may be stale":"Generated activity snapshot";
-  $("updated").textContent="Snapshot generated "+date(payload.generated_at)+(stale?" · stale":"");
+  const stale=quality.freshness==="stale"||quality.freshness==="unknown"||!Number.isFinite(age)||age>Number(quality.freshness_threshold_hours||36)*60*60*1000;
+  const degraded=quality.status==="degraded";
+  const health=degraded?" · collection degraded":stale?" · snapshot stale":" · collection healthy";
+  $("sync-state").textContent=(stale?"Snapshot may be stale":degraded?"Partial collection":"Generated activity snapshot")+(quality.coverage_percent===undefined?"":" · "+quality.coverage_percent+"% coverage");
+  $("updated").textContent="Snapshot generated "+date(payload.generated_at)+health;
  }catch(error){
   for(const id of ["commits-list","prs-list","issues-list","releases-list"])empty($(id),"Could not load published activity: "+error.message);
   $("sync-state").textContent="Activity snapshot unavailable";
