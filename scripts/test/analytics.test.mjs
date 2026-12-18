@@ -97,3 +97,24 @@ test("builds repository-level weekly and monthly activity trends", () => {
     { repository: "owner/b", counts: [0, 2] },
   ]);
 });
+
+
+test("includes per-repository event composition in weekly and monthly periods", () => {
+  const result = buildHistoricalTrends([
+    { repository: "owner/a", type: "commit", occurred_at: "2026-11-30T12:00:00Z" },
+    { repository: "owner/a", type: "pull_request", occurred_at: "2026-12-01T12:00:00Z" },
+    { repository: "owner/a", type: "issue", occurred_at: "2026-12-02T12:00:00Z" },
+    { repository: "owner/a", type: "commit", occurred_at: "2026-12-08T12:00:00Z" },
+  ], "UTC", { from: "2026-11-30", to: "2026-12-17" });
+  const weekly = result.repository_weekly.find(item => item.repository === "owner/a");
+  assert.deepEqual(weekly.periods.map(period => period.by_type), [
+    { commit: 1, pull_request: 1, issue: 1, release: 0 },
+    { commit: 1, pull_request: 0, issue: 0, release: 0 },
+    { commit: 0, pull_request: 0, issue: 0, release: 0 },
+  ]);
+  const monthly = result.repository_monthly.find(item => item.repository === "owner/a");
+  assert.deepEqual(monthly.periods.map(period => period.by_type), [
+    { commit: 1, pull_request: 0, issue: 0, release: 0 },
+    { commit: 1, pull_request: 1, issue: 1, release: 0 },
+  ]);
+});
