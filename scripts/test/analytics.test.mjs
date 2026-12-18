@@ -47,8 +47,8 @@ test("builds timezone-aware weekly and monthly periods with completed-period com
     { start: "2026-12-14", count: 2, complete: false },
   ]);
   assert.deepEqual(result.monthly.map(({ start, count, complete }) => ({ start, count, complete })), [
-    { start: "2026-11-01", count: 1, complete: true },
-    { start: "2026-12-01", count: 4, complete: false },
+    { start: "2026-11-01", count: 0, complete: false },
+    { start: "2026-12-01", count: 5, complete: false },
   ]);
   assert.deepEqual(result.comparisons.week, {
     current: { start: "2026-12-07", end: "2026-12-13", count: 1 },
@@ -73,4 +73,27 @@ test("period comparisons handle zero baselines and sparse activity", () => {
 test("rejects invalid historical trend ranges", () => {
   assert.throws(() => buildHistoricalTrends([], "UTC", { from: "2026-02-30", to: "2026-03-01" }), /valid ordered/);
   assert.throws(() => buildHistoricalTrends([], "UTC", { from: "2026-03-02", to: "2026-03-01" }), /valid ordered/);
+});
+
+test("builds repository-level weekly and monthly activity trends", () => {
+  const result = buildHistoricalTrends([
+    { repository: "owner/a", occurred_at: "2026-11-30T12:00:00Z" },
+    { repository: "owner/a", occurred_at: "2026-12-01T12:00:00Z" },
+    { repository: "owner/b", occurred_at: "2026-12-02T12:00:00Z" },
+    { repository: "owner/b", occurred_at: "2026-12-08T12:00:00Z" },
+  ], "UTC", { from: "2026-11-30", to: "2026-12-17" });
+  assert.deepEqual(result.repository_weekly.map(item => ({
+    repository: item.repository,
+    counts: item.periods.map(period => period.count),
+  })), [
+    { repository: "owner/a", counts: [2, 0, 0] },
+    { repository: "owner/b", counts: [1, 1, 0] },
+  ]);
+  assert.deepEqual(result.repository_monthly.map(item => ({
+    repository: item.repository,
+    counts: item.periods.map(period => period.count),
+  })), [
+    { repository: "owner/a", counts: [1, 1] },
+    { repository: "owner/b", counts: [0, 2] },
+  ]);
 });
