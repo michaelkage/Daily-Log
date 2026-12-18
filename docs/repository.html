@@ -3,6 +3,7 @@
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a><header><div class="shell head"><div class="brand">MK / <span>Daily-Log</span></div><nav aria-label="Main navigation"><a href="./index.html">Activity</a><a href="./repositories.html" aria-current="page">Repositories</a><a href="./analytics.html">Analytics</a></nav></div></header>
 <main class="shell" id="main-content" tabindex="-1"><section class="hero"><div><div class="eyebrow">Repository profile</div><h1 id="title">Loading<span>.</span></h1><p id="summary">Recent commits, pull requests, issues, and releases recorded by Daily-Log.</p></div></section><section class="stats" id="repo-stats" aria-label="Repository activity metrics"><div class="stat"><small>Recorded events</small><strong id="event-total">—</strong></div><div class="stat"><small>Event types</small><strong id="event-types">—</strong></div><div class="stat"><small>Latest activity</small><strong id="latest-event">—</strong></div><div class="stat"><small>History window</small><strong id="history-window">—</strong></div></section><p class="meta" id="quality-note" role="status"></p><section class="section"><div class="section-head"><h2>Historical activity</h2><p>Counts by recorded event date · timezone-aware periods</p></div><div class="trend-grid"><div><h3>Weekly activity</h3><div class="bars" id="repo-weekly"><p class="empty">Loading history…</p></div></div><div><h3>Monthly activity</h3><div class="bars" id="repo-monthly"><p class="empty">Loading history…</p></div></div></div></section><section class="section"><div class="section-head"><h2>Event composition</h2><p>Recorded event categories in the current window</p></div><div class="bars" id="repo-event-types"><p class="empty">Loading event mix…</p></div></section><section class="section"><div class="section-head"><h2>Recent activity</h2><p id="count"></p></div><ol class="timeline" id="events"><li class="loading">Loading repository activity…</li></ol></section></main>
+<style>.trend-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.trend-grid h3{font:18px var(--serif);font-weight:500;margin:0 0 12px}.profile-bars{display:grid;gap:9px}.profile-bar{display:grid;grid-template-columns:105px minmax(40px,1fr) 28px;gap:9px;align-items:center;font-size:9px}.profile-track{height:8px;background:var(--soft)}.profile-fill{height:100%;background:var(--red)}.period-note{color:var(--stone);font-size:8px}@media(max-width:700px){.trend-grid{grid-template-columns:1fr}}</style>
 <script>
 (async()=>{
  const params=new URLSearchParams(location.search),name=params.get("repo")||"";
@@ -10,9 +11,9 @@
  const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
  if(!/^[^/]+\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
  try{
-  const [repositoryResponse,dashboardResponse]=await Promise.all([fetch("./data/repositories.json"),fetch("./data/dashboard.json")]);
-  if(!repositoryResponse.ok||!dashboardResponse.ok)throw new Error("Repository activity data unavailable");
-  const [repositories,dashboard]=await Promise.all([repositoryResponse.json(),dashboardResponse.json()]);
+  const [repositoryResponse,dashboardResponse,analyticsResponse]=await Promise.all([fetch("./data/repositories.json"),fetch("./data/dashboard.json"),fetch("./data/analytics.json")]);
+  if(!repositoryResponse.ok||!dashboardResponse.ok||!analyticsResponse.ok)throw new Error("Repository activity data unavailable");
+  const [repositories,dashboard,analytics]=await Promise.all([repositoryResponse.json(),dashboardResponse.json(),analyticsResponse.json()]);
   const repository=repositories[name];
   if(!repository){title.textContent=name;list.textContent="No activity is available for this repository in the current history window.";return}
   const events=Array.isArray(repository.events)?repository.events:[];
