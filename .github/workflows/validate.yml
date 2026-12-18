@@ -40,4 +40,4 @@ jobs:
       - name: Run unit tests
         run: node --test scripts/test/*.test.mjs
 
-# Inline page scripts are parsed without execution in CI.
+# Inline page scripts are parsed without execution in CI; repository profiles share this check.
