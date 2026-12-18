@@ -100,6 +100,7 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
   }));
 
   const portfolio_focus = buildPortfolioFocus(repository_weekly, weekly);
+  const project_lifecycle = buildProjectLifecycle(repository_weekly, weekly);
 
   return {
     weekly,
@@ -107,6 +108,7 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
     repository_weekly,
     repository_monthly,
     portfolio_focus,
+    project_lifecycle,
     comparisons: {
       week: comparePeriods(weekly.filter((period) => period.complete)),
       month: comparePeriods(monthly.filter((period) => period.complete)),
@@ -197,4 +199,32 @@ export function buildPortfolioFocus(repositoryWeekly, weeklyPeriods) {
     },
     repositories,
   };
+}
+
+
+/** Classifies repository activity using complete weeks only. */
+export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
+  if (!Array.isArray(repositoryWeekly) || !Array.isArray(weeklyPeriods)) throw new TypeError("repositoryWeekly and weeklyPeriods must be arrays");
+  const complete = weeklyPeriods.filter(period => period?.complete === true);
+  if (complete.length < 5) return { available: false, reason: "insufficient_history", periods_required: 5, periods_available: complete.length, groups: { emerging: [], sustained: [], dormant: [], returning: [] } };
+  const selected = complete.slice(-5);
+  const groups = { emerging: [], sustained: [], dormant: [], returning: [] };
+  for (const item of repositoryWeekly) {
+    const byStart = new Map((item.periods || []).map(period => [period.start, Number(period.count) || 0]));
+    const counts = selected.map(period => byStart.get(period.start) || 0);
+    const totalEvents = counts.reduce((sum, count) => sum + count, 0);
+    if (!totalEvents) continue;
+    const latestActive = counts.at(-1) > 0;
+    const hadPriorActivity = counts.slice(0, -1).some(count => count > 0);
+    const lastActiveIndex = counts.findLastIndex(count => count > 0);
+    const project = { repository: item.repository, total_events: totalEvents, latest_week_events: counts.at(-1), active_weeks_recent: counts.filter(count => count > 0).length, last_active_week: selected[lastActiveIndex].start, weeks_since_activity: counts.length - 1 - lastActiveIndex, window: { start: selected[0].start, end: selected.at(-1).end } };
+    let status = null;
+    if (latestActive && counts.at(-2) === 0 && counts.at(-3) === 0 && counts.slice(0, -3).some(count => count > 0)) status = "returning";
+    else if (latestActive && !hadPriorActivity) status = "emerging";
+    else if (latestActive && counts.slice(-4).filter(count => count > 0).length >= 3) status = "sustained";
+    else if (!latestActive && counts.at(-2) === 0 && hadPriorActivity) status = "dormant";
+    if (status) groups[status].push(project);
+  }
+  for (const items of Object.values(groups)) items.sort((a, b) => b.latest_week_events - a.latest_week_events || b.total_events - a.total_events || a.repository.localeCompare(b.repository));
+  return { available: true, comparison: { start: selected[0].start, end: selected.at(-1).end, weeks: selected.length }, counts: Object.fromEntries(Object.entries(groups).map(([status, items]) => [status, items.length])), groups };
 }
