@@ -99,11 +99,14 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
     periods: monthly.map((period) => ({ start: period.start, end: period.end, count: countRepositoryDays(repositoryCounts, repository, period.start, period.end), by_type: countRepositoryTypes(repositoryTypeCounts, repository, period.start, period.end), complete: period.complete })),
   }));
 
+  const portfolio_focus = buildPortfolioFocus(repository_weekly, weekly);
+
   return {
     weekly,
     monthly,
     repository_weekly,
     repository_monthly,
+    portfolio_focus,
     comparisons: {
       week: comparePeriods(weekly.filter((period) => period.complete)),
       month: comparePeriods(monthly.filter((period) => period.complete)),
@@ -154,4 +157,44 @@ function isDateKey(value) {
 
 function keyFromDate(date) {
   return date.toISOString().slice(0, 10);
+}
+
+/**
+ * Compares two complete weeks with the preceding two complete weeks.
+ * Portfolio share is calculated against all recorded events in each window.
+ */
+export function buildPortfolioFocus(repositoryWeekly, weeklyPeriods) {
+  if (!Array.isArray(repositoryWeekly) || !Array.isArray(weeklyPeriods)) throw new TypeError("repositoryWeekly and weeklyPeriods must be arrays");
+  const complete = weeklyPeriods.filter(period => period?.complete === true);
+  if (complete.length < 4) return { available: false, reason: "insufficient_history", periods_required: 4, periods_available: complete.length, repositories: [] };
+  const selected = complete.slice(-4), previousPeriods = selected.slice(0, 2), currentPeriods = selected.slice(2);
+  const previousTotal = previousPeriods.reduce((sum, period) => sum + period.count, 0);
+  const currentTotal = currentPeriods.reduce((sum, period) => sum + period.count, 0);
+  const repositories = repositoryWeekly.map(item => {
+    const byStart = new Map((item.periods || []).map(period => [period.start, period.count]));
+    const previous = previousPeriods.reduce((sum, period) => sum + (byStart.get(period.start) || 0), 0);
+    const current = currentPeriods.reduce((sum, period) => sum + (byStart.get(period.start) || 0), 0);
+    const change = current - previous;
+    const previousShare = previousTotal ? previous / previousTotal * 100 : 0;
+    const currentShare = currentTotal ? current / currentTotal * 100 : 0;
+    return {
+      repository: item.repository, current_events: current, previous_events: previous, change,
+      change_percent: previous === 0 ? null : Math.round(change / previous * 100),
+      current_share_percent: Math.round(currentShare * 10) / 10,
+      previous_share_percent: Math.round(previousShare * 10) / 10,
+      share_change_points: Math.round((currentShare - previousShare) * 10) / 10,
+      direction: change > 0 ? "gaining" : change < 0 ? "losing" : "steady",
+    };
+  });
+  repositories.sort((a, b) => b.change - a.change || b.current_events - a.current_events || a.repository.localeCompare(b.repository));
+  return {
+    available: true,
+    comparison: {
+      previous: { start: previousPeriods[0].start, end: previousPeriods.at(-1).end, weeks: 2, total_events: previousTotal },
+      current: { start: currentPeriods[0].start, end: currentPeriods.at(-1).end, weeks: 2, total_events: currentTotal },
+      total_change: currentTotal - previousTotal,
+      total_change_percent: previousTotal === 0 ? null : Math.round((currentTotal - previousTotal) / previousTotal * 100),
+    },
+    repositories,
+  };
 }
