@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { aggregateActivity, buildHistoricalTrends, buildPortfolioFocus } from "../lib/analytics.mjs";
+import { aggregateActivity, buildHistoricalTrends, buildPortfolioFocus, buildProjectLifecycle } from "../lib/analytics.mjs";
 
 test("aggregates event dimensions using the configured timezone", () => {
   const result = aggregateActivity([
@@ -153,4 +153,39 @@ test("portfolio focus requires four complete weeks and handles zero baselines", 
   assert.equal(focus.repositories[0].change_percent,null);
   assert.equal(focus.repositories[0].direction,"gaining");
   assert.equal(focus.comparison.total_change_percent,null);
+});
+
+
+test("classifies emerging, sustained, dormant and returning projects from complete weeks", () => {
+  const weeks = Array.from({ length: 5 }, (_, index) => ({
+    start: ["2026-10-05", "2026-10-12", "2026-10-19", "2026-10-26", "2026-11-02"][index],
+    end: ["2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08"][index],
+    complete: true,
+  }));
+  const project = (repository, counts) => ({
+    repository,
+    periods: weeks.map((period, index) => ({ ...period, count: counts[index] })),
+  });
+  const result = buildProjectLifecycle([
+    project("owner/emerging", [0, 0, 0, 0, 3]),
+    project("owner/sustained", [2, 1, 2, 0, 4]),
+    project("owner/dormant", [3, 2, 0, 0, 0]),
+    project("owner/returning", [2, 0, 0, 0, 5]),
+    project("owner/intermittent", [1, 0, 1, 0, 0]),
+  ], weeks);
+  assert.equal(result.available, true);
+  assert.deepEqual(result.groups.emerging.map(item => item.repository), ["owner/emerging"]);
+  assert.deepEqual(result.groups.sustained.map(item => item.repository), ["owner/sustained"]);
+  assert.deepEqual(result.groups.dormant.map(item => item.repository), ["owner/dormant", "owner/intermittent"]);
+  assert.deepEqual(result.groups.returning.map(item => item.repository), ["owner/returning"]);
+  assert.equal(result.groups.returning[0].weeks_since_activity, 0);
+});
+
+test("project lifecycle requires five complete weeks and ignores partial periods", () => {
+  const weeks = Array.from({ length: 4 }, () => ({ complete: true }));
+  weeks.push({ complete: false });
+  const result = buildProjectLifecycle([], weeks);
+  assert.equal(result.available, false);
+  assert.equal(result.periods_available, 4);
+  assert.throws(() => buildProjectLifecycle(null, []), /must be arrays/);
 });
