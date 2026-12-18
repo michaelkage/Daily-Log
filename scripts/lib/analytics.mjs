@@ -39,6 +39,7 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
   if (!isDateKey(from) || !isDateKey(to) || from > to) throw new TypeError("from and to must be valid ordered YYYY-MM-DD dates");
   const dateFormatter = new Intl.DateTimeFormat("en-CA", { timeZone: timezone, year: "numeric", month: "2-digit", day: "2-digit" });
   const counts = new Map();
+  const repositoryCounts = new Map();
   for (const event of events) {
     if (!event || typeof event.occurred_at !== "string") continue;
     const timestamp = Date.parse(event.occurred_at);
@@ -46,6 +47,10 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
     const day = dateFormatter.format(new Date(timestamp));
     if (day < from || day > to) continue;
     counts.set(day, (counts.get(day) || 0) + 1);
+    if (typeof event.repository === "string" && event.repository.trim()) {
+      const key = JSON.stringify([event.repository, day]);
+      repositoryCounts.set(key, (repositoryCounts.get(key) || 0) + 1);
+    }
   }
 
   const start = new Date(from + "T00:00:00.000Z");
@@ -76,14 +81,26 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
       start: periodStart,
       end: periodEnd,
       count: countDays(counts, periodStart, periodEnd),
-      complete: periodEnd <= to,
+      complete: periodStart >= from && periodEnd <= to,
     });
     monthCursor.setUTCMonth(monthCursor.getUTCMonth() + 1);
   }
 
+  const repositoryNames = [...new Set([...repositoryCounts.keys()].map((key) => JSON.parse(key)[0]))].sort();
+  const repository_weekly = repositoryNames.map((repository) => ({
+    repository,
+    periods: weekly.map((period) => ({ start: period.start, end: period.end, count: countRepositoryDays(repositoryCounts, repository, period.start, period.end), complete: period.complete })),
+  }));
+  const repository_monthly = repositoryNames.map((repository) => ({
+    repository,
+    periods: monthly.map((period) => ({ start: period.start, end: period.end, count: countRepositoryDays(repositoryCounts, repository, period.start, period.end), complete: period.complete })),
+  }));
+
   return {
     weekly,
     monthly,
+    repository_weekly,
+    repository_monthly,
     comparisons: {
       week: comparePeriods(weekly.filter((period) => period.complete)),
       month: comparePeriods(monthly.filter((period) => period.complete)),
@@ -100,6 +117,15 @@ function comparePeriods(periods) {
     change: current.count - previous.count,
     change_percent: previous.count === 0 ? null : Math.round(((current.count - previous.count) / previous.count) * 100),
   };
+}
+
+function countRepositoryDays(counts, repository, from, to) {
+  let total = 0;
+  for (const [key, count] of counts) {
+    const [name, day] = JSON.parse(key);
+    if (name === repository && day >= from && day <= to) total += count;
+  }
+  return total;
 }
 
 function countDays(counts, from, to) {
