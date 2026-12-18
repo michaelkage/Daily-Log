@@ -158,8 +158,8 @@ test("portfolio focus requires four complete weeks and handles zero baselines", 
 
 test("classifies emerging, sustained, dormant and returning projects from complete weeks", () => {
   const weeks = Array.from({ length: 5 }, (_, index) => ({
-    start: "2026-10-" + String(5 + index * 7).padStart(2, "0"),
-    end: "2026-10-" + String(11 + index * 7).padStart(2, "0"),
+    start: ["2026-10-05", "2026-10-12", "2026-10-19", "2026-10-26", "2026-11-02"][index],
+    end: ["2026-10-11", "2026-10-18", "2026-10-25", "2026-11-01", "2026-11-08"][index],
     complete: true,
   }));
   const project = (repository, counts) => ({
