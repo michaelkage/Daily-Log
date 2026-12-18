@@ -8,11 +8,11 @@ let checked = 0;
 
 for (const file of htmlFiles) {
   const source = await readFile(file, "utf8");
-  const scripts = source.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi);
+  const scripts = source.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi);
   let index = 0;
   for (const match of scripts) {
     index += 1;
-    if (/\\bsrc\\s*=/.test(match[1]) || !match[2].trim()) continue;
+    if (/\bsrc\s*=/.test(match[1]) || !match[2].trim()) continue;
     new vm.Script(match[2], { filename: path.relative(process.cwd(), file) + "#inline-" + index });
     checked += 1;
   }
