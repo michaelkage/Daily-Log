@@ -35,5 +35,7 @@ jobs:
         run: node -e "JSON.parse(require('node:fs').readFileSync('daily-log.config.json', 'utf8'))"
       - name: Check dashboard JavaScript
         run: node --check docs/assets/dashboard.js
+      - name: Check inline dashboard scripts
+        run: node scripts/check-dashboard.mjs
       - name: Run unit tests
         run: node --test scripts/test/*.test.mjs
