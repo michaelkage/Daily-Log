@@ -176,7 +176,7 @@ test("classifies emerging, sustained, dormant and returning projects from comple
   assert.equal(result.available, true);
   assert.deepEqual(result.groups.emerging.map(item => item.repository), ["owner/emerging"]);
   assert.deepEqual(result.groups.sustained.map(item => item.repository), ["owner/sustained"]);
-  assert.deepEqual(result.groups.dormant.map(item => item.repository), ["owner/dormant"]);
+  assert.deepEqual(result.groups.dormant.map(item => item.repository), ["owner/dormant", "owner/intermittent"]);
   assert.deepEqual(result.groups.returning.map(item => item.repository), ["owner/returning"]);
   assert.equal(result.groups.returning[0].weeks_since_activity, 0);
 });
