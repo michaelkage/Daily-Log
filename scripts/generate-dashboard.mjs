@@ -152,6 +152,17 @@ const events = validSnapshots.flatMap((snapshot) => snapshot.events)
 const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()];
 const aggregates = aggregateActivity(uniqueEvents, config.timezone);
 const historicalTrends = buildHistoricalTrends(uniqueEvents, config.timezone, { from: windowStart, to: windowEnd });
+if (historicalTrends.portfolio_focus?.available) {
+  const comparison = historicalTrends.portfolio_focus.comparison;
+  const inComparedRange = (date) => date >= comparison.previous.start && date <= comparison.current.end;
+  const missingDates = (dataQuality.missing_dates ?? []).filter(inComparedRange);
+  const partialDates = (dataQuality.partial_dates ?? []).filter(inComparedRange);
+  historicalTrends.portfolio_focus.coverage = {
+    complete: missingDates.length === 0 && partialDates.length === 0,
+    missing_dates: missingDates,
+    partial_dates: partialDates,
+  };
+}
 const { by_type: byType, by_repository: byRepository } = aggregates;
 const dashboardPayload = {
   schema_version: 1,
