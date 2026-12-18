@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "check": "node --check scripts/collect-activity.mjs && node --check scripts/create-daily-log.mjs && node --check scripts/generate-dashboard.mjs && node --check scripts/issue-to-log.mjs && node --check scripts/weekly-summary.mjs && node --check scripts/lib/validate.mjs && node --check scripts/lib/quality.mjs",
+    "check": "node --check scripts/collect-activity.mjs && node --check scripts/create-daily-log.mjs && node --check scripts/generate-dashboard.mjs && node --check scripts/issue-to-log.mjs && node --check scripts/weekly-summary.mjs && node --check scripts/lib/validate.mjs && node --check scripts/lib/quality.mjs && node scripts/check-dashboard.mjs",
     "test": "node --test scripts/test/*.test.mjs",
     "validate": "npm run check && npm test"
   }
