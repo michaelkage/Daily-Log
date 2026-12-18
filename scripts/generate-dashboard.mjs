@@ -163,6 +163,16 @@ if (historicalTrends.portfolio_focus?.available) {
     partial_dates: partialDates,
   };
 }
+if (historicalTrends.project_lifecycle?.available) {
+  const lifecycle = historicalTrends.project_lifecycle;
+  const missingDates = (dataQuality.missing_dates ?? []).filter(date => date >= lifecycle.comparison.start && date <= lifecycle.comparison.end);
+  const partialDates = (dataQuality.partial_dates ?? []).filter(date => date >= lifecycle.comparison.start && date <= lifecycle.comparison.end);
+  lifecycle.coverage = {
+    complete: missingDates.length === 0 && partialDates.length === 0,
+    missing_dates: missingDates,
+    partial_dates: partialDates,
+  };
+}
 const { by_type: byType, by_repository: byRepository } = aggregates;
 const dashboardPayload = {
   schema_version: 1,
