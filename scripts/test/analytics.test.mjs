@@ -124,8 +124,8 @@ test("portfolio focus identifies repositories gaining and losing activity", () =
   const weeks = [
     { start: "2026-11-02", end: "2026-11-08", count: 10, complete: true },
     { start: "2026-11-09", end: "2026-11-15", count: 10, complete: true },
-    { start: "2026-11-16", end: "2026-11-22", count: 15, complete: true },
-    { start: "2026-11-23", end: "2026-11-29", count: 15, complete: true },
+    { start: "2026-11-16", end: "2026-11-22", count: 10, complete: true },
+    { start: "2026-11-23", end: "2026-11-29", count: 10, complete: true },
     { start: "2026-11-30", end: "2026-12-06", count: 99, complete: false },
   ];
   const focus = buildPortfolioFocus([
