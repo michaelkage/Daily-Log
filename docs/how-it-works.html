@@ -179,7 +179,7 @@ td code,code{font-family:var(--mono);font-size:.95em;background:var(--soft);padd
     <div class="demo-grid">
       <div class="demo-input">
         <div class="demo-topline"><strong>Issue form input</strong><span class="status">Simulated issue close</span></div>
-        <label class="field"><span>Simulation date (UTC)</span><input id="log-date" type="date"></label>
+        <label class="field"><span>Simulation date (Africa/Lagos)</span><input id="log-date" type="date"></label>
         <label class="field"><span>Shipped</span><textarea id="shipped" placeholder="- Shipped a feature"></textarea></label>
         <label class="field"><span>Learned</span><textarea id="learned" placeholder="- Learned a useful lesson"></textarea></label>
         <div class="field-row">
@@ -261,7 +261,7 @@ README.md               generated dashboard</div>
             <tr><td><code>collect-activity.mjs</code></td><td>Queries commits, merged PRs and releases for the last 24 hours; preserves old activity block if all repos fail.</td></tr>
             <tr><td><code>generate-dashboard.mjs</code></td><td>Reads latest 10 entries; calculates total and streak; rewrites README dashboard and schema v1 <code>latest.json</code>.</td></tr>
             <tr><td><code>migrate-legacy-logs.mjs</code></td><td>Copies root-level YYYY-MM-DD Markdown files into the archive, then deletes the source only after the destination write succeeds; conflicts are left untouched.</td></tr>
-            <tr><td><code>weekly-summary.mjs</code></td><td>Finds current Monday–Sunday UTC window and assembles its daily entries into an ISO-week file.</td></tr>
+            <tr><td><code>weekly-summary.mjs</code></td><td>Finds current Monday–Sunday Africa/Lagos window and assembles its daily entries into an ISO-week file.</td></tr>
           </tbody>
         </table>
       </div>
@@ -286,7 +286,7 @@ README.md               generated dashboard</div>
     <div class="dataflow" aria-label="Daily log data flow">
       <div class="flow"><span class="n">INPUT / 01</span><b>Schedule or issue</b><p>UTC cron creates an entry; a closed <code>Daily log:</code> issue submits the four text fields.</p></div>
       <div class="flow"><span class="n">TRANSFORM / 02</span><b>Markdown + GitHub API</b><p>Template substitution or section replacement writes to <code>logs/YYYY/MM/</code>.</p></div>
-      <div class="flow"><span class="n">ENRICH / 03</span><b>Activity + rollup</b><p>REST reads collect recent commits, merged PRs and releases; weekly job concatenates daily files.</p></div>
+      <div class="flow"><span class="n">ENRICH / 03</span><b>Activity + rollup</b><p>Paginated REST reads normalize commits, PRs, issues and releases into versioned JSON snapshots; the weekly job rolls up Lagos-calendar entries.</p></div>
       <div class="flow"><span class="n">OUTPUT / 04</span><b>Portfolio index</b><p>README dashboard and <code>latest.json</code> expose the archive's current state.</p></div>
     </div>
   </section>
@@ -302,7 +302,7 @@ README.md               generated dashboard</div>
         <tbody>
           <tr><td><b>Daily log automation</b><br><code>daily.yml</code></td><td>Every day, <code>00:05 UTC</code><br>Manual dispatch</td><td>Checkout → Node 22 → migrate legacy root logs → create today's entry → collect activity → rebuild dashboard.</td><td><code>contents: write</code><br><code>issues: read</code></td></tr>
           <tr><td><b>Save daily log issue</b><br><code>issue-log.yml</code></td><td>Issue closed; title begins <code>Daily log:</code></td><td>Checkout → Node 22 → parse issue body and update dated entry → rebuild dashboard.</td><td><code>contents: write</code><br><code>issues: read</code></td></tr>
-          <tr><td><b>Weekly engineering review</b><br><code>weekly.yml</code></td><td>Sunday, <code>23:55 UTC</code><br>Manual dispatch</td><td>Checkout → Node 22 → gather entries from the current Monday–Sunday UTC window → write <code>weekly/YYYY-WXX.md</code>.</td><td><code>contents: write</code></td></tr>
+          <tr><td><b>Weekly engineering review</b><br><code>weekly.yml</code></td><td>Sunday, <code>23:55 Africa/Lagos</code><br>Manual dispatch</td><td>Checkout → Node 22 → gather entries from the current Monday–Sunday UTC window → write <code>weekly/YYYY-WXX.md</code>.</td><td><code>contents: write</code></td></tr>
           <tr><td><b>Validate automation scripts</b><br><code>validate.yml</code></td><td>Relevant PRs; pushes to <code>main</code></td><td>Node 22 syntax checks for <code>scripts/**/*.mjs</code> → Node built-in test runner for <code>scripts/test/*.test.mjs</code>.</td><td><code>contents: read</code></td></tr>
         </tbody>
       </table>

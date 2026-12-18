@@ -31,5 +31,13 @@ jobs:
           while IFS= read -r file; do
             node --check "$file"
           done < <(find scripts -type f -name '*.mjs' -print)
+      - name: Validate application configuration
+        run: node -e "JSON.parse(require('node:fs').readFileSync('daily-log.config.json', 'utf8'))"
+      - name: Check dashboard JavaScript
+        run: node --check docs/assets/dashboard.js
+      - name: Check inline dashboard scripts
+        run: node scripts/check-dashboard.mjs
       - name: Run unit tests
         run: node --test scripts/test/*.test.mjs
+
+# Inline page scripts are parsed without execution in CI; repository profiles share this check.

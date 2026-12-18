@@ -10,7 +10,7 @@ Automated activity capture runs daily at 23:55 Africa/Lagos, grouping events by 
 
 ### Recent entries
 
-| Date (UTC) | Highlight | Tags |
+| Date (Africa/Lagos) | Highlight | Tags |
 |---|---|---|
 | [2026-12-18](logs/2026/12/2026-12-18.md) | No GitHub activity recorded | — |
 | [2026-12-17](logs/2026/12/2026-12-17.md) | 7 repositories active · 31 events | — |
@@ -25,7 +25,7 @@ Automated activity capture runs daily at 23:55 Africa/Lagos, grouping events by 
 
 ### Archive
 
-Browse the complete history in [logs/](logs/) and weekly reviews in [weekly/](weekly/).
+Browse the complete history in [logs/](logs/), weekly reviews in [weekly/](weekly/), and monthly reviews in [monthly/](monthly/).
 
 ### Portfolio integration
 
@@ -34,6 +34,12 @@ Fetch [latest.json](latest.json) for the latest highlight, entry URL, total log 
 ### Capture a day
 
 [Open a Daily Log issue](../../issues/new?template=daily-log.yml) to record your progress without editing Markdown by hand.
+
+### Application architecture
+
+The automation publishes versioned activity snapshots under [data/activity/](data/activity/) and static dashboard datasets under [docs/data/](docs/data/). The website reads generated JSON instead of making unauthenticated GitHub API fan-out requests. Explore the [Activity dashboard](https://michaelkage.github.io/Daily-Log/), [Repository explorer](https://michaelkage.github.io/Daily-Log/repositories.html), and [Engineering analytics](https://michaelkage.github.io/Daily-Log/analytics.html).
+
+Core settings live in [daily-log.config.json](daily-log.config.json). Africa/Lagos is the authoritative journal timezone. Historical snapshots can be regenerated with the [backfill workflow](../../actions/workflows/backfill.yml).
 
 ### Configuration
 

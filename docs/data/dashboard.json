@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17T08:07:03Z",
+  "owner": "michaelkage",
+  "window": {
+    "days": 1,
+    "from": "2026-12-16T23:00:00.000Z",
+    "to": "2026-12-17T08:07:03Z"
+  },
+  "counts": {
+    "total": 31,
+    "commit": 12,
+    "pull_request": 19,
+    "issue": 0,
+    "release": 0
+  },
+  "by_repository": [
+    {
+      "repository": "michaelkage/NETWATCH",
+      "count": 24
+    },
+    {
+      "repository": "michaelkage/Axiom",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/campus-plug67",
+      "count": 1
+    },
+    {
+      "repository": "michaelkage/ForgeOS",
+      "count": 1
+    },
+    {
+      "repository": "michaelkage/Life-Itself",
+      "count": 1
+    },
+    {
+      "repository": "michaelkage/OmniLauncher",
+      "count": 1
+    },
+    {
+      "repository": "michaelkage/OmniRoute",
+      "count": 1
+    }
+  ],
+  "events": [
+    {
+      "id": "michaelkage/Axiom:pull_request:31",
+      "type": "pull_request",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Build deterministic Rust execution runtime foundation",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/Axiom/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:pull_request:30",
+      "type": "pull_request",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Consolidate gateway security and product readiness without regressing runtime",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/Axiom/pull/30",
+      "metadata": {
+        "number": 30,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:134",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix\\(finance\\): route cancelled post-release refund retries safely",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/campus-plug67/pull/134",
+      "metadata": {
+        "number": 134,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:pull_request:12",
+      "type": "pull_request",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Capture and persist immutable Android source lockfiles",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/ForgeOS/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:35",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Scope investigations and criminal files to individual incidents",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/Life-Itself/pull/35",
+      "metadata": {
+        "number": 35,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:21ef852",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add Android multi-target monitoring and persistent history \\(#11\\)",
+      "occurred_at": "2026-12-17T08:04:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/21ef852cea14596a11561e32001d16b47e60a5cc",
+      "metadata": {
+        "sha": "21ef852"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:1bea60b",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add lightweight Termux terminal dashboard \\(#9\\)",
+      "occurred_at": "2026-12-17T07:51:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/1bea60bc482ec823a3fad1b848fdb7d84e89db1f",
+      "metadata": {
+        "sha": "1bea60b"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:5eb0101",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add native Android app and debug APK pipeline \\(#10\\)",
+      "occurred_at": "2026-12-17T07:51:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/5eb0101420c447634798c58bc3a5e4d09cca5169",
+      "metadata": {
+        "sha": "5eb0101"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:13d6d9e",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat\\(ui\\): adapt dashboard layout to available width \\(#8\\)",
+      "occurred_at": "2026-12-17T07:32:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/13d6d9e4e4497dc157188ac2be74eb371ed09fcd",
+      "metadata": {
+        "sha": "13d6d9e"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:3ff02b1",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat\\(ui\\): improve chart readability and metric units \\(#7\\)",
+      "occurred_at": "2026-12-17T07:27:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/3ff02b14c7a945c9a22c91151492483850f0b962",
+      "metadata": {
+        "sha": "3ff02b1"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:0d03222",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat\\(ui\\): add focused dashboard telemetry panels \\(#6\\)",
+      "occurred_at": "2026-12-16T20:23:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/0d03222811341a0406f73dbceec012011431a8bf",
+      "metadata": {
+        "sha": "0d03222"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:838311b",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "refine\\(ui\\): improve orbit control clarity and idle efficiency \\(#5\\)",
+      "occurred_at": "2026-12-16T20:20:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/838311bd656915a0737722d839d9c25f187d2cac",
+      "metadata": {
+        "sha": "838311b"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:481400c",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat: add JARVIS-style network command centre \\(#4\\)",
+      "occurred_at": "2026-12-16T20:13:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/481400cfb6d49478fdacbda96d49c65eb8b68253",
+      "metadata": {
+        "sha": "481400c"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:25fc31e",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "fix: rebuild NETWATCH layout for readability and small screens \\(#3\\)",
+      "occurred_at": "2026-12-16T19:47:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/25fc31e050067181f6a7abb8d4d0412de2c7f683",
+      "metadata": {
+        "sha": "25fc31e"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:091801e",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat: add opt-out update checks and fix Windows installer PATH \\(#2\\)",
+      "occurred_at": "2026-12-16T19:33:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/091801e7f67ed187b2ad114dce6b57361b68241c",
+      "metadata": {
+        "sha": "091801e"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:4c1c14d",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat: establish cross-platform Netwatch foundation \\(#1\\)",
+      "occurred_at": "2026-12-16T19:27:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/4c1c14dc39e537966333aec9bc993ba55155d468",
+      "metadata": {
+        "sha": "4c1c14d"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:a4a2257",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Initial commit",
+      "occurred_at": "2026-12-16T11:46:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/a4a225798911b94baf20872a3b2492cd70dc44b5",
+      "metadata": {
+        "sha": "a4a2257"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:12",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Publish Android APK and Termux installer with desktop releases",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:11",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add multi-target Android monitoring and local history",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/11",
+      "metadata": {
+        "number": 11,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:9",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add lightweight Termux terminal dashboard",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/9",
+      "metadata": {
+        "number": 9,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:10",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add native Android app and debug APK pipeline",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/10",
+      "metadata": {
+        "number": 10,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:8",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat\\(ui\\): make dashboard sections responsive",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/8",
+      "metadata": {
+        "number": 8,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:7",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat\\(ui\\): improve chart readability and metric units",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/7",
+      "metadata": {
+        "number": 7,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:6",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat\\(ui\\): add focused dashboard telemetry panels",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/6",
+      "metadata": {
+        "number": 6,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:5",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "refine\\(ui\\): improve orbit control clarity and idle efficiency",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/5",
+      "metadata": {
+        "number": 5,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:4",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat: add JARVIS-style network command centre",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/4",
+      "metadata": {
+        "number": 4,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:3",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "fix: rebuild NETWATCH layout for readability and small screens",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/3",
+      "metadata": {
+        "number": 3,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:2",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat: add opt-out update checks and fix Windows installer PATH",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/2",
+      "metadata": {
+        "number": 2,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:1",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat: establish cross-platform Netwatch foundation",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/NETWATCH/pull/1",
+      "metadata": {
+        "number": 1,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/OmniLauncher:pull_request:1",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniLauncher",
+      "owner": "michaelkage",
+      "title": "Build Omni's declarative launcher engine and optional access layer",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniLauncher/pull/1",
+      "metadata": {
+        "number": 1,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:pull_request:15",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat\\(rust\\): introduce modular local inference and gateway workspace",
+      "occurred_at": "2026-12-17T08:07:03Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniRoute/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "Updated"
+      }
+    }
+  ]
+}

@@ -5,8 +5,8 @@ body:
   - type: input
     id: date
     attributes:
-      label: Log date (UTC)
-      description: YYYY-MM-DD. Leave blank to use today (UTC).
+      label: Log date (Africa/Lagos)
+      description: YYYY-MM-DD. Leave blank to use today's Nigeria calendar date.
       placeholder: "2026-11-11"
   - type: textarea
     id: shipped

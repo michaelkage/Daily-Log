@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Repository activity profile in Daily-Log."><title>Daily-Log — Repository</title><link rel="stylesheet" href="./assets/dashboard.css"></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a><header><div class="shell head"><div class="brand">MK / <span>Daily-Log</span></div><nav aria-label="Main navigation"><a href="./index.html">Activity</a><a href="./repositories.html" aria-current="page">Repositories</a><a href="./analytics.html">Analytics</a></nav></div></header>
+<main class="shell" id="main-content" tabindex="-1"><section class="hero"><div><div class="eyebrow">Repository profile</div><h1 id="title">Loading<span>.</span></h1><p id="summary">Recent commits, pull requests, issues, and releases recorded by Daily-Log.</p></div></section><section class="stats" id="repo-stats" aria-label="Repository activity metrics"><div class="stat"><small>Recorded events</small><strong id="event-total">—</strong></div><div class="stat"><small>Event types</small><strong id="event-types">—</strong></div><div class="stat"><small>Latest activity</small><strong id="latest-event">—</strong></div><div class="stat"><small>History window</small><strong id="history-window">—</strong></div></section><p class="meta" id="quality-note" role="status"></p><section class="section"><div class="section-head"><h2>Historical activity</h2><p>Counts by recorded event date · timezone-aware periods</p></div><div class="trend-grid"><div><h3>Weekly activity</h3><div class="bars" id="repo-weekly"><p class="empty">Loading history…</p></div></div><div><h3>Monthly activity</h3><div class="bars" id="repo-monthly"><p class="empty">Loading history…</p></div></div></div></section><section class="section"><div class="section-head"><h2>Event composition</h2><p>Recorded event categories in the current window</p></div><div class="bars" id="repo-event-types"><p class="empty">Loading event mix…</p></div></section><section class="section"><div class="section-head"><h2>Event composition over time</h2><p>Weekly mix by recorded event category</p></div><div class="mix-history" id="repo-type-history"><p class="empty">Loading event history…</p></div><div class="mix-legend"><span class="type-commit">Commit</span><span class="type-pull_request">Pull request</span><span class="type-issue">Issue</span><span class="type-release">Release</span></div></section><section class="section"><div class="section-head"><h2>Recent activity</h2><p id="count"></p></div><ol class="timeline" id="events"><li class="loading">Loading repository activity…</li></ol></section></main>
+<style>.trend-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.trend-grid h3{font:18px var(--serif);font-weight:500;margin:0 0 12px}.profile-bars{display:grid;gap:9px}.profile-bar{display:grid;grid-template-columns:105px minmax(40px,1fr) 28px;gap:9px;align-items:center;font-size:9px}.profile-track{height:8px;background:var(--soft)}.profile-fill{height:100%;background:var(--red)}.period-note{color:var(--stone);font-size:8px}.mix-history{display:grid;gap:9px}.mix-row{display:grid;grid-template-columns:80px minmax(40px,1fr) 28px;gap:9px;align-items:center;font-size:9px}.mix-track{height:12px;display:flex;background:var(--soft);overflow:hidden}.mix-segment{height:100%;min-width:0}.type-commit{background:var(--red)}.type-pull_request{background:var(--green)}.type-issue{background:var(--ink)}.type-release{background:var(--stone)}.mix-legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:8px;color:var(--stone)}.mix-legend span:before{content:"";display:inline-block;width:8px;height:8px;margin-right:5px;background:currentColor}.mix-legend .type-commit:before{background:var(--red)}.mix-legend .type-pull_request:before{background:var(--green)}.mix-legend .type-issue:before{background:var(--ink)}.mix-legend .type-release:before{background:var(--stone)}@media(max-width:700px){.trend-grid{grid-template-columns:1fr}}</style>
+<script>
+(async()=>{
+ const params=new URLSearchParams(location.search),name=params.get("repo")||"";
+ const title=document.getElementById("title"),list=document.getElementById("events"),count=document.getElementById("count");
+ const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+ if(!/^[^/]+\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
+ try{
+  const [repositoryResponse,dashboardResponse,analyticsResponse]=await Promise.all([fetch("./data/repositories.json"),fetch("./data/dashboard.json"),fetch("./data/analytics.json")]);
+  if(!repositoryResponse.ok||!dashboardResponse.ok||!analyticsResponse.ok)throw new Error("Repository activity data unavailable");
+  const [repositories,dashboard,analytics]=await Promise.all([repositoryResponse.json(),dashboardResponse.json(),analyticsResponse.json()]);
+  const repository=repositories[name];
+  if(!repository){title.textContent=name;list.textContent="No activity is available for this repository in the current history window.";return}
+  const events=Array.isArray(repository.events)?repository.events:[];
+  title.textContent=repository.repository;title.append(document.createTextNode("."));
+  count.textContent=repository.total_events+" events";
+  const types=[...new Set(events.map(event=>event.type))];
+  document.getElementById("event-total").textContent=repository.total_events;
+  document.getElementById("event-types").textContent=types.length;
+  document.getElementById("latest-event").textContent=events[0]?.occurred_at?new Date(events[0].occurred_at).toLocaleDateString():"—";
+  document.getElementById("history-window").textContent=(dashboard.window?.days??"—")+" days";
+  const quality=dashboard.data_quality||{};
+  document.getElementById("quality-note").textContent="Collection health: "+(quality.status||"unknown")+" · snapshot freshness: "+(quality.freshness||"unknown")+" · coverage: "+(quality.coverage_percent??"—")+"%. These indicators describe the shared collection window, not repository-specific uptime.";
+  const trends=analytics.historical_trends||{};
+  const weekly=trends.repository_weekly?.find(item=>item.repository===name)?.periods||[];
+  const monthly=trends.repository_monthly?.find(item=>item.repository===name)?.periods||[];
+  const renderPeriods=(id,periods,format)=>{const root=document.getElementById(id);if(!periods.length){root.innerHTML='<p class="empty">No historical periods available yet.</p>';return}const max=Math.max(1,...periods.map(period=>period.count));root.className="profile-bars";root.innerHTML=periods.map(period=>'<div class="profile-bar"><span>'+esc(format(period))+(period.complete?'':' *')+'</span><div class="profile-track" role="img" aria-label="'+esc(period.count+' recorded events')+'"><div class="profile-fill" style="width:'+Math.max(0,period.count/max*100)+'%"></div></div><b>'+esc(period.count)+'</b></div>').join('')+'<p class="period-note">* Partial period</p>'};
+  renderPeriods("repo-weekly",weekly,period=>period.start.slice(5));
+  renderPeriods("repo-monthly",monthly,period=>period.start.slice(0,7));
+  const eventTypes=["commit","pull_request","issue","release"].map(type=>({type,count:events.filter(event=>event.type===type).length})).filter(item=>item.count>0);
+  const typeRoot=document.getElementById("repo-event-types");
+  if(!eventTypes.length)typeRoot.innerHTML='<p class="empty">No event composition data available.</p>';
+  else {const max=Math.max(...eventTypes.map(item=>item.count));typeRoot.className="profile-bars";typeRoot.innerHTML=eventTypes.map(item=>'<div class="profile-bar"><span>'+esc(item.type.replaceAll("_"," "))+'</span><div class="profile-track" role="img" aria-label="'+esc(item.count+' recorded events')+'"><div class="profile-fill" style="width:'+(item.count/max*100)+'%"></div></div><b>'+esc(item.count)+'</b></div>').join('')}
+  const mixRoot=document.getElementById("repo-type-history");
+  const mixTypes=["commit","pull_request","issue","release"];
+  const mixPeriods=weekly.filter(period=>period.count>0);
+  if(!mixPeriods.length)mixRoot.innerHTML='<p class="empty">No weekly event composition available yet.</p>';
+  else mixRoot.innerHTML=mixPeriods.map(period=>{
+   const segments=mixTypes.map(type=>({type,count:period.by_type?.[type]||0})).filter(item=>item.count>0);
+   const total=segments.reduce((sum,item)=>sum+item.count,0);
+   return '<div class="mix-row"><span>'+esc(period.start.slice(5))+(period.complete?'':' *')+'</span><div class="mix-track" role="img" aria-label="'+esc(segments.map(item=>item.type.replaceAll("_"," ")+": "+item.count).join(", "))+'">'+segments.map(item=>'<span class="mix-segment type-'+item.type+'" style="width:'+(item.count/Math.max(1,total)*100)+'%" title="'+esc(item.type.replaceAll("_"," ")+": "+item.count)+'"></span>').join('')+'</div><b>'+esc(total)+'</b></div>';
+  }).join('')+'<p class="period-note">* Partial period</p>';
+  list.innerHTML=events.map(event=>{
+   const safeUrl=/^https:\/\//i.test(event.url||"")?event.url:"#";
+   const date=new Date(event.occurred_at);
+   const when=Number.isNaN(date.valueOf())?"Date unavailable":date.toLocaleString();
+   return '<li><time>'+esc(when)+'</time><div class="event-title"><a href="'+esc(safeUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled event")+'</a><span class="event-meta">'+esc(String(event.type||"event").replaceAll("_"," "))+' · '+esc(event.actor||"Unknown actor")+'</span></div></li>';
+  }).join("")||'<li class="empty">No recorded events.</li>';
+ }catch(error){list.textContent=error.message}
+})();
+</script></body></html>

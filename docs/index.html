@@ -3,106 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <meta name="description" content="Daily-Log — a live, automated view of recent GitHub commits, pull requests, issues, releases and engineering activity.">
 <title>Daily-Log — GitHub activity</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#f4f1ea;--ink:#141413;--stone:#666258;--line:#cbc6bb;--soft:#e9e5dc;--red:#d9381e;--green:#315c42;--mono:"IBM Plex Mono",ui-monospace,monospace;--serif:"Newsreader",Georgia,serif;--measure:1160px}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:13px/1.55 var(--mono)}a{color:inherit;text-underline-offset:3px}a:hover{color:var(--red)}.shell{width:min(var(--measure),calc(100% - 44px));margin:auto}
-header{border-bottom:1px solid var(--ink);padding:15px 0}.head{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}.brand span{color:var(--red)}nav{display:flex;gap:20px;font-size:10px;text-transform:uppercase;letter-spacing:.07em}nav a{text-decoration:none;color:var(--stone)}
-.topline{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:9px;color:var(--stone);text-transform:uppercase;letter-spacing:.07em}.topline strong{color:var(--ink);font-weight:500}
-.hero{padding:34px 0 25px;display:flex;justify-content:space-between;align-items:end;gap:24px}.eyebrow{font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:var(--stone)}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.035em}h1{font-size:clamp(42px,7vw,76px);line-height:.94;margin:7px 0 12px}h1 span{color:var(--red)}.hero p{max-width:600px;color:var(--stone);font-size:11px;margin:0}.hero-side{text-align:right;font-size:9px;color:var(--stone);min-width:175px}.hero-side b{display:block;color:var(--ink);font-size:12px;font-weight:500}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--ink);margin:5px 0 30px}.stat{padding:12px 14px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat small{display:block;color:var(--stone);font-size:8px;text-transform:uppercase;letter-spacing:.1em}.stat strong{display:block;font:26px var(--serif);margin-top:3px}
-.section{margin:28px 0 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;border-bottom:1px solid var(--ink);padding-bottom:9px;margin-bottom:12px}.section-head h2{font-size:30px;margin:3px 0 0}.section-head p{font-size:9px;color:var(--stone);margin:0;text-align:right}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.panel{border:1px solid var(--line);min-width:0}.panel-head{display:flex;justify-content:space-between;align-items:center;padding:9px 11px;border-bottom:1px solid var(--line)}.panel-head b{font-size:10px;font-weight:600}.panel-head small{font-size:8px;color:var(--stone);text-transform:uppercase;letter-spacing:.08em}.items{list-style:none;padding:0;margin:0}.items li{padding:10px 11px;border-bottom:1px dotted var(--line);font-size:10px}.items li:last-child{border-bottom:0}.items a{font-weight:500}.meta{display:block;color:var(--stone);font-size:8px;margin-top:3px}.empty,.loading{padding:15px;color:var(--stone);font-size:10px}.activity{display:grid;gap:10px}.repo{border:1px solid var(--line);padding:11px}.repo h3{font-size:11px;margin:0 0 5px}.repo p{font-size:9px;color:var(--stone);margin:0 0 7px}.repo ul{padding:0;margin:0;list-style:none}.repo li{font-size:10px;padding:6px 0 0;margin-top:5px;border-top:1px dotted var(--line)}.footer{border-top:1px solid var(--ink);margin-top:38px;padding:13px 0 25px;display:flex;justify-content:space-between;gap:15px;font-size:9px;color:var(--stone)}.refresh{border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:7px 10px;font:9px var(--mono);text-transform:uppercase;cursor:pointer}.refresh:hover{background:var(--red);border-color:var(--red)}.error{color:var(--red)}
-@media(max-width:700px){.hero{display:block}.hero-side{text-align:left;margin-top:16px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.section-head p{text-align:left}.head{align-items:flex-start;flex-direction:column}.footer{flex-direction:column}}
-</style>
+<link rel="stylesheet" href="./assets/dashboard.css">
 </head>
 <body>
-<header><div class="shell head"><div class="brand">MK / <span>Daily-Log</span></div><nav aria-label="Main navigation"><a href="#activity">Activity</a><a href="#commits">Commits</a><a href="#pull-requests">Pull requests</a><a href="./how-it-works.html">How it works ↗</a><a href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Repository ↗</a></nav></div></header>
-<main class="shell">
-<div class="topline"><span><strong><i style="color:var(--green)">●</i> Live GitHub activity</strong> · public repositories</span><span id="updated">Connecting to GitHub…</span></div>
-<section class="hero"><div><div class="eyebrow">Engineering journal / activity overview</div><h1>What’s moving<span>.</span></h1><p>The latest commits, pull requests, issues, releases and recorded engineering activity across Michael’s public GitHub work. Fresh data, straight from GitHub.</p></div><div class="hero-side"><span class="eyebrow">Activity owner</span><b><a href="https://github.com/michaelkage" target="_blank" rel="noopener noreferrer">@michaelkage</a></b><span id="sync-state">Loading recent events…</span></div></section>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header><div class="shell head"><div class="brand">MK / <span>Daily-Log</span></div><nav aria-label="Main navigation"><a href="#activity" aria-current="page">Activity</a><a href="#commits">Commits</a><a href="./repositories.html">Repositories</a><a href="./analytics.html">Analytics</a><a href="#pull-requests">Pull requests</a><a href="./how-it-works.html">How it works ↗</a><a href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Repository ↗</a></nav></div></header>
+<main class="shell" id="main-content" tabindex="-1">
+<div class="topline"><span><strong><i style="color:var(--green)">●</i> Published activity snapshot</strong> · public repositories</span><span id="updated">Connecting to GitHub…</span></div>
+<section class="hero"><div><div class="eyebrow">Engineering journal / activity overview</div><h1>What’s moving<span>.</span></h1><p>The latest commits, pull requests, issues, releases and recorded engineering activity across Michael’s public GitHub work. A generated activity snapshot, refreshed automatically by GitHub Actions.</p></div><div class="hero-side"><span class="eyebrow">Activity owner</span><b><a href="https://github.com/michaelkage" target="_blank" rel="noopener noreferrer">@michaelkage</a></b><span id="sync-state">Loading recent events…</span></div></section>
 <section class="stats" aria-label="Activity totals"><div class="stat"><small>Commits shown</small><strong id="commit-count">—</strong></div><div class="stat"><small>Pull requests shown</small><strong id="pr-count">—</strong></div><div class="stat"><small>Issues shown</small><strong id="issue-count">—</strong></div><div class="stat"><small>Repositories in feed</small><strong id="repo-count">—</strong></div></section>
-<section class="section" id="commits"><div class="section-head"><div><div class="eyebrow">01 / Source history</div><h2>Latest commits</h2></div><p>Most recent commits authored by @michaelkage.</p></div><div class="panel"><div class="panel-head"><b>Commit stream</b><small>GitHub search · newest first</small></div><ul class="items" id="commits-list"><li class="loading">Fetching recent commits…</li></ul></div></section>
+<section class="section" id="commits"><div class="section-head"><div><div class="eyebrow">01 / Source history</div><h2>Latest commits</h2></div><p>Most recent commits authored by @michaelkage.</p></div><div class="panel"><div class="panel-head"><b>Commit stream</b><small>Generated snapshot · newest first</small></div><ul class="items" id="commits-list"><li class="loading">Fetching recent commits…</li></ul></div></section>
 <section class="section" id="pull-requests"><div class="section-head"><div><div class="eyebrow">02 / Collaboration</div><h2>Pull requests & issues</h2></div><p>Recent work opened or updated by @michaelkage.</p></div><div class="grid"><div class="panel"><div class="panel-head"><b>Pull requests</b><small>Latest 8</small></div><ul class="items" id="prs-list"><li class="loading">Fetching pull requests…</li></ul></div><div class="panel"><div class="panel-head"><b>Issues</b><small>Latest 8</small></div><ul class="items" id="issues-list"><li class="loading">Fetching issues…</li></ul></div><div class="panel"><div class="panel-head"><b>Releases</b><small>Latest 8 across repositories</small></div><ul class="items" id="releases-list"><li class="loading">Fetching releases…</li></ul></div></div></section>
-<section class="section" id="activity"><div class="section-head"><div><div class="eyebrow">03 / Daily capture</div><h2>Activity log</h2></div><p>Cross-repository activity captured by the Daily-Log automation.</p></div><div class="topline" style="margin-bottom:12px"><span id="activity-date">Loading daily feed…</span><a id="activity-source" href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Open source log ↗</a></div><div class="activity" id="activity-feed"><div class="loading">Loading the latest daily activity…</div></div></section>
+<section class="section" id="explore"><div class="section-head"><div><div class="eyebrow">04 / Activity discovery</div><h2>Explore activity</h2></div><p>Search and filter the published activity history.</p></div><div class="filters"><label>Search activity<input id="activity-search" type="search" placeholder="Search titles or repositories" autocomplete="off"></label><label>Event type<select id="activity-type"><option value="all">All activity</option><option value="commit">Commits</option><option value="pull_request">Pull requests</option><option value="issue">Issues</option><option value="release">Releases</option></select></label><label>Repository<select id="activity-repository"><option value="all">All repositories</option></select></label></div><ol class="timeline" id="activity-timeline" aria-live="polite"><li class="loading">Loading activity history…</li></ol><div class="timeline-actions"><button class="refresh" id="load-more" type="button" hidden>Load more activity</button><span id="timeline-count" class="meta"></span></div></section>\n<section class="section" id="activity"><div class="section-head"><div><div class="eyebrow">03 / Daily capture</div><h2>Activity log</h2></div><p>Cross-repository activity captured by the Daily-Log automation.</p></div><div class="topline" style="margin-bottom:12px"><span id="activity-date">Loading daily feed…</span><a id="activity-source" href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Open source log ↗</a></div><div class="activity" id="activity-feed"><div class="loading">Loading the latest daily activity…</div></div></section>
 <footer class="footer"><span>DAILY-LOG / AUTOMATED ENGINEERING JOURNAL</span><span><a href="./how-it-works.html">How this works</a> · <a href="https://github.com/michaelkage/Daily-Log/actions" target="_blank" rel="noopener noreferrer">Workflow runs</a> · Updated from GitHub’s public API</span></footer>
 </main>
-<script>
-(function(){
-"use strict";
-const $=id=>document.getElementById(id);
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const date=s=>{if(!s)return"";const d=new Date(s);return Number.isNaN(d.valueOf())?"":new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(d)};
-const empty=(el,msg)=>{el.innerHTML='<li class="empty">'+esc(msg)+'</li>'};
-async function get(url){const r=await fetch(url,{headers:{Accept:"application/vnd.github+json"},cache:"no-store",signal:AbortSignal.timeout(12000)});if(!r.ok)throw new Error("GitHub API returned "+r.status);return r.json()}
-function listItems(el,items,kind){
- if(!items.length){empty(el,"No recent "+kind+" found.");return}
- el.innerHTML=items.map(x=>{
-  const title=kind==="commits"?(x.commit?.message||"Commit").split("\n")[0]:(x.title||"Untitled");
-  const url=kind==="commits"?x.html_url:x.html_url;
-  const repo=x.repository?.full_name||x.repository_url?.split("/").slice(-2).join("/")||"";
-  const when=kind==="commits"?(x.commit?.committer?.date||x.commit?.author?.date):(x.updated_at||x.created_at);
-  const suffix=kind==="commits"?" · "+(x.sha||"").slice(0,7):" · #"+x.number+" · "+(x.state||"");
-  return '<li><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a><span class="meta">'+esc(repo)+esc(suffix)+' · '+esc(date(when))+'</span></li>';
- }).join("");
-}
-async function loadGitHub(){
- const endpoints=[
-  ["commits","https://api.github.com/search/commits?q=author%3Amichaelkage&sort=committer-date&order=desc&per_page=8"],
-  ["prs","https://api.github.com/search/issues?q=author%3Amichaelkage+is%3Apr&sort=updated&order=desc&per_page=8"],
-  ["issues","https://api.github.com/search/issues?q=author%3Amichaelkage+is%3Aissue&sort=updated&order=desc&per_page=8"]
- ];
- const results=await Promise.allSettled(endpoints.map(async([key,url])=>[key,await get(url)]));
- let success=0;
- for(let i=0;i<results.length;i++){
-  const r=results[i],key=endpoints[i][0],el=$(key==="commits"?"commits-list":key==="prs"?"prs-list":"issues-list");
-  if(r.status==="fulfilled"){const data=r.value[1];listItems(el,data.items||[],key==="prs"?"pull requests":key);$(key==="commits"?"commit-count":key==="prs"?"pr-count":"issue-count").textContent=(data.items||[]).length;success++}
-  else{empty(el,"Could not load "+key+": "+r.reason.message);$(key==="commits"?"commit-count":key==="prs"?"pr-count":"issue-count").textContent="—"}
- }
- $("sync-state").textContent=success===3?"All activity streams connected":success+" of 3 streams connected";
- $("updated").textContent="Checked "+date(new Date().toISOString());
-}
-async function loadReleases(){
- const el=$("releases-list");
- try{
-  const repos=await get("https://api.github.com/users/michaelkage/repos?sort=pushed&direction=desc&per_page=8&type=owner");
-  const results=await Promise.allSettled(repos.map(async repo=>{
-   const releases=await get("https://api.github.com/repos/"+repo.full_name+"/releases?per_page=1");
-   return releases.map(release=>({...release,repository_name:repo.full_name}));
-  }));
-  const releases=results.filter(x=>x.status==="fulfilled").flatMap(x=>x.value).filter(x=>!x.draft).sort((a,b)=>new Date(b.published_at||b.created_at)-new Date(a.published_at||a.created_at)).slice(0,8);
-  if(!releases.length){empty(el,"No published releases found in recently updated repositories.");return}
-  el.innerHTML=releases.map(x=>'<li><a href="'+esc(x.html_url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.name||x.tag_name)+'</a><span class="meta">'+esc(x.repository_name)+' · '+esc(x.tag_name)+' · '+esc(date(x.published_at||x.created_at))+'</span></li>').join("");
- }catch(e){empty(el,"Could not load releases: "+e.message)}
-}
-async function loadActivity(){
- const feed=$("activity-feed");
- try{
-  const r=await fetch("./activity.json?ts="+Date.now(),{cache:"no-store",signal:AbortSignal.timeout(10000)});
-  if(!r.ok)throw new Error("Activity feed returned HTTP "+r.status);
-  const payload=await r.json();
-  $("activity-date").textContent=payload.date?"Daily capture · "+payload.date+" · generated "+date(payload.generated_at):"No daily capture published yet";
-  if(payload.source_url)$("activity-source").href=payload.source_url;
-  feed.replaceChildren();
-  if(!payload.markdown){feed.innerHTML='<div class="empty">No activity has been published yet. It will appear after the next successful scheduled run.</div>';return}
-  let current=null;
-  for(const line of payload.markdown.split(/\r?\n/)){
-   const heading=line.match(/^### \[([^\]]+)\]\((https?:\/\/[^)]+)\)(.*)$/);
-   if(heading){current=document.createElement("article");current.className="repo";const h=document.createElement("h3");const a=document.createElement("a");a.href=heading[2];a.target="_blank";a.rel="noopener noreferrer";a.textContent=heading[1];h.append(a);current.append(h);const p=document.createElement("p");p.textContent=heading[3].replace(/^\s*[·•]\s*/,"");current.append(p);const ul=document.createElement("ul");current.append(ul);feed.append(current);continue}
-   if(!current)continue;
-   if(line.startsWith("_")&&line.endsWith("_")){const p=document.createElement("p");p.textContent=line.slice(1,-1);current.insertBefore(p,current.querySelector("ul"));continue}
-   const item=line.match(/^\s*-\s+(.+)$/);
-   if(item){const li=document.createElement("li");const m=item[1].match(/^(.+?) \[([^\]]+)\]\((https?:\/\/[^)]+)\)(.*)$/);if(m){li.append(document.createTextNode(m[1]));const a=document.createElement("a");a.href=m[3];a.target="_blank";a.rel="noopener noreferrer";a.textContent=m[2];li.append(a,document.createTextNode(m[4]))}else li.textContent=item[1];current.querySelector("ul").append(li)}
-  }
-  $("repo-count").textContent=feed.querySelectorAll(".repo").length;
-  if(!feed.children.length)feed.innerHTML='<div class="empty">No repository activity was recorded in the latest daily capture.</div>';
- }catch(e){feed.innerHTML='<div class="empty error">Could not load the daily activity feed: '+esc(e.message)+'</div>';$("activity-date").textContent="Daily feed unavailable";$("repo-count").textContent="—"}
-}
-loadGitHub();loadReleases();loadActivity();
-})();
-</script>
+<script src="./assets/dashboard.js" defer></script>
 </body></html>
