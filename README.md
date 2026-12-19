@@ -1,8 +1,8 @@
 <!-- START -->
 ## 📊 Engineering Dashboard
 
-![Total logs](https://img.shields.io/badge/logs-37-2563eb?style=flat-square)
-![Current streak](https://img.shields.io/badge/current%20streak-15%20days-16a34a?style=flat-square)
+![Total logs](https://img.shields.io/badge/logs-38-2563eb?style=flat-square)
+![Current streak](https://img.shields.io/badge/current%20streak-16%20days-16a34a?style=flat-square)
 
 Public engineering journal — experiments, shipped work, lessons, and next steps.
 
@@ -12,6 +12,7 @@ Automated activity capture runs daily at 23:55 Africa/Lagos, grouping events by 
 
 | Date (Africa/Lagos) | Highlight | Tags |
 |---|---|---|
+| [2026-12-19](logs/2026/12/2026-12-19.md) | 1 repositories active · 1 events | — |
 | [2026-12-18](logs/2026/12/2026-12-18.md) | No GitHub activity recorded | — |
 | [2026-12-17](logs/2026/12/2026-12-17.md) | 7 repositories active · 31 events | — |
 | [2026-12-16](logs/2026/12/2026-12-16.md) | No GitHub activity recorded | — |
@@ -21,11 +22,10 @@ Automated activity capture runs daily at 23:55 Africa/Lagos, grouping events by 
 | [2026-12-12](logs/2026/12/2026-12-12.md) | 2 repositories active · 74 events | — |
 | [2026-12-11](logs/2026/12/2026-12-11.md) | No GitHub activity recorded | — |
 | [2026-12-10](logs/2026/12/2026-12-10.md) | No GitHub activity recorded | — |
-| [2026-12-09](logs/2026/12/2026-12-09.md) | No GitHub activity recorded | — |
 
 ### Archive
 
-Browse the complete history in [logs/](logs/), weekly reviews in [weekly/](weekly/), and monthly reviews in [monthly/](monthly/).
+Browse the complete history in [logs/](logs/) and weekly reviews in [weekly/](weekly/). Monthly engineering reviews are archived in [monthly/](monthly/). Historical snapshots can be regenerated with the [backfill workflow](../../actions/workflows/backfill.yml).
 
 ### Portfolio integration
 
@@ -37,9 +37,9 @@ Fetch [latest.json](latest.json) for the latest highlight, entry URL, total log 
 
 ### Application architecture
 
-The automation publishes versioned activity snapshots under [data/activity/](data/activity/) and static dashboard datasets under [docs/data/](docs/data/). The website reads generated JSON instead of making unauthenticated GitHub API fan-out requests. Explore the [Activity dashboard](https://michaelkage.github.io/Daily-Log/), [Repository explorer](https://michaelkage.github.io/Daily-Log/repositories.html), and [Engineering analytics](https://michaelkage.github.io/Daily-Log/analytics.html).
+The automation publishes versioned activity snapshots under data/activity/ and static dashboard datasets under docs/data/. The website reads these generated files rather than making fan-out requests to the unauthenticated GitHub API. The public pages include [Activity](https://michaelkage.github.io/Daily-Log/), [Repositories](https://michaelkage.github.io/Daily-Log/repositories.html), and [Analytics](https://michaelkage.github.io/Daily-Log/analytics.html).
 
-Core settings live in [daily-log.config.json](daily-log.config.json). Africa/Lagos is the authoritative journal timezone. Historical snapshots can be regenerated with the [backfill workflow](../../actions/workflows/backfill.yml).
+Core settings live in [daily-log.config.json](daily-log.config.json). Africa/Lagos is the authoritative journal timezone.
 
 ### Configuration
 
