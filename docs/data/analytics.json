@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T01:45:26.193Z",
+  "generated_at": "2026-12-20T01:29:33.108Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
-    "from": "2026-09-21",
-    "to": "2026-12-19"
+    "from": "2026-09-22",
+    "to": "2026-12-20"
   },
   "data_quality": {
     "status": "degraded",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-19T01:45:18.032Z",
+    "latest_snapshot_at": "2026-12-20T01:29:25.598Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
-    "expected_days": 38,
-    "available_days": 2,
-    "coverage_percent": 5,
+    "expected_days": 39,
+    "available_days": 3,
+    "coverage_percent": 8,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -58,7 +58,7 @@
     "failed_repository_scans": 0
   },
   "by_type": {
-    "commit": 13,
+    "commit": 14,
     "pull_request": 19,
     "issue": 0,
     "release": 0
@@ -73,11 +73,11 @@
       "count": 2
     },
     {
-      "repository": "michaelkage/campus-plug67",
-      "count": 1
+      "repository": "michaelkage/Daily-Log",
+      "count": 2
     },
     {
-      "repository": "michaelkage/Daily-Log",
+      "repository": "michaelkage/campus-plug67",
       "count": 1
     },
     {
@@ -109,6 +109,10 @@
     {
       "date": "2026-12-19",
       "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1
     }
   ],
   "by_weekday": [
@@ -123,12 +127,16 @@
     {
       "weekday": "Saturday",
       "count": 1
+    },
+    {
+      "weekday": "Sunday",
+      "count": 1
     }
   ],
   "by_hour": [
     {
       "hour": 2,
-      "count": 1
+      "count": 2
     },
     {
       "hour": 8,
@@ -168,13 +176,13 @@
       "count": 2
     },
     {
-      "repository": "michaelkage/campus-plug67",
-      "type": "pull_request",
-      "count": 1
-    },
-    {
       "repository": "michaelkage/Daily-Log",
       "type": "commit",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/campus-plug67",
+      "type": "pull_request",
       "count": 1
     },
     {
@@ -204,7 +212,7 @@
         "start": "2026-09-21",
         "end": "2026-09-27",
         "count": 0,
-        "complete": true
+        "complete": false
       },
       {
         "start": "2026-09-28",
@@ -275,8 +283,8 @@
       {
         "start": "2026-12-14",
         "end": "2026-12-20",
-        "count": 32,
-        "complete": false
+        "count": 33,
+        "complete": true
       }
     ],
     "monthly": [
@@ -301,7 +309,7 @@
       {
         "start": "2026-12-01",
         "end": "2026-12-31",
-        "count": 32,
+        "count": 33,
         "complete": false
       }
     ],
@@ -319,7 +327,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -463,7 +471,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -480,7 +488,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -617,14 +625,14 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 1,
+            "count": 2,
             "by_type": {
-              "commit": 1,
+              "commit": 2,
               "pull_request": 0,
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -641,7 +649,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -785,7 +793,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -802,7 +810,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -946,7 +954,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -963,7 +971,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -1107,7 +1115,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -1124,7 +1132,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -1268,7 +1276,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -1285,7 +1293,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -1429,7 +1437,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -1446,7 +1454,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
+            "complete": false
           },
           {
             "start": "2026-09-28",
@@ -1590,7 +1598,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       }
@@ -1691,9 +1699,9 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 1,
+            "count": 2,
             "by_type": {
-              "commit": 1,
+              "commit": 2,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2025,120 +2033,113 @@
       "available": true,
       "comparison": {
         "previous": {
-          "start": "2026-11-16",
-          "end": "2026-11-29",
+          "start": "2026-11-23",
+          "end": "2026-12-06",
           "weeks": 2,
           "total_events": 0
         },
         "current": {
-          "start": "2026-11-30",
-          "end": "2026-12-13",
+          "start": "2026-12-07",
+          "end": "2026-12-20",
           "weeks": 2,
-          "total_events": 0
+          "total_events": 33
         },
-        "total_change": 0,
+        "total_change": 33,
         "total_change_percent": null
       },
       "repositories": [
         {
-          "repository": "michaelkage/Axiom",
-          "current_events": 0,
+          "repository": "michaelkage/NETWATCH",
+          "current_events": 24,
           "previous_events": 0,
-          "change": 0,
+          "change": 24,
           "change_percent": null,
-          "current_share_percent": 0,
+          "current_share_percent": 72.7,
           "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
+          "share_change_points": 72.7,
+          "direction": "gaining"
         },
         {
-          "repository": "michaelkage/campus-plug67",
-          "current_events": 0,
+          "repository": "michaelkage/Axiom",
+          "current_events": 2,
           "previous_events": 0,
-          "change": 0,
+          "change": 2,
           "change_percent": null,
-          "current_share_percent": 0,
+          "current_share_percent": 6.1,
           "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
+          "share_change_points": 6.1,
+          "direction": "gaining"
         },
         {
           "repository": "michaelkage/Daily-Log",
-          "current_events": 0,
+          "current_events": 2,
           "previous_events": 0,
-          "change": 0,
+          "change": 2,
           "change_percent": null,
-          "current_share_percent": 0,
+          "current_share_percent": 6.1,
           "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
+          "share_change_points": 6.1,
+          "direction": "gaining"
+        },
+        {
+          "repository": "michaelkage/campus-plug67",
+          "current_events": 1,
+          "previous_events": 0,
+          "change": 1,
+          "change_percent": null,
+          "current_share_percent": 3,
+          "previous_share_percent": 0,
+          "share_change_points": 3,
+          "direction": "gaining"
         },
         {
           "repository": "michaelkage/ForgeOS",
-          "current_events": 0,
+          "current_events": 1,
           "previous_events": 0,
-          "change": 0,
+          "change": 1,
           "change_percent": null,
-          "current_share_percent": 0,
+          "current_share_percent": 3,
           "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
+          "share_change_points": 3,
+          "direction": "gaining"
         },
         {
           "repository": "michaelkage/Life-Itself",
-          "current_events": 0,
+          "current_events": 1,
           "previous_events": 0,
-          "change": 0,
+          "change": 1,
           "change_percent": null,
-          "current_share_percent": 0,
+          "current_share_percent": 3,
           "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
-        },
-        {
-          "repository": "michaelkage/NETWATCH",
-          "current_events": 0,
-          "previous_events": 0,
-          "change": 0,
-          "change_percent": null,
-          "current_share_percent": 0,
-          "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
+          "share_change_points": 3,
+          "direction": "gaining"
         },
         {
           "repository": "michaelkage/OmniLauncher",
-          "current_events": 0,
+          "current_events": 1,
           "previous_events": 0,
-          "change": 0,
+          "change": 1,
           "change_percent": null,
-          "current_share_percent": 0,
+          "current_share_percent": 3,
           "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
+          "share_change_points": 3,
+          "direction": "gaining"
         },
         {
           "repository": "michaelkage/OmniRoute",
-          "current_events": 0,
+          "current_events": 1,
           "previous_events": 0,
-          "change": 0,
+          "change": 1,
           "change_percent": null,
-          "current_share_percent": 0,
+          "current_share_percent": 3,
           "previous_share_percent": 0,
-          "share_change_points": 0,
-          "direction": "steady"
+          "share_change_points": 3,
+          "direction": "gaining"
         }
       ],
       "coverage": {
         "complete": false,
         "missing_dates": [
-          "2026-11-16",
-          "2026-11-17",
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-21",
-          "2026-11-22",
           "2026-11-23",
           "2026-11-24",
           "2026-11-25",
@@ -2158,7 +2159,11 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-12",
-          "2026-12-13"
+          "2026-12-13",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-18"
         ],
         "partial_dates": []
       }
@@ -2166,18 +2171,115 @@
     "project_lifecycle": {
       "available": true,
       "comparison": {
-        "start": "2026-11-09",
-        "end": "2026-12-13",
+        "start": "2026-11-16",
+        "end": "2026-12-20",
         "weeks": 5
       },
       "counts": {
-        "emerging": 0,
+        "emerging": 8,
         "sustained": 0,
         "dormant": 0,
         "returning": 0
       },
       "groups": {
-        "emerging": [],
+        "emerging": [
+          {
+            "repository": "michaelkage/NETWATCH",
+            "total_events": 24,
+            "latest_week_events": 24,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/Axiom",
+            "total_events": 2,
+            "latest_week_events": 2,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/Daily-Log",
+            "total_events": 2,
+            "latest_week_events": 2,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/campus-plug67",
+            "total_events": 1,
+            "latest_week_events": 1,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/ForgeOS",
+            "total_events": 1,
+            "latest_week_events": 1,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/Life-Itself",
+            "total_events": 1,
+            "latest_week_events": 1,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/OmniLauncher",
+            "total_events": 1,
+            "latest_week_events": 1,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/OmniRoute",
+            "total_events": 1,
+            "latest_week_events": 1,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          }
+        ],
         "sustained": [],
         "dormant": [],
         "returning": []
@@ -2185,11 +2287,6 @@
       "coverage": {
         "complete": false,
         "missing_dates": [
-          "2026-11-11",
-          "2026-11-12",
-          "2026-11-13",
-          "2026-11-14",
-          "2026-11-15",
           "2026-11-16",
           "2026-11-17",
           "2026-11-18",
@@ -2216,7 +2313,11 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-12",
-          "2026-12-13"
+          "2026-12-13",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-18"
         ],
         "partial_dates": []
       }
@@ -2224,16 +2325,16 @@
     "comparisons": {
       "week": {
         "current": {
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "count": 33
+        },
+        "previous": {
           "start": "2026-12-07",
           "end": "2026-12-13",
           "count": 0
         },
-        "previous": {
-          "start": "2026-11-30",
-          "end": "2026-12-06",
-          "count": 0
-        },
-        "change": 0,
+        "change": 33,
         "change_percent": null
       },
       "month": {
