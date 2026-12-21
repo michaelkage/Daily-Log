@@ -1,0 +1,34 @@
+# Rust migration
+
+## Scope of this slice
+
+This workspace introduces the typed native foundation without replacing the production Node.js workflows. The existing version-1 activity snapshot remains the interchange contract:
+
+- `schema_version`, `generated_at`, `owner`, and `window`
+- `total_events` and the normalized `events` array
+- Optional `collection` status, including partial repository failures
+- Event kinds serialized as `commit`, `pull_request`, `issue`, and `release`
+
+## Workspace
+
+- `daily-log-core`: snapshot/event types and validation.
+- `daily-log-analytics`: single-pass aggregation using typed hash-map keys and fixed weekday/hour counters.
+- `daily-log`: native CLI for snapshot validation and aggregation.
+
+## Commands
+
+```sh
+cargo run --release -p daily-log -- validate data/activity/YYYY/MM/YYYY-MM-DD.json
+cargo run --release -p daily-log -- aggregate data/activity/YYYY/MM/YYYY-MM-DD.json --timezone Africa/Lagos
+cargo bench -p daily-log-analytics
+```
+
+## Performance decisions
+
+The aggregation loop parses no JSON, creates no serialized composite keys, and does not rescan events per repository. Hash maps are pre-sized conservatively and keyed by borrowed repository strings. The output owns strings only at the serialization boundary. Weekday and hour buckets use fixed arrays.
+
+No custom allocator, unsafe code, SIMD, lock-free queue, or FFI is introduced without a measured bottleneck. GitHub collection is network-bound and remains a separate subsequent crate so its concurrency and rate-limit policy can be benchmarked independently.
+
+## Compatibility and rollout
+
+This is an additive shadow implementation. Do not switch scheduled workflows to Rust until fixture-based parity tests cover normalization, timezone boundaries, lifecycle/focus analytics, partial collection preservation, and report generation. The Node.js implementation remains the production fallback during migration.
