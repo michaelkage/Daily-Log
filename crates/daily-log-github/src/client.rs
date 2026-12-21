@@ -39,6 +39,7 @@ pub struct GitHubClient {
     base_url: Url,
     permits: Arc<Semaphore>,
     max_pages: usize,
+    user_agent: Arc<str>,
 }
 
 impl GitHubClient {
@@ -58,6 +59,7 @@ impl GitHubClient {
             base_url,
             permits: Arc::new(Semaphore::new(config.max_concurrent_requests.max(1))),
             max_pages: config.max_pages_per_endpoint.max(1),
+            user_agent: Arc::from(config.user_agent),
         })
     }
 
@@ -115,7 +117,7 @@ impl GitHubClient {
                 .http
                 .get(url.clone())
                 .header(ACCEPT, "application/vnd.github+json")
-                .header(USER_AGENT, "Daily-Log/0.1")
+                .header(USER_AGENT, self.user_agent.as_ref())
                 .header(AUTHORIZATION, format!("Bearer {}", self.token))
                 .header("X-GitHub-Api-Version", "2022-11-28")
                 .send()
@@ -124,7 +126,7 @@ impl GitHubClient {
 
             let response = match result {
                 Ok(response) => response,
-                Err(error) if attempt + 1 < MAX_ATTEMPTS => {
+                Err(_) if attempt + 1 < MAX_ATTEMPTS => {
                     attempt += 1;
                     sleep(backoff(attempt)).await;
                     continue;
