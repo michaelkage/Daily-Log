@@ -7,11 +7,6 @@ use serde::Serialize;
 use std::collections::HashMap;
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
-pub struct Count {
-    pub count: u64,
-}
-
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
 pub struct RepositoryCount {
     pub repository: String,
     pub count: u64,
@@ -76,7 +71,7 @@ struct RepositoryTypeKey<'a> {
 pub fn aggregate_activity(events: &[ActivityEvent], timezone: Tz) -> ActivitySummary {
     let mut by_type = TypeCounts::default();
     let mut repositories: HashMap<&str, u64> = HashMap::with_capacity(events.len().min(256));
-    let mut days: HashMap<String, u64> = HashMap::with_capacity(events.len().min(512));
+    let mut days: HashMap<u32, u64> = HashMap::with_capacity(events.len().min(512));
     let mut weekdays: [u64; 7] = [0; 7];
     let mut hours: [u64; 24] = [0; 24];
     let mut repository_types: HashMap<RepositoryTypeKey<'_>, u64> =
@@ -87,7 +82,7 @@ pub fn aggregate_activity(events: &[ActivityEvent], timezone: Tz) -> ActivitySum
         *repositories.entry(event.repository.as_str()).or_default() += 1;
 
         let local: DateTime<Tz> = event.occurred_at.with_timezone(&timezone);
-        let day = format!("{:04}-{:02}-{:02}", local.year(), local.month(), local.day());
+        let day = local.year() as u32 * 10_000 + local.month() * 100 + local.day();
         *days.entry(day).or_default() += 1;
         weekdays[local.weekday().num_days_from_monday() as usize] += 1;
         hours[local.hour() as usize] += 1;
@@ -103,15 +98,20 @@ pub fn aggregate_activity(events: &[ActivityEvent], timezone: Tz) -> ActivitySum
     by_repository.sort_unstable_by(|a, b| b.count.cmp(&a.count).then_with(|| a.repository.cmp(&b.repository)));
 
     let mut by_day: Vec<_> = days.into_iter()
-        .map(|(date, count)| DayCount { date, count })
+        .map(|(date, count)| DayCount {
+            date: format!("{:04}-{:02}-{:02}", date / 10_000, (date / 100) % 100, date % 100),
+            count,
+        })
         .collect();
     by_day.sort_unstable_by(|a, b| a.date.cmp(&b.date));
 
     const WEEKDAY_NAMES: [&str; 7] = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
     let by_weekday = WEEKDAY_NAMES.into_iter().zip(weekdays)
+        .filter(|(_, count)| *count > 0)
         .map(|(weekday, count)| WeekdayCount { weekday: weekday.to_owned(), count })
         .collect();
     let by_hour = hours.into_iter().enumerate()
+        .filter(|(_, count)| *count > 0)
         .map(|(hour, count)| HourCount { hour: hour as u8, count })
         .collect();
 
