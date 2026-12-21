@@ -1,8 +1,9 @@
 use clap::{Parser, Subcommand};
 use daily_log_analytics::aggregate_activity;
 use daily_log_core::{validate_snapshot, ActivitySnapshot};
+use daily_log_github::{GitHubClient, GitHubClientConfig};
 use std::{
-    fs,
+    env, fs,
     path::{Path, PathBuf},
     process::ExitCode,
 };
@@ -32,10 +33,13 @@ enum Command {
         #[arg(long, default_value = "Africa/Lagos")]
         timezone: String,
     },
+    /// Discover all repositories visible to the authenticated GitHub account.
+    Discover,
 }
 
-fn main() -> ExitCode {
-    match run(Cli::parse()) {
+#[tokio::main]
+async fn main() -> ExitCode {
+    match run(Cli::parse()).await {
         Ok(()) => ExitCode::SUCCESS,
         Err(error) => {
             eprintln!("error: {error}");
@@ -44,7 +48,7 @@ fn main() -> ExitCode {
     }
 }
 
-fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
+async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
     match cli.command {
         Command::Validate { snapshot } => {
             let data = read_snapshot(&snapshot)?;
@@ -76,6 +80,14 @@ fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
             let timezone: chrono_tz::Tz = timezone.parse()?;
             let summary = aggregate_activity(&data.events, timezone);
             println!("{}", serde_json::to_string_pretty(&summary)?);
+            Ok(())
+        }
+        Command::Discover => {
+            let token = env::var("GITHUB_TOKEN")
+                .map_err(|_| "GITHUB_TOKEN must be set for repository discovery")?;
+            let client = GitHubClient::new(GitHubClientConfig::new(token))?;
+            let repositories = client.discover_repositories().await?;
+            println!("{}", serde_json::to_string_pretty(&repositories)?);
             Ok(())
         }
     }
