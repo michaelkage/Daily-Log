@@ -10,10 +10,12 @@ name = "daily-log"
 path = "src/main.rs"
 
 [dependencies]
+chrono.workspace = true
 chrono-tz.workspace = true
 clap.workspace = true
 daily-log-core = { path = "../daily-log-core" }
 daily-log-analytics = { path = "../daily-log-analytics" }
 daily-log-github = { path = "../daily-log-github" }
+daily-log-collector = { path = "../daily-log-collector" }
 serde_json.workspace = true
 tokio.workspace = true
