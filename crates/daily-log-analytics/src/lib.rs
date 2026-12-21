@@ -122,7 +122,7 @@ pub fn aggregate_activity(events: &[ActivityEvent], timezone: Tz) -> ActivitySum
     by_repository_type.sort_unstable_by(|a, b| {
         b.count.cmp(&a.count)
             .then_with(|| a.repository.cmp(&b.repository))
-            .then_with(|| format!("{:?}", a.kind).cmp(&format!("{:?}", b.kind)))
+            .then_with(|| a.kind.cmp(&b.kind))
     });
 
     ActivitySummary { by_type, by_repository, by_day, by_weekday, by_hour, by_repository_type }
