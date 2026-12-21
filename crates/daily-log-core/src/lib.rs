@@ -5,6 +5,6 @@ mod validation;
 
 pub use model::{
     ActivityEvent, ActivitySnapshot, ActivityType, CollectionFailure, CollectionStatus,
-    SnapshotWindow,
+    SnapshotWindow, ACTIVITY_SCHEMA_VERSION,
 };
 pub use validation::{validate_snapshot, ValidationError};
