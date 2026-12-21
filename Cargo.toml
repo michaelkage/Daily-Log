@@ -4,6 +4,7 @@ members = [
     "crates/daily-log-core",
     "crates/daily-log-analytics",
     "crates/daily-log-github",
+    "crates/daily-log-collector",
     "crates/daily-log",
 ]
 
