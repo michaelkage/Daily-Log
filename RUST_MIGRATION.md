@@ -14,6 +14,7 @@ This workspace introduces the typed native foundation without replacing the prod
 - `daily-log-core`: snapshot/event types and validation.
 - `daily-log-analytics`: single-pass aggregation using typed hash-map keys and fixed weekday/hour counters.
 - `daily-log-github`: bounded authenticated REST client, Link-header pagination, rate-limit-aware retries, and typed account repository discovery.
+- `daily-log-collector`: concurrent collection of commits, pull requests, issues, and releases with normalized activity events and per-repository failure reporting.
 - `daily-log`: native CLI for snapshot validation and aggregation.
 
 ## Commands
@@ -22,6 +23,7 @@ This workspace introduces the typed native foundation without replacing the prod
 cargo run --release -p daily-log -- validate data/activity/YYYY/MM/YYYY-MM-DD.json
 cargo run --release -p daily-log -- aggregate data/activity/YYYY/MM/YYYY-MM-DD.json --timezone Africa/Lagos
 GITHUB_TOKEN=... cargo run --release -p daily-log -- discover
+GITHUB_TOKEN=... cargo run --release -p daily-log -- collect --since 2026-12-21T00:00:00Z --until 2026-12-21T23:59:59Z --timezone Africa/Lagos --output data/activity/2026/12/2026-12-21.json
 cargo bench -p daily-log-analytics
 ```
 
