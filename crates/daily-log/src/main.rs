@@ -1,10 +1,18 @@
 use clap::{Parser, Subcommand};
 use daily_log_analytics::aggregate_activity;
 use daily_log_core::{validate_snapshot, ActivitySnapshot};
-use std::{fs, path::{Path, PathBuf}, process::ExitCode};
+use std::{
+    fs,
+    path::{Path, PathBuf},
+    process::ExitCode,
+};
 
 #[derive(Debug, Parser)]
-#[command(name = "daily-log", version, about = "Native Daily-Log data and analytics tools")]
+#[command(
+    name = "daily-log",
+    version,
+    about = "Native Daily-Log data and analytics tools"
+)]
 struct Cli {
     #[command(subcommand)]
     command: Command,
@@ -13,11 +21,16 @@ struct Cli {
 #[derive(Debug, Subcommand)]
 enum Command {
     /// Validate a version-1 activity snapshot without modifying it.
-    Validate { #[arg(value_name = "SNAPSHOT")] snapshot: PathBuf },
+    Validate {
+        #[arg(value_name = "SNAPSHOT")]
+        snapshot: PathBuf,
+    },
     /// Aggregate a snapshot's events using an IANA timezone.
     Aggregate {
-        #[arg(value_name = "SNAPSHOT")] snapshot: PathBuf,
-        #[arg(long, default_value = "Africa/Lagos")] timezone: String,
+        #[arg(value_name = "SNAPSHOT")]
+        snapshot: PathBuf,
+        #[arg(long, default_value = "Africa/Lagos")]
+        timezone: String,
     },
 }
 
@@ -37,11 +50,16 @@ fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
             let data = read_snapshot(&snapshot)?;
             match validate_snapshot(&data) {
                 Ok(()) => {
-                    println!("valid: {} events; schema v{}", data.total_events, data.schema_version);
+                    println!(
+                        "valid: {} events; schema v{}",
+                        data.total_events, data.schema_version
+                    );
                     Ok(())
                 }
                 Err(errors) => {
-                    for error in errors { eprintln!("- {error}"); }
+                    for error in errors {
+                        eprintln!("- {error}");
+                    }
                     Err("snapshot validation failed".into())
                 }
             }
@@ -49,7 +67,11 @@ fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
         Command::Aggregate { snapshot, timezone } => {
             let data = read_snapshot(&snapshot)?;
             validate_snapshot(&data).map_err(|errors| {
-                errors.into_iter().map(|error| error.to_string()).collect::<Vec<_>>().join("; ")
+                errors
+                    .into_iter()
+                    .map(|error| error.to_string())
+                    .collect::<Vec<_>>()
+                    .join("; ")
             })?;
             let timezone: chrono_tz::Tz = timezone.parse()?;
             let summary = aggregate_activity(&data.events, timezone);
