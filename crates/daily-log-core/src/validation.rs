@@ -64,18 +64,28 @@ pub fn validate_snapshot(snapshot: &ActivitySnapshot) -> Result<(), Vec<Validati
             errors.push(ValidationError::OwnerMismatch { index });
         }
 
-        if event.url.as_deref().is_some_and(|url| !url.starts_with("https://")) {
+        if event
+            .url
+            .as_deref()
+            .is_some_and(|url| !url.starts_with("https://"))
+        {
             errors.push(ValidationError::InvalidUrl { index });
         }
     }
 
-    if errors.is_empty() { Ok(()) } else { Err(errors) }
+    if errors.is_empty() {
+        Ok(())
+    } else {
+        Err(errors)
+    }
 }
 
 fn valid_owner(owner: &str) -> bool {
     !owner.is_empty()
         && owner.len() <= 39
-        && owner.bytes().all(|byte| byte.is_ascii_alphanumeric() || byte == b'-')
+        && owner
+            .bytes()
+            .all(|byte| byte.is_ascii_alphanumeric() || byte == b'-')
         && !owner.starts_with('-')
         && !owner.ends_with('-')
 }
