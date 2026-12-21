@@ -1,0 +1,12 @@
+[package]
+name = "daily-log-analytics"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+chrono-tz.workspace = true
+serde.workspace = true
+daily-log-core = { path = "../daily-log-core" }
