@@ -138,9 +138,12 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
                 .await?
                 .into_iter()
                 .filter(|repository| {
-                    owner
-                        .as_deref()
-                        .is_none_or(|filter| repository.full_name.starts_with(&format!("{filter}/")))
+                    owner.as_deref().map_or(true, |filter| {
+                        repository
+                            .full_name
+                            .split_once('/')
+                            .is_some_and(|(repository_owner, _)| repository_owner == filter)
+                    })
                 })
                 .map(|repository| repository.full_name)
                 .collect::<Vec<_>>();
