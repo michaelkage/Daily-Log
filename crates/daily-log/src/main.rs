@@ -1,12 +1,17 @@
+use chrono::{DateTime, Utc};
 use clap::{Parser, Subcommand};
 use daily_log_analytics::aggregate_activity;
-use daily_log_core::{validate_snapshot, ActivitySnapshot};
+use daily_log_collector::collect_repositories;
+use daily_log_core::{
+    validate_snapshot, ActivitySnapshot, SnapshotWindow, ACTIVITY_SCHEMA_VERSION,
+};
 use daily_log_github::{GitHubClient, GitHubClientConfig};
 use std::{
     env, fs,
     path::{Path, PathBuf},
     process::ExitCode,
 };
+use serde_json::Value;
 
 #[derive(Debug, Parser)]
 #[command(
@@ -35,6 +40,24 @@ enum Command {
     },
     /// Discover all repositories visible to the authenticated GitHub account.
     Discover,
+    /// Collect a complete activity window and write a version-1 snapshot.
+    Collect {
+        /// RFC 3339 lower bound, inclusive.
+        #[arg(long)]
+        since: String,
+        /// RFC 3339 upper bound, inclusive.
+        #[arg(long)]
+        until: String,
+        /// Optional repository owner filter.
+        #[arg(long)]
+        owner: Option<String>,
+        #[arg(long, default_value = "Africa/Lagos")]
+        timezone: String,
+        #[arg(long, default_value_t = 4)]
+        concurrency: usize,
+        #[arg(long, default_value = "activity.json")]
+        output: PathBuf,
+    },
 }
 
 #[tokio::main]
@@ -83,17 +106,111 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
             Ok(())
         }
         Command::Discover => {
-            let token = env::var("GITHUB_TOKEN")
-                .map_err(|_| "GITHUB_TOKEN must be set for repository discovery")?;
-            let client = GitHubClient::new(GitHubClientConfig::new(token))?;
+            let client = github_client()?;
             let repositories = client.discover_repositories().await?;
             println!("{}", serde_json::to_string_pretty(&repositories)?);
+            Ok(())
+        }
+        Command::Collect {
+            since,
+            until,
+            owner,
+            timezone,
+            concurrency,
+            output,
+        } => {
+            let since = parse_timestamp(&since)?;
+            let until = parse_timestamp(&until)?;
+            if since > until {
+                return Err("--since must not be later than --until".into());
+            }
+            let timezone: chrono_tz::Tz = timezone.parse()?;
+            let client = github_client()?;
+            let account: Value = client.get_json("user").await?;
+            let account_owner = account
+                .get("login")
+                .and_then(Value::as_str)
+                .ok_or("GitHub /user response did not include login")?
+                .to_owned();
+
+            let repositories = client
+                .discover_repositories()
+                .await?
+                .into_iter()
+                .filter(|repository| {
+                    owner
+                        .as_deref()
+                        .is_none_or(|filter| repository.full_name.starts_with(&format!("{filter}/")))
+                })
+                .map(|repository| repository.full_name)
+                .collect::<Vec<_>>();
+
+            let batch = collect_repositories(&client, repositories, since, until, concurrency).await;
+            let snapshot = ActivitySnapshot {
+                schema_version: ACTIVITY_SCHEMA_VERSION,
+                generated_at: Utc::now(),
+                owner: account_owner,
+                window: SnapshotWindow {
+                    since,
+                    until,
+                    timezone: timezone.to_string(),
+                },
+                total_events: batch.events.len(),
+                events: batch.events,
+                collection: Some(batch.status),
+            };
+            validate_snapshot(&snapshot).map_err(|errors| {
+                errors
+                    .into_iter()
+                    .map(|error| error.to_string())
+                    .collect::<Vec<_>>()
+                    .join("; ")
+            })?;
+
+            let encoded = serde_json::to_vec_pretty(&snapshot)?;
+            write_atomic(&output, &encoded)?;
+            println!(
+                "wrote {} events from {} repositories to {}",
+                snapshot.total_events,
+                snapshot
+                    .collection
+                    .as_ref()
+                    .map_or(0, |status| status.repositories_scanned),
+                output.display()
+            );
+            if let Some(collection) = &snapshot.collection {
+                if !collection.failures.is_empty() {
+                    eprintln!("warning: {} repositories could not be collected", collection.failures.len());
+                }
+            }
             Ok(())
         }
     }
 }
 
+fn github_client() -> Result<GitHubClient, Box<dyn std::error::Error>> {
+    let token = env::var("GITHUB_TOKEN")
+        .map_err(|_| "GITHUB_TOKEN must be set for GitHub operations")?;
+    Ok(GitHubClient::new(GitHubClientConfig::new(token))?)
+}
+
+fn parse_timestamp(value: &str) -> Result<DateTime<Utc>, Box<dyn std::error::Error>> {
+    Ok(DateTime::parse_from_rfc3339(value)?.with_timezone(&Utc))
+}
+
 fn read_snapshot(path: &Path) -> Result<ActivitySnapshot, Box<dyn std::error::Error>> {
     let bytes = fs::read(path)?;
     Ok(serde_json::from_slice(&bytes)?)
+}
+
+fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), Box<dyn std::error::Error>> {
+    if let Some(parent) = path.parent().filter(|parent| !parent.as_os_str().is_empty()) {
+        fs::create_dir_all(parent)?;
+    }
+    let mut temporary = path.as_os_str().to_owned();
+    temporary.push(".tmp");
+    let temporary = PathBuf::from(temporary);
+    fs::write(&temporary, bytes)?;
+    fs::rename(temporary, path)?;
+    Ok(())
 }
