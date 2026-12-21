@@ -1,7 +1,7 @@
 use clap::{Parser, Subcommand};
 use daily_log_analytics::aggregate_activity;
 use daily_log_core::{validate_snapshot, ActivitySnapshot};
-use std::{fs, path::PathBuf, process::ExitCode};
+use std::{fs, path::{Path, PathBuf}, process::ExitCode};
 
 #[derive(Debug, Parser)]
 #[command(name = "daily-log", version, about = "Native Daily-Log data and analytics tools")]
@@ -59,7 +59,7 @@ fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
     }
 }
 
-fn read_snapshot(path: &PathBuf) -> Result<ActivitySnapshot, Box<dyn std::error::Error>> {
+fn read_snapshot(path: &Path) -> Result<ActivitySnapshot, Box<dyn std::error::Error>> {
     let bytes = fs::read(path)?;
     Ok(serde_json::from_slice(&bytes)?)
 }
