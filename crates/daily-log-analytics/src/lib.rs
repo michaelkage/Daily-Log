@@ -48,7 +48,7 @@ pub struct ActivitySummary {
     pub by_repository_type: Vec<RepositoryTypeCount>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize)]
 pub struct TypeCounts {
     pub commit: u64,
     pub pull_request: u64,
@@ -56,16 +56,6 @@ pub struct TypeCounts {
     pub release: u64,
 }
 
-impl Default for TypeCounts {
-    fn default() -> Self {
-        Self {
-            commit: 0,
-            pull_request: 0,
-            issue: 0,
-            release: 0,
-        }
-    }
-}
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 struct RepositoryTypeKey<'a> {
