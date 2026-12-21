@@ -13,6 +13,7 @@ This workspace introduces the typed native foundation without replacing the prod
 
 - `daily-log-core`: snapshot/event types and validation.
 - `daily-log-analytics`: single-pass aggregation using typed hash-map keys and fixed weekday/hour counters.
+- `daily-log-github`: bounded authenticated REST client, Link-header pagination, rate-limit-aware retries, and typed account repository discovery.
 - `daily-log`: native CLI for snapshot validation and aggregation.
 
 ## Commands
@@ -27,7 +28,7 @@ cargo bench -p daily-log-analytics
 
 The aggregation loop parses no JSON, creates no serialized composite keys, and does not rescan events per repository. Hash maps are pre-sized conservatively and keyed by borrowed repository strings. The output owns strings only at the serialization boundary. Weekday and hour buckets use fixed arrays.
 
-No custom allocator, unsafe code, SIMD, lock-free queue, or FFI is introduced without a measured bottleneck. GitHub collection is network-bound and remains a separate subsequent crate so its concurrency and rate-limit policy can be benchmarked independently.
+No custom allocator, unsafe code, SIMD, lock-free queue, or FFI is introduced without a measured bottleneck. GitHub collection is network-bound and remains isolated in `daily-log-github`. Requests use a shared semaphore, bounded retries, GitHub rate-limit reset headers, and complete Link-header pagination with a hard page ceiling.
 
 ## Compatibility and rollout
 
