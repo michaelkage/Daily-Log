@@ -154,9 +154,11 @@ impl GitHubClient {
                     .headers()
                     .get("x-ratelimit-remaining")
                     .is_some_and(|value| value == "0");
+            let has_retry_after = response.headers().contains_key(RETRY_AFTER);
             let retryable = status == StatusCode::TOO_MANY_REQUESTS
                 || status.is_server_error()
-                || rate_limited;
+                || rate_limited
+                || (status == StatusCode::FORBIDDEN && has_retry_after);
 
             if !retryable || attempt + 1 >= MAX_ATTEMPTS {
                 let message = response.text().await.unwrap_or_default();
