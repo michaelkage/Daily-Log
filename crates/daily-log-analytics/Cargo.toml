@@ -10,3 +10,10 @@ chrono.workspace = true
 chrono-tz.workspace = true
 serde.workspace = true
 daily-log-core = { path = "../daily-log-core" }
+
+[dev-dependencies]
+criterion = "0.5.1"
+
+[[bench]]
+name = "aggregate"
+harness = false
