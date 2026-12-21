@@ -1,15 +1,23 @@
 use chrono::{DateTime, Utc};
-use daily_log_core::{validate_snapshot, ActivityEvent, ActivitySnapshot, ActivityType, SnapshotWindow};
+use daily_log_core::{
+    validate_snapshot, ActivityEvent, ActivitySnapshot, ActivityType, SnapshotWindow,
+};
 use serde_json::json;
 
 fn fixture() -> ActivitySnapshot {
     ActivitySnapshot {
         schema_version: 1,
-        generated_at: DateTime::parse_from_rfc3339("2026-12-21T23:00:00Z").unwrap().with_timezone(&Utc),
+        generated_at: DateTime::parse_from_rfc3339("2026-12-21T23:00:00Z")
+            .unwrap()
+            .with_timezone(&Utc),
         owner: "michaelkage".into(),
         window: SnapshotWindow {
-            since: DateTime::parse_from_rfc3339("2026-12-21T00:00:00Z").unwrap().with_timezone(&Utc),
-            until: DateTime::parse_from_rfc3339("2026-12-21T23:00:00Z").unwrap().with_timezone(&Utc),
+            since: DateTime::parse_from_rfc3339("2026-12-21T00:00:00Z")
+                .unwrap()
+                .with_timezone(&Utc),
+            until: DateTime::parse_from_rfc3339("2026-12-21T23:00:00Z")
+                .unwrap()
+                .with_timezone(&Utc),
             timezone: "Africa/Lagos".into(),
         },
         total_events: 1,
@@ -19,7 +27,9 @@ fn fixture() -> ActivitySnapshot {
             repository: "michaelkage/Daily-Log".into(),
             owner: "michaelkage".into(),
             title: "Add Rust foundation".into(),
-            occurred_at: DateTime::parse_from_rfc3339("2026-12-21T22:00:00Z").unwrap().with_timezone(&Utc),
+            occurred_at: DateTime::parse_from_rfc3339("2026-12-21T22:00:00Z")
+                .unwrap()
+                .with_timezone(&Utc),
             actor: Some("michaelkage".into()),
             url: Some("https://github.com/michaelkage/Daily-Log/commit/abc123".into()),
             metadata: json!({"sha":"abc123"}),
@@ -45,6 +55,10 @@ fn rejects_duplicate_ids_and_mismatched_counts() {
     let mut snapshot = fixture();
     snapshot.events.push(snapshot.events[0].clone());
     let errors = validate_snapshot(&snapshot).unwrap_err();
-    assert!(errors.iter().any(|error| error.to_string().contains("duplicated")));
-    assert!(errors.iter().any(|error| error.to_string().contains("total_events")));
+    assert!(errors
+        .iter()
+        .any(|error| error.to_string().contains("duplicated")));
+    assert!(errors
+        .iter()
+        .any(|error| error.to_string().contains("total_events")));
 }
