@@ -2,6 +2,8 @@
 
 mod client;
 mod error;
+mod model;
 
 pub use client::{GitHubClient, GitHubClientConfig};
 pub use error::GitHubError;
+pub use model::GitHubRepository;
