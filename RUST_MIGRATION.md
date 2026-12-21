@@ -21,6 +21,7 @@ This workspace introduces the typed native foundation without replacing the prod
 ```sh
 cargo run --release -p daily-log -- validate data/activity/YYYY/MM/YYYY-MM-DD.json
 cargo run --release -p daily-log -- aggregate data/activity/YYYY/MM/YYYY-MM-DD.json --timezone Africa/Lagos
+GITHUB_TOKEN=... cargo run --release -p daily-log -- discover
 cargo bench -p daily-log-analytics
 ```
 
