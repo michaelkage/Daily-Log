@@ -21,9 +21,7 @@ pub async fn collect_repository_activity(
         return Err(CollectorError::InvalidRepository(full_name.to_owned()));
     }
     if since > until {
-        return Err(CollectorError::InvalidRepository(format!(
-            "{full_name}: collection window starts after it ends"
-        )));
+        return Err(CollectorError::InvalidWindow);
     }
 
     let base = format!("repos/{owner}/{name}");
