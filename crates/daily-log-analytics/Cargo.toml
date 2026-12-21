@@ -12,6 +12,7 @@ serde.workspace = true
 daily-log-core = { path = "../daily-log-core" }
 
 [dev-dependencies]
+serde_json.workspace = true
 criterion = "0.5.1"
 
 [[bench]]
