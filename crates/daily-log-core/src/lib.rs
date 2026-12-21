@@ -1,0 +1,7 @@
+//! Stable domain types and validation for Daily-Log's versioned JSON contract.
+
+mod model;
+mod validation;
+
+pub use model::{ActivityEvent, ActivitySnapshot, ActivityType, CollectionStatus, SnapshotWindow};
+pub use validation::{validate_snapshot, ValidationError};
