@@ -1,4 +1,4 @@
-use crate::GitHubError;
+use crate::{GitHubError, GitHubRepository};
 use reqwest::{
     header::{ACCEPT, AUTHORIZATION, LINK, RETRY_AFTER, USER_AGENT},
     Client, Response, StatusCode,
@@ -101,6 +101,15 @@ impl GitHubClient {
         }
 
         Ok(output)
+    }
+
+    /// Discover every repository visible to the authenticated account, including
+    /// owned, collaborated, and organization-member repositories.
+    pub async fn discover_repositories(&self) -> Result<Vec<GitHubRepository>, GitHubError> {
+        self.get_paginated(
+            "user/repos?visibility=all&affiliation=owner,collaborator,organization_member&sort=updated&per_page=100",
+        )
+        .await
     }
 
     fn resolve(&self, endpoint: &str) -> Result<Url, GitHubError> {
