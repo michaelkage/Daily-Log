@@ -1,0 +1,17 @@
+[package]
+name = "daily-log"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "daily-log"
+path = "src/main.rs"
+
+[dependencies]
+chrono-tz.workspace = true
+clap.workspace = true
+daily-log-core = { path = "../daily-log-core" }
+daily-log-analytics = { path = "../daily-log-analytics" }
+serde_json.workspace = true
