@@ -114,7 +114,7 @@ pub async fn collect_repository_activity(
         events.push(event(
             full_name,
             owner,
-            format!("{full_name}:pull_request:{number}"),
+            format!("{full_name}:pull_request:{number}:{}", occurred_at.to_rfc3339()),
             ActivityType::PullRequest,
             title,
             occurred_at,
@@ -147,7 +147,7 @@ pub async fn collect_repository_activity(
         events.push(event(
             full_name,
             owner,
-            format!("{full_name}:issue:{number}"),
+            format!("{full_name}:issue:{number}:{}", occurred_at.to_rfc3339()),
             ActivityType::Issue,
             title,
             occurred_at,
@@ -169,7 +169,7 @@ pub async fn collect_repository_activity(
         events.push(event(
             full_name,
             owner,
-            format!("{full_name}:release:{tag}"),
+            format!("{full_name}:release:{tag}:{}", occurred_at.to_rfc3339()),
             ActivityType::Release,
             title,
             occurred_at,
