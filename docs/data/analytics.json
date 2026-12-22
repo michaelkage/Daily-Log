@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T01:37:55.897Z",
+  "generated_at": "2026-12-22T03:35:57.773Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
-    "from": "2026-09-23",
-    "to": "2026-12-21"
+    "from": "2026-09-24",
+    "to": "2026-12-22"
   },
   "data_quality": {
     "status": "degraded",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-21T01:37:48.123Z",
+    "latest_snapshot_at": "2026-12-22T03:35:50.120Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
-    "expected_days": 40,
-    "available_days": 4,
-    "coverage_percent": 10,
+    "expected_days": 41,
+    "available_days": 5,
+    "coverage_percent": 12,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -58,7 +58,7 @@
     "failed_repository_scans": 0
   },
   "by_type": {
-    "commit": 15,
+    "commit": 16,
     "pull_request": 19,
     "issue": 0,
     "release": 0
@@ -70,7 +70,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 3
+      "count": 4
     },
     {
       "repository": "michaelkage/Axiom",
@@ -117,11 +117,19 @@
     {
       "date": "2026-12-21",
       "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "count": 1
     }
   ],
   "by_weekday": [
     {
       "weekday": "Monday",
+      "count": 1
+    },
+    {
+      "weekday": "Tuesday",
       "count": 1
     },
     {
@@ -145,6 +153,10 @@
     {
       "hour": 2,
       "count": 3
+    },
+    {
+      "hour": 4,
+      "count": 1
     },
     {
       "hour": 8,
@@ -181,7 +193,7 @@
     {
       "repository": "michaelkage/Daily-Log",
       "type": "commit",
-      "count": 3
+      "count": 4
     },
     {
       "repository": "michaelkage/Axiom",
@@ -297,7 +309,7 @@
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
-        "count": 1,
+        "count": 2,
         "complete": false
       }
     ],
@@ -323,7 +335,7 @@
       {
         "start": "2026-12-01",
         "end": "2026-12-31",
-        "count": 34,
+        "count": 35,
         "complete": false
       }
     ],
@@ -663,9 +675,9 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 1,
+            "count": 2,
             "by_type": {
-              "commit": 1,
+              "commit": 2,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -1809,9 +1821,9 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 3,
+            "count": 4,
             "by_type": {
-              "commit": 3,
+              "commit": 4,
               "pull_request": 0,
               "issue": 0,
               "release": 0
