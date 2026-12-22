@@ -50,7 +50,7 @@ test("captures PR, issue and release activity even when there are no commits", a
       created_at: "2026-12-16T13:00:00.000Z", updated_at: "2026-12-16T13:00:00.000Z",
       html_url: "https://github.com/acme/project/issues/9",
     }];
-    if (path.includes("/releases?")) return [{
+    if (path.includes("/releases")) return [{
       name: "v1.2.0", tag_name: "v1.2.0", published_at: "2026-12-16T14:00:00.000Z",
       html_url: "https://github.com/acme/project/releases/tag/v1.2.0",
     }];
@@ -101,7 +101,7 @@ test("ignores activity outside the requested time window", async () => {
     if (path.includes("/commits?")) return [];
     if (path.includes("/pulls?")) return [];
     if (path.includes("/issues?")) return [];
-    if (path.includes("/releases?")) return [{
+    if (path.includes("/releases")) return [{
       name: "old", published_at: "2026-12-15T23:59:59.000Z",
       html_url: "https://github.com/acme/quiet/releases/tag/old",
     }];
