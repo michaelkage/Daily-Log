@@ -6,12 +6,12 @@ use daily_log_core::{
     validate_snapshot, ActivitySnapshot, SnapshotWindow, ACTIVITY_SCHEMA_VERSION,
 };
 use daily_log_github::{GitHubClient, GitHubClientConfig};
+use serde_json::Value;
 use std::{
     env, fs,
     path::{Path, PathBuf},
     process::ExitCode,
 };
-use serde_json::Value;
 
 #[derive(Debug, Parser)]
 #[command(
@@ -148,7 +148,8 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
                 .map(|repository| repository.full_name)
                 .collect::<Vec<_>>();
 
-            let batch = collect_repositories(&client, repositories, since, until, concurrency).await;
+            let batch =
+                collect_repositories(&client, repositories, since, until, concurrency).await;
             let mut events = batch.events;
             if !batch.status.failures.is_empty() && output.exists() {
                 let previous = read_snapshot(&output)?;
@@ -163,10 +164,9 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
                         .map(|failure| failure.repository.as_str())
                         .collect::<std::collections::HashSet<_>>();
                     events.extend(
-                        previous
-                            .events
-                            .into_iter()
-                            .filter(|event| failed_repositories.contains(event.repository.as_str())),
+                        previous.events.into_iter().filter(|event| {
+                            failed_repositories.contains(event.repository.as_str())
+                        }),
                     );
                     events.sort_unstable_by(|left, right| {
                         left.occurred_at
@@ -209,7 +209,10 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
             );
             if let Some(collection) = &snapshot.collection {
                 if !collection.failures.is_empty() {
-                    eprintln!("warning: {} repositories could not be collected", collection.failures.len());
+                    eprintln!(
+                        "warning: {} repositories could not be collected",
+                        collection.failures.len()
+                    );
                 }
             }
             Ok(())
@@ -218,8 +221,8 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
 }
 
 fn github_client() -> Result<GitHubClient, Box<dyn std::error::Error>> {
-    let token = env::var("GITHUB_TOKEN")
-        .map_err(|_| "GITHUB_TOKEN must be set for GitHub operations")?;
+    let token =
+        env::var("GITHUB_TOKEN").map_err(|_| "GITHUB_TOKEN must be set for GitHub operations")?;
     Ok(GitHubClient::new(GitHubClientConfig::new(token))?)
 }
 
@@ -233,7 +236,10 @@ fn read_snapshot(path: &Path) -> Result<ActivitySnapshot, Box<dyn std::error::Er
 }
 
 fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), Box<dyn std::error::Error>> {
-    if let Some(parent) = path.parent().filter(|parent| !parent.as_os_str().is_empty()) {
+    if let Some(parent) = path
+        .parent()
+        .filter(|parent| !parent.as_os_str().is_empty())
+    {
         fs::create_dir_all(parent)?;
     }
     let mut temporary = path.as_os_str().to_owned();
