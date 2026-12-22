@@ -34,12 +34,13 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
   const untilIso = until.toISOString();
   const inWindow = (value) => Boolean(value && value >= sinceIso && value <= untilIso);
 
+  const paginate = typeof api.paginate === "function" ? api.paginate : async (path) => api(path);
   const [repository, commits, pulls, issues, releases] = await Promise.all([
     api(base),
-    api(base + "/commits?" + new URLSearchParams({ since: sinceIso, until: untilIso, per_page: "100" })),
-    api(base + "/pulls?state=all&sort=updated&direction=desc&per_page=100"),
-    api(base + "/issues?" + new URLSearchParams({ state: "all", since: sinceIso, sort: "updated", direction: "desc", per_page: "100" })),
-    api(base + "/releases?per_page=100"),
+    paginate(base + "/commits?" + new URLSearchParams({ since: sinceIso, until: untilIso })),
+    paginate(base + "/pulls?state=all&sort=updated&direction=desc"),
+    paginate(base + "/issues?" + new URLSearchParams({ state: "all", since: sinceIso, sort: "updated", direction: "desc" })),
+    paginate(base + "/releases"),
   ]);
   if (!Array.isArray(commits) || !Array.isArray(pulls) || !Array.isArray(issues) || !Array.isArray(releases)) {
     throw new Error("One or more activity endpoints returned an invalid response.");
