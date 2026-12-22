@@ -1,6 +1,4 @@
-use crate::{
-    CollectorError, CollectionBatch, RepositoryActivity, RepositoryMetadata,
-};
+use crate::{CollectionBatch, CollectorError, RepositoryActivity, RepositoryMetadata};
 use chrono::{DateTime, SecondsFormat, Utc};
 use daily_log_core::{ActivityEvent, ActivityType, CollectionFailure, CollectionStatus};
 use daily_log_github::GitHubClient;
@@ -27,11 +25,9 @@ pub async fn collect_repository_activity(
     let base = format!("repos/{owner}/{name}");
     let since_query = since.to_rfc3339_opts(SecondsFormat::Secs, true);
     let until_query = until.to_rfc3339_opts(SecondsFormat::Secs, true);
-    let commits_endpoint = format!(
-        "{base}/commits?since={since_query}&until={until_query}&per_page=100"
-    );
-    let pulls_endpoint =
-        format!("{base}/pulls?state=all&sort=updated&direction=desc&per_page=100");
+    let commits_endpoint =
+        format!("{base}/commits?since={since_query}&until={until_query}&per_page=100");
+    let pulls_endpoint = format!("{base}/pulls?state=all&sort=updated&direction=desc&per_page=100");
     let issues_endpoint = format!(
         "{base}/issues?state=all&since={since_query}&sort=updated&direction=desc&per_page=100"
     );
@@ -55,9 +51,8 @@ pub async fn collect_repository_activity(
             .unwrap_or_else(|| format!("https://github.com/{full_name}")),
     };
 
-    let mut events = Vec::with_capacity(
-        commits.len() + pulls.len() + issues.len() + releases.len(),
-    );
+    let mut events =
+        Vec::with_capacity(commits.len() + pulls.len() + issues.len() + releases.len());
 
     for commit in commits {
         let author_date = nested_string(&commit, &["commit", "author", "date"]);
@@ -97,24 +92,30 @@ pub async fn collect_repository_activity(
     }
 
     for pull in pulls {
-        let Some(occurred_at) = in_window(string_field(&pull, "updated_at").as_deref(), since, until) else {
+        let Some(occurred_at) =
+            in_window(string_field(&pull, "updated_at").as_deref(), since, until)
+        else {
             continue;
         };
         let Some(number) = number_field(&pull, "number") else {
             continue;
         };
         let title = string_field(&pull, "title").unwrap_or_default();
-        let action = if in_window(string_field(&pull, "merged_at").as_deref(), since, until).is_some() {
-            "Merged"
-        } else if string_field(&pull, "state").as_deref() == Some("closed") {
-            "Closed"
-        } else {
-            "Updated"
-        };
+        let action =
+            if in_window(string_field(&pull, "merged_at").as_deref(), since, until).is_some() {
+                "Merged"
+            } else if string_field(&pull, "state").as_deref() == Some("closed") {
+                "Closed"
+            } else {
+                "Updated"
+            };
         events.push(event(
             full_name,
             owner,
-            format!("{full_name}:pull_request:{number}:{}", occurred_at.to_rfc3339()),
+            format!(
+                "{full_name}:pull_request:{number}:{}",
+                occurred_at.to_rfc3339()
+            ),
             ActivityType::PullRequest,
             title,
             occurred_at,
@@ -128,14 +129,18 @@ pub async fn collect_repository_activity(
         if issue.get("pull_request").is_some() {
             continue;
         }
-        let Some(occurred_at) = in_window(string_field(&issue, "updated_at").as_deref(), since, until) else {
+        let Some(occurred_at) =
+            in_window(string_field(&issue, "updated_at").as_deref(), since, until)
+        else {
             continue;
         };
         let Some(number) = number_field(&issue, "number") else {
             continue;
         };
         let title = string_field(&issue, "title").unwrap_or_default();
-        let action = if in_window(string_field(&issue, "closed_at").as_deref(), since, until).is_some() {
+        let action = if in_window(string_field(&issue, "closed_at").as_deref(), since, until)
+            .is_some()
+        {
             "Closed"
         } else if in_window(string_field(&issue, "created_at").as_deref(), since, until).is_some() {
             "Opened"
@@ -158,14 +163,20 @@ pub async fn collect_repository_activity(
     }
 
     for release in releases {
-        let Some(occurred_at) = in_window(string_field(&release, "published_at").as_deref(), since, until) else {
+        let Some(occurred_at) = in_window(
+            string_field(&release, "published_at").as_deref(),
+            since,
+            until,
+        ) else {
             continue;
         };
         let tag = string_field(&release, "tag_name").unwrap_or_default();
         if tag.is_empty() {
             continue;
         }
-        let title = string_field(&release, "name").filter(|value| !value.is_empty()).unwrap_or_else(|| tag.clone());
+        let title = string_field(&release, "name")
+            .filter(|value| !value.is_empty())
+            .unwrap_or_else(|| tag.clone());
         events.push(event(
             full_name,
             owner,
@@ -296,7 +307,9 @@ fn in_window(
     since: DateTime<Utc>,
     until: DateTime<Utc>,
 ) -> Option<DateTime<Utc>> {
-    let parsed = DateTime::parse_from_rfc3339(timestamp?).ok()?.with_timezone(&Utc);
+    let parsed = DateTime::parse_from_rfc3339(timestamp?)
+        .ok()?
+        .with_timezone(&Utc);
     (parsed >= since && parsed <= until).then_some(parsed)
 }
 
