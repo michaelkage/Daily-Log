@@ -57,8 +57,8 @@ pub async fn collect_repository_activity(
     for commit in commits {
         let author_date = nested_string(&commit, &["commit", "author", "date"]);
         let committer_date = nested_string(&commit, &["commit", "committer", "date"]);
-        let occurred_at = in_window(author_date, since, until)
-            .or_else(|| in_window(committer_date, since, until));
+        let occurred_at = in_window(author_date.as_deref(), since, until)
+            .or_else(|| in_window(committer_date.as_deref(), since, until));
         let Some(occurred_at) = occurred_at else {
             continue;
         };
