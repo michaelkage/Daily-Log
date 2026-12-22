@@ -169,13 +169,17 @@ impl GitHubClient {
                     .get("x-ratelimit-remaining")
                     .is_some_and(|value| value == "0");
             let has_retry_after = response.headers().contains_key(RETRY_AFTER);
+            let message = response.text().await.unwrap_or_default();
+            let secondary_rate_limited = status == StatusCode::FORBIDDEN
+                && (message.to_ascii_lowercase().contains("secondary rate limit")
+                    || message.to_ascii_lowercase().contains("abuse detection"));
             let retryable = status == StatusCode::TOO_MANY_REQUESTS
                 || status.is_server_error()
                 || rate_limited
-                || (status == StatusCode::FORBIDDEN && has_retry_after);
+                || (status == StatusCode::FORBIDDEN
+                    && (has_retry_after || secondary_rate_limited));
 
             if !retryable || attempt + 1 >= MAX_ATTEMPTS {
-                let message = response.text().await.unwrap_or_default();
                 return Err(GitHubError::Api {
                     status: status.as_u16(),
                     message: message.chars().take(1200).collect(),
@@ -183,7 +187,14 @@ impl GitHubClient {
             }
 
             attempt += 1;
-            sleep(retry_after.unwrap_or_else(|| backoff(attempt))).await;
+            let delay = retry_after.unwrap_or_else(|| {
+                if secondary_rate_limited {
+                    Duration::from_secs(60)
+                } else {
+                    backoff(attempt)
+                }
+            });
+            sleep(delay).await;
         }
     }
 }
