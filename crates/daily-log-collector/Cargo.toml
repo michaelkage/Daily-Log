@@ -11,5 +11,6 @@ futures-util.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 thiserror.workspace = true
+tokio.workspace = true
 daily-log-core = { path = "../daily-log-core" }
 daily-log-github = { path = "../daily-log-github" }
