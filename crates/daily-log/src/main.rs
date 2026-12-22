@@ -149,6 +149,32 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
                 .collect::<Vec<_>>();
 
             let batch = collect_repositories(&client, repositories, since, until, concurrency).await;
+            let mut events = batch.events;
+            if !batch.status.failures.is_empty() && output.exists() {
+                let previous = read_snapshot(&output)?;
+                if previous.owner == account_owner
+                    && previous.window.since == since
+                    && previous.window.until == until
+                {
+                    let failed_repositories = batch
+                        .status
+                        .failures
+                        .iter()
+                        .map(|failure| failure.repository.as_str())
+                        .collect::<std::collections::HashSet<_>>();
+                    events.extend(
+                        previous
+                            .events
+                            .into_iter()
+                            .filter(|event| failed_repositories.contains(event.repository.as_str())),
+                    );
+                    events.sort_unstable_by(|left, right| {
+                        left.occurred_at
+                            .cmp(&right.occurred_at)
+                            .then_with(|| left.id.cmp(&right.id))
+                    });
+                }
+            }
             let snapshot = ActivitySnapshot {
                 schema_version: ACTIVITY_SCHEMA_VERSION,
                 generated_at: Utc::now(),
@@ -158,8 +184,8 @@ async fn run(cli: Cli) -> Result<(), Box<dyn std::error::Error>> {
                     until,
                     timezone: timezone.to_string(),
                 },
-                total_events: batch.events.len(),
-                events: batch.events,
+                total_events: events.len(),
+                events,
                 collection: Some(batch.status),
             };
             validate_snapshot(&snapshot).map_err(|errors| {
