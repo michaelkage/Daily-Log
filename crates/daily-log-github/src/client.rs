@@ -171,13 +171,14 @@ impl GitHubClient {
             let has_retry_after = response.headers().contains_key(RETRY_AFTER);
             let message = response.text().await.unwrap_or_default();
             let secondary_rate_limited = status == StatusCode::FORBIDDEN
-                && (message.to_ascii_lowercase().contains("secondary rate limit")
+                && (message
+                    .to_ascii_lowercase()
+                    .contains("secondary rate limit")
                     || message.to_ascii_lowercase().contains("abuse detection"));
             let retryable = status == StatusCode::TOO_MANY_REQUESTS
                 || status.is_server_error()
                 || rate_limited
-                || (status == StatusCode::FORBIDDEN
-                    && (has_retry_after || secondary_rate_limited));
+                || (status == StatusCode::FORBIDDEN && (has_retry_after || secondary_rate_limited));
 
             if !retryable || attempt + 1 >= MAX_ATTEMPTS {
                 return Err(GitHubError::Api {
