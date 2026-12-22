@@ -56,7 +56,6 @@ pub struct TypeCounts {
     pub release: u64,
 }
 
-
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 struct RepositoryTypeKey<'a> {
     repository: &'a str,
