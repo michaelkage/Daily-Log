@@ -82,12 +82,14 @@ pub async fn collect_repository_activity(
             full_name,
             owner,
             format!("{full_name}:commit:{sha}"),
-            ActivityType::Commit,
-            message,
-            occurred_at,
-            actor,
-            url,
-            json!({"sha": sha}),
+            EventPayload {
+                kind: ActivityType::Commit,
+                title: message,
+                occurred_at,
+                actor,
+                url,
+                metadata: json!({"sha": sha}),
+            },
         ));
     }
 
@@ -116,12 +118,14 @@ pub async fn collect_repository_activity(
                 "{full_name}:pull_request:{number}:{}",
                 occurred_at.to_rfc3339()
             ),
-            ActivityType::PullRequest,
-            title,
-            occurred_at,
-            nested_string(&pull, &["user", "login"]),
-            string_field(&pull, "html_url"),
-            json!({"number": number, "action": action, "state": string_field(&pull, "state")}),
+            EventPayload {
+                kind: ActivityType::PullRequest,
+                title,
+                occurred_at,
+                actor: nested_string(&pull, &["user", "login"]),
+                url: string_field(&pull, "html_url"),
+                metadata: json!({"number": number, "action": action, "state": string_field(&pull, "state")}),
+            },
         ));
     }
 
@@ -153,12 +157,14 @@ pub async fn collect_repository_activity(
             full_name,
             owner,
             format!("{full_name}:issue:{number}:{}", occurred_at.to_rfc3339()),
-            ActivityType::Issue,
-            title,
-            occurred_at,
-            nested_string(&issue, &["user", "login"]),
-            string_field(&issue, "html_url"),
-            json!({"number": number, "action": action, "state": string_field(&issue, "state")}),
+            EventPayload {
+                kind: ActivityType::Issue,
+                title,
+                occurred_at,
+                actor: nested_string(&issue, &["user", "login"]),
+                url: string_field(&issue, "html_url"),
+                metadata: json!({"number": number, "action": action, "state": string_field(&issue, "state")}),
+            },
         ));
     }
 
@@ -181,12 +187,14 @@ pub async fn collect_repository_activity(
             full_name,
             owner,
             format!("{full_name}:release:{tag}:{}", occurred_at.to_rfc3339()),
-            ActivityType::Release,
-            title,
-            occurred_at,
-            nested_string(&release, &["author", "login"]),
-            string_field(&release, "html_url"),
-            json!({"tag_name": tag, "draft": release.get("draft").and_then(Value::as_bool).unwrap_or(false)}),
+            EventPayload {
+                kind: ActivityType::Release,
+                title,
+                occurred_at,
+                actor: nested_string(&release, &["author", "login"]),
+                url: string_field(&release, "html_url"),
+                metadata: json!({"tag_name": tag, "draft": release.get("draft").and_then(Value::as_bool).unwrap_or(false)}),
+            },
         ));
     }
 
@@ -263,27 +271,26 @@ where
     }
 }
 
-fn event(
-    repository: &str,
-    owner: &str,
-    id: String,
+struct EventPayload {
     kind: ActivityType,
     title: String,
     occurred_at: DateTime<Utc>,
     actor: Option<String>,
     url: Option<String>,
     metadata: Value,
-) -> ActivityEvent {
+}
+
+fn event(repository: &str, owner: &str, id: String, payload: EventPayload) -> ActivityEvent {
     ActivityEvent {
         id,
-        kind,
+        kind: payload.kind,
         repository: repository.to_owned(),
         owner: owner.to_owned(),
-        title,
-        occurred_at,
-        actor,
-        url,
-        metadata,
+        title: payload.title,
+        occurred_at: payload.occurred_at,
+        actor: payload.actor,
+        url: payload.url,
+        metadata: payload.metadata,
     }
 }
 
