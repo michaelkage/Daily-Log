@@ -67,6 +67,34 @@ test("captures PR, issue and release activity even when there are no commits", a
   assert.ok(calls.some((path) => path.includes("/issues?")));
 });
 
+test("collects every page from activity endpoints when pagination is available", async () => {
+  const calls = [];
+  const api = async (path) => {
+    if (path === "/repos/acme/busy") return { html_url: "https://github.com/acme/busy" };
+    throw new Error("Array endpoint bypassed pagination: " + path);
+  };
+  api.paginate = async (path) => {
+    calls.push(path);
+    if (path.includes("/commits?")) return [
+      { sha: "page-one", commit: { message: "First page", author: { date: "2026-12-16T10:00:00.000Z", name: "Dev" } }, html_url: "https://github.com/acme/busy/commit/page-one" },
+      { sha: "page-two", commit: { message: "Second page", author: { date: "2026-12-16T11:00:00.000Z", name: "Dev" } }, html_url: "https://github.com/acme/busy/commit/page-two" },
+    ];
+    if (path.includes("/pulls?")) return [];
+    if (path.includes("/issues?")) return [];
+    if (path.endsWith("/releases")) return [];
+    throw new Error("Unexpected paginated path: " + path);
+  };
+
+  const result = await collectRepositoryActivity(api, "acme/busy", since, until);
+  assert.equal(result.commits.length, 2);
+  assert.deepEqual(result.commits.map(item => item.sha), ["page-one", "page-two"]);
+  assert.equal(calls.length, 4);
+  assert.ok(calls.some(path => path.includes("/commits?")));
+  assert.ok(calls.some(path => path.includes("/pulls?")));
+  assert.ok(calls.some(path => path.includes("/issues?")));
+  assert.ok(calls.some(path => path.endsWith("/releases")));
+});
+
 test("ignores activity outside the requested time window", async () => {
   const api = async (path) => {
     if (path === "/repos/acme/quiet") return { html_url: "https://github.com/acme/quiet" };
