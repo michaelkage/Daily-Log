@@ -113,9 +113,21 @@ impl GitHubClient {
     }
 
     fn resolve(&self, endpoint: &str) -> Result<Url, GitHubError> {
-        self.base_url
+        let url = self
+            .base_url
             .join(endpoint)
-            .map_err(|error| GitHubError::InvalidUrl(error.to_string()))
+            .map_err(|error| GitHubError::InvalidUrl(error.to_string()))?;
+        if url.scheme() != "https"
+            || url.host_str() != Some("api.github.com")
+            || url.port().is_some()
+            || !url.username().is_empty()
+            || url.password().is_some()
+        {
+            return Err(GitHubError::InvalidUrl(
+                "authenticated requests must target https://api.github.com".into(),
+            ));
+        }
+        Ok(url)
     }
 
     async fn get_response(&self, url: Url) -> Result<Response, GitHubError> {
