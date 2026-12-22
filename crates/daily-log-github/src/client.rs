@@ -47,11 +47,9 @@ impl GitHubClient {
         if config.token.trim().is_empty() {
             return Err(GitHubError::EmptyToken);
         }
-        let base_url = Url::parse(API_ROOT)
-            .map_err(|error| GitHubError::InvalidUrl(error.to_string()))?;
-        let http = Client::builder()
-            .timeout(config.request_timeout)
-            .build()?;
+        let base_url =
+            Url::parse(API_ROOT).map_err(|error| GitHubError::InvalidUrl(error.to_string()))?;
+        let http = Client::builder().timeout(config.request_timeout).build()?;
 
         Ok(Self {
             http,
@@ -133,7 +131,11 @@ impl GitHubClient {
     async fn get_response(&self, url: Url) -> Result<Response, GitHubError> {
         let mut attempt = 0usize;
         loop {
-            let permit = self.permits.acquire().await.expect("semaphore is never closed");
+            let permit = self
+                .permits
+                .acquire()
+                .await
+                .expect("semaphore is never closed");
             let result = self
                 .http
                 .get(url.clone())
@@ -187,7 +189,9 @@ impl GitHubClient {
 }
 
 fn backoff(attempt: usize) -> Duration {
-    Duration::from_millis((500u64.saturating_mul(2u64.saturating_pow(attempt as u32 - 1))).min(30_000))
+    Duration::from_millis(
+        (500u64.saturating_mul(2u64.saturating_pow(attempt as u32 - 1))).min(30_000),
+    )
 }
 
 fn retry_delay(response: &Response) -> Option<Duration> {
@@ -215,7 +219,9 @@ fn retry_delay(response: &Response) -> Option<Duration> {
         .duration_since(std::time::UNIX_EPOCH)
         .ok()?
         .as_secs();
-    Some(Duration::from_secs(reset.saturating_sub(now).saturating_add(1)))
+    Some(Duration::from_secs(
+        reset.saturating_sub(now).saturating_add(1),
+    ))
 }
 
 fn next_link(header: &str) -> Option<String> {
@@ -245,6 +251,9 @@ mod tests {
 
     #[test]
     fn returns_none_when_there_is_no_next_page() {
-        assert_eq!(next_link("<https://api.github.com/repos/o/r/issues?page=1>; rel=\"last\""), None);
+        assert_eq!(
+            next_link("<https://api.github.com/repos/o/r/issues?page=1>; rel=\"last\""),
+            None
+        );
     }
 }
