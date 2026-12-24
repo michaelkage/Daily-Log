@@ -27165,12 +27165,12 @@
     "total_events": 2061,
     "events": [
       {
-        "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T17:47:51Z",
+        "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T18:52:50Z",
         "type": "pull_request",
         "repository": "michaelkage/Life-Itself",
         "owner": "michaelkage",
         "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
-        "occurred_at": "2026-12-24T17:47:51Z",
+        "occurred_at": "2026-12-24T18:52:50Z",
         "actor": "michaelkage",
         "url": "https://github.com/michaelkage/Life-Itself/pull/37",
         "metadata": {
@@ -121750,8 +121750,34 @@
   },
   "michaelkage/Daily-Log": {
     "repository": "michaelkage/Daily-Log",
-    "total_events": 196,
+    "total_events": 198,
     "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:32b5faeb3971763e1753c7a8f8ebfd082af0bf48",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test: cover commit timestamp window consistency",
+        "occurred_at": "2026-12-24T18:52:30Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/32b5faeb3971763e1753c7a8f8ebfd082af0bf48",
+        "metadata": {
+          "sha": "32b5faeb3971763e1753c7a8f8ebfd082af0bf48"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:09d2fb100a964bc2250f967aaad2633c61ba5edc",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix: use committer timestamps for commit activity",
+        "occurred_at": "2026-12-24T18:52:28Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/09d2fb100a964bc2250f967aaad2633c61ba5edc",
+        "metadata": {
+          "sha": "09d2fb100a964bc2250f967aaad2633c61ba5edc"
+        }
+      },
       {
         "id": "michaelkage/Daily-Log:commit:015825811776a54861b4711421c8c2894a228c66",
         "type": "commit",
@@ -130473,8 +130499,22 @@
   },
   "michaelkage/OmniLauncher": {
     "repository": "michaelkage/OmniLauncher",
-    "total_events": 2,
+    "total_events": 3,
     "events": [
+      {
+        "id": "michaelkage/OmniLauncher:pull_request:1:2026-12-24T18:35:50Z",
+        "type": "pull_request",
+        "repository": "michaelkage/OmniLauncher",
+        "owner": "michaelkage",
+        "title": "Build Omni's declarative launcher engine and optional access layer",
+        "occurred_at": "2026-12-24T18:35:50Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/OmniLauncher/pull/1",
+        "metadata": {
+          "number": 1,
+          "action": "Updated"
+        }
+      },
       {
         "id": "michaelkage/OmniLauncher:pull_request:1:2026-12-22T09:34:31Z",
         "type": "pull_request",
