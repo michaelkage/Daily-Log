@@ -1,0 +1,1242 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:44.496Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-27T23:00:00.000Z",
+    "until": "2026-10-28T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 94,
+  "events": [
+    {
+      "id": "michaelkage/OmniPocket:commit:32134a27697838b7f99c1ff9d04020f7a2f9d681",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "ci: run Node smoke and contract tests on pushes and pull requests",
+      "occurred_at": "2026-10-28T14:37:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/32134a27697838b7f99c1ff9d04020f7a2f9d681",
+      "metadata": {
+        "sha": "32134a27697838b7f99c1ff9d04020f7a2f9d681"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5ae0d7720ebb4388408a6360d75a122ab8e76c62",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: align belief appraisal expectations with shared axis effects",
+      "occurred_at": "2026-10-28T14:37:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5ae0d7720ebb4388408a6360d75a122ab8e76c62",
+      "metadata": {
+        "sha": "5ae0d7720ebb4388408a6360d75a122ab8e76c62"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:00007281e702797e74b8be5ad5c5e014d4cc3400",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: assert invalid memory replay fails during parsing",
+      "occurred_at": "2026-10-28T14:37:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/00007281e702797e74b8be5ad5c5e014d4cc3400",
+      "metadata": {
+        "sha": "00007281e702797e74b8be5ad5c5e014d4cc3400"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2cb1dcceb54687a15aff9f78ce04a0d251ef5fda",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: update world checkpoint scope",
+      "occurred_at": "2026-10-28T14:36:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2cb1dcceb54687a15aff9f78ce04a0d251ef5fda",
+      "metadata": {
+        "sha": "2cb1dcceb54687a15aff9f78ce04a0d251ef5fda"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7abd7f66cd4245d4acba37df323003ef572912fc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: describe campaign lifecycle checkpoint integration",
+      "occurred_at": "2026-10-28T14:35:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7abd7f66cd4245d4acba37df323003ef572912fc",
+      "metadata": {
+        "sha": "7abd7f66cd4245d4acba37df323003ef572912fc"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0ba4c295514b020c3e6614be6da710889f262f52",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover one-life campaign checkpoint integration",
+      "occurred_at": "2026-10-28T14:35:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0ba4c295514b020c3e6614be6da710889f262f52",
+      "metadata": {
+        "sha": "0ba4c295514b020c3e6614be6da710889f262f52"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:55fd33cc55749fdc514df3c3cf691252c7af509a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: include campaign section in checkpoint serialization",
+      "occurred_at": "2026-10-28T14:35:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/55fd33cc55749fdc514df3c3cf691252c7af509a",
+      "metadata": {
+        "sha": "55fd33cc55749fdc514df3c3cf691252c7af509a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9e67aaa7f61189677eacdd52d21cabd0e3ad7491",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: include campaign life state in world checkpoints",
+      "occurred_at": "2026-10-28T14:35:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9e67aaa7f61189677eacdd52d21cabd0e3ad7491",
+      "metadata": {
+        "sha": "9e67aaa7f61189677eacdd52d21cabd0e3ad7491"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5937c5fc62172d0782f9c29cca2376b45fc19fe9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: make delete-effect planning case order-dependent",
+      "occurred_at": "2026-10-28T14:34:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5937c5fc62172d0782f9c29cca2376b45fc19fe9",
+      "metadata": {
+        "sha": "5937c5fc62172d0782f9c29cca2376b45fc19fe9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d6d8a07bc1bb259e18823fef5a81fec9574ec97f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: close social belief snapshot parser",
+      "occurred_at": "2026-10-28T14:33:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d6d8a07bc1bb259e18823fef5a81fec9574ec97f",
+      "metadata": {
+        "sha": "d6d8a07bc1bb259e18823fef5a81fec9574ec97f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a1876505afdaf323a3537c05541b1bbd44c4fe08",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "test(bank): cover Mono normalized status fields",
+      "occurred_at": "2026-10-28T14:32:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a1876505afdaf323a3537c05541b1bbd44c4fe08",
+      "metadata": {
+        "sha": "a1876505afdaf323a3537c05541b1bbd44c4fe08"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a38612b8e8fac76751a94c97a59c0c9cb7299fd4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix(bank): preserve normalized Mono transaction statuses",
+      "occurred_at": "2026-10-28T14:32:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a38612b8e8fac76751a94c97a59c0c9cb7299fd4",
+      "metadata": {
+        "sha": "a38612b8e8fac76751a94c97a59c0c9cb7299fd4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:08f7dc506485ef5f3d8c8845478bf3a332a24668",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Align Mono response-shape test with array guard",
+      "occurred_at": "2026-10-28T14:28:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/08f7dc506485ef5f3d8c8845478bf3a332a24668",
+      "metadata": {
+        "sha": "08f7dc506485ef5f3d8c8845478bf3a332a24668"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:3d8a27bed50f930ae6fbd04051476254fcbfde5e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add regression checks for Mono statuses and balance reconciliation",
+      "occurred_at": "2026-10-28T14:27:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/3d8a27bed50f930ae6fbd04051476254fcbfde5e",
+      "metadata": {
+        "sha": "3d8a27bed50f930ae6fbd04051476254fcbfde5e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:25560f446aebf492fbc8894b839d59259bd2f345",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Exclude non-posted Mono transactions from opening balance",
+      "occurred_at": "2026-10-28T14:27:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/25560f446aebf492fbc8894b839d59259bd2f345",
+      "metadata": {
+        "sha": "25560f446aebf492fbc8894b839d59259bd2f345"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:346f9c76e8ad0961032164003608fd9a29450bf9",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Distinguish empty Mono feeds from malformed responses",
+      "occurred_at": "2026-10-28T14:27:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/346f9c76e8ad0961032164003608fd9a29450bf9",
+      "metadata": {
+        "sha": "346f9c76e8ad0961032164003608fd9a29450bf9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:582465e8175e15a245240e39455bddecbf411151",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Preserve Mono transaction statuses and reject malformed feeds",
+      "occurred_at": "2026-10-28T14:27:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/582465e8175e15a245240e39455bddecbf411151",
+      "metadata": {
+        "sha": "582465e8175e15a245240e39455bddecbf411151"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:f9ece402413ea1f7768492abe21bd875f7a72f13",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Preserve Mono transaction status during normalization",
+      "occurred_at": "2026-10-28T14:26:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/f9ece402413ea1f7768492abe21bd875f7a72f13",
+      "metadata": {
+        "sha": "f9ece402413ea1f7768492abe21bd875f7a72f13"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fe9a6b4a8b4655dab17403d1d9ac3415daea7575",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover inconsistent world checkpoint recovery",
+      "occurred_at": "2026-10-28T14:26:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fe9a6b4a8b4655dab17403d1d9ac3415daea7575",
+      "metadata": {
+        "sha": "fe9a6b4a8b4655dab17403d1d9ac3415daea7575"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:17d0e87f7fe60d465921813c2075e691caf17233",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs: define autonomous execution blueprint",
+      "occurred_at": "2026-10-28T14:26:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/17d0e87f7fe60d465921813c2075e691caf17233",
+      "metadata": {
+        "sha": "17d0e87f7fe60d465921813c2075e691caf17233"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f2cc2daec20c61e075e1ca5490765896c1c38b5d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test optional consequence checkpoint and ledger identity",
+      "occurred_at": "2026-10-28T14:20:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f2cc2daec20c61e075e1ca5490765896c1c38b5d",
+      "metadata": {
+        "sha": "f2cc2daec20c61e075e1ca5490765896c1c38b5d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d3da4a15f9a999ab92fe16696c3f837a700a00ec",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: reject malformed diagnostic session identifiers",
+      "occurred_at": "2026-10-28T14:20:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d3da4a15f9a999ab92fe16696c3f837a700a00ec",
+      "metadata": {
+        "sha": "d3da4a15f9a999ab92fe16696c3f837a700a00ec"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bcaa2d18ac0e4c98f52719a1fe69e98a6c4b3f96",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate MCP diagnostic session identifiers",
+      "occurred_at": "2026-10-28T14:19:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bcaa2d18ac0e4c98f52719a1fe69e98a6c4b3f96",
+      "metadata": {
+        "sha": "bcaa2d18ac0e4c98f52719a1fe69e98a6c4b3f96"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:bdc2453f6653f3e898b68c8808dca01eddf50a79",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "test: cover pasted transaction alert date parsing",
+      "occurred_at": "2026-10-28T14:10:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/bdc2453f6653f3e898b68c8808dca01eddf50a79",
+      "metadata": {
+        "sha": "bdc2453f6653f3e898b68c8808dca01eddf50a79"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:63c26cb764427a0346b66d6315fa2f7c7ea44665",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: recognize dates in pasted transaction alerts",
+      "occurred_at": "2026-10-28T14:10:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/63c26cb764427a0346b66d6315fa2f7c7ea44665",
+      "metadata": {
+        "sha": "63c26cb764427a0346b66d6315fa2f7c7ea44665"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fb53d45529a944ff98d5260094374d51d1c1daed",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover unhealthy and legacy runtime health",
+      "occurred_at": "2026-10-28T14:08:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fb53d45529a944ff98d5260094374d51d1c1daed",
+      "metadata": {
+        "sha": "fb53d45529a944ff98d5260094374d51d1c1daed"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3b43e943682764b73f9341db4ea74b5851236aff",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: surface unhealthy runtime diagnostics",
+      "occurred_at": "2026-10-28T14:07:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3b43e943682764b73f9341db4ea74b5851236aff",
+      "metadata": {
+        "sha": "3b43e943682764b73f9341db4ea74b5851236aff"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6f5b7988f35aba7317604702772edea372297ab2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover completed MCP calls after pending calls",
+      "occurred_at": "2026-10-28T14:06:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6f5b7988f35aba7317604702772edea372297ab2",
+      "metadata": {
+        "sha": "6f5b7988f35aba7317604702772edea372297ab2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6f9884f33489a25057cd870b487a4ae597bd0669",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix escaped newline characters in checkpoint source",
+      "occurred_at": "2026-10-28T14:06:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6f9884f33489a25057cd870b487a4ae597bd0669",
+      "metadata": {
+        "sha": "6f9884f33489a25057cd870b487a4ae597bd0669"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:75bacfff4683ea6fd149c7215ef529f32f188730",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix escaped newline characters in checkpoint source",
+      "occurred_at": "2026-10-28T14:06:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/75bacfff4683ea6fd149c7215ef529f32f188730",
+      "metadata": {
+        "sha": "75bacfff4683ea6fd149c7215ef529f32f188730"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:bedc5f1e43e4c89e56f657fb4ae439e7c635c932",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "test: cover activity search accessibility and review controls",
+      "occurred_at": "2026-10-28T14:06:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/bedc5f1e43e4c89e56f657fb4ae439e7c635c932",
+      "metadata": {
+        "sha": "bedc5f1e43e4c89e56f657fb4ae439e7c635c932"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d6c3d2277ff153c60c97a17e320295dfe81ff470",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Update world checkpoint persistence scope",
+      "occurred_at": "2026-10-28T14:06:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d6c3d2277ff153c60c97a17e320295dfe81ff470",
+      "metadata": {
+        "sha": "d6c3d2277ff153c60c97a17e320295dfe81ff470"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d02dc9ce3ec43895ccd097f5dc27378f032cdefc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document optional social consequence persistence",
+      "occurred_at": "2026-10-28T14:06:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d02dc9ce3ec43895ccd097f5dc27378f032cdefc",
+      "metadata": {
+        "sha": "d02dc9ce3ec43895ccd097f5dc27378f032cdefc"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7578a2aba56994a96d044684abf6e848703bcfad",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: recognize completed MCP probe calls",
+      "occurred_at": "2026-10-28T14:06:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7578a2aba56994a96d044684abf6e848703bcfad",
+      "metadata": {
+        "sha": "7578a2aba56994a96d044684abf6e848703bcfad"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0fc83e6e2b8fc6e32a61a8cd911375ce355c960b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist witnessed social consequence replay in world checkpoint",
+      "occurred_at": "2026-10-28T14:06:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0fc83e6e2b8fc6e32a61a8cd911375ce355c960b",
+      "metadata": {
+        "sha": "0fc83e6e2b8fc6e32a61a8cd911375ce355c960b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:f23da63b83ba70c8e373b4b8557ac0a77fdeab91",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Refresh PWA cache for accessible activity search",
+      "occurred_at": "2026-10-28T13:35:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/f23da63b83ba70c8e373b4b8557ac0a77fdeab91",
+      "metadata": {
+        "sha": "f23da63b83ba70c8e373b4b8557ac0a77fdeab91"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a4f542429520d8c6e06c27c82106398dd8733f18",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: reject unsafe MCP worker probe inputs",
+      "occurred_at": "2026-10-28T13:35:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a4f542429520d8c6e06c27c82106398dd8733f18",
+      "metadata": {
+        "sha": "a4f542429520d8c6e06c27c82106398dd8733f18"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:50:2026-10-28T13:35:27Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Detect wallet transactions missing escrow holds in integrity audit",
+      "occurred_at": "2026-10-28T13:35:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/50",
+      "metadata": {
+        "number": 50,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:88afb65352a5866e936360602e8040a3252be7b0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Expand wallet ledger audit to detect missing escrow holds (#50)",
+      "occurred_at": "2026-10-28T13:35:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/88afb65352a5866e936360602e8040a3252be7b0",
+      "metadata": {
+        "sha": "88afb65352a5866e936360602e8040a3252be7b0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:095e890105b3c2c61bbbc7f5f30ee1894140eb9d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate MCP worker probe inputs",
+      "occurred_at": "2026-10-28T13:35:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/095e890105b3c2c61bbbc7f5f30ee1894140eb9d",
+      "metadata": {
+        "sha": "095e890105b3c2c61bbbc7f5f30ee1894140eb9d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2d655993632995500f63d96254b030afde8fa556",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test consequence replay restoration in world checkpoint",
+      "occurred_at": "2026-10-28T13:35:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2d655993632995500f63d96254b030afde8fa556",
+      "metadata": {
+        "sha": "2d655993632995500f63d96254b030afde8fa556"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:25a8e8321c5af82e3142e0af796df3f147cc6d2a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Complete optional consequence replay serialization",
+      "occurred_at": "2026-10-28T13:35:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/25a8e8321c5af82e3142e0af796df3f147cc6d2a",
+      "metadata": {
+        "sha": "25a8e8321c5af82e3142e0af796df3f147cc6d2a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:cbb689198136ec02f5cc7b526092393abaa7eb60",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Improve activity search accessibility",
+      "occurred_at": "2026-10-28T13:34:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/cbb689198136ec02f5cc7b526092393abaa7eb60",
+      "metadata": {
+        "sha": "cbb689198136ec02f5cc7b526092393abaa7eb60"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:469982074bce246e2a4d30de4f7db2f1f02fbe64",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Integrate witnessed consequence replay into world checkpoints",
+      "occurred_at": "2026-10-28T13:34:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/469982074bce246e2a4d30de4f7db2f1f02fbe64",
+      "metadata": {
+        "sha": "469982074bce246e2a4d30de4f7db2f1f02fbe64"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:9b25dbb3fd289352a5991231ea197354ee73ed23",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Refresh PWA cache for ledger styling",
+      "occurred_at": "2026-10-28T11:07:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/9b25dbb3fd289352a5991231ea197354ee73ed23",
+      "metadata": {
+        "sha": "9b25dbb3fd289352a5991231ea197354ee73ed23"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cd066e748bd17e33be2783ace5d0bd62719d5bf1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document composite world checkpoint integration",
+      "occurred_at": "2026-10-28T11:07:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cd066e748bd17e33be2783ace5d0bd62719d5bf1",
+      "metadata": {
+        "sha": "cd066e748bd17e33be2783ace5d0bd62719d5bf1"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:94d2a8de6c0408e49adf4f650f448a0ab5fdf8e0",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Polish transaction ledger layout and review queue",
+      "occurred_at": "2026-10-28T11:07:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/94d2a8de6c0408e49adf4f650f448a0ab5fdf8e0",
+      "metadata": {
+        "sha": "94d2a8de6c0408e49adf4f650f448a0ab5fdf8e0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ddfb6394a3d28346765a9e0a22b9ad61b68f85a1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add integration tests for composite world checkpoint",
+      "occurred_at": "2026-10-28T11:07:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ddfb6394a3d28346765a9e0a22b9ad61b68f85a1",
+      "metadata": {
+        "sha": "ddfb6394a3d28346765a9e0a22b9ad61b68f85a1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e29cf9f991838474df73c54bf2cc6b5bd914e068",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover malformed worker tool call diagnostics",
+      "occurred_at": "2026-10-28T11:07:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e29cf9f991838474df73c54bf2cc6b5bd914e068",
+      "metadata": {
+        "sha": "e29cf9f991838474df73c54bf2cc6b5bd914e068"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:51:2026-10-28T11:07:24Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Pin browser E2E runner to supported Ubuntu 24.04",
+      "occurred_at": "2026-10-28T11:07:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/51",
+      "metadata": {
+        "number": 51,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f0d26c6bb98f8114ded7568620674dc0426c8e8a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export composite simulation world checkpoint",
+      "occurred_at": "2026-10-28T11:07:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f0d26c6bb98f8114ded7568620674dc0426c8e8a",
+      "metadata": {
+        "sha": "f0d26c6bb98f8114ded7568620674dc0426c8e8a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:001f98d16980de799ec8f3414062810d7f82648e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Pin Playwright runner to supported Ubuntu 24.04 (#51)",
+      "occurred_at": "2026-10-28T11:07:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/001f98d16980de799ec8f3414062810d7f82648e",
+      "metadata": {
+        "sha": "001f98d16980de799ec8f3414062810d7f82648e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:50cf1b8ceded1021654e1997cc434e6240d0a6fd",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate worker tool call diagnostics",
+      "occurred_at": "2026-10-28T11:07:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/50cf1b8ceded1021654e1997cc434e6240d0a6fd",
+      "metadata": {
+        "sha": "50cf1b8ceded1021654e1997cc434e6240d0a6fd"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3d7377766e457cef7d31dadf571b8082c81ae1c4",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover malformed MCP server status payloads",
+      "occurred_at": "2026-10-28T11:07:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3d7377766e457cef7d31dadf571b8082c81ae1c4",
+      "metadata": {
+        "sha": "3d7377766e457cef7d31dadf571b8082c81ae1c4"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a5f10ae57b524cd9fad8382fae562af0eb3fb3d6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate MCP server status payloads",
+      "occurred_at": "2026-10-28T11:07:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a5f10ae57b524cd9fad8382fae562af0eb3fb3d6",
+      "metadata": {
+        "sha": "a5f10ae57b524cd9fad8382fae562af0eb3fb3d6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:15eb09df51d19ee409c3b80a9395c5605d570b0a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document composite world checkpoint",
+      "occurred_at": "2026-10-28T10:57:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/15eb09df51d19ee409c3b80a9395c5605d570b0a",
+      "metadata": {
+        "sha": "15eb09df51d19ee409c3b80a9395c5605d570b0a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7fbec7e16c1d787d0abd1bf8ff48ff15309e45a2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document composite world checkpoint",
+      "occurred_at": "2026-10-28T10:57:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7fbec7e16c1d787d0abd1bf8ff48ff15309e45a2",
+      "metadata": {
+        "sha": "7fbec7e16c1d787d0abd1bf8ff48ff15309e45a2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0985bf2178ad8002cbb5693baec6d8c1a1d3e8d9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add composite simulation world checkpoint",
+      "occurred_at": "2026-10-28T10:56:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0985bf2178ad8002cbb5693baec6d8c1a1d3e8d9",
+      "metadata": {
+        "sha": "0985bf2178ad8002cbb5693baec6d8c1a1d3e8d9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:aecb0a84067cae7694a12012834f0bd4cb71d3b9",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Refresh cached PWA assets for updated dashboard styles",
+      "occurred_at": "2026-10-28T10:55:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/aecb0a84067cae7694a12012834f0bd4cb71d3b9",
+      "metadata": {
+        "sha": "aecb0a84067cae7694a12012834f0bd4cb71d3b9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:89740fe34a5dc84c8b35325f5cec5430d4b5766c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover malformed MCP tool identifiers",
+      "occurred_at": "2026-10-28T10:55:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/89740fe34a5dc84c8b35325f5cec5430d4b5766c",
+      "metadata": {
+        "sha": "89740fe34a5dc84c8b35325f5cec5430d4b5766c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b826e21cb1792efa5b5edf6d0e3457cc05d1dea2",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Refine OmniPocket dashboard grid and remove decorative container noise",
+      "occurred_at": "2026-10-28T10:55:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b826e21cb1792efa5b5edf6d0e3457cc05d1dea2",
+      "metadata": {
+        "sha": "b826e21cb1792efa5b5edf6d0e3457cc05d1dea2"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:06ced03e5c049da1cbd1dd6e9e3377177ce67b91",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: ignore malformed MCP tool identifiers",
+      "occurred_at": "2026-10-28T10:55:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/06ced03e5c049da1cbd1dd6e9e3377177ce67b91",
+      "metadata": {
+        "sha": "06ced03e5c049da1cbd1dd6e9e3377177ce67b91"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:cdcbe800f20569a3d986ee39ce22735710c53c5b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Improve OmniPocket precision UI and responsive layout hardening",
+      "occurred_at": "2026-10-28T10:45:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/cdcbe800f20569a3d986ee39ce22735710c53c5b",
+      "metadata": {
+        "sha": "cdcbe800f20569a3d986ee39ce22735710c53c5b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:80ac577445395dbea17a148ba824ff94be9488b1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: keep worker restart recovery idempotent",
+      "occurred_at": "2026-10-28T10:35:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/80ac577445395dbea17a148ba824ff94be9488b1",
+      "metadata": {
+        "sha": "80ac577445395dbea17a148ba824ff94be9488b1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0f630fce1301ad19f83171f5eb6a2c759a583e4f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Validate tick replay references against requests",
+      "occurred_at": "2026-10-28T10:35:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0f630fce1301ad19f83171f5eb6a2c759a583e4f",
+      "metadata": {
+        "sha": "0f630fce1301ad19f83171f5eb6a2c759a583e4f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2f275108bd2b841e334dbbfede61e83848eb55f2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: preserve worker diagnostics during restart recovery",
+      "occurred_at": "2026-10-28T10:35:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2f275108bd2b841e334dbbfede61e83848eb55f2",
+      "metadata": {
+        "sha": "2f275108bd2b841e334dbbfede61e83848eb55f2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a84983ee1ecfdbb305452b9de718fc705366f3c9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document simulation tick replay restore order",
+      "occurred_at": "2026-10-28T10:35:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a84983ee1ecfdbb305452b9de718fc705366f3c9",
+      "metadata": {
+        "sha": "a84983ee1ecfdbb305452b9de718fc705366f3c9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:dc16c682ac81e0429737110d39b89ae862f35dc6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document simulation tick replay persistence",
+      "occurred_at": "2026-10-28T10:34:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/dc16c682ac81e0429737110d39b89ae862f35dc6",
+      "metadata": {
+        "sha": "dc16c682ac81e0429737110d39b89ae862f35dc6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:53b4ba2ca2013e87d4bcd9745cbe2702bd8b1fb0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export simulation tick replay snapshot",
+      "occurred_at": "2026-10-28T10:34:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/53b4ba2ca2013e87d4bcd9745cbe2702bd8b1fb0",
+      "metadata": {
+        "sha": "53b4ba2ca2013e87d4bcd9745cbe2702bd8b1fb0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:03baa65cf1d2a67bf755ecc9e1f42d240397c34a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test simulation tick replay persistence",
+      "occurred_at": "2026-10-28T10:34:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/03baa65cf1d2a67bf755ecc9e1f42d240397c34a",
+      "metadata": {
+        "sha": "03baa65cf1d2a67bf755ecc9e1f42d240397c34a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:09269b338dffbd2a96dd588bbabfdf965aeb2438",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add simulation tick replay persistence",
+      "occurred_at": "2026-10-28T10:34:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/09269b338dffbd2a96dd588bbabfdf965aeb2438",
+      "metadata": {
+        "sha": "09269b338dffbd2a96dd588bbabfdf965aeb2438"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f11d107206cddd23892b5c1f3a9a3c532495de36",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document social replay persistence",
+      "occurred_at": "2026-10-28T10:30:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f11d107206cddd23892b5c1f3a9a3c532495de36",
+      "metadata": {
+        "sha": "f11d107206cddd23892b5c1f3a9a3c532495de36"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:db820b7718487941c67c6a5aa7cae6c634254e77",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document social adapter replay persistence",
+      "occurred_at": "2026-10-28T10:30:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/db820b7718487941c67c6a5aa7cae6c634254e77",
+      "metadata": {
+        "sha": "db820b7718487941c67c6a5aa7cae6c634254e77"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2d5f6ddb9911e81f3b67987f01c0aaeb5d1bdb8c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export social adapter replay snapshots",
+      "occurred_at": "2026-10-28T10:30:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2d5f6ddb9911e81f3b67987f01c0aaeb5d1bdb8c",
+      "metadata": {
+        "sha": "2d5f6ddb9911e81f3b67987f01c0aaeb5d1bdb8c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9fb9497e155c9755d30fe5383d191b55aec9d3db",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: reject malformed worker attempt numbers",
+      "occurred_at": "2026-10-28T10:30:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9fb9497e155c9755d30fe5383d191b55aec9d3db",
+      "metadata": {
+        "sha": "9fb9497e155c9755d30fe5383d191b55aec9d3db"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:27af9a41dbd6c6dd838c3ec27df265c043167946",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test persistence for social adapter replay indexes",
+      "occurred_at": "2026-10-28T10:30:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/27af9a41dbd6c6dd838c3ec27df265c043167946",
+      "metadata": {
+        "sha": "27af9a41dbd6c6dd838c3ec27df265c043167946"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c7c888e913294607408f11c924ec27327a9739c9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate worker attempt metadata",
+      "occurred_at": "2026-10-28T10:29:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c7c888e913294607408f11c924ec27327a9739c9",
+      "metadata": {
+        "sha": "c7c888e913294607408f11c924ec27327a9739c9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d9da434bd2c7c590558c39664c195a20dc0906b8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add social conversation and consequence replay persistence",
+      "occurred_at": "2026-10-28T10:29:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d9da434bd2c7c590558c39664c195a20dc0906b8",
+      "metadata": {
+        "sha": "d9da434bd2c7c590558c39664c195a20dc0906b8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d45932c1f1ce4d38433c7b4d0c03c33b40c7c567",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Clarify adapter replay persistence boundaries",
+      "occurred_at": "2026-10-28T10:18:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d45932c1f1ce4d38433c7b4d0c03c33b40c7c567",
+      "metadata": {
+        "sha": "d45932c1f1ce4d38433c7b4d0c03c33b40c7c567"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a6dfb461f4bf1f13680550644132d9119e101909",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document adapter replay persistence",
+      "occurred_at": "2026-10-28T10:17:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a6dfb461f4bf1f13680550644132d9119e101909",
+      "metadata": {
+        "sha": "a6dfb461f4bf1f13680550644132d9119e101909"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1aecc3795d24528b7f31084fd984c665d5560955",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export world-event memory replay snapshot",
+      "occurred_at": "2026-10-28T10:17:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1aecc3795d24528b7f31084fd984c665d5560955",
+      "metadata": {
+        "sha": "1aecc3795d24528b7f31084fd984c665d5560955"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6e7bbeb83c41c8207a996d050f263e7818ebbc79",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document event-memory adapter replay persistence",
+      "occurred_at": "2026-10-28T10:17:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6e7bbeb83c41c8207a996d050f263e7818ebbc79",
+      "metadata": {
+        "sha": "6e7bbeb83c41c8207a996d050f263e7818ebbc79"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:befc41885172c83485a27a496810f7762ff579b5",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test world-event memory replay persistence",
+      "occurred_at": "2026-10-28T10:17:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/befc41885172c83485a27a496810f7762ff579b5",
+      "metadata": {
+        "sha": "befc41885172c83485a27a496810f7762ff579b5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:aadd671ad35c6c2f55b31f7400e38559c67dc6a5",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add persistence for world-event memory replay index",
+      "occurred_at": "2026-10-28T10:17:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/aadd671ad35c6c2f55b31f7400e38559c67dc6a5",
+      "metadata": {
+        "sha": "aadd671ad35c6c2f55b31f7400e38559c67dc6a5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4965a715c456a855ea396a87a69ed5d963a40bdc",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover premature retry terminal events",
+      "occurred_at": "2026-10-28T10:17:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4965a715c456a855ea396a87a69ed5d963a40bdc",
+      "metadata": {
+        "sha": "4965a715c456a855ea396a87a69ed5d963a40bdc"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:15adbd80dfd841138a5dc32e25ebe0b6d9a2b1f7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: preserve retry generation until worker starts",
+      "occurred_at": "2026-10-28T10:17:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/15adbd80dfd841138a5dc32e25ebe0b6d9a2b1f7",
+      "metadata": {
+        "sha": "15adbd80dfd841138a5dc32e25ebe0b6d9a2b1f7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9b6453b704f5b452847c1155532c5220dd8b23fb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document belief history persistence",
+      "occurred_at": "2026-10-28T09:52:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9b6453b704f5b452847c1155532c5220dd8b23fb",
+      "metadata": {
+        "sha": "9b6453b704f5b452847c1155532c5220dd8b23fb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5d91c5750281b04bd0b0da03057bddc202582d8b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export belief persistence snapshots",
+      "occurred_at": "2026-10-28T09:52:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5d91c5750281b04bd0b0da03057bddc202582d8b",
+      "metadata": {
+        "sha": "5d91c5750281b04bd0b0da03057bddc202582d8b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7c430e6e5ea6db13953fe0824e89a90a115397ed",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add versioned belief history persistence",
+      "occurred_at": "2026-10-28T09:52:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7c430e6e5ea6db13953fe0824e89a90a115397ed",
+      "metadata": {
+        "sha": "7c430e6e5ea6db13953fe0824e89a90a115397ed"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:31cd57d76908c955fd7cedb7c9fd77046735e3c1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: centralize dispatched worker attempt guard",
+      "occurred_at": "2026-10-28T09:52:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/31cd57d76908c955fd7cedb7c9fd77046735e3c1",
+      "metadata": {
+        "sha": "31cd57d76908c955fd7cedb7c9fd77046735e3c1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e2ede306a911bf2499cf3d72517d8854746fd81e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document belief history persistence",
+      "occurred_at": "2026-10-28T09:52:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e2ede306a911bf2499cf3d72517d8854746fd81e",
+      "metadata": {
+        "sha": "e2ede306a911bf2499cf3d72517d8854746fd81e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:30b079a5d3ad21c5c424491b22a7877509920683",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover required dispatched worker attempt",
+      "occurred_at": "2026-10-28T09:52:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/30b079a5d3ad21c5c424491b22a7877509920683",
+      "metadata": {
+        "sha": "30b079a5d3ad21c5c424491b22a7877509920683"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6c4f33743220644eb90556b96aced44e84ff7e76",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test belief history save and restoration",
+      "occurred_at": "2026-10-28T09:52:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6c4f33743220644eb90556b96aced44e84ff7e76",
+      "metadata": {
+        "sha": "6c4f33743220644eb90556b96aced44e84ff7e76"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:911f59005fdfba64b558cf67ab93fb9495cf62ef",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: require scoped worker attempt identity",
+      "occurred_at": "2026-10-28T09:52:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/911f59005fdfba64b558cf67ab93fb9495cf62ef",
+      "metadata": {
+        "sha": "911f59005fdfba64b558cf67ab93fb9495cf62ef"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 4,
+    "failures": []
+  }
+}
