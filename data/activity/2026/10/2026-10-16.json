@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:35:12.045Z",
+  "generated_at": "2026-12-24T19:25:00.693Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-10-15T23:00:00.000Z",
     "until": "2026-10-16T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 387,
+  "total_events": 386,
   "events": [
     {
       "id": "michaelkage/OmniRoute:commit:9506c0282a555bb544f285c9eb15e357301ff6a1",
@@ -72,19 +72,6 @@
       "url": "https://github.com/michaelkage/OmniRoute/commit/f9ec93d99176a13672146dcc1b0eb15c58a9f432",
       "metadata": {
         "sha": "f9ec93d99176a13672146dcc1b0eb15c58a9f432"
-      }
-    },
-    {
-      "id": "michaelkage/VibeStore:commit:4cc4604a30c5b93bcfc31c3b0ba4b284a6c4e056",
-      "type": "commit",
-      "repository": "michaelkage/VibeStore",
-      "owner": "michaelkage",
-      "title": "Add a global version trimming regex setting (#3368)",
-      "occurred_at": "2026-10-16T21:08:18Z",
-      "actor": "christophybarth",
-      "url": "https://github.com/michaelkage/VibeStore/commit/4cc4604a30c5b93bcfc31c3b0ba4b284a6c4e056",
-      "metadata": {
-        "sha": "4cc4604a30c5b93bcfc31c3b0ba4b284a6c4e056"
       }
     },
     {
@@ -249,7 +236,7 @@
       "repository": "michaelkage/VibeStore",
       "owner": "michaelkage",
       "title": "Remove the shared_storage fallback from export directory picking (#3227)",
-      "occurred_at": "2026-10-16T20:32:17Z",
+      "occurred_at": "2026-10-16T20:35:45Z",
       "actor": "ImranR",
       "url": "https://github.com/michaelkage/VibeStore/commit/dbd69741001251b77d103965146c8b8db39fddf6",
       "metadata": {
@@ -431,7 +418,7 @@
       "repository": "michaelkage/VibeStore",
       "owner": "michaelkage",
       "title": "Match the auto-export file name field to the standard text fields",
-      "occurred_at": "2026-10-16T17:55:28Z",
+      "occurred_at": "2026-10-16T17:59:44Z",
       "actor": "ImranR",
       "url": "https://github.com/michaelkage/VibeStore/commit/637a8ddaf50076cbbffbde477981fb2ce956d77c",
       "metadata": {
