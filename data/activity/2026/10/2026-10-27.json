@@ -1,0 +1,1737 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:41.925Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-26T23:00:00.000Z",
+    "until": "2026-10-27T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 132,
+  "events": [
+    {
+      "id": "michaelkage/Life-Itself:commit:822efd54e5349fd65d241890802dcc154b26612b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document social trust snapshot restoration",
+      "occurred_at": "2026-10-27T15:13:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/822efd54e5349fd65d241890802dcc154b26612b",
+      "metadata": {
+        "sha": "822efd54e5349fd65d241890802dcc154b26612b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ab73df54a64ddbbae0ae97c54a786c77fa50abd6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document trust history persistence",
+      "occurred_at": "2026-10-27T15:13:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ab73df54a64ddbbae0ae97c54a786c77fa50abd6",
+      "metadata": {
+        "sha": "ab73df54a64ddbbae0ae97c54a786c77fa50abd6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6cd7203e3e62493c26f99c94292e8eea233e0915",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export social trust snapshot codec",
+      "occurred_at": "2026-10-27T15:13:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6cd7203e3e62493c26f99c94292e8eea233e0915",
+      "metadata": {
+        "sha": "6cd7203e3e62493c26f99c94292e8eea233e0915"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a31ad50b4a54e183219ea687fdeed2162ec839f3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test trust history snapshot restoration",
+      "occurred_at": "2026-10-27T15:12:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a31ad50b4a54e183219ea687fdeed2162ec839f3",
+      "metadata": {
+        "sha": "a31ad50b4a54e183219ea687fdeed2162ec839f3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5b0e99f4f9e1fd44b3d1c2355d64a7118787268e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add trust-history snapshot persistence",
+      "occurred_at": "2026-10-27T15:12:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5b0e99f4f9e1fd44b3d1c2355d64a7118787268e",
+      "metadata": {
+        "sha": "5b0e99f4f9e1fd44b3d1c2355d64a7118787268e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:abd43ffd3a83bcbed418a932cb489c7bdd64224e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC persistence codec",
+      "occurred_at": "2026-10-27T15:12:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/abd43ffd3a83bcbed418a932cb489c7bdd64224e",
+      "metadata": {
+        "sha": "abd43ffd3a83bcbed418a932cb489c7bdd64224e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a49be09a6c5e3773653c3b32b0af32db6d299819",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC state snapshot codecs",
+      "occurred_at": "2026-10-27T15:12:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a49be09a6c5e3773653c3b32b0af32db6d299819",
+      "metadata": {
+        "sha": "a49be09a6c5e3773653c3b32b0af32db6d299819"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:09523501cb71949ccbe8e0ca3a587071880dc9a2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC state snapshot boundaries",
+      "occurred_at": "2026-10-27T15:11:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/09523501cb71949ccbe8e0ca3a587071880dc9a2",
+      "metadata": {
+        "sha": "09523501cb71949ccbe8e0ca3a587071880dc9a2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:44b3dae19ff66750bbe37422e12cecf06cc6930d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test NPC state snapshot round trips",
+      "occurred_at": "2026-10-27T15:11:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/44b3dae19ff66750bbe37422e12cecf06cc6930d",
+      "metadata": {
+        "sha": "44b3dae19ff66750bbe37422e12cecf06cc6930d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0be2a1a11a87d4df28a5d1525bd8490f62e3175e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add versioned NPC state snapshot codec",
+      "occurred_at": "2026-10-27T15:11:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0be2a1a11a87d4df28a5d1525bd8490f62e3175e",
+      "metadata": {
+        "sha": "0be2a1a11a87d4df28a5d1525bd8490f62e3175e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:49:2026-10-27T15:11:43Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Trigger Supabase deployment after merged PRs",
+      "occurred_at": "2026-10-27T15:11:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/49",
+      "metadata": {
+        "number": 49,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c0b3825dbb95da9db107537cb7b8aa2a906b53a7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Trigger Supabase deployment after merged PRs (#49)",
+      "occurred_at": "2026-10-27T15:11:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c0b3825dbb95da9db107537cb7b8aa2a906b53a7",
+      "metadata": {
+        "sha": "c0b3825dbb95da9db107537cb7b8aa2a906b53a7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:37222d1ec8e6bd7e0f3b2da599c8fd08029085ab",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: validate finite save metadata values",
+      "occurred_at": "2026-10-27T15:05:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/37222d1ec8e6bd7e0f3b2da599c8fd08029085ab",
+      "metadata": {
+        "sha": "37222d1ec8e6bd7e0f3b2da599c8fd08029085ab"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:101f6360419cfded1a10dc9c4f6f14e72d3cb76a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: add simulation save boundary to README",
+      "occurred_at": "2026-10-27T15:05:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/101f6360419cfded1a10dc9c4f6f14e72d3cb76a",
+      "metadata": {
+        "sha": "101f6360419cfded1a10dc9c4f6f14e72d3cb76a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:894548f6e07c83ba387e627acc1416dbcb4ae9c4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: document versioned simulation save envelope",
+      "occurred_at": "2026-10-27T15:04:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/894548f6e07c83ba387e627acc1416dbcb4ae9c4",
+      "metadata": {
+        "sha": "894548f6e07c83ba387e627acc1416dbcb4ae9c4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c5c18f3411792f69f0bced0e2c5191b7d149bc38",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: export simulation save envelope",
+      "occurred_at": "2026-10-27T15:04:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c5c18f3411792f69f0bced0e2c5191b7d149bc38",
+      "metadata": {
+        "sha": "c5c18f3411792f69f0bced0e2c5191b7d149bc38"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:16db31723fd51c84bb1d550b0a789cf37e7809d0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover simulation save envelope",
+      "occurred_at": "2026-10-27T15:04:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/16db31723fd51c84bb1d550b0a789cf37e7809d0",
+      "metadata": {
+        "sha": "16db31723fd51c84bb1d550b0a789cf37e7809d0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:11f26a2b59db66b6dd13b3f85c41b140a41ef25c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: type worker attempt metadata",
+      "occurred_at": "2026-10-27T15:04:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/11f26a2b59db66b6dd13b3f85c41b140a41ef25c",
+      "metadata": {
+        "sha": "11f26a2b59db66b6dd13b3f85c41b140a41ef25c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:eeda9aa46b598af7a51670cda93b5b4e068fe023",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: add versioned JSON save envelope for world events",
+      "occurred_at": "2026-10-27T15:04:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/eeda9aa46b598af7a51670cda93b5b4e068fe023",
+      "metadata": {
+        "sha": "eeda9aa46b598af7a51670cda93b5b4e068fe023"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:dba397e3801b066f046abe730d5ae53b3a0ec152",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: key lifecycle events by supervisor attempt",
+      "occurred_at": "2026-10-27T15:04:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/dba397e3801b066f046abe730d5ae53b3a0ec152",
+      "metadata": {
+        "sha": "dba397e3801b066f046abe730d5ae53b3a0ec152"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a26f32b46077e162429d8092ae5310cfca91809c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: explain deterministic tick coordinator",
+      "occurred_at": "2026-10-27T14:59:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a26f32b46077e162429d8092ae5310cfca91809c",
+      "metadata": {
+        "sha": "a26f32b46077e162429d8092ae5310cfca91809c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ba7fa6bf6eebc315febd28ec01917800d302bd42",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: document deterministic tick orchestration",
+      "occurred_at": "2026-10-27T14:59:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ba7fa6bf6eebc315febd28ec01917800d302bd42",
+      "metadata": {
+        "sha": "ba7fa6bf6eebc315febd28ec01917800d302bd42"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e02d56c257aa3781d08cd850fac579efbc20169e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: export deterministic tick coordinator",
+      "occurred_at": "2026-10-27T14:59:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e02d56c257aa3781d08cd850fac579efbc20169e",
+      "metadata": {
+        "sha": "e02d56c257aa3781d08cd850fac579efbc20169e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:548fcb7ccc4a80bad28b17af2d16ac4db389a7ae",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover deterministic tick orchestration",
+      "occurred_at": "2026-10-27T14:59:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/548fcb7ccc4a80bad28b17af2d16ac4db389a7ae",
+      "metadata": {
+        "sha": "548fcb7ccc4a80bad28b17af2d16ac4db389a7ae"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:65ac122a60635aedfebb209c83bb063186248756",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: add deterministic simulation tick coordinator",
+      "occurred_at": "2026-10-27T14:58:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/65ac122a60635aedfebb209c83bb063186248756",
+      "metadata": {
+        "sha": "65ac122a60635aedfebb209c83bb063186248756"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9e13461b9890cb1517580c36acd87c9b30716f55",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: document NPC social conversation adapter",
+      "occurred_at": "2026-10-27T14:57:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9e13461b9890cb1517580c36acd87c9b30716f55",
+      "metadata": {
+        "sha": "9e13461b9890cb1517580c36acd87c9b30716f55"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:cea19e475fa246d0a1f18bb87aca6af827fd7e77",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: assign stable ids to worker lifecycle events",
+      "occurred_at": "2026-10-27T14:57:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/cea19e475fa246d0a1f18bb87aca6af827fd7e77",
+      "metadata": {
+        "sha": "cea19e475fa246d0a1f18bb87aca6af827fd7e77"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:06b937574ede26fa3569adf501453f2ffd68d2c8",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover project change event deduplication",
+      "occurred_at": "2026-10-27T14:57:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/06b937574ede26fa3569adf501453f2ffd68d2c8",
+      "metadata": {
+        "sha": "06b937574ede26fa3569adf501453f2ffd68d2c8"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e7795b6be3e805713dce7dc96c7ce77a19abdfff",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: deduplicate persisted project change events",
+      "occurred_at": "2026-10-27T14:57:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e7795b6be3e805713dce7dc96c7ce77a19abdfff",
+      "metadata": {
+        "sha": "e7795b6be3e805713dce7dc96c7ce77a19abdfff"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a50c0bf4223afe3fa48273af701cad12149cea03",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document social conversation integration",
+      "occurred_at": "2026-10-27T14:52:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a50c0bf4223afe3fa48273af701cad12149cea03",
+      "metadata": {
+        "sha": "a50c0bf4223afe3fa48273af701cad12149cea03"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:461734094bd7bbf11b679a0dda6e6b888c6a5f09",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: reject unscoped worker callbacks",
+      "occurred_at": "2026-10-27T14:51:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/461734094bd7bbf11b679a0dda6e6b888c6a5f09",
+      "metadata": {
+        "sha": "461734094bd7bbf11b679a0dda6e6b888c6a5f09"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9086bc48b87ef33dad716be8caf223c6ede2bc2c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "refactor: centralize worker attempt freshness checks",
+      "occurred_at": "2026-10-27T14:51:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9086bc48b87ef33dad716be8caf223c6ede2bc2c",
+      "metadata": {
+        "sha": "9086bc48b87ef33dad716be8caf223c6ede2bc2c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:64d6370a44af093f066a6886cc53b54231f1b7ee",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export social conversation integration",
+      "occurred_at": "2026-10-27T14:51:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/64d6370a44af093f066a6886cc53b54231f1b7ee",
+      "metadata": {
+        "sha": "64d6370a44af093f066a6886cc53b54231f1b7ee"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a4e811ce908ec16e0c2b08a83f77a8a9a95f9926",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover stale worker attempt filtering",
+      "occurred_at": "2026-10-27T14:51:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a4e811ce908ec16e0c2b08a83f77a8a9a95f9926",
+      "metadata": {
+        "sha": "a4e811ce908ec16e0c2b08a83f77a8a9a95f9926"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:665882c894704afe5749474e000f1328aa4542b1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: expose worker attempt freshness guard",
+      "occurred_at": "2026-10-27T14:51:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/665882c894704afe5749474e000f1328aa4542b1",
+      "metadata": {
+        "sha": "665882c894704afe5749474e000f1328aa4542b1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6657db6337a9dd9db3bb76c38f369a9c19483e82",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test social conversation and belief integration",
+      "occurred_at": "2026-10-27T14:51:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6657db6337a9dd9db3bb76c38f369a9c19483e82",
+      "metadata": {
+        "sha": "6657db6337a9dd9db3bb76c38f369a9c19483e82"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2a5a1a1008bdc74f192da97d8e9639272a0df1e9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Connect NPC conversations to trust-weighted beliefs",
+      "occurred_at": "2026-10-27T14:50:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2a5a1a1008bdc74f192da97d8e9639272a0df1e9",
+      "metadata": {
+        "sha": "2a5a1a1008bdc74f192da97d8e9639272a0df1e9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:91905f7bd008846495a4d302d7220ece6eb3ee8d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document memory-to-rumour integration",
+      "occurred_at": "2026-10-27T13:59:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/91905f7bd008846495a4d302d7220ece6eb3ee8d",
+      "metadata": {
+        "sha": "91905f7bd008846495a4d302d7220ece6eb3ee8d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c8d76cc94e5525737826f47472b46fb066d13af8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export memory-to-rumour adapter",
+      "occurred_at": "2026-10-27T13:59:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c8d76cc94e5525737826f47472b46fb066d13af8",
+      "metadata": {
+        "sha": "c8d76cc94e5525737826f47472b46fb066d13af8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1a655e3b01201125b766de90fc03290cabe4e85b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct weak-memory fixture to preserve original impact",
+      "occurred_at": "2026-10-27T13:59:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1a655e3b01201125b766de90fc03290cabe4e85b",
+      "metadata": {
+        "sha": "1a655e3b01201125b766de90fc03290cabe4e85b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:868cad4f5d2af57571163cf0aa9aadce9facaf67",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document memory-to-rumour adapter",
+      "occurred_at": "2026-10-27T13:58:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/868cad4f5d2af57571163cf0aa9aadce9facaf67",
+      "metadata": {
+        "sha": "868cad4f5d2af57571163cf0aa9aadce9facaf67"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f1ea90b227307a335981735ffba9c82e3270bf53",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic memory-to-rumour preparation",
+      "occurred_at": "2026-10-27T13:58:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f1ea90b227307a335981735ffba9c82e3270bf53",
+      "metadata": {
+        "sha": "f1ea90b227307a335981735ffba9c82e3270bf53"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fe7ef7c836b1238e89314c80d6a28f082ac3afe9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic memory-to-rumour adapter",
+      "occurred_at": "2026-10-27T13:58:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fe7ef7c836b1238e89314c80d6a28f082ac3afe9",
+      "metadata": {
+        "sha": "fe7ef7c836b1238e89314c80d6a28f082ac3afe9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:52d20c57472e3274cdb92a8fbc489d49f682dcf8",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: ignore stale worker retry callbacks",
+      "occurred_at": "2026-10-27T13:58:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/52d20c57472e3274cdb92a8fbc489d49f682dcf8",
+      "metadata": {
+        "sha": "52d20c57472e3274cdb92a8fbc489d49f682dcf8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:514643208511b3d75c60f855c82e0a1aadfe171e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document event-to-memory bridge",
+      "occurred_at": "2026-10-27T13:23:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/514643208511b3d75c60f855c82e0a1aadfe171e",
+      "metadata": {
+        "sha": "514643208511b3d75c60f855c82e0a1aadfe171e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b676a64b6edbea7026d3f7307d221da9da9c5ea2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export world event memory adapter",
+      "occurred_at": "2026-10-27T13:22:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b676a64b6edbea7026d3f7307d221da9da9c5ea2",
+      "metadata": {
+        "sha": "b676a64b6edbea7026d3f7307d221da9da9c5ea2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0bb09c78d7bc88df47a9a8f247f48b446ec801f2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test distinct clothing and mask confidence",
+      "occurred_at": "2026-10-27T13:22:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0bb09c78d7bc88df47a9a8f247f48b446ec801f2",
+      "metadata": {
+        "sha": "0bb09c78d7bc88df47a9a8f247f48b446ec801f2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c41fc90a71a28c9b03d1ceca98703065970b87aa",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Separate clothing confidence from mask confidence",
+      "occurred_at": "2026-10-27T13:22:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c41fc90a71a28c9b03d1ceca98703065970b87aa",
+      "metadata": {
+        "sha": "c41fc90a71a28c9b03d1ceca98703065970b87aa"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9f1cdebb92028f1e0ce0e945c2cba2df14fafe13",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document world event memory bridge",
+      "occurred_at": "2026-10-27T13:22:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9f1cdebb92028f1e0ce0e945c2cba2df14fafe13",
+      "metadata": {
+        "sha": "9f1cdebb92028f1e0ce0e945c2cba2df14fafe13"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:04926a1fbfcaab946778a76569e2d4e3c54ee106",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test world event memory materialization",
+      "occurred_at": "2026-10-27T13:22:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/04926a1fbfcaab946778a76569e2d4e3c54ee106",
+      "metadata": {
+        "sha": "04926a1fbfcaab946778a76569e2d4e3c54ee106"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4bd249f72868de913bf83d46ad16e26846397c37",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Bridge world events into witness memory records",
+      "occurred_at": "2026-10-27T13:22:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4bd249f72868de913bf83d46ad16e26846397c37",
+      "metadata": {
+        "sha": "4bd249f72868de913bf83d46ad16e26846397c37"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a4d0bff28b372ba32365ef9aba4e68cf3cec72a9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: persist freshest queued worker diagnostics",
+      "occurred_at": "2026-10-27T13:21:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a4d0bff28b372ba32365ef9aba4e68cf3cec72a9",
+      "metadata": {
+        "sha": "a4d0bff28b372ba32365ef9aba4e68cf3cec72a9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f2dcf37be0d2c26080a88f70da395f1b9856b65b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document world event social integration",
+      "occurred_at": "2026-10-27T13:17:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f2dcf37be0d2c26080a88f70da395f1b9856b65b",
+      "metadata": {
+        "sha": "f2dcf37be0d2c26080a88f70da395f1b9856b65b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:54c7c50c709fc5b567ba76e3124f1cabb08caa84",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export world event social adapter",
+      "occurred_at": "2026-10-27T13:17:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/54c7c50c709fc5b567ba76e3124f1cabb08caa84",
+      "metadata": {
+        "sha": "54c7c50c709fc5b567ba76e3124f1cabb08caa84"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1a8629e3b48c51530b82daa6a12555bfe320e668",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Cover participants who witness their own event",
+      "occurred_at": "2026-10-27T13:17:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1a8629e3b48c51530b82daa6a12555bfe320e668",
+      "metadata": {
+        "sha": "1a8629e3b48c51530b82daa6a12555bfe320e668"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:74676538d9caa41fe373fc2ad681489bcef39a5b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Allow event participants to also be witnesses",
+      "occurred_at": "2026-10-27T13:17:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/74676538d9caa41fe373fc2ad681489bcef39a5b",
+      "metadata": {
+        "sha": "74676538d9caa41fe373fc2ad681489bcef39a5b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:699c48a3006d61decfa726b98dbd839dd18be62c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document world event social integration",
+      "occurred_at": "2026-10-27T13:17:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/699c48a3006d61decfa726b98dbd839dd18be62c",
+      "metadata": {
+        "sha": "699c48a3006d61decfa726b98dbd839dd18be62c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:15b94aeed55026f7b1033822b96e0a75bd4d7515",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test world event to social consequence integration",
+      "occurred_at": "2026-10-27T13:17:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/15b94aeed55026f7b1033822b96e0a75bd4d7515",
+      "metadata": {
+        "sha": "15b94aeed55026f7b1033822b96e0a75bd4d7515"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:33b9a377ed4bf6c31002a615c8402c05fdab883b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Connect witnessed world events to social consequences",
+      "occurred_at": "2026-10-27T13:17:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/33b9a377ed4bf6c31002a615c8402c05fdab883b",
+      "metadata": {
+        "sha": "33b9a377ed4bf6c31002a615c8402c05fdab883b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:158a9b08af5080c83e744217db8127b42f2b8138",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document deterministic world event ledger",
+      "occurred_at": "2026-10-27T13:16:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/158a9b08af5080c83e744217db8127b42f2b8138",
+      "metadata": {
+        "sha": "158a9b08af5080c83e744217db8127b42f2b8138"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c1e8e4dc2b49dd4b46d7462f55ed0fa4b78c3439",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export deterministic world event ledger",
+      "occurred_at": "2026-10-27T13:15:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c1e8e4dc2b49dd4b46d7462f55ed0fa4b78c3439",
+      "metadata": {
+        "sha": "c1e8e4dc2b49dd4b46d7462f55ed0fa4b78c3439"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:21547d9a9d8e9b1386f265f7a320ffe04a6e17ca",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: serialize worker diagnostic persistence per task",
+      "occurred_at": "2026-10-27T13:15:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/21547d9a9d8e9b1386f265f7a320ffe04a6e17ca",
+      "metadata": {
+        "sha": "21547d9a9d8e9b1386f265f7a320ffe04a6e17ca"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ce6cae4544c8ea768a045f7bf299ebc1119e041e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix world event test helper event type override",
+      "occurred_at": "2026-10-27T13:15:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ce6cae4544c8ea768a045f7bf299ebc1119e041e",
+      "metadata": {
+        "sha": "ce6cae4544c8ea768a045f7bf299ebc1119e041e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:487f8f1cc7dcc9440056f7d0b2ad5c304274bad4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document deterministic world event ledger",
+      "occurred_at": "2026-10-27T13:15:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/487f8f1cc7dcc9440056f7d0b2ad5c304274bad4",
+      "metadata": {
+        "sha": "487f8f1cc7dcc9440056f7d0b2ad5c304274bad4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d97ac55058bc6bcae00a342c67f6aed5d6e50d93",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic world event ledger",
+      "occurred_at": "2026-10-27T13:15:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d97ac55058bc6bcae00a342c67f6aed5d6e50d93",
+      "metadata": {
+        "sha": "d97ac55058bc6bcae00a342c67f6aed5d6e50d93"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d5305afd9c7096d7b9e59bbc2bb3298392a54bc8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic append-only world event ledger",
+      "occurred_at": "2026-10-27T13:15:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d5305afd9c7096d7b9e59bbc2bb3298392a54bc8",
+      "metadata": {
+        "sha": "d5305afd9c7096d7b9e59bbc2bb3298392a54bc8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8d262563ef3ba727eec7a6533272a0c13d3ec305",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Align social consequence test with evidence update formula",
+      "occurred_at": "2026-10-27T13:13:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8d262563ef3ba727eec7a6533272a0c13d3ec305",
+      "metadata": {
+        "sha": "8d262563ef3ba727eec7a6533272a0c13d3ec305"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e19ce3a7ff82f2795f62eba7bbe94e3e854e85c4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document witnessed NPC social consequence loop",
+      "occurred_at": "2026-10-27T13:12:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e19ce3a7ff82f2795f62eba7bbe94e3e854e85c4",
+      "metadata": {
+        "sha": "e19ce3a7ff82f2795f62eba7bbe94e3e854e85c4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5342fc9e51992a12fb9c0c14ede107930bedb371",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export witnessed social consequence system",
+      "occurred_at": "2026-10-27T13:12:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5342fc9e51992a12fb9c0c14ede107930bedb371",
+      "metadata": {
+        "sha": "5342fc9e51992a12fb9c0c14ede107930bedb371"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1a7c022bddea8e4a8dd336868a7b8c56cc142655",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct expected confidence in social consequence test",
+      "occurred_at": "2026-10-27T13:12:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1a7c022bddea8e4a8dd336868a7b8c56cc142655",
+      "metadata": {
+        "sha": "1a7c022bddea8e4a8dd336868a7b8c56cc142655"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:337aef5814ec145675ae890bcc77d959924ca72e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document witnessed NPC social consequences",
+      "occurred_at": "2026-10-27T13:12:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/337aef5814ec145675ae890bcc77d959924ca72e",
+      "metadata": {
+        "sha": "337aef5814ec145675ae890bcc77d959924ca72e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:aa62d6ab816bbe05051bd6947566e2e79bab17b2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test witnessed social consequence recording",
+      "occurred_at": "2026-10-27T13:12:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/aa62d6ab816bbe05051bd6947566e2e79bab17b2",
+      "metadata": {
+        "sha": "aa62d6ab816bbe05051bd6947566e2e79bab17b2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c0182131e4ad5750c0fefaef03eecb301a0c1d27",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add witnessed NPC social consequence recorder",
+      "occurred_at": "2026-10-27T13:12:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c0182131e4ad5750c0fefaef03eecb301a0c1d27",
+      "metadata": {
+        "sha": "c0182131e4ad5750c0fefaef03eecb301a0c1d27"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e0022e518f2028944540eff681e943103a3e3b1a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct social decision ranking regression scenario",
+      "occurred_at": "2026-10-27T11:08:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e0022e518f2028944540eff681e943103a3e3b1a",
+      "metadata": {
+        "sha": "e0022e518f2028944540eff681e943103a3e3b1a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:29fc27fed218ee607b39e0abe35452624c958d22",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document social belief-aware NPC decision ranking",
+      "occurred_at": "2026-10-27T11:08:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/29fc27fed218ee607b39e0abe35452624c958d22",
+      "metadata": {
+        "sha": "29fc27fed218ee607b39e0abe35452624c958d22"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:285dc775567a8a6be9c9b37dedaa2d8f5145b570",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export social belief-aware decision adapter",
+      "occurred_at": "2026-10-27T11:07:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/285dc775567a8a6be9c9b37dedaa2d8f5145b570",
+      "metadata": {
+        "sha": "285dc775567a8a6be9c9b37dedaa2d8f5145b570"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6ddebf4bf3d7eb623183db2408dea1c2d7c8bbbb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document trust-aware social decision adapter",
+      "occurred_at": "2026-10-27T11:07:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6ddebf4bf3d7eb623183db2408dea1c2d7c8bbbb",
+      "metadata": {
+        "sha": "6ddebf4bf3d7eb623183db2408dea1c2d7c8bbbb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5d7217682dd3fa5877bad978067be8db2eeb1b91",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test social belief-aware NPC decision ranking",
+      "occurred_at": "2026-10-27T11:07:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5d7217682dd3fa5877bad978067be8db2eeb1b91",
+      "metadata": {
+        "sha": "5d7217682dd3fa5877bad978067be8db2eeb1b91"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:23d8c3407af3a9896258c46579181814356070ab",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add trust-aware social belief decision adapter",
+      "occurred_at": "2026-10-27T11:07:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/23d8c3407af3a9896258c46579181814356070ab",
+      "metadata": {
+        "sha": "23d8c3407af3a9896258c46579181814356070ab"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:48:2026-10-27T11:07:27Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict global SKU matcher to authenticated callers",
+      "occurred_at": "2026-10-27T11:07:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/48",
+      "metadata": {
+        "number": 48,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4b155242b5c775c44280f53662ba650ad86279c3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict global SKU matcher to authenticated callers (#48)",
+      "occurred_at": "2026-10-27T11:07:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4b155242b5c775c44280f53662ba650ad86279c3",
+      "metadata": {
+        "sha": "4b155242b5c775c44280f53662ba650ad86279c3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:379a17ea4650bda94b7cc23eb75d302cdb83003f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: reject whitespace in SCP-style repository URLs",
+      "occurred_at": "2026-10-27T10:45:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/379a17ea4650bda94b7cc23eb75d302cdb83003f",
+      "metadata": {
+        "sha": "379a17ea4650bda94b7cc23eb75d302cdb83003f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:039204c3b86e0908a9b9c85f83e1c14661d16e6d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Update social belief module overview",
+      "occurred_at": "2026-10-27T10:45:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/039204c3b86e0908a9b9c85f83e1c14661d16e6d",
+      "metadata": {
+        "sha": "039204c3b86e0908a9b9c85f83e1c14661d16e6d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:788e0d854ebfe114584e4eb49def91683414127c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document rumour-to-belief integration",
+      "occurred_at": "2026-10-27T10:45:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/788e0d854ebfe114584e4eb49def91683414127c",
+      "metadata": {
+        "sha": "788e0d854ebfe114584e4eb49def91683414127c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:43a3fc5e3b9ef29497cfe4c67dfb078a17802319",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test rumour-to-belief integration and lost attribution",
+      "occurred_at": "2026-10-27T10:44:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/43a3fc5e3b9ef29497cfe4c67dfb078a17802319",
+      "metadata": {
+        "sha": "43a3fc5e3b9ef29497cfe4c67dfb078a17802319"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:32f43f20db8dd36e4a7f90396fa840e2e9697799",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Connect transmitted rumours to trust-aware NPC beliefs",
+      "occurred_at": "2026-10-27T10:44:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/32f43f20db8dd36e4a7f90396fa840e2e9697799",
+      "metadata": {
+        "sha": "32f43f20db8dd36e4a7f90396fa840e2e9697799"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7cf519ac83ccd405942dca980e032a4d0a1e17b1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test idempotent evidence replay after trust changes",
+      "occurred_at": "2026-10-27T10:41:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7cf519ac83ccd405942dca980e032a4d0a1e17b1",
+      "metadata": {
+        "sha": "7cf519ac83ccd405942dca980e032a4d0a1e17b1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ba2410a9d4a67b0fa616ea6a598b458a2060440f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Make trust-aware evidence replay idempotent across trust changes",
+      "occurred_at": "2026-10-27T10:41:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ba2410a9d4a67b0fa616ea6a598b458a2060440f",
+      "metadata": {
+        "sha": "ba2410a9d4a67b0fa616ea6a598b458a2060440f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:941f52cba433d1a6e29e49e9220afb45b1bc27d6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover actual newline in repository remotes",
+      "occurred_at": "2026-10-27T10:41:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/941f52cba433d1a6e29e49e9220afb45b1bc27d6",
+      "metadata": {
+        "sha": "941f52cba433d1a6e29e49e9220afb45b1bc27d6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5f72d25a5f906896e4e2d54abbbbe946017de780",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: reject whitespace in repository remotes",
+      "occurred_at": "2026-10-27T10:41:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5f72d25a5f906896e4e2d54abbbbe946017de780",
+      "metadata": {
+        "sha": "5f72d25a5f906896e4e2d54abbbbe946017de780"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:816de8e7a46fb3d7109e0b7e6c0e9a3cc6403a7c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document trust-aware NPC belief integration",
+      "occurred_at": "2026-10-27T10:41:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/816de8e7a46fb3d7109e0b7e6c0e9a3cc6403a7c",
+      "metadata": {
+        "sha": "816de8e7a46fb3d7109e0b7e6c0e9a3cc6403a7c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:18bdd9eea2e048ed6155c81b81395779a05607b6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate whitespace in SCP-style repository URLs",
+      "occurred_at": "2026-10-27T10:41:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/18bdd9eea2e048ed6155c81b81395779a05607b6",
+      "metadata": {
+        "sha": "18bdd9eea2e048ed6155c81b81395779a05607b6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4fa6ff6d9ef8ee26a6fe4e16efa0a5e4385b5abd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export trust-aware NPC belief system",
+      "occurred_at": "2026-10-27T10:41:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4fa6ff6d9ef8ee26a6fe4e16efa0a5e4385b5abd",
+      "metadata": {
+        "sha": "4fa6ff6d9ef8ee26a6fe4e16efa0a5e4385b5abd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b54376f3d9165e0aa0deaae66913f7538369abc4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Clean up social belief regression tests",
+      "occurred_at": "2026-10-27T10:40:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b54376f3d9165e0aa0deaae66913f7538369abc4",
+      "metadata": {
+        "sha": "b54376f3d9165e0aa0deaae66913f7538369abc4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0c5ffded261a372563a62ad37e12c80cbad1d5b2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document trust-aware belief integration",
+      "occurred_at": "2026-10-27T10:40:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0c5ffded261a372563a62ad37e12c80cbad1d5b2",
+      "metadata": {
+        "sha": "0c5ffded261a372563a62ad37e12c80cbad1d5b2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:267890c239f338e1a31ff0dcbb28b17a35147102",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test trust-aware NPC belief integration",
+      "occurred_at": "2026-10-27T10:40:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/267890c239f338e1a31ff0dcbb28b17a35147102",
+      "metadata": {
+        "sha": "267890c239f338e1a31ff0dcbb28b17a35147102"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a239a9065cd73b9d5a3dd862c307d205f2aa05e7",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add trust-aware NPC belief integration",
+      "occurred_at": "2026-10-27T10:40:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a239a9065cd73b9d5a3dd862c307d205f2aa05e7",
+      "metadata": {
+        "sha": "a239a9065cd73b9d5a3dd862c307d205f2aa05e7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:22cf12786fe2126b78ed299d84627db73617655b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC social trust system",
+      "occurred_at": "2026-10-27T10:33:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/22cf12786fe2126b78ed299d84627db73617655b",
+      "metadata": {
+        "sha": "22cf12786fe2126b78ed299d84627db73617655b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:519e24aa3caa3b40a282f44803b81c4f6dc067e2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC social trust ledger",
+      "occurred_at": "2026-10-27T10:33:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/519e24aa3caa3b40a282f44803b81c4f6dc067e2",
+      "metadata": {
+        "sha": "519e24aa3caa3b40a282f44803b81c4f6dc067e2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c5dce3bb40fdc4d3d2296caf888fef05b391a474",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document observer-specific NPC social trust",
+      "occurred_at": "2026-10-27T10:33:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c5dce3bb40fdc4d3d2296caf888fef05b391a474",
+      "metadata": {
+        "sha": "c5dce3bb40fdc4d3d2296caf888fef05b391a474"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fb0d74ffe756575426c7c9b3ee1fa7c100c20ff9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic NPC social trust",
+      "occurred_at": "2026-10-27T10:33:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fb0d74ffe756575426c7c9b3ee1fa7c100c20ff9",
+      "metadata": {
+        "sha": "fb0d74ffe756575426c7c9b3ee1fa7c100c20ff9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:da57dd608c8d0ad6ab3652b7a3e0e200610aa45f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic NPC-specific social trust ledger",
+      "occurred_at": "2026-10-27T10:33:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/da57dd608c8d0ad6ab3652b7a3e0e200610aa45f",
+      "metadata": {
+        "sha": "da57dd608c8d0ad6ab3652b7a3e0e200610aa45f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bb08b667b6fd8960f9b8caa600b5a91d9d17dcf4",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: correct shared URL character validation",
+      "occurred_at": "2026-10-27T10:32:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bb08b667b6fd8960f9b8caa600b5a91d9d17dcf4",
+      "metadata": {
+        "sha": "bb08b667b6fd8960f9b8caa600b5a91d9d17dcf4"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4d289df4302be495667f0f627ec3dad7640d66a9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: harden shared remote workspace URL validation",
+      "occurred_at": "2026-10-27T10:31:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4d289df4302be495667f0f627ec3dad7640d66a9",
+      "metadata": {
+        "sha": "4d289df4302be495667f0f627ec3dad7640d66a9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d39ed535fec0a3b6c127737b89542c4751f79f4e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test bounded belief appraisal adjustments",
+      "occurred_at": "2026-10-27T10:31:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d39ed535fec0a3b6c127737b89542c4751f79f4e",
+      "metadata": {
+        "sha": "d39ed535fec0a3b6c127737b89542c4751f79f4e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:33529b1d2d4ba27000be42d03fd22f7b3f5c5e2f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Bound belief-driven appraisal adjustments",
+      "occurred_at": "2026-10-27T10:31:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/33529b1d2d4ba27000be42d03fd22f7b3f5c5e2f",
+      "metadata": {
+        "sha": "33529b1d2d4ba27000be42d03fd22f7b3f5c5e2f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:376649f1a5ae9523302b0c19e55b5576956c7434",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix NPC module table formatting",
+      "occurred_at": "2026-10-27T10:31:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/376649f1a5ae9523302b0c19e55b5576956c7434",
+      "metadata": {
+        "sha": "376649f1a5ae9523302b0c19e55b5576956c7434"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6669c901a3174ae1e15bc03eca79e8fc8a900584",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document belief-aware choice appraisal",
+      "occurred_at": "2026-10-27T10:31:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6669c901a3174ae1e15bc03eca79e8fc8a900584",
+      "metadata": {
+        "sha": "6669c901a3174ae1e15bc03eca79e8fc8a900584"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:32d603f0317e85fda58d990887d285987c8e48d4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export belief-aware NPC appraisal",
+      "occurred_at": "2026-10-27T10:30:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/32d603f0317e85fda58d990887d285987c8e48d4",
+      "metadata": {
+        "sha": "32d603f0317e85fda58d990887d285987c8e48d4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6e4fbfe1654eeac8ee2b74ae91157104e0ca027a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test belief-aware NPC choice appraisal",
+      "occurred_at": "2026-10-27T10:30:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6e4fbfe1654eeac8ee2b74ae91157104e0ca027a",
+      "metadata": {
+        "sha": "6e4fbfe1654eeac8ee2b74ae91157104e0ca027a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:47:2026-10-27T10:30:39Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict authenticated audit writes to owned message edits",
+      "occurred_at": "2026-10-27T10:30:39Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/47",
+      "metadata": {
+        "number": 47,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dbb057f33a6faf114359c58c9b68061917d86c17",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict authenticated audit writes to owned message edits (#47)",
+      "occurred_at": "2026-10-27T10:30:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dbb057f33a6faf114359c58c9b68061917d86c17",
+      "metadata": {
+        "sha": "dbb057f33a6faf114359c58c9b68061917d86c17"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4dc90a603a72704f41a15db4422747c2daeeef44",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document belief-aware NPC appraisal",
+      "occurred_at": "2026-10-27T10:30:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4dc90a603a72704f41a15db4422747c2daeeef44",
+      "metadata": {
+        "sha": "4dc90a603a72704f41a15db4422747c2daeeef44"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:93eff63f0d141eceeb3142136ca85dc5e57610f9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add belief-aware NPC choice appraisal",
+      "occurred_at": "2026-10-27T10:30:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/93eff63f0d141eceeb3142136ca85dc5e57610f9",
+      "metadata": {
+        "sha": "93eff63f0d141eceeb3142136ca85dc5e57610f9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:92f05f041a3f616c247a67bef794144a1ecf7c95",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC belief ledger",
+      "occurred_at": "2026-10-27T10:27:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/92f05f041a3f616c247a67bef794144a1ecf7c95",
+      "metadata": {
+        "sha": "92f05f041a3f616c247a67bef794144a1ecf7c95"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:45607bdf3a99a9339d596958f8fa448adf043bfc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC belief ledger API",
+      "occurred_at": "2026-10-27T10:27:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/45607bdf3a99a9339d596958f8fa448adf043bfc",
+      "metadata": {
+        "sha": "45607bdf3a99a9339d596958f8fa448adf043bfc"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6bc406c89400d630ada1af804b42d62cdff15262",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Cover belief prior replay",
+      "occurred_at": "2026-10-27T10:27:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6bc406c89400d630ada1af804b42d62cdff15262",
+      "metadata": {
+        "sha": "6bc406c89400d630ada1af804b42d62cdff15262"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f118ac76064cbcf83c5abb9375de88540140b9e6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Preserve configured priors during belief replay",
+      "occurred_at": "2026-10-27T10:27:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f118ac76064cbcf83c5abb9375de88540140b9e6",
+      "metadata": {
+        "sha": "f118ac76064cbcf83c5abb9375de88540140b9e6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1610d4e5250f33f89d8011a26d8f389d74eb2fb3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: reject backslashes in remote URLs",
+      "occurred_at": "2026-10-27T10:27:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1610d4e5250f33f89d8011a26d8f389d74eb2fb3",
+      "metadata": {
+        "sha": "1610d4e5250f33f89d8011a26d8f389d74eb2fb3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3c652cf2833ed746621b40848eb97d970860c93b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC evidence belief ledger",
+      "occurred_at": "2026-10-27T10:27:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3c652cf2833ed746621b40848eb97d970860c93b",
+      "metadata": {
+        "sha": "3c652cf2833ed746621b40848eb97d970860c93b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a7e90b2319246647da5352fdff6d1abf6aed6828",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic NPC belief updates",
+      "occurred_at": "2026-10-27T10:27:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a7e90b2319246647da5352fdff6d1abf6aed6828",
+      "metadata": {
+        "sha": "a7e90b2319246647da5352fdff6d1abf6aed6828"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:163658eaf5131214bdeb97424ce5876cb78986ec",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic NPC evidence belief ledger",
+      "occurred_at": "2026-10-27T10:27:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/163658eaf5131214bdeb97424ce5876cb78986ec",
+      "metadata": {
+        "sha": "163658eaf5131214bdeb97424ce5876cb78986ec"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:802dd0a72bd62249704bea4815a47d2f135b5d76",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: correctly reject whitespace in remote URLs",
+      "occurred_at": "2026-10-27T10:27:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/802dd0a72bd62249704bea4815a47d2f135b5d76",
+      "metadata": {
+        "sha": "802dd0a72bd62249704bea4815a47d2f135b5d76"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:26de16a6e80a58782f868cc9a6bcab599b036d7d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: preserve strict remote URL validation",
+      "occurred_at": "2026-10-27T10:12:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/26de16a6e80a58782f868cc9a6bcab599b036d7d",
+      "metadata": {
+        "sha": "26de16a6e80a58782f868cc9a6bcab599b036d7d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7f6f8f75bf7c88378b2beac50c8a6407f52113a6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: persist worker retries by attempt generation",
+      "occurred_at": "2026-10-27T10:11:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7f6f8f75bf7c88378b2beac50c8a6407f52113a6",
+      "metadata": {
+        "sha": "7f6f8f75bf7c88378b2beac50c8a6407f52113a6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1259d896172684c0f1d1fb000bb1eebe2711a1ad",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC choice appraisal system",
+      "occurred_at": "2026-10-27T10:10:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1259d896172684c0f1d1fb000bb1eebe2711a1ad",
+      "metadata": {
+        "sha": "1259d896172684c0f1d1fb000bb1eebe2711a1ad"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6331791f0a8c5d2652372bcf4bb022d7d66f8b7d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC choice appraisal API",
+      "occurred_at": "2026-10-27T10:10:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6331791f0a8c5d2652372bcf4bb022d7d66f8b7d",
+      "metadata": {
+        "sha": "6331791f0a8c5d2652372bcf4bb022d7d66f8b7d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7301fe62c264eb4e298fbff35011bae7434f4f2c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document value-relative NPC choice appraisal",
+      "occurred_at": "2026-10-27T10:10:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7301fe62c264eb4e298fbff35011bae7434f4f2c",
+      "metadata": {
+        "sha": "7301fe62c264eb4e298fbff35011bae7434f4f2c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7c83ee4b2fc25527b97b830d14303dc0ea0eae44",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test NPC choice appraisal and bias",
+      "occurred_at": "2026-10-27T10:10:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7c83ee4b2fc25527b97b830d14303dc0ea0eae44",
+      "metadata": {
+        "sha": "7c83ee4b2fc25527b97b830d14303dc0ea0eae44"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c014b7719c69644b4da5f273918fa55e2de6ad1f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic NPC value and bias appraisal",
+      "occurred_at": "2026-10-27T10:10:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c014b7719c69644b4da5f273918fa55e2de6ad1f",
+      "metadata": {
+        "sha": "c014b7719c69644b4da5f273918fa55e2de6ad1f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:897b112c52db6e286bf3e4964dac0af8ef0ddddb",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Fix URL parsing for self-hosted instances.",
+      "occurred_at": "2026-10-27T09:47:37Z",
+      "actor": "rauaap",
+      "url": "https://github.com/michaelkage/VibeStore/commit/897b112c52db6e286bf3e4964dac0af8ef0ddddb",
+      "metadata": {
+        "sha": "897b112c52db6e286bf3e4964dac0af8ef0ddddb"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:ad1c208e57a35278023fd2e50370a9fdbeb821a8",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "fix: correct changelog links and preserve line breaks (#3470, #2101)",
+      "occurred_at": "2026-10-27T01:11:57Z",
+      "actor": "nyxiereal",
+      "url": "https://github.com/michaelkage/VibeStore/commit/ad1c208e57a35278023fd2e50370a9fdbeb821a8",
+      "metadata": {
+        "sha": "ad1c208e57a35278023fd2e50370a9fdbeb821a8"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 4,
+    "failures": []
+  }
+}
