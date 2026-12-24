@@ -17,7 +17,7 @@ permissions:
   issues: read
 
 concurrency:
-  group: daily-log-automation
+  group: daily-log-data-collection
   cancel-in-progress: false
 
 jobs:
