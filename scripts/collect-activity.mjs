@@ -24,9 +24,6 @@ const repositories = await discoverRepositories(api, repository, configured, has
 const { date, since, until } = getNigeriaDayWindow();
 const [year, month] = date.split("-");
 const path = "logs/" + year + "/" + month + "/" + date + ".md";
-const entry = await getFile(path);
-if (!entry) throw new Error("Daily entry does not exist: " + path);
-
 const results = [];
 const failures = [];
 let nextRepository = 0;
@@ -56,7 +53,6 @@ if (results.length === 0 && failures.length === repositories.length) {
   );
 }
 
-const block = renderActivityBlock(results, failures);
 const structured = normalizeActivity(results, {
   owner: config.account.owner,
   window: { since, until, timezone: config.timezone },
@@ -67,12 +63,31 @@ const dataPath = config.journal.structuredDataPath
 const existingData = await getFile(dataPath);
 preserveFailedRepositoryEvents(structured, existingData?.content, failures);
 await putFile(dataPath, JSON.stringify(structured, null, 2) + "\n", "chore(data): snapshot activity for " + date, existingData?.sha);
-const pattern = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
-let content = entry.content;
-if (pattern.test(content)) content = content.replace(pattern, block);
-else content = content.trimEnd() + "\n\n" + block + "\n";
 
-await putFile(path, content, "chore(log): enrich " + date + " with repository activity", entry.sha);
+const entry = await getFile(path);
+if (entry || results.length > 0) {
+  let content = entry?.content;
+  if (!entry) {
+    const template = await getFile("template.md");
+    if (!template) throw new Error("template.md is missing.");
+    const tree = await getTree();
+    if (tree.truncated) throw new Error("Git tree response was truncated; refusing to calculate an incorrect day number.");
+    const dates = (tree.tree ?? [])
+      .map((item) => item.path.match(/^logs\\/\\d{4}\\/\\d{2}\\/(\\d{4}-\\d{2}-\\d{2})\\.md$/)?.[1])
+      .filter(Boolean);
+    content = template.content
+      .replaceAll("{{DATE}}", date)
+      .replaceAll("{{DAY_NUMBER}}", String(dates.length + 1))
+      .replaceAll("{{GITHUB_ACTIVITY}}", "_Activity will be collected automatically._");
+  }
+  const block = renderActivityBlock(results, failures);
+  const pattern = /<!-- ACTIVITY:START -->[\\s\\S]*?<!-- ACTIVITY:END -->/;
+  if (pattern.test(content)) content = content.replace(pattern, block);
+  else content = content.trimEnd() + "\\n\\n" + block + "\\n";
+  await putFile(path, content, "chore(log): capture " + date + " portfolio activity", entry?.sha);
+} else {
+  console.log("No human-authored portfolio activity for " + date + "; skipped creating an empty Markdown entry.");
+}
 console.log(
   "Recorded " + structured.total_events + " normalized events across " + results.length + " active repositories; skipped " +
   (repositories.length - results.length - failures.length) + " with no matching activity; " +
