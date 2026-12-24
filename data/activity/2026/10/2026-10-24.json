@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:34.118Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-23T23:00:00.000Z",
+    "until": "2026-10-24T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 46,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:863455bd5ddb5583127071fd68a91c75faa6fef6",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add a per-app install method setting",
+      "occurred_at": "2026-10-24T21:09:26Z",
+      "actor": "berce",
+      "url": "https://github.com/michaelkage/VibeStore/commit/863455bd5ddb5583127071fd68a91c75faa6fef6",
+      "metadata": {
+        "sha": "863455bd5ddb5583127071fd68a91c75faa6fef6"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:7947ab90889dc461ede9f5f55bada3f705248f36",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3456 from ImranR98/dev",
+      "occurred_at": "2026-10-24T21:06:58Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/7947ab90889dc461ede9f5f55bada3f705248f36",
+      "metadata": {
+        "sha": "7947ab90889dc461ede9f5f55bada3f705248f36"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e363f3b3439eeb00fc44dea2f42326f5a29caddc",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge main into dev",
+      "occurred_at": "2026-10-24T21:01:49Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e363f3b3439eeb00fc44dea2f42326f5a29caddc",
+      "metadata": {
+        "sha": "e363f3b3439eeb00fc44dea2f42326f5a29caddc"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:412110a7933d402e8bfd622abbe6b79e15f33b32",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3455 from bercedev/fix/fdroid-repo-newest-build",
+      "occurred_at": "2026-10-24T20:57:06Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/412110a7933d402e8bfd622abbe6b79e15f33b32",
+      "metadata": {
+        "sha": "412110a7933d402e8bfd622abbe6b79e15f33b32"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:85d3362fad81a5b571df5051083ce12f698aab7b",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update packages",
+      "occurred_at": "2026-10-24T20:54:44Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/85d3362fad81a5b571df5051083ce12f698aab7b",
+      "metadata": {
+        "sha": "85d3362fad81a5b571df5051083ce12f698aab7b"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:be7fa0c9cbb4e25bedf6d53a4c38dcb799d96b3a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Only offer the newest build of a version from F-Droid repos",
+      "occurred_at": "2026-10-24T20:37:51Z",
+      "actor": "berce",
+      "url": "https://github.com/michaelkage/VibeStore/commit/be7fa0c9cbb4e25bedf6d53a4c38dcb799d96b3a",
+      "metadata": {
+        "sha": "be7fa0c9cbb4e25bedf6d53a4c38dcb799d96b3a"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:ad5758c5ae60b9080d96d238bb7a0febcc9a741e",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Increment version",
+      "occurred_at": "2026-10-24T19:56:25Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/ad5758c5ae60b9080d96d238bb7a0febcc9a741e",
+      "metadata": {
+        "sha": "ad5758c5ae60b9080d96d238bb7a0febcc9a741e"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:6199d2a7dfb95c16b52546e13dc101f8772c7c21",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge main into dev",
+      "occurred_at": "2026-10-24T19:49:38Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/6199d2a7dfb95c16b52546e13dc101f8772c7c21",
+      "metadata": {
+        "sha": "6199d2a7dfb95c16b52546e13dc101f8772c7c21"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:d78ca919222e1fa2591ca6fe290b1bd4d72b3e0c",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3454 from metropontikas/greek-translation",
+      "occurred_at": "2026-10-24T19:43:51Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/d78ca919222e1fa2591ca6fe290b1bd4d72b3e0c",
+      "metadata": {
+        "sha": "d78ca919222e1fa2591ca6fe290b1bd4d72b3e0c"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:f087092716041e153dc96418bba4b631a21f1c0b",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3453 from bercedev/feat/detection-date-as-release-date",
+      "occurred_at": "2026-10-24T19:43:27Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/f087092716041e153dc96418bba4b631a21f1c0b",
+      "metadata": {
+        "sha": "f087092716041e153dc96418bba4b631a21f1c0b"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fc2c80246d69fd23326ba8f7c9421ae97942b712",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(translations): Add greek translation",
+      "occurred_at": "2026-10-24T19:05:17Z",
+      "actor": "metropontikas",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fc2c80246d69fd23326ba8f7c9421ae97942b712",
+      "metadata": {
+        "sha": "fc2c80246d69fd23326ba8f7c9421ae97942b712"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:40b387810f8782e22176534c5e405ef559743a91",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add an option to use the time an update was found as its release date",
+      "occurred_at": "2026-10-24T19:01:17Z",
+      "actor": "berce",
+      "url": "https://github.com/michaelkage/VibeStore/commit/40b387810f8782e22176534c5e405ef559743a91",
+      "metadata": {
+        "sha": "40b387810f8782e22176534c5e405ef559743a91"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:b78d040de0f57716bdfacfc521e5c61d666e47cc",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge main into dev",
+      "occurred_at": "2026-10-24T18:50:49Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/b78d040de0f57716bdfacfc521e5c61d666e47cc",
+      "metadata": {
+        "sha": "b78d040de0f57716bdfacfc521e5c61d666e47cc"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:23faac260eae60d186999edccc210859f5816fcc",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3452 from R7010A/main",
+      "occurred_at": "2026-10-24T18:47:05Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/23faac260eae60d186999edccc210859f5816fcc",
+      "metadata": {
+        "sha": "23faac260eae60d186999edccc210859f5816fcc"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:a1309cd689fc40224e04be2b87d2a3a9e2402c9e",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3440 from bluefly000/japanese-translation",
+      "occurred_at": "2026-10-24T18:46:56Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/a1309cd689fc40224e04be2b87d2a3a9e2402c9e",
+      "metadata": {
+        "sha": "a1309cd689fc40224e04be2b87d2a3a9e2402c9e"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:c005d7955a6f03cd58ffa9f7f3edc80c5faefcd6",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3447 from bercedev/feat/github-include-drafts",
+      "occurred_at": "2026-10-24T18:46:49Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/c005d7955a6f03cd58ffa9f7f3edc80c5faefcd6",
+      "metadata": {
+        "sha": "c005d7955a6f03cd58ffa9f7f3edc80c5faefcd6"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e6b444adc9967794c0cc7149b0658eaa1afc8611",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3450 from HotKids/codex/uptodown-search-date",
+      "occurred_at": "2026-10-24T18:46:42Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e6b444adc9967794c0cc7149b0658eaa1afc8611",
+      "metadata": {
+        "sha": "e6b444adc9967794c0cc7149b0658eaa1afc8611"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:024c6af2355e573888f8306b7048d034da8ca0d2",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3451 from bercedev/fix/app-info-dialog-link",
+      "occurred_at": "2026-10-24T18:46:22Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/024c6af2355e573888f8306b7048d034da8ca0d2",
+      "metadata": {
+        "sha": "024c6af2355e573888f8306b7048d034da8ca0d2"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:f51d0f17bba5eddc929a8bf095c71de91016b8c8",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Request update ownership on Shizuku installs (#3445)",
+      "occurred_at": "2026-10-24T18:41:47Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/f51d0f17bba5eddc929a8bf095c71de91016b8c8",
+      "metadata": {
+        "sha": "f51d0f17bba5eddc929a8bf095c71de91016b8c8"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:5ed130a51bbc559688319e08df53b938094a8d8f",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Restore the open-in-browser action for app source pages (#3448)",
+      "occurred_at": "2026-10-24T18:41:44Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/5ed130a51bbc559688319e08df53b938094a8d8f",
+      "metadata": {
+        "sha": "5ed130a51bbc559688319e08df53b938094a8d8f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:402ae97776a04e033bf38c58d140118b08355b3f",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Latest german translation",
+      "occurred_at": "2026-10-24T17:56:20Z",
+      "actor": "R7010A",
+      "url": "https://github.com/michaelkage/VibeStore/commit/402ae97776a04e033bf38c58d140118b08355b3f",
+      "metadata": {
+        "sha": "402ae97776a04e033bf38c58d140118b08355b3f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:17d0e55e35e917ab042c263df612a2075dd63567",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Make the source URL in the app info dialog a link again",
+      "occurred_at": "2026-10-24T17:50:38Z",
+      "actor": "berce",
+      "url": "https://github.com/michaelkage/VibeStore/commit/17d0e55e35e917ab042c263df612a2075dd63567",
+      "metadata": {
+        "sha": "17d0e55e35e917ab042c263df612a2075dd63567"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e51c7bb33906cac7dd168f77fb8994c1912ae4bf",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Align Galaxy Store installer labels with Google Play",
+      "occurred_at": "2026-10-24T16:11:54Z",
+      "actor": "JOEY",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e51c7bb33906cac7dd168f77fb8994c1912ae4bf",
+      "metadata": {
+        "sha": "e51c7bb33906cac7dd168f77fb8994c1912ae4bf"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:bf33619c50bc8a72413782667e9749d473a4301c",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Fix Uptodown search URLs and locale-dependent release dates",
+      "occurred_at": "2026-10-24T16:11:54Z",
+      "actor": "JOEY",
+      "url": "https://github.com/michaelkage/VibeStore/commit/bf33619c50bc8a72413782667e9749d473a4301c",
+      "metadata": {
+        "sha": "bf33619c50bc8a72413782667e9749d473a4301c"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:826ca181f5fd1b815a5e494b51ae94961b44fb43",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add an option to include GitHub draft releases",
+      "occurred_at": "2026-10-24T09:34:13Z",
+      "actor": "berce",
+      "url": "https://github.com/michaelkage/VibeStore/commit/826ca181f5fd1b815a5e494b51ae94961b44fb43",
+      "metadata": {
+        "sha": "826ca181f5fd1b815a5e494b51ae94961b44fb43"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:cf0767efbf4175a8dada8c785d66f94886907212",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3437 from ImranR98/dev",
+      "occurred_at": "2026-10-24T01:35:36Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/cf0767efbf4175a8dada8c785d66f94886907212",
+      "metadata": {
+        "sha": "cf0767efbf4175a8dada8c785d66f94886907212"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:3ae94d06fcf5343b7359902ad432a923f844160a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Use consistent generated-form headers and restore modal action spacing",
+      "occurred_at": "2026-10-24T01:27:36Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/3ae94d06fcf5343b7359902ad432a923f844160a",
+      "metadata": {
+        "sha": "3ae94d06fcf5343b7359902ad432a923f844160a"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:dde9d87cdd58413655a1aa233f996a3ff9bdbaa3",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3436 from ImranR98/dev",
+      "occurred_at": "2026-10-24T00:46:53Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/dde9d87cdd58413655a1aa233f996a3ff9bdbaa3",
+      "metadata": {
+        "sha": "dde9d87cdd58413655a1aa233f996a3ff9bdbaa3"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:1d0666d9158158c31add8bec61657a26525d9a34",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Keep Add App field actions focusable on TV",
+      "occurred_at": "2026-10-24T00:41:48Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/1d0666d9158158c31add8bec61657a26525d9a34",
+      "metadata": {
+        "sha": "1d0666d9158158c31add8bec61657a26525d9a34"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:d07810eef4553bbf4968a4fa19f254b66ec8f173",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Restore joined positional radii for generated forms",
+      "occurred_at": "2026-10-24T00:27:30Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/d07810eef4553bbf4968a4fa19f254b66ec8f173",
+      "metadata": {
+        "sha": "d07810eef4553bbf4968a4fa19f254b66ec8f173"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:07bb9126692d6a6bd2a69cd3c6062332ae09f48f",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Remove the source-name header from source notes",
+      "occurred_at": "2026-10-24T00:23:54Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/07bb9126692d6a6bd2a69cd3c6062332ae09f48f",
+      "metadata": {
+        "sha": "07bb9126692d6a6bd2a69cd3c6062332ae09f48f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:80785f31e36fd02f0319e9d1522ba1273d663d6f",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Polish Add App actions and options header spacing",
+      "occurred_at": "2026-10-24T00:21:20Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/80785f31e36fd02f0319e9d1522ba1273d663d6f",
+      "metadata": {
+        "sha": "80785f31e36fd02f0319e9d1522ba1273d663d6f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:b87cedc7e504f01177bd9a4206bd41e64aafa8e7",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Give the Add App options heading more breathing room",
+      "occurred_at": "2026-10-24T00:11:50Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/b87cedc7e504f01177bd9a4206bd41e64aafa8e7",
+      "metadata": {
+        "sha": "b87cedc7e504f01177bd9a4206bd41e64aafa8e7"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:9a919c697d5c8398790595fa84e35a737dee56d2",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Space generated form fields consistently",
+      "occurred_at": "2026-10-24T00:10:38Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/9a919c697d5c8398790595fa84e35a737dee56d2",
+      "metadata": {
+        "sha": "9a919c697d5c8398790595fa84e35a737dee56d2"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:f1028f45e1c0086bd597759949e1c982f7649cc0",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Refine Add App field actions and instructions",
+      "occurred_at": "2026-10-24T00:10:38Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/f1028f45e1c0086bd597759949e1c982f7649cc0",
+      "metadata": {
+        "sha": "f1028f45e1c0086bd597759949e1c982f7649cc0"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:510db8f0eb9dd528b0257666ffeab1568e5d8829",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Use monospace text for log entries",
+      "occurred_at": "2026-10-23T23:46:49Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/510db8f0eb9dd528b0257666ffeab1568e5d8829",
+      "metadata": {
+        "sha": "510db8f0eb9dd528b0257666ffeab1568e5d8829"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:83b0e73df7ca8d29dc8403902b7a744d93543cfc",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Give the empty category state an icon",
+      "occurred_at": "2026-10-23T23:46:43Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/83b0e73df7ca8d29dc8403902b7a744d93543cfc",
+      "metadata": {
+        "sha": "83b0e73df7ca8d29dc8403902b7a744d93543cfc"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:ee78f5b60843b8f116b10878d6c835ccd614394c",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Move the Add App actions into their fields",
+      "occurred_at": "2026-10-23T23:46:39Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/ee78f5b60843b8f116b10878d6c835ccd614394c",
+      "metadata": {
+        "sha": "ee78f5b60843b8f116b10878d6c835ccd614394c"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:b0104f7cd07ac0e3f70119ce58b0618a9881d634",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add section headers and align slider values in Appearance and Updates",
+      "occurred_at": "2026-10-23T23:46:34Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/b0104f7cd07ac0e3f70119ce58b0618a9881d634",
+      "metadata": {
+        "sha": "b0104f7cd07ac0e3f70119ce58b0618a9881d634"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:ed869c9c236a45225b38c1cb7e8c0bcb5411b6d7",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Restore joined cards with positional radii",
+      "occurred_at": "2026-10-23T23:31:23Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/ed869c9c236a45225b38c1cb7e8c0bcb5411b6d7",
+      "metadata": {
+        "sha": "ed869c9c236a45225b38c1cb7e8c0bcb5411b6d7"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:f8b62c2a11183336d6ebb7381669e59879858980",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Separate log entries with dividers",
+      "occurred_at": "2026-10-23T23:30:14Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/f8b62c2a11183336d6ebb7381669e59879858980",
+      "metadata": {
+        "sha": "f8b62c2a11183336d6ebb7381669e59879858980"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:6c3277056384ad2d93ee13b73da77389a72a1ae3",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add guidance to the empty Add App screen",
+      "occurred_at": "2026-10-23T23:30:10Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/6c3277056384ad2d93ee13b73da77389a72a1ae3",
+      "metadata": {
+        "sha": "6c3277056384ad2d93ee13b73da77389a72a1ae3"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:75a046355e0b2a140907a5bde6ee65251526bbf2",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Show slider values separately from their labels",
+      "occurred_at": "2026-10-23T23:30:06Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/75a046355e0b2a140907a5bde6ee65251526bbf2",
+      "metadata": {
+        "sha": "75a046355e0b2a140907a5bde6ee65251526bbf2"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:b5057787631d8a7b70dac4b386813205fdc5ecd0",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Increase grouped tile spacing and soften inner corners",
+      "occurred_at": "2026-10-23T23:24:46Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/b5057787631d8a7b70dac4b386813205fdc5ecd0",
+      "metadata": {
+        "sha": "b5057787631d8a7b70dac4b386813205fdc5ecd0"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:50c3a192b94ff76eeb8655784158f877451fea75",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Improve settings hierarchy and shorten long form labels",
+      "occurred_at": "2026-10-23T23:20:51Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/50c3a192b94ff76eeb8655784158f877451fea75",
+      "metadata": {
+        "sha": "50c3a192b94ff76eeb8655784158f877451fea75"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fa5755b6070042bd177080d553c71af18caf9190",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Restore page navigation and polish the URL import page",
+      "occurred_at": "2026-10-23T23:20:43Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fa5755b6070042bd177080d553c71af18caf9190",
+      "metadata": {
+        "sha": "fa5755b6070042bd177080d553c71af18caf9190"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 1,
+    "failures": []
+  }
+}
