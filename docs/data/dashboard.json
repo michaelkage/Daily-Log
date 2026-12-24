@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:53:05.057Z",
+  "generated_at": "2026-12-24T18:53:35.784Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -6701,7 +6701,7 @@
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T18:52:56.844Z",
+    "latest_snapshot_at": "2026-12-24T18:53:27.360Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
