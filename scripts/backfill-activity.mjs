@@ -6,9 +6,14 @@ import { normalizeActivity, preserveFailedRepositoryEvents } from "./lib/schema.
 
 const config = getConfig();
 const repository = process.env.GITHUB_REPOSITORY;
-if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
+const repositoryParts = repository?.split("/") ?? [];
+if (repositoryParts.length !== 2 || repositoryParts.some((part) => !part)) {
+  throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
+}
 const days = Number(process.env.BACKFILL_DAYS ?? 90);
-if (!Number.isInteger(days) || days < 1 || days > 365) throw new Error("BACKFILL_DAYS must be an integer between 1 and 365.");
+if (!Number.isInteger(days) || days < 1 || days > 365) {
+  throw new Error("BACKFILL_DAYS must be an integer between 1 and 365.");
+}
 
 const api = Object.assign((path) => activityApi(path), { paginate: activityPaginate });
 const repositories = await discoverRepositories(
@@ -41,6 +46,12 @@ const resultsByDate = new Map(dates.map((date) => [date, []]));
 const failures = [];
 let nextRepository = 0;
 
+function localDate(value) {
+  if (!value) return null;
+  const timestamp = Date.parse(value);
+  return Number.isFinite(timestamp) ? dateFormatter.format(new Date(timestamp)) : null;
+}
+
 async function worker() {
   while (nextRepository < repositories.length) {
     const name = repositories[nextRepository++];
@@ -64,11 +75,6 @@ async function worker() {
     }
   }
 }
-function localDate(value) {
-  if (!value) return null;
-  const timestamp = Date.parse(value);
-  return Number.isFinite(timestamp) ? dateFormatter.format(new Date(timestamp)) : null;
-}
 
 await Promise.all(Array.from(
   { length: Math.min(config.github.maxConcurrentRepositories, repositories.length) },
@@ -80,8 +86,18 @@ if (failures.length === repositories.length) {
 
 const tree = await getTree();
 if (tree.truncated) throw new Error("Git tree response was truncated; refusing to calculate archive day numbers.");
-const archivePattern = /^logs\/\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.md$/;
-let archiveDayNumber = (tree.tree ?? []).filter((item) => archivePattern.test(item.path)).length + 1;
+const isDigits = (value, length) => typeof value === "string" && value.length === length &&
+  [...value].every((character) => character >= "0" && character <= "9");
+const archiveCount = (tree.tree ?? []).filter((item) => {
+  const parts = item.path.split("/");
+  const filename = parts[3] ?? "";
+  const date = filename.endsWith(".md") ? filename.slice(0, -3) : "";
+  return parts.length === 4 && parts[0] === "logs" &&
+    isDigits(parts[1], 4) && isDigits(parts[2], 2) &&
+    date.length === 10 && date[4] === "-" && date[7] === "-" &&
+    isDigits(date.slice(0, 4), 4) && isDigits(date.slice(5, 7), 2) && isDigits(date.slice(8, 10), 2);
+}).length;
+let archiveDayNumber = archiveCount + 1;
 const template = await getFile("template.md");
 if (!template) throw new Error("template.md is missing.");
 
@@ -117,9 +133,12 @@ for (const date of dates) {
         .replaceAll("{{GITHUB_ACTIVITY}}", "_Activity was collected from GitHub history._");
     }
     const block = renderActivityBlock(results, failures);
-    const marker = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
-    content = marker.test(content)
-      ? content.replace(marker, block)
+    const startMarker = "<!-- ACTIVITY:START -->";
+    const endMarker = "<!-- ACTIVITY:END -->";
+    const start = content.indexOf(startMarker);
+    const end = content.indexOf(endMarker, start);
+    content = start >= 0 && end >= 0
+      ? content.slice(0, start) + block + content.slice(end + endMarker.length)
       : content.trimEnd() + "\n\n" + block + "\n";
     await putFile(archivePath, content, "chore(backfill): archive activity for " + date, existingEntry?.sha);
   }
