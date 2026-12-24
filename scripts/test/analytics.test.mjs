@@ -179,6 +179,13 @@ test("classifies emerging, sustained, dormant and returning projects from comple
   assert.deepEqual(result.groups.dormant.map(item => item.repository), ["owner/dormant", "owner/intermittent"]);
   assert.deepEqual(result.groups.returning.map(item => item.repository), ["owner/returning"]);
   assert.equal(result.groups.returning[0].weeks_since_activity, 0);
+  const trend = repository => result.profiles.find(item => item.repository === repository);
+  assert.equal(trend("owner/emerging").status, "new_activity");
+  assert.equal(trend("owner/sustained").status, "growing");
+  assert.equal(trend("owner/dormant").status, "declining");
+  assert.equal(trend("owner/intermittent").status, "insufficient_signal");
+  assert.equal(trend("owner/sustained").previous_window_events, 3);
+  assert.equal(trend("owner/sustained").current_window_events, 4);
 });
 
 test("project lifecycle requires five complete weeks and ignores partial periods", () => {

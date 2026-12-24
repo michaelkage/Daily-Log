@@ -230,6 +230,7 @@ export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
   if (complete.length < 5) return { available: false, reason: "insufficient_history", periods_required: 5, periods_available: complete.length, groups: { emerging: [], sustained: [], dormant: [], returning: [] } };
   const selected = complete.slice(-5);
   const groups = { emerging: [], sustained: [], dormant: [], returning: [] };
+  const profiles = [];
   for (const item of repositoryWeekly) {
     const byStart = new Map((item.periods || []).map(period => [period.start, Number(period.count) || 0]));
     const counts = selected.map(period => byStart.get(period.start) || 0);
@@ -239,6 +240,27 @@ export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
     const hadPriorActivity = counts.slice(0, -1).some(count => count > 0);
     const lastActiveIndex = counts.findLastIndex(count => count > 0);
     const project = { repository: item.repository, total_events: totalEvents, latest_week_events: counts.at(-1), active_weeks_recent: counts.filter(count => count > 0).length, last_active_week: selected[lastActiveIndex].start, weeks_since_activity: counts.length - 1 - lastActiveIndex, window: { start: selected[0].start, end: selected.at(-1).end } };
+    const previousWindowEvents = counts.slice(-4, -2).reduce((sum, count) => sum + count, 0);
+    const currentWindowEvents = counts.slice(-2).reduce((sum, count) => sum + count, 0);
+    const trendChange = currentWindowEvents - previousWindowEvents;
+    const trendChangePercent = previousWindowEvents === 0 ? null : Math.round(trendChange / previousWindowEvents * 100);
+    let trendStatus = "insufficient_signal";
+    if (previousWindowEvents === 0 && currentWindowEvents > 0) trendStatus = "new_activity";
+    else if (previousWindowEvents >= 3 && currentWindowEvents === 0) trendStatus = "declining";
+    else if (previousWindowEvents >= 3 && currentWindowEvents >= 3) {
+      if (trendChangePercent >= 30) trendStatus = "growing";
+      else if (trendChangePercent <= -30) trendStatus = "declining";
+      else trendStatus = "stable";
+    }
+    profiles.push({
+      repository: item.repository,
+      status: trendStatus,
+      previous_window_events: previousWindowEvents,
+      current_window_events: currentWindowEvents,
+      change: trendChange,
+      change_percent: trendChangePercent,
+      active_weeks_recent: counts.filter(count => count > 0).length,
+    });
     let status = null;
     if (latestActive && counts.at(-2) === 0 && counts.at(-3) === 0 && counts.slice(0, -3).some(count => count > 0)) status = "returning";
     else if (latestActive && !hadPriorActivity) status = "emerging";
@@ -247,5 +269,6 @@ export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
     if (status) groups[status].push(project);
   }
   for (const items of Object.values(groups)) items.sort((a, b) => b.latest_week_events - a.latest_week_events || b.total_events - a.total_events || a.repository.localeCompare(b.repository));
-  return { available: true, comparison: { start: selected[0].start, end: selected.at(-1).end, weeks: selected.length }, counts: Object.fromEntries(Object.entries(groups).map(([status, items]) => [status, items.length])), groups };
+  profiles.sort((a, b) => Math.abs(b.change) - Math.abs(a.change) || a.repository.localeCompare(b.repository));
+  return { available: true, comparison: { start: selected[0].start, end: selected.at(-1).end, weeks: selected.length }, counts: Object.fromEntries(Object.entries(groups).map(([status, items]) => [status, items.length])), groups, profiles };
 }
