@@ -1,5 +1,6 @@
 import { setTimeout as delay } from "node:timers/promises";
 import { getConfig } from "./config.mjs";
+import { decodeGitHubContent } from "./content.mjs";
 
 const config = getConfig();
 const token = process.env.GITHUB_TOKEN;
@@ -94,7 +95,10 @@ export async function getFile(path) {
   try {
     const data = await api("/repos/" + owner + "/" + repo + "/contents/" + encodePath(path));
     if (!data) return null;
-    return { content: Buffer.from(data.content, data.encoding).toString("utf8"), sha: data.sha };
+    const contentData = data.encoding === "none" || typeof data.content !== "string"
+      ? await api("/repos/" + owner + "/" + repo + "/git/blobs/" + data.sha)
+      : data;
+    return { content: decodeGitHubContent(contentData), sha: data.sha };
   } catch (error) {
     if (String(error.message).includes("GitHub API 404")) return null;
     throw error;
