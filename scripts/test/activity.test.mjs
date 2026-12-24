@@ -143,7 +143,7 @@ test("ignores GitHub Actions bot activity instead of treating automation commits
       commit: { message: "chore(log): create daily entry", author: { name: "github-actions[bot]", date: "2026-12-16T10:00:00.000Z" } },
     }];
     if (path.includes("/pulls?")) return [];
-    if (path.includes("/issues/events")) return [];
+    if (path.includes("/issues/events")) return [{ id: 99, event: "opened", created_at: "2026-12-16T10:00:00.000Z", actor: { login: "github-actions[bot]" }, issue: { number: 3, title: "Automated", html_url: "https://github.com/acme/automated/issues/3" } }];
     if (path.includes("/releases")) return [];
     throw new Error("Unexpected API path: " + path);
   };
