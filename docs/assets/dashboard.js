@@ -9,7 +9,8 @@ const date=value=>{
  return Number.isNaN(parsed.valueOf())?"Date unavailable":new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(parsed);
 };
 const typeName=type=>({commit:"Commit",pull_request:"Pull request",issue:"Issue",release:"Release"}[type]||"Activity");
-const repoName=value=>String(value||"").split("/").pop()||"Unknown project";\nconst actorLabel=event=>event.actor?" · by "+event.actor:"";
+const repoName=value=>String(value||"").split("/").pop()||"Unknown project";
+const actorLabel=event=>event.actor?" · by "+event.actor:"";
 function renderRecent(events){
  const root=$("recent-activity");
  const featured=events.filter(event=>String(event.repository||"").toLowerCase()!=="michaelkage/daily-log");
