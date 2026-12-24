@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:47:41.037Z",
+  "generated_at": "2026-12-24T17:48:11.751Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 9999,
-    "commit": 9612,
+    "total": 10001,
+    "commit": 9614,
     "pull_request": 385,
     "issue": 0,
     "release": 2
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 194
+      "count": 196
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -103,17 +103,43 @@
   ],
   "events": [
     {
-      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T17:47:27Z",
+      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T17:47:51Z",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
       "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
-      "occurred_at": "2026-12-24T17:47:27Z",
+      "occurred_at": "2026-12-24T17:47:51Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
         "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:015825811776a54861b4711421c8c2894a228c66",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "copy: clarify current-week lifecycle analysis",
+      "occurred_at": "2026-12-24T17:47:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/015825811776a54861b4711421c8c2894a228c66",
+      "metadata": {
+        "sha": "015825811776a54861b4711421c8c2894a228c66"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:f6e72bbd2592c8364ab5a2692d814961726959cc",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: cap lifecycle window at the current date",
+      "occurred_at": "2026-12-24T17:47:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/f6e72bbd2592c8364ab5a2692d814961726959cc",
+      "metadata": {
+        "sha": "f6e72bbd2592c8364ab5a2692d814961726959cc"
       }
     },
     {
@@ -6669,38 +6695,12 @@
       "metadata": {
         "sha": "eab97cbbbe4176f72ac8f08e20f08651323419ab"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2f74463b77123c8ec3e593f316ceced25814a507",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add Criterion benchmark dependency",
-      "occurred_at": "2026-12-21T21:11:52Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2f74463b77123c8ec3e593f316ceced25814a507",
-      "metadata": {
-        "sha": "2f74463b77123c8ec3e593f316ceced25814a507"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:068f9b70acbb4b4d406bd2079ac471cd4e1a0bed",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:22Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/068f9b70acbb4b4d406bd2079ac471cd4e1a0bed",
-      "metadata": {
-        "sha": "068f9b70acbb4b4d406bd2079ac471cd4e1a0bed"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T17:47:32.253Z",
+    "latest_snapshot_at": "2026-12-24T17:48:01.751Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
