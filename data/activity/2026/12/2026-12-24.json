@@ -1,14 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:30:27.865Z",
+  "generated_at": "2026-12-24T14:30:55.676Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-23T23:00:00.000Z",
-    "until": "2026-12-24T14:30:25.485Z",
+    "until": "2026-12-24T14:30:52.836Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 103,
+  "total_events": 105,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:aa1da8ae22e28c8584350b8e56d4468150a88a59",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(backfill): include historical collector in syntax validation",
+      "occurred_at": "2026-12-24T14:30:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/aa1da8ae22e28c8584350b8e56d4468150a88a59",
+      "metadata": {
+        "sha": "aa1da8ae22e28c8584350b8e56d4468150a88a59"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:943165ecf450a10268dadb3959fd1b7f6d93c224",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(collector): cover release metadata required by backfill",
+      "occurred_at": "2026-12-24T14:30:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/943165ecf450a10268dadb3959fd1b7f6d93c224",
+      "metadata": {
+        "sha": "943165ecf450a10268dadb3959fd1b7f6d93c224"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:50a4e534a8b9ebe2f96d1690f269d04ec8119d24",
       "type": "commit",
