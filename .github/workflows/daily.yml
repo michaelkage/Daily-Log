@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: "55 22 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/daily.yml"
+      - "daily-log.config.json"
+      - "template.md"
 
 permissions:
   contents: write
