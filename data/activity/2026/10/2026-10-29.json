@@ -1,0 +1,2760 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:47.132Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-28T23:00:00.000Z",
+    "until": "2026-10-29T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 210,
+  "events": [
+    {
+      "id": "michaelkage/Life-Itself:commit:40cf37292a99e53cf1e37a5438c61e7b4f533899",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document context-aware institutional review system",
+      "occurred_at": "2026-10-29T15:44:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/40cf37292a99e53cf1e37a5438c61e7b4f533899",
+      "metadata": {
+        "sha": "40cf37292a99e53cf1e37a5438c61e7b4f533899"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:36ef0a98b90a9ee3e201f27b9d831e27b5622ebb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional review evaluator API",
+      "occurred_at": "2026-10-29T15:44:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/36ef0a98b90a9ee3e201f27b9d831e27b5622ebb",
+      "metadata": {
+        "sha": "36ef0a98b90a9ee3e201f27b9d831e27b5622ebb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ad9537de53e34519afb5fbc89984750fe1172166",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct institutional review threshold expectations",
+      "occurred_at": "2026-10-29T15:44:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ad9537de53e34519afb5fbc89984750fe1172166",
+      "metadata": {
+        "sha": "ad9537de53e34519afb5fbc89984750fe1172166"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:36ba9f6bcb1c32683d4d6f433cec3f5b8ff92839",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document context-aware institutional review",
+      "occurred_at": "2026-10-29T15:43:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/36ba9f6bcb1c32683d4d6f433cec3f5b8ff92839",
+      "metadata": {
+        "sha": "36ba9f6bcb1c32683d4d6f433cec3f5b8ff92839"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:21b1c041baf50a6a45746b5a69e7d3d298a7f666",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional review thresholds and context",
+      "occurred_at": "2026-10-29T15:43:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/21b1c041baf50a6a45746b5a69e7d3d298a7f666",
+      "metadata": {
+        "sha": "21b1c041baf50a6a45746b5a69e7d3d298a7f666"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f3ebcb91694f1d014e7c6d60294101ebfbf901c3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add transparent context-aware institutional review evaluator",
+      "occurred_at": "2026-10-29T15:43:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f3ebcb91694f1d014e7c6d60294101ebfbf901c3",
+      "metadata": {
+        "sha": "f3ebcb91694f1d014e7c6d60294101ebfbf901c3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:c66379bd409b566e599fa29cbda866dd9cac9089",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix bank pipeline test formatting",
+      "occurred_at": "2026-10-29T15:40:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/c66379bd409b566e599fa29cbda866dd9cac9089",
+      "metadata": {
+        "sha": "c66379bd409b566e599fa29cbda866dd9cac9089"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:63:2026-10-29T15:40:18Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: align tutorial overlays and gear management",
+      "occurred_at": "2026-10-29T15:40:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/63",
+      "metadata": {
+        "number": 63,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6a44142ecb9757d0eec4a59b22b2f6783f42fb7c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: align tutorial overlays and gear management (#63)",
+      "occurred_at": "2026-10-29T15:40:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6a44142ecb9757d0eec4a59b22b2f6783f42fb7c",
+      "metadata": {
+        "sha": "6a44142ecb9757d0eec4a59b22b2f6783f42fb7c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:3a82d40aa01cb465974f6346acc95c1fd7b8417d",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard opening balance against ownership conflicts",
+      "occurred_at": "2026-10-29T15:40:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/3a82d40aa01cb465974f6346acc95c1fd7b8417d",
+      "metadata": {
+        "sha": "3a82d40aa01cb465974f6346acc95c1fd7b8417d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:1bbb87c03be10585ed15e79df820409d2192582e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Exclude ownership conflicts from opening balance",
+      "occurred_at": "2026-10-29T15:39:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/1bbb87c03be10585ed15e79df820409d2192582e",
+      "metadata": {
+        "sha": "1bbb87c03be10585ed15e79df820409d2192582e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9823a5fe29f46d46c29bee15a44b3b3153c2e008",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional world checkpoint integration",
+      "occurred_at": "2026-10-29T15:38:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9823a5fe29f46d46c29bee15a44b3b3153c2e008",
+      "metadata": {
+        "sha": "9823a5fe29f46d46c29bee15a44b3b3153c2e008"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3d49b7f882fdf75e483454158fdddf087996edcd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional checkpoint integration",
+      "occurred_at": "2026-10-29T15:38:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3d49b7f882fdf75e483454158fdddf087996edcd",
+      "metadata": {
+        "sha": "3d49b7f882fdf75e483454158fdddf087996edcd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7c9b47daee3f56128fbac016665a1cc1d8d6c8ee",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional world checkpoint round trip",
+      "occurred_at": "2026-10-29T15:38:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7c9b47daee3f56128fbac016665a1cc1d8d6c8ee",
+      "metadata": {
+        "sha": "7c9b47daee3f56128fbac016665a1cc1d8d6c8ee"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ef4963ec03faf248b33c010423617f0be1f6f479",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Integrate institutional records into world checkpoints",
+      "occurred_at": "2026-10-29T15:37:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ef4963ec03faf248b33c010423617f0be1f6f479",
+      "metadata": {
+        "sha": "ef4963ec03faf248b33c010423617f0be1f6f479"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:2e2dce143b52d098c953a778fe99c1cca08ab2f5",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Assert actionable sync history diagnostics",
+      "occurred_at": "2026-10-29T15:35:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/2e2dce143b52d098c953a778fe99c1cca08ab2f5",
+      "metadata": {
+        "sha": "2e2dce143b52d098c953a778fe99c1cca08ab2f5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:f6c523f64045c99cfea53cf723ec2dc9cfe0c536",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Show actionable bank sync diagnostics in history",
+      "occurred_at": "2026-10-29T15:35:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/f6c523f64045c99cfea53cf723ec2dc9cfe0c536",
+      "metadata": {
+        "sha": "f6c523f64045c99cfea53cf723ec2dc9cfe0c536"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:62:2026-10-29T15:35:08Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: refine jury, admin and network status surfaces",
+      "occurred_at": "2026-10-29T15:35:08Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/62",
+      "metadata": {
+        "number": 62,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7053c3a4ee4a2c2c8d0e0a85a2adc292b8cd587d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: refine jury, admin and network status surfaces (#62)",
+      "occurred_at": "2026-10-29T15:35:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7053c3a4ee4a2c2c8d0e0a85a2adc292b8cd587d",
+      "metadata": {
+        "sha": "7053c3a4ee4a2c2c8d0e0a85a2adc292b8cd587d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4a8454068b8fff232d4c97532cfd776df88993ae",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional record persistence",
+      "occurred_at": "2026-10-29T15:33:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4a8454068b8fff232d4c97532cfd776df88993ae",
+      "metadata": {
+        "sha": "4a8454068b8fff232d4c97532cfd776df88993ae"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a7af5b7aca82c8e00642382bb2f609b7cf0b40c6",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Align sync warning contract tests",
+      "occurred_at": "2026-10-29T15:33:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a7af5b7aca82c8e00642382bb2f609b7cf0b40c6",
+      "metadata": {
+        "sha": "a7af5b7aca82c8e00642382bb2f609b7cf0b40c6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:416e4e3c9e768083e67546d00bfd26e52864b4fd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional routine snapshot codec",
+      "occurred_at": "2026-10-29T15:33:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/416e4e3c9e768083e67546d00bfd26e52864b4fd",
+      "metadata": {
+        "sha": "416e4e3c9e768083e67546d00bfd26e52864b4fd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:1ee7697e2a0a908b4e383d0237981045f946a74e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Cover invalid transaction skip warnings",
+      "occurred_at": "2026-10-29T15:33:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/1ee7697e2a0a908b4e383d0237981045f946a74e",
+      "metadata": {
+        "sha": "1ee7697e2a0a908b4e383d0237981045f946a74e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8bf7264b8ba98dd627b3e4a34d67a9a69ad14ccb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional record persistence",
+      "occurred_at": "2026-10-29T15:33:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8bf7264b8ba98dd627b3e4a34d67a9a69ad14ccb",
+      "metadata": {
+        "sha": "8bf7264b8ba98dd627b3e4a34d67a9a69ad14ccb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9e3747032d91a8347fa0dc34e9fd1056436f529c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist institutional routine records",
+      "occurred_at": "2026-10-29T15:33:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9e3747032d91a8347fa0dc34e9fd1056436f529c",
+      "metadata": {
+        "sha": "9e3747032d91a8347fa0dc34e9fd1056436f529c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:cb4dc59040c6922dc396cfa5509750e13bb3e72e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Report skipped invalid bank transactions",
+      "occurred_at": "2026-10-29T15:33:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/cb4dc59040c6922dc396cfa5509750e13bb3e72e",
+      "metadata": {
+        "sha": "cb4dc59040c6922dc396cfa5509750e13bb3e72e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4828d9f1ad75e47505882be5f9c33dec050a7740",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix delayed routine event test setup",
+      "occurred_at": "2026-10-29T15:32:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4828d9f1ad75e47505882be5f9c33dec050a7740",
+      "metadata": {
+        "sha": "4828d9f1ad75e47505882be5f9c33dec050a7740"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ceb4f530c25ce509c2fe97d811be7cdb7f2d7e9a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix routine consequence test flexibility",
+      "occurred_at": "2026-10-29T15:32:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ceb4f530c25ce509c2fe97d811be7cdb7f2d7e9a",
+      "metadata": {
+        "sha": "ceb4f530c25ce509c2fe97d811be7cdb7f2d7e9a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:6ca44c298a8affb9aff5b0a0f07b542a5091e677",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test mixed-currency bank transaction protection",
+      "occurred_at": "2026-10-29T15:31:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/6ca44c298a8affb9aff5b0a0f07b542a5091e677",
+      "metadata": {
+        "sha": "6ca44c298a8affb9aff5b0a0f07b542a5091e677"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:249c9cb43787d0f8699568aa6f8c460eabd74f4a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent mixed-currency bank balance calculations",
+      "occurred_at": "2026-10-29T15:31:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/249c9cb43787d0f8699568aa6f8c460eabd74f4a",
+      "metadata": {
+        "sha": "249c9cb43787d0f8699568aa6f8c460eabd74f4a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:61:2026-10-29T15:30:45Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify trust signals, demand, meetups and referrals",
+      "occurred_at": "2026-10-29T15:30:45Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/61",
+      "metadata": {
+        "number": 61,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2024e44d5b5d2738acfc8422909ca5b49320a084",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify trust signals, demand, meetups and referrals (#61)",
+      "occurred_at": "2026-10-29T15:30:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2024e44d5b5d2738acfc8422909ca5b49320a084",
+      "metadata": {
+        "sha": "2024e44d5b5d2738acfc8422909ca5b49320a084"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:23f86a06831bfab50f5e1d0c940cfe625695040a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional routine records",
+      "occurred_at": "2026-10-29T15:30:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/23f86a06831bfab50f5e1d0c940cfe625695040a",
+      "metadata": {
+        "sha": "23f86a06831bfab50f5e1d0c940cfe625695040a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:db49b72cf4cb805565e676e2f7d968f91d38e235",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional routine ledger",
+      "occurred_at": "2026-10-29T15:30:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/db49b72cf4cb805565e676e2f7d968f91d38e235",
+      "metadata": {
+        "sha": "db49b72cf4cb805565e676e2f7d968f91d38e235"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0a9cf56ec300b90f1ea129673715094473f8c344",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document persistent institution-facing routine records",
+      "occurred_at": "2026-10-29T15:30:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0a9cf56ec300b90f1ea129673715094473f8c344",
+      "metadata": {
+        "sha": "0a9cf56ec300b90f1ea129673715094473f8c344"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1fa406ea4918b3b6bd55a81c8e398470ad978a9e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional routine records",
+      "occurred_at": "2026-10-29T15:29:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1fa406ea4918b3b6bd55a81c8e398470ad978a9e",
+      "metadata": {
+        "sha": "1fa406ea4918b3b6bd55a81c8e398470ad978a9e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f4ddd2d71f215f0d4def0a355457f2812ead59d9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add persistent institutional routine records",
+      "occurred_at": "2026-10-29T15:29:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f4ddd2d71f215f0d4def0a355457f2812ead59d9",
+      "metadata": {
+        "sha": "f4ddd2d71f215f0d4def0a355457f2812ead59d9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e852d7f1f763cf5bc21fa6768596122e4f5b136a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test balance mismatch warnings",
+      "occurred_at": "2026-10-29T15:28:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e852d7f1f763cf5bc21fa6768596122e4f5b136a",
+      "metadata": {
+        "sha": "e852d7f1f763cf5bc21fa6768596122e4f5b136a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:6bb63a1aa8314572703b42b32a99ef2a9d5fa16f",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Display bank sync warnings accurately",
+      "occurred_at": "2026-10-29T15:28:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/6bb63a1aa8314572703b42b32a99ef2a9d5fa16f",
+      "metadata": {
+        "sha": "6bb63a1aa8314572703b42b32a99ef2a9d5fa16f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:82d59ab0f3535905c68028ea3fd051a8e580eaa1",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Flag Mono balance reconciliation mismatches",
+      "occurred_at": "2026-10-29T15:28:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/82d59ab0f3535905c68028ea3fd051a8e580eaa1",
+      "metadata": {
+        "sha": "82d59ab0f3535905c68028ea3fd051a8e580eaa1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:24483540e2d6354dbb6c9e0a50abd9990c11d968",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document routine consequence layer",
+      "occurred_at": "2026-10-29T15:26:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/24483540e2d6354dbb6c9e0a50abd9990c11d968",
+      "metadata": {
+        "sha": "24483540e2d6354dbb6c9e0a50abd9990c11d968"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:3da8858a4f869e9b8053b9a7fd04547a952d5457",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test Mono currency and date validation",
+      "occurred_at": "2026-10-29T15:26:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/3da8858a4f869e9b8053b9a7fd04547a952d5457",
+      "metadata": {
+        "sha": "3da8858a4f869e9b8053b9a7fd04547a952d5457"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:faa24c6b2ec39a08ebcb57a1ff992a95d02f52ea",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export routine consequence policy adapter",
+      "occurred_at": "2026-10-29T15:26:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/faa24c6b2ec39a08ebcb57a1ff992a95d02f52ea",
+      "metadata": {
+        "sha": "faa24c6b2ec39a08ebcb57a1ff992a95d02f52ea"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3bc3136c76703e47af71a41f1a3815f6231429ba",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document explicit routine consequence policies",
+      "occurred_at": "2026-10-29T15:26:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3bc3136c76703e47af71a41f1a3815f6231429ba",
+      "metadata": {
+        "sha": "3bc3136c76703e47af71a41f1a3815f6231429ba"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:9bdc6e61b0c5380e9d2b2bef3758acaf4bae2310",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Validate Mono transaction currencies and dates",
+      "occurred_at": "2026-10-29T15:26:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/9bdc6e61b0c5380e9d2b2bef3758acaf4bae2310",
+      "metadata": {
+        "sha": "9bdc6e61b0c5380e9d2b2bef3758acaf4bae2310"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3008295019f52f62101dda53f04f7f0ae5b726f0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test policy-driven routine consequences",
+      "occurred_at": "2026-10-29T15:26:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3008295019f52f62101dda53f04f7f0ae5b726f0",
+      "metadata": {
+        "sha": "3008295019f52f62101dda53f04f7f0ae5b726f0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:eb7ec9dac60f72ca43e4709379ea0a846c472a8a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add explicit policy-driven routine consequences",
+      "occurred_at": "2026-10-29T15:26:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/eb7ec9dac60f72ca43e4709379ea0a846c472a8a",
+      "metadata": {
+        "sha": "eb7ec9dac60f72ca43e4709379ea0a846c472a8a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:ebbdb511da448461ade78243cbd55b666b9a197c",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test Mono cross-account conflict handling",
+      "occurred_at": "2026-10-29T15:25:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/ebbdb511da448461ade78243cbd55b666b9a197c",
+      "metadata": {
+        "sha": "ebbdb511da448461ade78243cbd55b666b9a197c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:7c75208ab27ec5de5c9eebd0f58723391a6d1f76",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent cross-account Mono transaction updates",
+      "occurred_at": "2026-10-29T15:24:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/7c75208ab27ec5de5c9eebd0f58723391a6d1f76",
+      "metadata": {
+        "sha": "7c75208ab27ec5de5c9eebd0f58723391a6d1f76"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:60:2026-10-29T15:24:38Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore listing, verification, swap and chat",
+      "occurred_at": "2026-10-29T15:24:38Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/60",
+      "metadata": {
+        "number": 60,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:80e32fb5fe83684bdda73031d150d4e3bf810ed4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore listing, verification, swap and chat (#60)",
+      "occurred_at": "2026-10-29T15:24:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/80e32fb5fe83684bdda73031d150d4e3bf810ed4",
+      "metadata": {
+        "sha": "80e32fb5fe83684bdda73031d150d4e3bf810ed4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e91deff5447fd09007881becefd91d1e7e977e75",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test Mono transaction reconciliation fields",
+      "occurred_at": "2026-10-29T15:22:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e91deff5447fd09007881becefd91d1e7e977e75",
+      "metadata": {
+        "sha": "e91deff5447fd09007881becefd91d1e7e977e75"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:dd3ce2dec106ac480acb04398cbd9dc1f07eb711",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reconcile existing Mono transaction details on sync",
+      "occurred_at": "2026-10-29T15:22:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/dd3ce2dec106ac480acb04398cbd9dc1f07eb711",
+      "metadata": {
+        "sha": "dd3ce2dec106ac480acb04398cbd9dc1f07eb711"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1d46727376414bcea713dc26e76b9623c11d9ca7",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export routine world-event adapter",
+      "occurred_at": "2026-10-29T15:21:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1d46727376414bcea713dc26e76b9623c11d9ca7",
+      "metadata": {
+        "sha": "1d46727376414bcea713dc26e76b9623c11d9ca7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6f7c39f02545d0a28701c2a70da6e5d6ecc18180",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document routine outcomes on world timeline",
+      "occurred_at": "2026-10-29T15:21:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6f7c39f02545d0a28701c2a70da6e5d6ecc18180",
+      "metadata": {
+        "sha": "6f7c39f02545d0a28701c2a70da6e5d6ecc18180"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:09525d5692b6af53722d9f30263989bfa782e7b2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Document desktop rendering fix in release notes",
+      "occurred_at": "2026-10-29T15:21:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/09525d5692b6af53722d9f30263989bfa782e7b2",
+      "metadata": {
+        "sha": "09525d5692b6af53722d9f30263989bfa782e7b2"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:02d995869a2cd23aaeaa05426893418ae5705013",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Require the UI to mount in the installed-app smoke test",
+      "occurred_at": "2026-10-29T15:21:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/02d995869a2cd23aaeaa05426893418ae5705013",
+      "metadata": {
+        "sha": "02d995869a2cd23aaeaa05426893418ae5705013"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0302410f724fc525e05f9e6baa9f247b42f07c50",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test routine outcome world-event adapter",
+      "occurred_at": "2026-10-29T15:21:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0302410f724fc525e05f9e6baa9f247b42f07c50",
+      "metadata": {
+        "sha": "0302410f724fc525e05f9e6baa9f247b42f07c50"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3e2796f98d88bc2d1678cd9ed51cf06aec47f47c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Detect when the packaged Axiom UI fails to mount",
+      "occurred_at": "2026-10-29T15:21:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3e2796f98d88bc2d1678cd9ed51cf06aec47f47c",
+      "metadata": {
+        "sha": "3e2796f98d88bc2d1678cd9ed51cf06aec47f47c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:743dcf81fd4b26ad4f89bba63df0773569ca7414",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add routine outcome world-event adapter",
+      "occurred_at": "2026-10-29T15:21:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/743dcf81fd4b26ad4f89bba63df0773569ca7414",
+      "metadata": {
+        "sha": "743dcf81fd4b26ad4f89bba63df0773569ca7414"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9445421bc502ad1dbf7c240b7c0a2526678d6a8f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Align desktop package version for rendering fix",
+      "occurred_at": "2026-10-29T15:21:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9445421bc502ad1dbf7c240b7c0a2526678d6a8f",
+      "metadata": {
+        "sha": "9445421bc502ad1dbf7c240b7c0a2526678d6a8f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c8bd2d8d55264e460e0931e2bd56c08fb7c70917",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Bump Axiom for desktop rendering fix",
+      "occurred_at": "2026-10-29T15:21:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c8bd2d8d55264e460e0931e2bd56c08fb7c70917",
+      "metadata": {
+        "sha": "c8bd2d8d55264e460e0931e2bd56c08fb7c70917"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:952e4b1df3edf3cda20ab9600f60da5e42bf992b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard against unknown bank transaction statuses",
+      "occurred_at": "2026-10-29T15:20:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/952e4b1df3edf3cda20ab9600f60da5e42bf992b",
+      "metadata": {
+        "sha": "952e4b1df3edf3cda20ab9600f60da5e42bf992b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:c63001c2ca87f28fcbefd1bebcf43210bd3fac4b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject unknown Mono transaction statuses",
+      "occurred_at": "2026-10-29T15:20:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/c63001c2ca87f28fcbefd1bebcf43210bd3fac4b",
+      "metadata": {
+        "sha": "c63001c2ca87f28fcbefd1bebcf43210bd3fac4b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e7b695c3f944e4f06dcce2fd55f094019942e97a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test consistent sign normalization across summaries",
+      "occurred_at": "2026-10-29T15:18:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e7b695c3f944e4f06dcce2fd55f094019942e97a",
+      "metadata": {
+        "sha": "e7b695c3f944e4f06dcce2fd55f094019942e97a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:9aa52b9ca5ac7da577adf47c140481d7757b2da2",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Align goal history with normalized ledger amounts",
+      "occurred_at": "2026-10-29T15:18:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/9aa52b9ca5ac7da577adf47c140481d7757b2da2",
+      "metadata": {
+        "sha": "9aa52b9ca5ac7da577adf47c140481d7757b2da2"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:6c29b92c9d6b47dc4bb80fa6489ab29af48d091a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Normalize transaction signs in financial summaries",
+      "occurred_at": "2026-10-29T15:17:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/6c29b92c9d6b47dc4bb80fa6489ab29af48d091a",
+      "metadata": {
+        "sha": "6c29b92c9d6b47dc4bb80fa6489ab29af48d091a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:59:2026-10-29T15:17:07Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore profile and settings surfaces",
+      "occurred_at": "2026-10-29T15:17:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/59",
+      "metadata": {
+        "number": 59,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bbee76b92f9eff6aaae067ae9f6e90277b6bc050",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore profile and settings surfaces (#59)",
+      "occurred_at": "2026-10-29T15:17:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bbee76b92f9eff6aaae067ae9f6e90277b6bc050",
+      "metadata": {
+        "sha": "bbee76b92f9eff6aaae067ae9f6e90277b6bc050"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ad920b4fed1e9770a624bba78cdbd8d799691f0b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix packaged desktop UI asset paths",
+      "occurred_at": "2026-10-29T15:11:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ad920b4fed1e9770a624bba78cdbd8d799691f0b",
+      "metadata": {
+        "sha": "ad920b4fed1e9770a624bba78cdbd8d799691f0b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:145fefdd63b036fd3337f419802dd9e6868ab9d2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Update README for routine tick integration",
+      "occurred_at": "2026-10-29T15:09:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/145fefdd63b036fd3337f419802dd9e6868ab9d2",
+      "metadata": {
+        "sha": "145fefdd63b036fd3337f419802dd9e6868ab9d2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8f1e0e97ad99609d5ccd6310285175d2c1556512",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document routine execution phase in world tick",
+      "occurred_at": "2026-10-29T15:08:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8f1e0e97ad99609d5ccd6310285175d2c1556512",
+      "metadata": {
+        "sha": "8f1e0e97ad99609d5ccd6310285175d2c1556512"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:39073006abc8cf1f19092627f313098e95525ec1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test routine phase rejects stale ticks",
+      "occurred_at": "2026-10-29T15:08:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/39073006abc8cf1f19092627f313098e95525ec1",
+      "metadata": {
+        "sha": "39073006abc8cf1f19092627f313098e95525ec1"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:7e450374cca881c5664570d81c7d6c4e9e726bba",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard read transaction completion semantics",
+      "occurred_at": "2026-10-29T15:08:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/7e450374cca881c5664570d81c7d6c4e9e726bba",
+      "metadata": {
+        "sha": "7e450374cca881c5664570d81c7d6c4e9e726bba"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c8f3494708dbf6e18a064929a4fa9048245d0fb0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Require routine execution on latest world tick",
+      "occurred_at": "2026-10-29T15:08:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c8f3494708dbf6e18a064929a4fa9048245d0fb0",
+      "metadata": {
+        "sha": "c8f3494708dbf6e18a064929a4fa9048245d0fb0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:65c70ea5ab8bfb4a005588a22070588c5ae8c04b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test reads that abort after request success",
+      "occurred_at": "2026-10-29T15:08:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/65c70ea5ab8bfb4a005588a22070588c5ae8c04b",
+      "metadata": {
+        "sha": "65c70ea5ab8bfb4a005588a22070588c5ae8c04b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5927a5a58e5c311a4058177b5ded08e90e1816d7",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test routine execution through simulation tick coordinator",
+      "occurred_at": "2026-10-29T15:08:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5927a5a58e5c311a4058177b5ded08e90e1816d7",
+      "metadata": {
+        "sha": "5927a5a58e5c311a4058177b5ded08e90e1816d7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a086f086142ca9818c06e4c0a1e11bda5d7bfaed",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Wait for read transaction completion before resolving",
+      "occurred_at": "2026-10-29T15:07:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a086f086142ca9818c06e4c0a1e11bda5d7bfaed",
+      "metadata": {
+        "sha": "a086f086142ca9818c06e4c0a1e11bda5d7bfaed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4d3ed4db2693c21316b00d73e2831bcf019f8936",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add routine execution phase to simulation tick coordinator",
+      "occurred_at": "2026-10-29T15:07:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4d3ed4db2693c21316b00d73e2831bcf019f8936",
+      "metadata": {
+        "sha": "4d3ed4db2693c21316b00d73e2831bcf019f8936"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ddbf2e1b1a5b7504358811a522e84457b9dd80a9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Install bundled runtime before Playwright end-to-end tests",
+      "occurred_at": "2026-10-29T15:07:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ddbf2e1b1a5b7504358811a522e84457b9dd80a9",
+      "metadata": {
+        "sha": "ddbf2e1b1a5b7504358811a522e84457b9dd80a9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f620913b74a7999f438e51b328a1860c48fe402f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test routine replay cache and identity conflicts",
+      "occurred_at": "2026-10-29T15:02:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f620913b74a7999f438e51b328a1860c48fe402f",
+      "metadata": {
+        "sha": "f620913b74a7999f438e51b328a1860c48fe402f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4ffc8e6ad1abef15eb51d7e0ae88ed13e6091634",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Validate routine identity on idempotent replay",
+      "occurred_at": "2026-10-29T15:02:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4ffc8e6ad1abef15eb51d7e0ae88ed13e6091634",
+      "metadata": {
+        "sha": "4ffc8e6ad1abef15eb51d7e0ae88ed13e6091634"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:707d7d758805a645b5eb8bf40f6de704f8b4bc9c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Return stored routine outcomes before recomputing replay",
+      "occurred_at": "2026-10-29T15:02:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/707d7d758805a645b5eb8bf40f6de704f8b4bc9c",
+      "metadata": {
+        "sha": "707d7d758805a645b5eb8bf40f6de704f8b4bc9c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:45c9e725750e91c0467f0059e2c5e235588b2a2e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard against cleared state being restored from fallback",
+      "occurred_at": "2026-10-29T15:01:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/45c9e725750e91c0467f0059e2c5e235588b2a2e",
+      "metadata": {
+        "sha": "45c9e725750e91c0467f0059e2c5e235588b2a2e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:80748c997b268d99fbc521ecaa2ce4ca23ff1a75",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test that clearing storage removes legacy fallback data",
+      "occurred_at": "2026-10-29T15:01:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/80748c997b268d99fbc521ecaa2ce4ca23ff1a75",
+      "metadata": {
+        "sha": "80748c997b268d99fbc521ecaa2ce4ca23ff1a75"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:3306ddb6e50ce366fcb53dfa67ad48747a22c8d9",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Clear legacy fallback when clearing persisted state",
+      "occurred_at": "2026-10-29T15:01:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/3306ddb6e50ce366fcb53dfa67ad48747a22c8d9",
+      "metadata": {
+        "sha": "3306ddb6e50ce366fcb53dfa67ad48747a22c8d9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:58:2026-10-29T15:01:01Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify tiers, rewards, streaks and notifications",
+      "occurred_at": "2026-10-29T15:01:01Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/58",
+      "metadata": {
+        "number": 58,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:878ec84b80ad9547791d4b772dfb1140a7d68775",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify tiers, rewards, streaks and notifications (#58)",
+      "occurred_at": "2026-10-29T15:01:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/878ec84b80ad9547791d4b772dfb1140a7d68775",
+      "metadata": {
+        "sha": "878ec84b80ad9547791d4b772dfb1140a7d68775"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c880569914c5ada0d9781dc376c94e233bb87dcc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct routine disruption expectation",
+      "occurred_at": "2026-10-29T14:53:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c880569914c5ada0d9781dc376c94e233bb87dcc",
+      "metadata": {
+        "sha": "c880569914c5ada0d9781dc376c94e233bb87dcc"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a6ddd68ac6db711adbafaac41e447c2bf054f143",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document routine tick adapter in README",
+      "occurred_at": "2026-10-29T14:41:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a6ddd68ac6db711adbafaac41e447c2bf054f143",
+      "metadata": {
+        "sha": "a6ddd68ac6db711adbafaac41e447c2bf054f143"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cb9779a377987e065bca90691601ee768ea3f1a9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document deterministic routine tick adapter",
+      "occurred_at": "2026-10-29T14:41:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cb9779a377987e065bca90691601ee768ea3f1a9",
+      "metadata": {
+        "sha": "cb9779a377987e065bca90691601ee768ea3f1a9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a1b1d253ff97dea652c824ac73b09ab579bc5523",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export routine tick adapter",
+      "occurred_at": "2026-10-29T14:41:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a1b1d253ff97dea652c824ac73b09ab579bc5523",
+      "metadata": {
+        "sha": "a1b1d253ff97dea652c824ac73b09ab579bc5523"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e4abfaab8701ef476c7a119c3ac5271c095ba38c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Validate routine tick minute",
+      "occurred_at": "2026-10-29T14:41:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e4abfaab8701ef476c7a119c3ac5271c095ba38c",
+      "metadata": {
+        "sha": "e4abfaab8701ef476c7a119c3ac5271c095ba38c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:295dd3feb71039aa6002857869c9aecb5c14a23f",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard aborted storage read handling",
+      "occurred_at": "2026-10-29T14:41:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/295dd3feb71039aa6002857869c9aecb5c14a23f",
+      "metadata": {
+        "sha": "295dd3feb71039aa6002857869c9aecb5c14a23f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:69141476a965676bdcb76baad4437f2d674d8ee4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject aborted IndexedDB reads",
+      "occurred_at": "2026-10-29T14:41:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/69141476a965676bdcb76baad4437f2d674d8ee4",
+      "metadata": {
+        "sha": "69141476a965676bdcb76baad4437f2d674d8ee4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:661137a62ce170c2256d594250624fd1f43fc507",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic routine tick adapter",
+      "occurred_at": "2026-10-29T14:40:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/661137a62ce170c2256d594250624fd1f43fc507",
+      "metadata": {
+        "sha": "661137a62ce170c2256d594250624fd1f43fc507"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ac8fb26d87ffdd435c5da4da47d906245e232f88",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic routine tick adapter",
+      "occurred_at": "2026-10-29T14:40:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ac8fb26d87ffdd435c5da4da47d906245e232f88",
+      "metadata": {
+        "sha": "ac8fb26d87ffdd435c5da4da47d906245e232f88"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b8556e7cf250ffe790604ca9c8c45fb9b5f1b978",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Pin CI Linux runners to supported Ubuntu 24.04",
+      "occurred_at": "2026-10-29T14:40:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b8556e7cf250ffe790604ca9c8c45fb9b5f1b978",
+      "metadata": {
+        "sha": "b8556e7cf250ffe790604ca9c8c45fb9b5f1b978"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9ea884b85d7e0a2bcf156d4f3c331d0826201353",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Pin CI Linux runners to supported Ubuntu 24.04",
+      "occurred_at": "2026-10-29T14:40:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9ea884b85d7e0a2bcf156d4f3c331d0826201353",
+      "metadata": {
+        "sha": "9ea884b85d7e0a2bcf156d4f3c331d0826201353"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:57:2026-10-29T14:39:45Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify secondary surfaces and campaign cards",
+      "occurred_at": "2026-10-29T14:39:45Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/57",
+      "metadata": {
+        "number": 57,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:345c458cd39a36b54afbac59aca2a5beb1c1dbe9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify secondary surfaces and campaign cards (#57)",
+      "occurred_at": "2026-10-29T14:39:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/345c458cd39a36b54afbac59aca2a5beb1c1dbe9",
+      "metadata": {
+        "sha": "345c458cd39a36b54afbac59aca2a5beb1c1dbe9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:eeb571ef4abfa23e25dd79ae49bcc93c15793f48",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document personal memory-driven routine avoidance",
+      "occurred_at": "2026-10-29T14:35:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/eeb571ef4abfa23e25dd79ae49bcc93c15793f48",
+      "metadata": {
+        "sha": "eeb571ef4abfa23e25dd79ae49bcc93c15793f48"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:437fc2ca0987751fbd15ac2c2f4c30d606c23b23",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export memory-driven routine adaptation APIs",
+      "occurred_at": "2026-10-29T14:35:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/437fc2ca0987751fbd15ac2c2f4c30d606c23b23",
+      "metadata": {
+        "sha": "437fc2ca0987751fbd15ac2c2f4c30d606c23b23"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:798ad44ab28ba12ad69624e06bb2b151134a7aed",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test personal memory-driven routine avoidance",
+      "occurred_at": "2026-10-29T14:35:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/798ad44ab28ba12ad69624e06bb2b151134a7aed",
+      "metadata": {
+        "sha": "798ad44ab28ba12ad69624e06bb2b151134a7aed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:62870bf024002b99708107624268117981590000",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Derive personal routine avoidance from linked NPC memories",
+      "occurred_at": "2026-10-29T14:34:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/62870bf024002b99708107624268117981590000",
+      "metadata": {
+        "sha": "62870bf024002b99708107624268117981590000"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c7c4c576031b214fd617e532efc8701a0319340f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix worker change type-check failure",
+      "occurred_at": "2026-10-29T14:33:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c7c4c576031b214fd617e532efc8701a0319340f",
+      "metadata": {
+        "sha": "c7c4c576031b214fd617e532efc8701a0319340f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:965ef9286b7e90411e020dcf3f634bf10e6d8dd2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document deterministic NPC routine execution persistence",
+      "occurred_at": "2026-10-29T14:19:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/965ef9286b7e90411e020dcf3f634bf10e6d8dd2",
+      "metadata": {
+        "sha": "965ef9286b7e90411e020dcf3f634bf10e6d8dd2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:edb8d3ce67219008d7f7b8121b3af40d65f89314",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test routine execution persistence in world checkpoints",
+      "occurred_at": "2026-10-29T14:18:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/edb8d3ce67219008d7f7b8121b3af40d65f89314",
+      "metadata": {
+        "sha": "edb8d3ce67219008d7f7b8121b3af40d65f89314"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fe9692712663675b4e669e6964cb44350c4e5afd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export routine execution history APIs",
+      "occurred_at": "2026-10-29T14:18:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fe9692712663675b4e669e6964cb44350c4e5afd",
+      "metadata": {
+        "sha": "fe9692712663675b4e669e6964cb44350c4e5afd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:34b3886615e7ae1df1c510d1188147f0b9e8582f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Integrate routine execution history into world checkpoints",
+      "occurred_at": "2026-10-29T14:18:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/34b3886615e7ae1df1c510d1188147f0b9e8582f",
+      "metadata": {
+        "sha": "34b3886615e7ae1df1c510d1188147f0b9e8582f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:30dd22ce5738ea903afedfe166ffd3f0a1afc9cc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic NPC routine execution history",
+      "occurred_at": "2026-10-29T14:17:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/30dd22ce5738ea903afedfe166ffd3f0a1afc9cc",
+      "metadata": {
+        "sha": "30dd22ce5738ea903afedfe166ffd3f0a1afc9cc"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5740cfc710e195a4679b247cb5b2fe5849a5ebad",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist NPC routine execution history canonically",
+      "occurred_at": "2026-10-29T14:17:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5740cfc710e195a4679b247cb5b2fe5849a5ebad",
+      "metadata": {
+        "sha": "5740cfc710e195a4679b247cb5b2fe5849a5ebad"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:145d1568e8f02a6de809084acbbe9d8a2637d28e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add idempotent NPC routine execution ledger",
+      "occurred_at": "2026-10-29T14:16:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/145d1568e8f02a6de809084acbbe9d8a2637d28e",
+      "metadata": {
+        "sha": "145d1568e8f02a6de809084acbbe9d8a2637d28e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e4b6000ad7cfb809bdadd0be48b260c72e14a76a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test IndexedDB retry after blocked open",
+      "occurred_at": "2026-10-29T14:16:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e4b6000ad7cfb809bdadd0be48b260c72e14a76a",
+      "metadata": {
+        "sha": "e4b6000ad7cfb809bdadd0be48b260c72e14a76a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:56:2026-10-29T14:15:55Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore auth, gigs and study pools",
+      "occurred_at": "2026-10-29T14:15:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/56",
+      "metadata": {
+        "number": 56,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:831a5981fe90209c8f9256fa39114b0f89df42a6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore auth, gigs and study pools (#56)",
+      "occurred_at": "2026-10-29T14:15:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/831a5981fe90209c8f9256fa39114b0f89df42a6",
+      "metadata": {
+        "sha": "831a5981fe90209c8f9256fa39114b0f89df42a6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4ba2ebeb7f9559248d74c619a530061e2b0969b6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Make Axiom release workflow available for manual dispatch",
+      "occurred_at": "2026-10-29T14:15:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4ba2ebeb7f9559248d74c619a530061e2b0969b6",
+      "metadata": {
+        "sha": "4ba2ebeb7f9559248d74c619a530061e2b0969b6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c596ca890ea11a4f7f4beb90a178edfc3d477479",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Update README for NPC routine persistence",
+      "occurred_at": "2026-10-29T14:10:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c596ca890ea11a4f7f4beb90a178edfc3d477479",
+      "metadata": {
+        "sha": "c596ca890ea11a4f7f4beb90a178edfc3d477479"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ece6b963da20fce64fd2468103e37e30c5c09a03",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document persisted NPC routine schedules and limits",
+      "occurred_at": "2026-10-29T14:10:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ece6b963da20fce64fd2468103e37e30c5c09a03",
+      "metadata": {
+        "sha": "ece6b963da20fce64fd2468103e37e30c5c09a03"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d6f3db13802194de5523213ed33db1d84d2a7e59",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC routine schedule checkpoint support",
+      "occurred_at": "2026-10-29T14:10:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d6f3db13802194de5523213ed33db1d84d2a7e59",
+      "metadata": {
+        "sha": "d6f3db13802194de5523213ed33db1d84d2a7e59"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:534d6925aa885352a3b0d87739981dae16e13108",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test NPC routine checkpoint integration",
+      "occurred_at": "2026-10-29T14:09:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/534d6925aa885352a3b0d87739981dae16e13108",
+      "metadata": {
+        "sha": "534d6925aa885352a3b0d87739981dae16e13108"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1216dc399f05c66cc5d52729ee6b623d9ca5abfa",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export routine schedule persistence",
+      "occurred_at": "2026-10-29T14:09:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1216dc399f05c66cc5d52729ee6b623d9ca5abfa",
+      "metadata": {
+        "sha": "1216dc399f05c66cc5d52729ee6b623d9ca5abfa"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:24f7a3562f7590d0d69bb219453c15139fb97ec9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist NPC routine schedules in world checkpoints",
+      "occurred_at": "2026-10-29T14:09:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/24f7a3562f7590d0d69bb219453c15139fb97ec9",
+      "metadata": {
+        "sha": "24f7a3562f7590d0d69bb219453c15139fb97ec9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0c576b17cbedf4d485ef95dbb2e7843c822f53d9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test canonical routine schedule persistence",
+      "occurred_at": "2026-10-29T14:08:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0c576b17cbedf4d485ef95dbb2e7843c822f53d9",
+      "metadata": {
+        "sha": "0c576b17cbedf4d485ef95dbb2e7843c822f53d9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:384c635f48c9b2c9900be017be2c69d998c07da1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add canonical NPC routine schedule persistence",
+      "occurred_at": "2026-10-29T14:08:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/384c635f48c9b2c9900be017be2c69d998c07da1",
+      "metadata": {
+        "sha": "384c635f48c9b2c9900be017be2c69d998c07da1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:288327ea51a6f8d12e44493181817a70c52328bc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct canonical misconduct ordering regression test",
+      "occurred_at": "2026-10-29T14:08:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/288327ea51a6f8d12e44493181817a70c52328bc",
+      "metadata": {
+        "sha": "288327ea51a6f8d12e44493181817a70c52328bc"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:30b8455ad0a5bb0949fe96813d9e6f65397bb01b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "ci: use established desktop release workflow",
+      "occurred_at": "2026-10-29T14:07:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/30b8455ad0a5bb0949fe96813d9e6f65397bb01b",
+      "metadata": {
+        "sha": "30b8455ad0a5bb0949fe96813d9e6f65397bb01b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8bf54c0ecfb9e0600c7379ac11f9072545bf6152",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "ci: publish v0.4.12 with current release notes",
+      "occurred_at": "2026-10-29T14:07:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8bf54c0ecfb9e0600c7379ac11f9072545bf6152",
+      "metadata": {
+        "sha": "8bf54c0ecfb9e0600c7379ac11f9072545bf6152"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:238ad072378b44ea9b327b3e0e25538d3c64c719",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "chore: bump Axiom desktop to 0.4.12",
+      "occurred_at": "2026-10-29T14:07:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/238ad072378b44ea9b327b3e0e25538d3c64c719",
+      "metadata": {
+        "sha": "238ad072378b44ea9b327b3e0e25538d3c64c719"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:188e226e9eaa2dd04cdaef847c1509fa0e7e4af5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "chore: bump Axiom workspace to 0.4.12",
+      "occurred_at": "2026-10-29T14:07:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/188e226e9eaa2dd04cdaef847c1509fa0e7e4af5",
+      "metadata": {
+        "sha": "188e226e9eaa2dd04cdaef847c1509fa0e7e4af5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5ee9e248acd725caa9fd0eede1f1a8c5f69c3656",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs: add Axiom v0.4.12 release notes",
+      "occurred_at": "2026-10-29T14:07:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5ee9e248acd725caa9fd0eede1f1a8c5f69c3656",
+      "metadata": {
+        "sha": "5ee9e248acd725caa9fd0eede1f1a8c5f69c3656"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f1701bb6570d528bea520064436c2490416e3cbd",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "ci: add Windows release build and publishing workflow",
+      "occurred_at": "2026-10-29T14:07:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f1701bb6570d528bea520064436c2490416e3cbd",
+      "metadata": {
+        "sha": "f1701bb6570d528bea520064436c2490416e3cbd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:111e323e0891a7652d2f77d598b3851ab2886edd",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard storage recovery and fallback behavior",
+      "occurred_at": "2026-10-29T14:03:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/111e323e0891a7652d2f77d598b3851ab2886edd",
+      "metadata": {
+        "sha": "111e323e0891a7652d2f77d598b3851ab2886edd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:77a4b1dc4fbe42b1687195d220a1130aeddc2731",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Preserve local fallback when IndexedDB fails",
+      "occurred_at": "2026-10-29T14:03:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/77a4b1dc4fbe42b1687195d220a1130aeddc2731",
+      "metadata": {
+        "sha": "77a4b1dc4fbe42b1687195d220a1130aeddc2731"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2eb85c1c66152b4af8e7a5319e424a9bd2845518",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover MCP worker timeout session diagnostics",
+      "occurred_at": "2026-10-29T14:03:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2eb85c1c66152b4af8e7a5319e424a9bd2845518",
+      "metadata": {
+        "sha": "2eb85c1c66152b4af8e7a5319e424a9bd2845518"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:109baeb3388b7b46c58c67440473bc08baf3ef1f",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Make IndexedDB recovery retryable",
+      "occurred_at": "2026-10-29T14:03:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/109baeb3388b7b46c58c67440473bc08baf3ef1f",
+      "metadata": {
+        "sha": "109baeb3388b7b46c58c67440473bc08baf3ef1f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a8c3ce4eda45b3c0e99bd6165a633dbfcebcabac",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: persist MCP diagnostic session on worker failure",
+      "occurred_at": "2026-10-29T14:02:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a8c3ce4eda45b3c0e99bd6165a633dbfcebcabac",
+      "metadata": {
+        "sha": "a8c3ce4eda45b3c0e99bd6165a633dbfcebcabac"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:23e3ebe35c04912afedac4956d27a36d33c10379",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: retain diagnostic session when MCP worker request fails",
+      "occurred_at": "2026-10-29T14:02:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/23e3ebe35c04912afedac4956d27a36d33c10379",
+      "metadata": {
+        "sha": "23e3ebe35c04912afedac4956d27a36d33c10379"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:55:2026-10-29T14:02:38Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore home and marketplace surfaces",
+      "occurred_at": "2026-10-29T14:02:38Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/55",
+      "metadata": {
+        "number": 55,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e6c97646b7d8afd1e5331db91a3687a5652fcad0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street Ore home and marketplace surfaces (#55)",
+      "occurred_at": "2026-10-29T14:02:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e6c97646b7d8afd1e5331db91a3687a5652fcad0",
+      "metadata": {
+        "sha": "e6c97646b7d8afd1e5331db91a3687a5652fcad0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6ead3e8b3443cf4e8a8743d7408ac21ae1e3f030",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Validate restored misconduct timeline against checkpoint clock",
+      "occurred_at": "2026-10-29T13:41:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6ead3e8b3443cf4e8a8743d7408ac21ae1e3f030",
+      "metadata": {
+        "sha": "6ead3e8b3443cf4e8a8743d7408ac21ae1e3f030"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4d59c4e2a9a04c5f4d7b16fc068df661043b361a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix remaining misconduct roadmap numbering",
+      "occurred_at": "2026-10-29T13:40:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4d59c4e2a9a04c5f4d7b16fc068df661043b361a",
+      "metadata": {
+        "sha": "4d59c4e2a9a04c5f4d7b16fc068df661043b361a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3fc82ad79c9dd58c5a30e4a4680971f9e1e9c609",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix README module table line breaks",
+      "occurred_at": "2026-10-29T13:40:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3fc82ad79c9dd58c5a30e4a4680971f9e1e9c609",
+      "metadata": {
+        "sha": "3fc82ad79c9dd58c5a30e4a4680971f9e1e9c609"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:be5c60a51da33c9f7d69e1ca8333d9b6103c11cd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test checkpoint chronology for misconduct history",
+      "occurred_at": "2026-10-29T13:40:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/be5c60a51da33c9f7d69e1ca8333d9b6103c11cd",
+      "metadata": {
+        "sha": "be5c60a51da33c9f7d69e1ca8333d9b6103c11cd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d11864752148233aa740bbfae72c63c798099c19",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Validate misconduct chronology at checkpoint capture",
+      "occurred_at": "2026-10-29T13:40:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d11864752148233aa740bbfae72c63c798099c19",
+      "metadata": {
+        "sha": "d11864752148233aa740bbfae72c63c798099c19"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4ed125b344e56274b6ddce9746792a0a12cf90ea",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Clean misconduct persistence imports",
+      "occurred_at": "2026-10-29T13:40:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4ed125b344e56274b6ddce9746792a0a12cf90ea",
+      "metadata": {
+        "sha": "4ed125b344e56274b6ddce9746792a0a12cf90ea"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:135d50785da19d4911715f32d315d7fbee41bab1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document misconduct checkpoint persistence",
+      "occurred_at": "2026-10-29T13:39:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/135d50785da19d4911715f32d315d7fbee41bab1",
+      "metadata": {
+        "sha": "135d50785da19d4911715f32d315d7fbee41bab1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d153a63521aa96816739f402df12fa6c805dd262",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Update misconduct docs for checkpoint integration",
+      "occurred_at": "2026-10-29T13:39:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d153a63521aa96816739f402df12fa6c805dd262",
+      "metadata": {
+        "sha": "d153a63521aa96816739f402df12fa6c805dd262"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:52f8ea4ebf412db6215fa93119d5f10557e9cc94",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document misconduct checkpoint persistence",
+      "occurred_at": "2026-10-29T13:39:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/52f8ea4ebf412db6215fa93119d5f10557e9cc94",
+      "metadata": {
+        "sha": "52f8ea4ebf412db6215fa93119d5f10557e9cc94"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f9bfd57ed8716137f63bce0b9de6352b3afc8fcb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Import misconduct types in checkpoint tests",
+      "occurred_at": "2026-10-29T13:39:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f9bfd57ed8716137f63bce0b9de6352b3afc8fcb",
+      "metadata": {
+        "sha": "f9bfd57ed8716137f63bce0b9de6352b3afc8fcb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fb9f584b9ee590b8933c4331a1da0aadbf00683c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test misconduct world checkpoint integration",
+      "occurred_at": "2026-10-29T13:38:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fb9f584b9ee590b8933c4331a1da0aadbf00683c",
+      "metadata": {
+        "sha": "fb9f584b9ee590b8933c4331a1da0aadbf00683c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:bd9abc47eb90dc1b7cc9d10013f96c46ff691f6a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export misconduct snapshot codec",
+      "occurred_at": "2026-10-29T13:38:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/bd9abc47eb90dc1b7cc9d10013f96c46ff691f6a",
+      "metadata": {
+        "sha": "bd9abc47eb90dc1b7cc9d10013f96c46ff691f6a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ff07e4521056efb65ee106c699ec5e39a5931d02",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Integrate misconduct history into world checkpoints",
+      "occurred_at": "2026-10-29T13:38:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ff07e4521056efb65ee106c699ec5e39a5931d02",
+      "metadata": {
+        "sha": "ff07e4521056efb65ee106c699ec5e39a5931d02"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:124ec9c3648e38a6a9ad82a39a764998df1033a5",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard service worker shell cache version",
+      "occurred_at": "2026-10-29T13:37:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/124ec9c3648e38a6a9ad82a39a764998df1033a5",
+      "metadata": {
+        "sha": "124ec9c3648e38a6a9ad82a39a764998df1033a5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:c779d7929709f41461e5b9b8963addfd22ea8787",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Bump offline shell cache for latest app changes",
+      "occurred_at": "2026-10-29T13:37:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/c779d7929709f41461e5b9b8963addfd22ea8787",
+      "metadata": {
+        "sha": "c779d7929709f41461e5b9b8963addfd22ea8787"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e7ec5af38a25a0a5e69f118f806df091c9f0fcc6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test misconduct persistence and incident references",
+      "occurred_at": "2026-10-29T13:37:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e7ec5af38a25a0a5e69f118f806df091c9f0fcc6",
+      "metadata": {
+        "sha": "e7ec5af38a25a0a5e69f118f806df091c9f0fcc6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d8e7aaf299a3f6118612f364a12342d9b8e871af",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add canonical persistence for misconduct reports",
+      "occurred_at": "2026-10-29T13:37:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d8e7aaf299a3f6118612f364a12342d9b8e871af",
+      "metadata": {
+        "sha": "d8e7aaf299a3f6118612f364a12342d9b8e871af"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ba234e373f30c02213200d740e6a8600e091e2f6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: preserve actionable MCP worker failure diagnostics",
+      "occurred_at": "2026-10-29T13:37:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ba234e373f30c02213200d740e6a8600e091e2f6",
+      "metadata": {
+        "sha": "ba234e373f30c02213200d740e6a8600e091e2f6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:54:2026-10-29T13:37:19Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: tactical navigation and light mode selection",
+      "occurred_at": "2026-10-29T13:37:19Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/54",
+      "metadata": {
+        "number": 54,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dbf5b037c4bb896209a1e5d98f63c0bba1409589",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: tactical navigation and light mode selection (#54)",
+      "occurred_at": "2026-10-29T13:37:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dbf5b037c4bb896209a1e5d98f63c0bba1409589",
+      "metadata": {
+        "sha": "dbf5b037c4bb896209a1e5d98f63c0bba1409589"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a3124b3689787f69f67dc5e3969fba5ad0efb21b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard serialized persistence writes",
+      "occurred_at": "2026-10-29T13:31:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a3124b3689787f69f67dc5e3969fba5ad0efb21b",
+      "metadata": {
+        "sha": "a3124b3689787f69f67dc5e3969fba5ad0efb21b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:c13554120d159393e9093a4b18dccd83133ddbf4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Serialize persistence writes to prevent stale state overwrites",
+      "occurred_at": "2026-10-29T13:31:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/c13554120d159393e9093a4b18dccd83133ddbf4",
+      "metadata": {
+        "sha": "c13554120d159393e9093a4b18dccd83133ddbf4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:38ef05246e4a23611b0e33071e48abe9e6fcbcc8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover atomic review chronology and replay",
+      "occurred_at": "2026-10-29T13:30:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/38ef05246e4a23611b0e33071e48abe9e6fcbcc8",
+      "metadata": {
+        "sha": "38ef05246e4a23611b0e33071e48abe9e6fcbcc8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ab632b2eef9d3a7fb140ed503ea6bf034bae4dc0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: validate review decision ordering atomically",
+      "occurred_at": "2026-10-29T13:30:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ab632b2eef9d3a7fb140ed503ea6bf034bae4dc0",
+      "metadata": {
+        "sha": "ab632b2eef9d3a7fb140ed503ea6bf034bae4dc0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:abcfaa283f80d4d773536f5fee79f40da5f6204c",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test local-day snapshot boundaries",
+      "occurred_at": "2026-10-29T13:30:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/abcfaa283f80d4d773536f5fee79f40da5f6204c",
+      "metadata": {
+        "sha": "abcfaa283f80d4d773536f5fee79f40da5f6204c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:64f3a711031fa1940a1b22912b95279802a89fc7",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Keep financial date calculations in local calendar time",
+      "occurred_at": "2026-10-29T13:30:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/64f3a711031fa1940a1b22912b95279802a89fc7",
+      "metadata": {
+        "sha": "64f3a711031fa1940a1b22912b95279802a89fc7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:76a284482b1b17c262c684580c3156c9ef0898c8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: add misconduct reporting system to README",
+      "occurred_at": "2026-10-29T13:30:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/76a284482b1b17c262c684580c3156c9ef0898c8",
+      "metadata": {
+        "sha": "76a284482b1b17c262c684580c3156c9ef0898c8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:d9205eeb5e8a8c12c4fb606b7875e5bf18e68928",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test local calendar date handling",
+      "occurred_at": "2026-10-29T13:30:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/d9205eeb5e8a8c12c4fb606b7875e5bf18e68928",
+      "metadata": {
+        "sha": "d9205eeb5e8a8c12c4fb606b7875e5bf18e68928"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:31365801b4e6890c2549ff7ea4eaf4fba437b1c3",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Use local date for balance reconciliation entries",
+      "occurred_at": "2026-10-29T13:30:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/31365801b4e6890c2549ff7ea4eaf4fba437b1c3",
+      "metadata": {
+        "sha": "31365801b4e6890c2549ff7ea4eaf4fba437b1c3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:fcf8789f609b6dbad9f05ed62c6b35f401bb1fd6",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Use local calendar dates for transaction defaults",
+      "occurred_at": "2026-10-29T13:30:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/fcf8789f609b6dbad9f05ed62c6b35f401bb1fd6",
+      "metadata": {
+        "sha": "fcf8789f609b6dbad9f05ed62c6b35f401bb1fd6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:33ebfbd481e76c111ac05bd48b92374a5b93e4cf",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: export misconduct reporting API",
+      "occurred_at": "2026-10-29T13:30:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/33ebfbd481e76c111ac05bd48b92374a5b93e4cf",
+      "metadata": {
+        "sha": "33ebfbd481e76c111ac05bd48b92374a5b93e4cf"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9080a3534b3f755d5386b1de3cef1886f7b803a7",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: define misconduct reporting and accountability",
+      "occurred_at": "2026-10-29T13:29:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9080a3534b3f755d5386b1de3cef1886f7b803a7",
+      "metadata": {
+        "sha": "9080a3534b3f755d5386b1de3cef1886f7b803a7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0dc4a48bd5ab216f5256be6d63b4cac7ac365e8d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover misconduct report and review history",
+      "occurred_at": "2026-10-29T13:29:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0dc4a48bd5ab216f5256be6d63b4cac7ac365e8d",
+      "metadata": {
+        "sha": "0dc4a48bd5ab216f5256be6d63b4cac7ac365e8d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fe3fdf713535c85c270238a0c80f5a6c6261abfe",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: run MCP worker diagnostic integration coverage",
+      "occurred_at": "2026-10-29T13:29:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fe3fdf713535c85c270238a0c80f5a6c6261abfe",
+      "metadata": {
+        "sha": "fe3fdf713535c85c270238a0c80f5a6c6261abfe"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:dbe1b470c1a27eaf6f35101caa84e5ef46d221e4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: add evidence-aware misconduct reporting",
+      "occurred_at": "2026-10-29T13:29:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/dbe1b470c1a27eaf6f35101caa84e5ef46d221e4",
+      "metadata": {
+        "sha": "dbe1b470c1a27eaf6f35101caa84e5ef46d221e4"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:02b555e693e41872fd2ccfae67f21ca5ee6094f3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: simplify MCP diagnostic persistence assertions",
+      "occurred_at": "2026-10-29T13:29:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/02b555e693e41872fd2ccfae67f21ca5ee6094f3",
+      "metadata": {
+        "sha": "02b555e693e41872fd2ccfae67f21ca5ee6094f3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:079239332fc4642f6668e344e4dd06288670d70f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover MCP diagnostic execution and persisted outcomes",
+      "occurred_at": "2026-10-29T13:29:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/079239332fc4642f6668e344e4dd06288670d70f",
+      "metadata": {
+        "sha": "079239332fc4642f6668e344e4dd06288670d70f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:53:2026-10-29T13:24:33Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: tactical marketplace, PlugHub and Beacon components",
+      "occurred_at": "2026-10-29T13:24:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/53",
+      "metadata": {
+        "number": 53,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:73cd8392edd3061bfbddbd47314374666033c418",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: tactical marketplace, PlugHub and Beacon components (#53)",
+      "occurred_at": "2026-10-29T13:24:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/73cd8392edd3061bfbddbd47314374666033c418",
+      "metadata": {
+        "sha": "73cd8392edd3061bfbddbd47314374666033c418"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e43f9675684c2a26678772e8484ffaf6defb063b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test active statement date normalization",
+      "occurred_at": "2026-10-29T13:23:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e43f9675684c2a26678772e8484ffaf6defb063b",
+      "metadata": {
+        "sha": "e43f9675684c2a26678772e8484ffaf6defb063b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:4cbea2a2527a2668f78de655174668ffef55bd57",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Align date tests with active app API",
+      "occurred_at": "2026-10-29T13:22:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/4cbea2a2527a2668f78de655174668ffef55bd57",
+      "metadata": {
+        "sha": "4cbea2a2527a2668f78de655174668ffef55bd57"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:ce5b5a4f1fbd4ba385e1f20fc8ed772449817947",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test active statement date normalizer",
+      "occurred_at": "2026-10-29T13:22:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/ce5b5a4f1fbd4ba385e1f20fc8ed772449817947",
+      "metadata": {
+        "sha": "ce5b5a4f1fbd4ba385e1f20fc8ed772449817947"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:0df2159f59aadcbd9daf4ef9325c198e5a9c7624",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix active statement date normalization",
+      "occurred_at": "2026-10-29T13:22:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/0df2159f59aadcbd9daf4ef9325c198e5a9c7624",
+      "metadata": {
+        "sha": "0df2159f59aadcbd9daf4ef9325c198e5a9c7624"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e6e4a56ff6963240d914e28090ff6ec8eec8ad7c",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test CSV quoted fields and comma-safe parsing",
+      "occurred_at": "2026-10-29T13:21:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e6e4a56ff6963240d914e28090ff6ec8eec8ad7c",
+      "metadata": {
+        "sha": "e6e4a56ff6963240d914e28090ff6ec8eec8ad7c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:cc3acdcf9d430731239ee965ae9099e81840c906",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Repair CSV statement parsing with quoted fields",
+      "occurred_at": "2026-10-29T13:21:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/cc3acdcf9d430731239ee965ae9099e81840c906",
+      "metadata": {
+        "sha": "cc3acdcf9d430731239ee965ae9099e81840c906"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b3bf60e76c076abffe53fd1e357806f1b3ba2db0",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Run statement date regression tests",
+      "occurred_at": "2026-10-29T13:21:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b3bf60e76c076abffe53fd1e357806f1b3ba2db0",
+      "metadata": {
+        "sha": "b3bf60e76c076abffe53fd1e357806f1b3ba2db0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e931cfde2e9b4fcdacf8b4d4c6389c1fe1945139",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test statement dates in Nigeria timezone",
+      "occurred_at": "2026-10-29T13:20:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e931cfde2e9b4fcdacf8b4d4c6389c1fe1945139",
+      "metadata": {
+        "sha": "e931cfde2e9b4fcdacf8b4d4c6389c1fe1945139"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b3edf7997bbf83ee344dfcb8cc1a3072c8fa1f3e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Preserve statement calendar dates across timezones",
+      "occurred_at": "2026-10-29T13:20:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b3edf7997bbf83ee344dfcb8cc1a3072c8fa1f3e",
+      "metadata": {
+        "sha": "b3edf7997bbf83ee344dfcb8cc1a3072c8fa1f3e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:c899ddb357146789db80fb6dd34f324839791c18",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard repeat demo-bank sync against duplicates",
+      "occurred_at": "2026-10-29T13:20:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/c899ddb357146789db80fb6dd34f324839791c18",
+      "metadata": {
+        "sha": "c899ddb357146789db80fb6dd34f324839791c18"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:2f6ecdd50463ad6af8db30ef28d8098d9786a5af",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Make demo bank sync idempotent",
+      "occurred_at": "2026-10-29T13:19:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/2f6ecdd50463ad6af8db30ef28d8098d9786a5af",
+      "metadata": {
+        "sha": "2f6ecdd50463ad6af8db30ef28d8098d9786a5af"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9afe1b60d5ecf60dd0c24aa719f9688f4a818372",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: include worker lifecycle integration coverage",
+      "occurred_at": "2026-10-29T13:19:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9afe1b60d5ecf60dd0c24aa719f9688f4a818372",
+      "metadata": {
+        "sha": "9afe1b60d5ecf60dd0c24aa719f9688f4a818372"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:368f1bd6f47ec4f7b395cb741ee0073bb22a8893",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover persisted worker lifecycle and retry recovery",
+      "occurred_at": "2026-10-29T13:19:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/368f1bd6f47ec4f7b395cb741ee0073bb22a8893",
+      "metadata": {
+        "sha": "368f1bd6f47ec4f7b395cb741ee0073bb22a8893"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:741ea8cbbaae3a52200effb76eb5ca0699f5a59d",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test malformed Mono transaction rejection",
+      "occurred_at": "2026-10-29T13:19:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/741ea8cbbaae3a52200effb76eb5ca0699f5a59d",
+      "metadata": {
+        "sha": "741ea8cbbaae3a52200effb76eb5ca0699f5a59d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:ecea0d585b4e1e5b505ae686740ba0f02db63f9a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Skip malformed Mono transaction records",
+      "occurred_at": "2026-10-29T13:19:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/ecea0d585b4e1e5b505ae686740ba0f02db63f9a",
+      "metadata": {
+        "sha": "ecea0d585b4e1e5b505ae686740ba0f02db63f9a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:53490390642a349b7966d6c3f916f0dff7f1cd3a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: export NPC routine resolution API",
+      "occurred_at": "2026-10-29T13:19:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/53490390642a349b7966d6c3f916f0dff7f1cd3a",
+      "metadata": {
+        "sha": "53490390642a349b7966d6c3f916f0dff7f1cd3a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0a613799e62e78fda21fd6e7e493c3b9c5ac9ec0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: align routine disruption expectations",
+      "occurred_at": "2026-10-29T13:19:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0a613799e62e78fda21fd6e7e493c3b9c5ac9ec0",
+      "metadata": {
+        "sha": "0a613799e62e78fda21fd6e7e493c3b9c5ac9ec0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:028c4aade7d57ae8b8af1f1958595f3fdeda363a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard against malformed bank sync payloads",
+      "occurred_at": "2026-10-29T13:19:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/028c4aade7d57ae8b8af1f1958595f3fdeda363a",
+      "metadata": {
+        "sha": "028c4aade7d57ae8b8af1f1958595f3fdeda363a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b6794e75b9138d5557b54f5321edaa53751c905e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fail closed on malformed Mono sync payloads",
+      "occurred_at": "2026-10-29T13:18:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b6794e75b9138d5557b54f5321edaa53751c905e",
+      "metadata": {
+        "sha": "b6794e75b9138d5557b54f5321edaa53751c905e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f519be2d6e9a8599801245fb2bde4fe815d9412e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: prioritize routine integration in engine roadmap",
+      "occurred_at": "2026-10-29T13:18:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f519be2d6e9a8599801245fb2bde4fe815d9412e",
+      "metadata": {
+        "sha": "f519be2d6e9a8599801245fb2bde4fe815d9412e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cc64b0c47e6e5c0b060f6d2e55eaea664a66141a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: add persistent NPC routine module to README",
+      "occurred_at": "2026-10-29T13:18:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cc64b0c47e6e5c0b060f6d2e55eaea664a66141a",
+      "metadata": {
+        "sha": "cc64b0c47e6e5c0b060f6d2e55eaea664a66141a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7102dfa3415d98f017e523c18bf95a088be75b49",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: specify persistent NPC routine resolution",
+      "occurred_at": "2026-10-29T13:18:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7102dfa3415d98f017e523c18bf95a088be75b49",
+      "metadata": {
+        "sha": "7102dfa3415d98f017e523c18bf95a088be75b49"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cf8a045b40071fbcb270315165a020d0363d6b4c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover deterministic routine disruption outcomes",
+      "occurred_at": "2026-10-29T13:18:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cf8a045b40071fbcb270315165a020d0363d6b4c",
+      "metadata": {
+        "sha": "cf8a045b40071fbcb270315165a020d0363d6b4c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:25e22a765841c92330982f02cbc50541baefb999",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: add disruption-aware persistent NPC routines",
+      "occurred_at": "2026-10-29T13:18:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/25e22a765841c92330982f02cbc50541baefb999",
+      "metadata": {
+        "sha": "25e22a765841c92330982f02cbc50541baefb999"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0d86dd931ab6d5fa87111033db6ab5ba50579893",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "ci: run Playwright end-to-end tests",
+      "occurred_at": "2026-10-29T13:18:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0d86dd931ab6d5fa87111033db6ab5ba50579893",
+      "metadata": {
+        "sha": "0d86dd931ab6d5fa87111033db6ab5ba50579893"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:655c25e0ec0f69ef6d5a24c97aeb8563ab7219bb",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard bank reconciliation diagnostics",
+      "occurred_at": "2026-10-29T13:15:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/655c25e0ec0f69ef6d5a24c97aeb8563ab7219bb",
+      "metadata": {
+        "sha": "655c25e0ec0f69ef6d5a24c97aeb8563ab7219bb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:5e4ecb3ec7e58e313e30760fdc83af125c86247c",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Expose bank balance mismatches in diagnostics",
+      "occurred_at": "2026-10-29T13:15:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/5e4ecb3ec7e58e313e30760fdc83af125c86247c",
+      "metadata": {
+        "sha": "5e4ecb3ec7e58e313e30760fdc83af125c86247c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:095762ac49e3bc2d052d61b88acfd76467e8370f",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test posted-only financial summaries",
+      "occurred_at": "2026-10-29T13:15:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/095762ac49e3bc2d052d61b88acfd76467e8370f",
+      "metadata": {
+        "sha": "095762ac49e3bc2d052d61b88acfd76467e8370f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:098d6e38f8b306475f2a9efd44c7db2a88fa2f9c",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Align financial summaries with posted bank movements",
+      "occurred_at": "2026-10-29T13:14:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/098d6e38f8b306475f2a9efd44c7db2a88fa2f9c",
+      "metadata": {
+        "sha": "098d6e38f8b306475f2a9efd44c7db2a88fa2f9c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:52:2026-10-29T13:14:41Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street & Sovereign Ore visual foundation phase 1",
+      "occurred_at": "2026-10-29T13:14:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/52",
+      "metadata": {
+        "number": 52,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c14fb2786817e566c6087e567774597b5b4d7acd",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: Street & Sovereign Ore visual foundation phase 1 (#52)",
+      "occurred_at": "2026-10-29T13:14:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c14fb2786817e566c6087e567774597b5b4d7acd",
+      "metadata": {
+        "sha": "c14fb2786817e566c6087e567774597b5b4d7acd"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 4,
+    "failures": []
+  }
+}
