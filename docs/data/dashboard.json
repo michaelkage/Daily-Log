@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:25:30.170Z",
+  "generated_at": "2026-12-24T16:22:55.825Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 9930,
-    "commit": 9576,
+    "total": 9931,
+    "commit": 9577,
     "pull_request": 352,
     "issue": 0,
     "release": 2
@@ -54,7 +54,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 182
+      "count": 183
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -103,17 +103,44 @@
   ],
   "events": [
     {
-      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T15:25:16Z",
+      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T16:22:42Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Polish Campus Plug navigation, marketplace and motion",
+      "occurred_at": "2026-12-24T16:22:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
+      "metadata": {
+        "number": 146,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T16:22:41Z",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
-      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–2",
-      "occurred_at": "2026-12-24T15:25:16Z",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–3",
+      "occurred_at": "2026-12-24T16:22:41Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
         "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:fdd5893fc746456da5b2f9f329660d35d88aa33e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: surface meaningful repository momentum declines",
+      "occurred_at": "2026-12-24T16:22:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/fdd5893fc746456da5b2f9f329660d35d88aa33e",
+      "metadata": {
+        "sha": "fdd5893fc746456da5b2f9f329660d35d88aa33e"
       }
     },
     {
@@ -140,20 +167,6 @@
       "url": "https://github.com/michaelkage/Daily-Log/commit/52684b9055de4f7a0968b86d3afb9e4f3e148a49",
       "metadata": {
         "sha": "52684b9055de4f7a0968b86d3afb9e4f3e148a49"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T15:22:39Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Polish Campus Plug navigation, marketplace and motion",
-      "occurred_at": "2026-12-24T15:22:39Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
-      "metadata": {
-        "number": 146,
-        "action": "Updated"
       }
     },
     {
@@ -6685,25 +6698,12 @@
       "metadata": {
         "sha": "8aa41d130ee4e8d3cbc9485e80241e617e414c08"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:f5d4df76fc2b8e6f8ca6a1c120143a0e1045ac49",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Keep release discovery lightweight",
-      "occurred_at": "2026-12-17T08:36:15Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/f5d4df76fc2b8e6f8ca6a1c120143a0e1045ac49",
-      "metadata": {
-        "sha": "f5d4df76fc2b8e6f8ca6a1c120143a0e1045ac49"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T15:25:21.192Z",
+    "latest_snapshot_at": "2026-12-24T16:22:46.616Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
