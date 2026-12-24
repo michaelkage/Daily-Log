@@ -27,8 +27,8 @@ test("activity dashboard loads modular first-party assets", () => {
   assert.ok(dashboardStyles.includes("prefers-reduced-motion:reduce"));
 });
 
-test("activity dashboard exposes all activity streams and accessible discovery controls", () => {
-  for (const id of ["commits-list", "prs-list", "issues-list", "releases-list", "activity-feed", "activity-timeline", "activity-search", "activity-type", "activity-repository"]) {
+test("activity dashboard exposes curated project activity and accessible discovery controls", () => {
+  for (const id of ["recent-activity", "project-highlights", "activity-timeline", "activity-search", "activity-type", "activity-repository", "load-more", "timeline-count"]) {
     assert.ok(dashboard.includes('id="' + id + '"'), "missing dashboard region: " + id);
   }
   assert.match(dashboardScript, /\.\/data\/dashboard\.json/);
