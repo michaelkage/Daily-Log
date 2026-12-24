@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:21:53.022Z",
+  "generated_at": "2026-12-24T19:28:03.017Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,52 +9,52 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10093,
-    "commit": 9678,
-    "pull_request": 413,
+    "total": 11468,
+    "commit": 10860,
+    "pull_request": 606,
     "issue": 0,
     "release": 2
   },
   "by_repository": [
     {
       "repository": "michaelkage/Axiom",
-      "count": 2085
+      "count": 2114
     },
     {
       "repository": "michaelkage/Life-Itself",
-      "count": 2066
-    },
-    {
-      "repository": "michaelkage/OmniRoute",
-      "count": 1666
-    },
-    {
-      "repository": "michaelkage/DimdianChatbot",
-      "count": 1401
+      "count": 2073
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 795
+      "count": 2032
+    },
+    {
+      "repository": "michaelkage/OmniRoute",
+      "count": 1664
+    },
+    {
+      "repository": "michaelkage/DimdianChatbot",
+      "count": 1414
     },
     {
       "repository": "michaelkage/VibeStore",
-      "count": 617
+      "count": 626
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 519
+      "count": 586
     },
     {
       "repository": "michaelkage/ForgeOS",
-      "count": 254
+      "count": 249
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 223
+      "count": 234
     },
     {
       "repository": "michaelkage/DropKeep",
-      "count": 187
+      "count": 188
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -62,7 +62,7 @@
     },
     {
       "repository": "michaelkage/NETWATCH",
-      "count": 58
+      "count": 61
     },
     {
       "repository": "michaelkage/DadPay",
@@ -77,12 +77,12 @@
       "count": 26
     },
     {
-      "repository": "michaelkage/Terranova",
-      "count": 16
+      "repository": "michaelkage/autonomous-media-network",
+      "count": 19
     },
     {
-      "repository": "michaelkage/autonomous-media-network",
-      "count": 14
+      "repository": "michaelkage/Terranova",
+      "count": 16
     },
     {
       "repository": "michaelkage/unilag-watcher",
@@ -102,6 +102,32 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:61df2f0e4eef459f05c75baa4bca771588d7662f",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore: request attribution-aware 90-day activity backfill",
+      "occurred_at": "2026-12-24T19:23:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/61df2f0e4eef459f05c75baa4bca771588d7662f",
+      "metadata": {
+        "sha": "61df2f0e4eef459f05c75baa4bca771588d7662f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3605b3e7433af50791cf7a8c0beabdf83ff67167",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: guard production workflows and document recovery readiness",
+      "occurred_at": "2026-12-24T19:22:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3605b3e7433af50791cf7a8c0beabdf83ff67167",
+      "metadata": {
+        "sha": "3605b3e7433af50791cf7a8c0beabdf83ff67167"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:f2961bff098403b61a46f453f42baae6f3887067",
       "type": "commit",
@@ -3941,7 +3967,7 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:4:2026-12-23T20:10:17Z",
+      "id": "michaelkage/DadPay:pull_request:40480614177",
       "type": "pull_request",
       "repository": "michaelkage/DadPay",
       "owner": "michaelkage",
@@ -3968,20 +3994,6 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:3:2026-12-23T20:05:31Z",
-      "type": "pull_request",
-      "repository": "michaelkage/DadPay",
-      "owner": "michaelkage",
-      "title": "Improve DadPay UX, accessibility hierarchy and landing page",
-      "occurred_at": "2026-12-23T20:05:31Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/DadPay/pull/3",
-      "metadata": {
-        "number": 3,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/DadPay:commit:4bda82f7ff53cfba17b540b39dcfef5931e2e7f3",
       "type": "commit",
       "repository": "michaelkage/DadPay",
@@ -3995,12 +4007,26 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:2:2026-12-23T19:49:39Z",
+      "id": "michaelkage/DadPay:pull_request:40479695406",
+      "type": "pull_request",
+      "repository": "michaelkage/DadPay",
+      "owner": "michaelkage",
+      "title": "Improve DadPay UX, accessibility hierarchy and landing page",
+      "occurred_at": "2026-12-23T20:02:12Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DadPay/pull/3",
+      "metadata": {
+        "number": 3,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/DadPay:pull_request:40477903634",
       "type": "pull_request",
       "repository": "michaelkage/DadPay",
       "owner": "michaelkage",
       "title": "Redesign DadPay landing page with a real icon system",
-      "occurred_at": "2026-12-23T19:49:39Z",
+      "occurred_at": "2026-12-23T19:46:05Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/DadPay/pull/2",
       "metadata": {
@@ -4035,20 +4061,6 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:1:2026-12-23T19:22:29Z",
-      "type": "pull_request",
-      "repository": "michaelkage/DadPay",
-      "owner": "michaelkage",
-      "title": "DadPay: transparent docs, landing page and Android diagnostics improvements",
-      "occurred_at": "2026-12-23T19:22:29Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/DadPay/pull/1",
-      "metadata": {
-        "number": 1,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/DadPay:commit:30ff6b1ae675f65fced1e77da891c0442c66c836",
       "type": "commit",
       "repository": "michaelkage/DadPay",
@@ -4059,6 +4071,20 @@
       "url": "https://github.com/michaelkage/DadPay/commit/30ff6b1ae675f65fced1e77da891c0442c66c836",
       "metadata": {
         "sha": "30ff6b1ae675f65fced1e77da891c0442c66c836"
+      }
+    },
+    {
+      "id": "michaelkage/DadPay:pull_request:40474832314",
+      "type": "pull_request",
+      "repository": "michaelkage/DadPay",
+      "owner": "michaelkage",
+      "title": "DadPay: transparent docs, landing page and Android diagnostics improvements",
+      "occurred_at": "2026-12-23T19:18:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DadPay/pull/1",
+      "metadata": {
+        "number": 1,
+        "action": "Merged"
       }
     },
     {
@@ -6311,7 +6337,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:110:2026-12-23T13:02:20Z",
+      "id": "michaelkage/campus-plug67:pull_request:40428421536",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -6429,7 +6455,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:109:2026-12-23T13:00:08Z",
+      "id": "michaelkage/campus-plug67:pull_request:40428155775",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -6443,7 +6469,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:108:2026-12-23T13:00:06Z",
+      "id": "michaelkage/campus-plug67:pull_request:40428152259",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -6587,35 +6613,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:105:2026-12-23T12:57:24Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "refactor(data): centralize application query runtime",
-      "occurred_at": "2026-12-23T12:57:24Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/105",
-      "metadata": {
-        "number": 105,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:103:2026-12-23T12:57:01Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Harden offline escrow handoff against legacy QR bypass",
-      "occurred_at": "2026-12-23T12:57:01Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/103",
-      "metadata": {
-        "number": 103,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:107:2026-12-23T12:57:00Z",
+      "id": "michaelkage/campus-plug67:pull_request:40427770363",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -6655,7 +6653,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:106:2026-12-23T12:56:00Z",
+      "id": "michaelkage/campus-plug67:pull_request:40427646942",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -6711,7 +6709,7 @@
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:21:44.556Z",
+    "latest_snapshot_at": "2026-12-24T19:27:54.943Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
