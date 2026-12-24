@@ -72,9 +72,17 @@ if (entry || results.length > 0) {
     if (!template) throw new Error("template.md is missing.");
     const tree = await getTree();
     if (tree.truncated) throw new Error("Git tree response was truncated; refusing to calculate an incorrect day number.");
-    const dates = (tree.tree ?? [])
-      .map((item) => item.path.match(/^logs\/\d{4}\/\d{2}\/(\d{4}-\d{2}-\d{2})\.md$/)?.[1])
-      .filter(Boolean);
+    const dates = (tree.tree ?? []).map((item) => {
+      const [root, yearPart, monthPart, filename, ...extra] = item.path.split("/");
+      const datePart = filename?.slice(0, -3);
+      const isDigits = (value, length) => typeof value === "string" && value.length === length &&
+        [...value].every((character) => character >= "0" && character <= "9");
+      return root === "logs" && extra.length === 0 && filename?.endsWith(".md") &&
+        isDigits(yearPart, 4) && isDigits(monthPart, 2) &&
+        datePart?.length === 10 && datePart[4] === "-" && datePart[7] === "-" &&
+        isDigits(datePart.slice(0, 4), 4) && isDigits(datePart.slice(5, 7), 2) &&
+        isDigits(datePart.slice(8, 10), 2) ? datePart : null;
+    }).filter(Boolean);
     content = template.content
       .replaceAll("{{DATE}}", date)
       .replaceAll("{{DAY_NUMBER}}", String(dates.length + 1))
