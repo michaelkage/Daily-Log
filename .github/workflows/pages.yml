@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Daily log automation"]
+    workflows: ["Daily log automation", "Historical activity backfill"]
     types: [completed]
     branches: [main]
 
