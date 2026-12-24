@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:36:50.851Z",
+  "generated_at": "2026-12-24T19:26:34.542Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-11-21T23:00:00.000Z",
     "until": "2026-11-22T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 195,
+  "total_events": 243,
   "events": [
     {
       "id": "michaelkage/ForgeOS:commit:c5ff06d9b20a904297478d6ed0a884e8bed487a3",
@@ -530,6 +530,101 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:36938246471",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:54:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36938244811",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:54:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bf4bc3391040e93c8659879a13452ed3181f3114",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(search): correct exported query normalizer",
+      "occurred_at": "2026-11-22T17:54:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bf4bc3391040e93c8659879a13452ed3181f3114",
+      "metadata": {
+        "sha": "bf4bc3391040e93c8659879a13452ed3181f3114"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36938206163",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:53:45Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36938204562",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:53:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:aa177721879c4b52f6476cb9f36b961d82f3be36",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(marketplace): describe full-text search scope",
+      "occurred_at": "2026-11-22T17:53:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/aa177721879c4b52f6476cb9f36b961d82f3be36",
+      "metadata": {
+        "sha": "aa177721879c4b52f6476cb9f36b961d82f3be36"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4648037a234fd578f3cb104d40ce0be92cb657a4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(db): set marketplace search migration timestamp",
+      "occurred_at": "2026-11-22T17:53:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4648037a234fd578f3cb104d40ce0be92cb657a4",
+      "metadata": {
+        "sha": "4648037a234fd578f3cb104d40ce0be92cb657a4"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:2139735edb21f47567b5ee502d9628af8f226b80",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -540,6 +635,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/2139735edb21f47567b5ee502d9628af8f226b80",
       "metadata": {
         "sha": "2139735edb21f47567b5ee502d9628af8f226b80"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3900c3cc9b75d1b91ae9df66093040ecb705040b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(db): correct marketplace search migration timestamp",
+      "occurred_at": "2026-11-22T17:53:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3900c3cc9b75d1b91ae9df66093040ecb705040b",
+      "metadata": {
+        "sha": "3900c3cc9b75d1b91ae9df66093040ecb705040b"
       }
     },
     {
@@ -556,6 +664,47 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:36938153649",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:52:38Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36938152061",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:52:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9bbe4d56dbe4b957c38cf270541037b27d15b97b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(marketplace): reconcile realtime events against server filters",
+      "occurred_at": "2026-11-22T17:52:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9bbe4d56dbe4b957c38cf270541037b27d15b97b",
+      "metadata": {
+        "sha": "9bbe4d56dbe4b957c38cf270541037b27d15b97b"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:33a45acd00a003d1bcc9f63ab5a8081cc961f5fb",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -569,6 +718,71 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:6d353b19e87e3163542cb6b8700670611b18747a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(db): add indexed marketplace full-text search",
+      "occurred_at": "2026-11-22T17:51:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6d353b19e87e3163542cb6b8700670611b18747a",
+      "metadata": {
+        "sha": "6d353b19e87e3163542cb6b8700670611b18747a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:498e7a4e58ecb868baa8df39ced2157e818c2e09",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(db): add generated listing search vector",
+      "occurred_at": "2026-11-22T17:51:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/498e7a4e58ecb868baa8df39ced2157e818c2e09",
+      "metadata": {
+        "sha": "498e7a4e58ecb868baa8df39ced2157e818c2e09"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4a23124a209fc6855167001680754dd74b53390b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(search): cover normalized full-text queries",
+      "occurred_at": "2026-11-22T17:51:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4a23124a209fc6855167001680754dd74b53390b",
+      "metadata": {
+        "sha": "4a23124a209fc6855167001680754dd74b53390b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bbbdf37590e37d6c3b077921855c9f382264181e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(search): normalize whitespace correctly",
+      "occurred_at": "2026-11-22T17:51:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bbbdf37590e37d6c3b077921855c9f382264181e",
+      "metadata": {
+        "sha": "bbbdf37590e37d6c3b077921855c9f382264181e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bfa09c22ad53bdb7f4a174e7b7a50ba7cc73623c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(search): index listing titles and descriptions",
+      "occurred_at": "2026-11-22T17:51:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bfa09c22ad53bdb7f4a174e7b7a50ba7cc73623c",
+      "metadata": {
+        "sha": "bfa09c22ad53bdb7f4a174e7b7a50ba7cc73623c"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:0de601860eb174fa9b99b503de269f12464d2c0b",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -579,6 +793,125 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/0de601860eb174fa9b99b503de269f12464d2c0b",
       "metadata": {
         "sha": "0de601860eb174fa9b99b503de269f12464d2c0b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36938018313",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:49:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36938016743",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement server-side discovery search",
+      "occurred_at": "2026-11-22T17:49:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/109",
+      "metadata": {
+        "number": 109,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:42494a54be7280316006a75198f2d0af6a554a94",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(marketplace): reset pagination when clearing filters",
+      "occurred_at": "2026-11-22T17:49:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/42494a54be7280316006a75198f2d0af6a554a94",
+      "metadata": {
+        "sha": "42494a54be7280316006a75198f2d0af6a554a94"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bb713856711237a4d0e0d83c8a310c73d55a2911",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(marketplace): cover literal search escaping",
+      "occurred_at": "2026-11-22T17:49:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bb713856711237a4d0e0d83c8a310c73d55a2911",
+      "metadata": {
+        "sha": "bb713856711237a4d0e0d83c8a310c73d55a2911"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:df0a958e600a4c4a8e56ed318a07ac3e92fd598c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(marketplace): expose literal search escaping",
+      "occurred_at": "2026-11-22T17:49:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/df0a958e600a4c4a8e56ed318a07ac3e92fd598c",
+      "metadata": {
+        "sha": "df0a958e600a4c4a8e56ed318a07ac3e92fd598c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4f8db1cdeb844bc60acf7c9a9e44e688012bc25d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement bounded server-side discovery search",
+      "occurred_at": "2026-11-22T17:48:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4f8db1cdeb844bc60acf7c9a9e44e688012bc25d",
+      "metadata": {
+        "sha": "4f8db1cdeb844bc60acf7c9a9e44e688012bc25d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6d1c1e09bd31e780cb7ed502907cbe8d7204500f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement bounded server-side discovery search",
+      "occurred_at": "2026-11-22T17:48:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6d1c1e09bd31e780cb7ed502907cbe8d7204500f",
+      "metadata": {
+        "sha": "6d1c1e09bd31e780cb7ed502907cbe8d7204500f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a8ae7d16b5615cf2cee23ebd6e729f4e37471658",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement bounded server-side discovery search",
+      "occurred_at": "2026-11-22T17:48:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a8ae7d16b5615cf2cee23ebd6e729f4e37471658",
+      "metadata": {
+        "sha": "a8ae7d16b5615cf2cee23ebd6e729f4e37471658"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4d08a1739e6dca1509ab53e1d3f468f1ee1e7226",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): implement bounded server-side discovery search",
+      "occurred_at": "2026-11-22T17:48:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4d08a1739e6dca1509ab53e1d3f468f1ee1e7226",
+      "metadata": {
+        "sha": "4d08a1739e6dca1509ab53e1d3f468f1ee1e7226"
       }
     },
     {
@@ -1154,6 +1487,34 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:36936137623",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(marketplace): centralize listing data and realtime cache",
+      "occurred_at": "2026-11-22T17:10:40Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/108",
+      "metadata": {
+        "number": 108,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36936136146",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(marketplace): centralize listing data and realtime cache",
+      "occurred_at": "2026-11-22T17:10:38Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/108",
+      "metadata": {
+        "number": 108,
+        "action": "Closed"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:77f54b701b43b5b8a163792cde63f9eb5902b917",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1177,6 +1538,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/c4d3c76ee41ec3e5e005635e01feff3c1bfb1282",
       "metadata": {
         "sha": "c4d3c76ee41ec3e5e005635e01feff3c1bfb1282"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:621c68622ee8a7fdda8e1db10ddf422e314ee532",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(marketplace): restore statement boundary in listing checkout",
+      "occurred_at": "2026-11-22T17:10:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/621c68622ee8a7fdda8e1db10ddf422e314ee532",
+      "metadata": {
+        "sha": "621c68622ee8a7fdda8e1db10ddf422e314ee532"
       }
     },
     {
@@ -1216,6 +1590,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/8a540e3e0a94f9e3c0040090a7cbb022f56ae4ec",
       "metadata": {
         "sha": "8a540e3e0a94f9e3c0040090a7cbb022f56ae4ec"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c23945b54bd7ef49edc1dcbb0f6e53ff4224f297",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(marketplace): import listing fixture type from repository contract",
+      "occurred_at": "2026-11-22T17:09:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c23945b54bd7ef49edc1dcbb0f6e53ff4224f297",
+      "metadata": {
+        "sha": "c23945b54bd7ef49edc1dcbb0f6e53ff4224f297"
       }
     },
     {
@@ -1336,6 +1723,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:9fb5a0a2687c7c1fdbcad613eb6334b7992928f0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(marketplace): use shared listing detail repository",
+      "occurred_at": "2026-11-22T17:08:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9fb5a0a2687c7c1fdbcad613eb6334b7992928f0",
+      "metadata": {
+        "sha": "9fb5a0a2687c7c1fdbcad613eb6334b7992928f0"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:0ac87d1e7a189e6adc86e0968b316cb4b8ba43c8",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1346,6 +1746,58 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/0ac87d1e7a189e6adc86e0968b316cb4b8ba43c8",
       "metadata": {
         "sha": "0ac87d1e7a189e6adc86e0968b316cb4b8ba43c8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9410c2354f8283117ab800a0de5c51fc0bee51ab",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(profiles): include public listing badge projection",
+      "occurred_at": "2026-11-22T17:07:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9410c2354f8283117ab800a0de5c51fc0bee51ab",
+      "metadata": {
+        "sha": "9410c2354f8283117ab800a0de5c51fc0bee51ab"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0f76b6f14cb3a756564221a99c16d30f5ee2fbca",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(data): centralize legacy listing detail cache key",
+      "occurred_at": "2026-11-22T17:07:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0f76b6f14cb3a756564221a99c16d30f5ee2fbca",
+      "metadata": {
+        "sha": "0f76b6f14cb3a756564221a99c16d30f5ee2fbca"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:cff9b18283615a88eaaa5ea85ea90aa53c5b0c2a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): add cached listing detail hook",
+      "occurred_at": "2026-11-22T17:07:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/cff9b18283615a88eaaa5ea85ea90aa53c5b0c2a",
+      "metadata": {
+        "sha": "cff9b18283615a88eaaa5ea85ea90aa53c5b0c2a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d47fb0c63cead12bce8a93d17159b792421732ec",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): centralize listing detail reads",
+      "occurred_at": "2026-11-22T17:07:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d47fb0c63cead12bce8a93d17159b792421732ec",
+      "metadata": {
+        "sha": "d47fb0c63cead12bce8a93d17159b792421732ec"
       }
     },
     {
@@ -1479,6 +1931,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:2a5e763721dda41f4d91e6110845e86f4becadc0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style(marketplace): ensure canonical trailing newline",
+      "occurred_at": "2026-11-22T17:06:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2a5e763721dda41f4d91e6110845e86f4becadc0",
+      "metadata": {
+        "sha": "2a5e763721dda41f4d91e6110845e86f4becadc0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2f272589f0d93b2eaf3bdbeb417eee55ae4bfe82",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(database): declare listing seller relationship for typed marketplace joins",
+      "occurred_at": "2026-11-22T17:06:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2f272589f0d93b2eaf3bdbeb417eee55ae4bfe82",
+      "metadata": {
+        "sha": "2f272589f0d93b2eaf3bdbeb417eee55ae4bfe82"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:b9e911bb4e37a925c5a4cb00ae058dafb9b3bd7a",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1515,6 +1993,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/d8319de0724468fef2e7dd2ffa297dc30c5d25c1",
       "metadata": {
         "sha": "d8319de0724468fef2e7dd2ffa297dc30c5d25c1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a873d6b00f932bbf370af5edefab706722364f81",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(marketplace): include listing location trust and rental fields",
+      "occurred_at": "2026-11-22T17:05:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a873d6b00f932bbf370af5edefab706722364f81",
+      "metadata": {
+        "sha": "a873d6b00f932bbf370af5edefab706722364f81"
       }
     },
     {
@@ -1557,6 +2048,45 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:45103f920ece06866d88ab4c61ac765b9e7af403",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(marketplace): export pure cache helpers from isolated module",
+      "occurred_at": "2026-11-22T17:04:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/45103f920ece06866d88ab4c61ac765b9e7af403",
+      "metadata": {
+        "sha": "45103f920ece06866d88ab4c61ac765b9e7af403"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2bab5b33832b4efa3cb7d9b3e955c29f2d7d38c8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(marketplace): keep cache tests independent of runtime credentials",
+      "occurred_at": "2026-11-22T17:04:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2bab5b33832b4efa3cb7d9b3e955c29f2d7d38c8",
+      "metadata": {
+        "sha": "2bab5b33832b4efa3cb7d9b3e955c29f2d7d38c8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b84de7069cb158d235e091d7220897467de3fd27",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(marketplace): isolate pure listing cache reconciliation",
+      "occurred_at": "2026-11-22T17:04:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b84de7069cb158d235e091d7220897467de3fd27",
+      "metadata": {
+        "sha": "b84de7069cb158d235e091d7220897467de3fd27"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:a6b0c3f4691066cf7bd3b4cc2eb54e1477ed1ae9",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1567,6 +2097,45 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/a6b0c3f4691066cf7bd3b4cc2eb54e1477ed1ae9",
       "metadata": {
         "sha": "a6b0c3f4691066cf7bd3b4cc2eb54e1477ed1ae9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:97dc2d6f9065c2b15162dcf242d63a6ca08569f5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style(marketplace): restore JSX formatting after feed migration",
+      "occurred_at": "2026-11-22T17:04:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/97dc2d6f9065c2b15162dcf242d63a6ca08569f5",
+      "metadata": {
+        "sha": "97dc2d6f9065c2b15162dcf242d63a6ca08569f5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5869bd1ff22cde715377f553bd39f383a6c36512",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(marketplace): keep repository integration valid in JSX module",
+      "occurred_at": "2026-11-22T17:04:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5869bd1ff22cde715377f553bd39f383a6c36512",
+      "metadata": {
+        "sha": "5869bd1ff22cde715377f553bd39f383a6c36512"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e89312b08bafd2783bd0d07b4f33d217734f1bdf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(marketplace): declare personal listing filter option",
+      "occurred_at": "2026-11-22T17:04:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e89312b08bafd2783bd0d07b4f33d217734f1bdf",
+      "metadata": {
+        "sha": "e89312b08bafd2783bd0d07b4f33d217734f1bdf"
       }
     },
     {
@@ -1583,6 +2152,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:78c10543be1f33cf202f7b12554bd6545cdd1e1b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(marketplace): use centralized listing repository and reconcile realtime cache",
+      "occurred_at": "2026-11-22T17:03:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/78c10543be1f33cf202f7b12554bd6545cdd1e1b",
+      "metadata": {
+        "sha": "78c10543be1f33cf202f7b12554bd6545cdd1e1b"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:340b1d3b7bc96174fbf8c32f8d2debe7e165a4db",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1596,6 +2178,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:43d185995631cce759ba820aa3af1edffe8457c4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(marketplace): preserve canonical marketplace feed cache key",
+      "occurred_at": "2026-11-22T17:03:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/43d185995631cce759ba820aa3af1edffe8457c4",
+      "metadata": {
+        "sha": "43d185995631cce759ba820aa3af1edffe8457c4"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:39e44c49f1fabedc805cba0a73990402b11418df",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1606,6 +2201,45 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/39e44c49f1fabedc805cba0a73990402b11418df",
       "metadata": {
         "sha": "39e44c49f1fabedc805cba0a73990402b11418df"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d73df8c8a5c03e4cde97631d29ea51dafff7653b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): add centralized listingRepository.test.ts",
+      "occurred_at": "2026-11-22T17:03:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d73df8c8a5c03e4cde97631d29ea51dafff7653b",
+      "metadata": {
+        "sha": "d73df8c8a5c03e4cde97631d29ea51dafff7653b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:85d9b6b5d4efd31d97250a86dcad4cf580abcc19",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): add centralized useMarketplaceListings.ts",
+      "occurred_at": "2026-11-22T17:03:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/85d9b6b5d4efd31d97250a86dcad4cf580abcc19",
+      "metadata": {
+        "sha": "85d9b6b5d4efd31d97250a86dcad4cf580abcc19"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:077aee8f17d57edca41a4627a7b9bbbb0381e9ef",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(marketplace): add centralized listingRepository.ts",
+      "occurred_at": "2026-11-22T17:03:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/077aee8f17d57edca41a4627a7b9bbbb0381e9ef",
+      "metadata": {
+        "sha": "077aee8f17d57edca41a4627a7b9bbbb0381e9ef"
       }
     },
     {
@@ -2547,7 +3181,7 @@
   ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 4,
+    "repositories_with_activity": 5,
     "failures": []
   }
 }
