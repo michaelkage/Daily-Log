@@ -1,6 +1,10 @@
 name: Historical activity backfill
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/backfill-request.json"
   workflow_dispatch:
     inputs:
       days:
@@ -31,7 +35,7 @@ jobs:
           GH_ACTIVITY_TOKEN: ${{ secrets.GH_ACTIVITY_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GH_ACTIVITY_REPOS: ${{ vars.GH_ACTIVITY_REPOS }}
-          BACKFILL_DAYS: ${{ inputs.days }}
+          BACKFILL_DAYS: ${{ inputs.days || '90' }}
       - name: Rebuild dashboard and analytics
         run: node scripts/generate-dashboard.mjs
         env:
