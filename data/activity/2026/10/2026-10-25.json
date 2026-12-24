@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:36.757Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-24T23:00:00.000Z",
+    "until": "2026-10-25T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 5,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:d86e9b6fb5db90b425c9c912bfecad1d9bd5b0ba",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update ru.json",
+      "occurred_at": "2026-10-25T16:51:51Z",
+      "actor": "solokot",
+      "url": "https://github.com/michaelkage/VibeStore/commit/d86e9b6fb5db90b425c9c912bfecad1d9bd5b0ba",
+      "metadata": {
+        "sha": "d86e9b6fb5db90b425c9c912bfecad1d9bd5b0ba"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:572a04e5e1078752d4798d577b57ae5313928223",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Translation: Update hu.json",
+      "occurred_at": "2026-10-25T09:47:19Z",
+      "actor": "summoner",
+      "url": "https://github.com/michaelkage/VibeStore/commit/572a04e5e1078752d4798d577b57ae5313928223",
+      "metadata": {
+        "sha": "572a04e5e1078752d4798d577b57ae5313928223"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:f1eb95def15911c8d78759a781951e89379128bd",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Complete Simplified Chinese translations and clarify certificate prompts",
+      "occurred_at": "2026-10-25T06:48:44Z",
+      "actor": "JOEY",
+      "url": "https://github.com/michaelkage/VibeStore/commit/f1eb95def15911c8d78759a781951e89379128bd",
+      "metadata": {
+        "sha": "f1eb95def15911c8d78759a781951e89379128bd"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fcd1807c8f8d2b8a5e27d4214ac4d472ed045598",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3459 from ImranR98/dev",
+      "occurred_at": "2026-10-25T00:45:35Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fcd1807c8f8d2b8a5e27d4214ac4d472ed045598",
+      "metadata": {
+        "sha": "fcd1807c8f8d2b8a5e27d4214ac4d472ed045598"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e09e6794d3aa04228246f6d456d82fab8d4a70ce",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Revert \"Restore the open-in-browser action for app source pages (#3448)\"",
+      "occurred_at": "2026-10-25T00:44:02Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e09e6794d3aa04228246f6d456d82fab8d4a70ce",
+      "metadata": {
+        "sha": "e09e6794d3aa04228246f6d456d82fab8d4a70ce"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 1,
+    "failures": []
+  }
+}
