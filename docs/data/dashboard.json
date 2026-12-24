@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:31:04.263Z",
+  "generated_at": "2026-12-24T14:32:54.611Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 136,
-    "commit": 85,
+    "total": 139,
+    "commit": 88,
     "pull_request": 51,
     "issue": 0,
     "release": 0
@@ -21,11 +21,11 @@
       "count": 38
     },
     {
-      "repository": "michaelkage/campus-plug67",
-      "count": 34
+      "repository": "michaelkage/Daily-Log",
+      "count": 37
     },
     {
-      "repository": "michaelkage/Daily-Log",
+      "repository": "michaelkage/campus-plug67",
       "count": 34
     },
     {
@@ -54,6 +54,45 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(backfill): correct activity block marker matching",
+      "occurred_at": "2026-12-24T14:32:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4",
+      "metadata": {
+        "sha": "1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(backfill): correct regex and newline escaping",
+      "occurred_at": "2026-12-24T14:32:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
+      "metadata": {
+        "sha": "913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf(backfill): collect the historical range once per repository",
+      "occurred_at": "2026-12-24T14:32:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
+      "metadata": {
+        "sha": "37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:aa1da8ae22e28c8584350b8e56d4468150a88a59",
       "type": "commit",
@@ -1877,7 +1916,7 @@
   "data_quality": {
     "status": "degraded",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T14:30:55.676Z",
+    "latest_snapshot_at": "2026-12-24T14:32:45.356Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
