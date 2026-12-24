@@ -122651,8 +122651,138 @@
   },
   "michaelkage/Daily-Log": {
     "repository": "michaelkage/Daily-Log",
-    "total_events": 207,
+    "total_events": 217,
     "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:0193775846685d2e942ad19e2fdae354b093adac",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix: correct actor label script formatting",
+        "occurred_at": "2026-12-24T19:19:08Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/0193775846685d2e942ad19e2fdae354b093adac",
+        "metadata": {
+          "sha": "0193775846685d2e942ad19e2fdae354b093adac"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:92f64434d4a2693d0804e74063d6ed5fe325a71e",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "feat: show verified activity actors in dashboard feed",
+        "occurred_at": "2026-12-24T19:19:01Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/92f64434d4a2693d0804e74063d6ed5fe325a71e",
+        "metadata": {
+          "sha": "92f64434d4a2693d0804e74063d6ed5fe325a71e"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:fa2257da12ad8dd9e3bb9e8358538dfb5e2a98ef",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test: exclude bot-authored issue events",
+        "occurred_at": "2026-12-24T19:18:54Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/fa2257da12ad8dd9e3bb9e8358538dfb5e2a98ef",
+        "metadata": {
+          "sha": "fa2257da12ad8dd9e3bb9e8358538dfb5e2a98ef"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:0a7fb3217fd4c95cb04561e4c14d4a04bc373f39",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix: count all attributed issue and PR actions in summaries",
+        "occurred_at": "2026-12-24T19:18:31Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/0a7fb3217fd4c95cb04561e4c14d4a04bc373f39",
+        "metadata": {
+          "sha": "0a7fb3217fd4c95cb04561e4c14d4a04bc373f39"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:be5fdeb9ca5950979e32b401a8c707c83380c15c",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test: verify cutoff-aware issue event pagination",
+        "occurred_at": "2026-12-24T19:18:20Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/be5fdeb9ca5950979e32b401a8c707c83380c15c",
+        "metadata": {
+          "sha": "be5fdeb9ca5950979e32b401a8c707c83380c15c"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:eafbf6d0d2bbc622f1b8d87f5f40b9422eb5c9ab",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "perf: bound historical issue-event pagination",
+        "occurred_at": "2026-12-24T19:17:59Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/eafbf6d0d2bbc622f1b8d87f5f40b9422eb5c9ab",
+        "metadata": {
+          "sha": "eafbf6d0d2bbc622f1b8d87f5f40b9422eb5c9ab"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:ffdc861d005567f04dccb7858e29a3cf0eb79dad",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "perf: wire bounded issue-event pagination",
+        "occurred_at": "2026-12-24T19:17:56Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/ffdc861d005567f04dccb7858e29a3cf0eb79dad",
+        "metadata": {
+          "sha": "ffdc861d005567f04dccb7858e29a3cf0eb79dad"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:5712067d71e6a37df539f7f0638ce9fc0b41f010",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "perf: bound issue-event collection to requested window",
+        "occurred_at": "2026-12-24T19:17:50Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/5712067d71e6a37df539f7f0638ce9fc0b41f010",
+        "metadata": {
+          "sha": "5712067d71e6a37df539f7f0638ce9fc0b41f010"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:be01f3f2b90ae8c93198a5bb6cc88189443ab02e",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "perf: stop issue-event pagination at collection cutoff",
+        "occurred_at": "2026-12-24T19:17:44Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/be01f3f2b90ae8c93198a5bb6cc88189443ab02e",
+        "metadata": {
+          "sha": "be01f3f2b90ae8c93198a5bb6cc88189443ab02e"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:9f547b494c342de7ad1f5eb51b3f8f7f79f23ed5",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "docs: explain event attribution and deduplication",
+        "occurred_at": "2026-12-24T19:17:19Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/9f547b494c342de7ad1f5eb51b3f8f7f79f23ed5",
+        "metadata": {
+          "sha": "9f547b494c342de7ad1f5eb51b3f8f7f79f23ed5"
+        }
+      },
       {
         "id": "michaelkage/Daily-Log:commit:7f987765b7f6bb7b942a9792c280bea95b61dff9",
         "type": "commit",
