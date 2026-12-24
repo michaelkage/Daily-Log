@@ -52,6 +52,12 @@ test("how-it-works manual has one self-contained inline JavaScript program that 
   assertScriptParses(scripts[0][1], "docs/how-it-works.html");
 });
 
+test("dashboard displays verified GitHub activity actors", () => {
+  assert.match(dashboardScript, /const actorLabel=event=>event\\.actor\\?" · by "\\+event\\.actor:""/);
+  assert.match(dashboardScript, /esc\\(actorLabel\\(event\\)\\)/);
+  assert.match(activityCollector, /paginateRecent: activityPaginateRecent/);
+});
+
 test("manual exposes the repository API endpoints and embeds cleanly", () => {
   assert.match(manual, /window\.self\s*!==\s*window\.top/);
   assert.match(manual, /apiBase\+"\/releases\/latest"/);
