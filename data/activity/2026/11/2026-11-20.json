@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:36:44.855Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-11-19T23:00:00.000Z",
+    "until": "2026-11-20T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 68,
+  "events": [
+    {
+      "id": "michaelkage/DimdianChatbot:commit:19869e9178645ea1f6a24ccf983c27543f0a162b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Clarify separate plugin and backend PHP requirements",
+      "occurred_at": "2026-11-20T10:19:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/19869e9178645ea1f6a24ccf983c27543f0a162b",
+      "metadata": {
+        "sha": "19869e9178645ea1f6a24ccf983c27543f0a162b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:7580dfbef41547e0dff2f3a162356b44eabb5641",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Remove obsolete WP-CLI fixture helper",
+      "occurred_at": "2026-11-20T10:18:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/7580dfbef41547e0dff2f3a162356b44eabb5641",
+      "metadata": {
+        "sha": "7580dfbef41547e0dff2f3a162356b44eabb5641"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:dad85b24902ae053fc37a88c495e61970058aa95",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Remove obsolete WP-CLI fixture helper",
+      "occurred_at": "2026-11-20T10:18:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/dad85b24902ae053fc37a88c495e61970058aa95",
+      "metadata": {
+        "sha": "dad85b24902ae053fc37a88c495e61970058aa95"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2fae6c525c3da7f029632e66adf40aa5cfcc485e",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Remove unnecessary wp-env test mapping",
+      "occurred_at": "2026-11-20T10:18:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2fae6c525c3da7f029632e66adf40aa5cfcc485e",
+      "metadata": {
+        "sha": "2fae6c525c3da7f029632e66adf40aa5cfcc485e"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:0b5d36cf75ae85319c99d5041f7a50d9c397e6be",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Run WooCommerce fixtures directly through WP-CLI",
+      "occurred_at": "2026-11-20T10:18:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/0b5d36cf75ae85319c99d5041f7a50d9c397e6be",
+      "metadata": {
+        "sha": "0b5d36cf75ae85319c99d5041f7a50d9c397e6be"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:02b9c0bdc000d512fbc22fadd6242acba756ad0d",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test standalone WordPress plugin on PHP 7.4 and 8.2",
+      "occurred_at": "2026-11-20T10:17:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/02b9c0bdc000d512fbc22fadd6242acba756ad0d",
+      "metadata": {
+        "sha": "02b9c0bdc000d512fbc22fadd6242acba756ad0d"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:3626d7eddf204295f47d6865d04515196624ae1b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Align plugin readme PHP minimum with supported runtime",
+      "occurred_at": "2026-11-20T10:17:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/3626d7eddf204295f47d6865d04515196624ae1b",
+      "metadata": {
+        "sha": "3626d7eddf204295f47d6865d04515196624ae1b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6b287de5a7090c30e42ef89dd182d8370246645f",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Lower plugin PHP minimum to 7.4",
+      "occurred_at": "2026-11-20T10:17:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6b287de5a7090c30e42ef89dd182d8370246645f",
+      "metadata": {
+        "sha": "6b287de5a7090c30e42ef89dd182d8370246645f"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:e3be23c6cecd48e9cf29299df41f374c2dc0f597",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Keep WooCommerce adapter tests PHP 7.4 compatible",
+      "occurred_at": "2026-11-20T10:17:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/e3be23c6cecd48e9cf29299df41f374c2dc0f597",
+      "metadata": {
+        "sha": "e3be23c6cecd48e9cf29299df41f374c2dc0f597"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:1801ef84ec620fc8a4b01720a33392d7bb683136",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Make wp-env plugin activation idempotent",
+      "occurred_at": "2026-11-20T10:16:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/1801ef84ec620fc8a4b01720a33392d7bb683136",
+      "metadata": {
+        "sha": "1801ef84ec620fc8a4b01720a33392d7bb683136"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:fe07b8e1e8ba97c22b7e6c7687c200d747dc8429",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Mount WordPress smoke-test scripts into wp-env",
+      "occurred_at": "2026-11-20T10:16:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/fe07b8e1e8ba97c22b7e6c7687c200d747dc8429",
+      "metadata": {
+        "sha": "fe07b8e1e8ba97c22b7e6c7687c200d747dc8429"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:89929ca68af2df6d4b1a7dfbd7e467c5a3b28558",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add real WordPress WooCommerce compatibility workflow",
+      "occurred_at": "2026-11-20T10:16:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/89929ca68af2df6d4b1a7dfbd7e467c5a3b28558",
+      "metadata": {
+        "sha": "89929ca68af2df6d4b1a7dfbd7e467c5a3b28558"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:e9d5e96219a8bb6a9e2faac15b7c5fc8ebd7a846",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add WooCommerce smoke-test feature toggle helper",
+      "occurred_at": "2026-11-20T10:16:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/e9d5e96219a8bb6a9e2faac15b7c5fc8ebd7a846",
+      "metadata": {
+        "sha": "e9d5e96219a8bb6a9e2faac15b7c5fc8ebd7a846"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ce309ed188eac185c183f54320f5fe8ffaffb6e7",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add real WordPress WooCommerce smoke-test fixtures",
+      "occurred_at": "2026-11-20T10:16:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ce309ed188eac185c183f54320f5fe8ffaffb6e7",
+      "metadata": {
+        "sha": "ce309ed188eac185c183f54320f5fe8ffaffb6e7"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:1ccda786ce81af30c34b1c28fc8d089d599b7960",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Pin WordPress and WooCommerce compatibility test environment",
+      "occurred_at": "2026-11-20T10:16:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/1ccda786ce81af30c34b1c28fc8d089d599b7960",
+      "metadata": {
+        "sha": "1ccda786ce81af30c34b1c28fc8d089d599b7960"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:089a9e47335f5cb7f3202332f741cb6ae967bb1c",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Show WordPress PHP and WooCommerce versions in diagnostics",
+      "occurred_at": "2026-11-20T10:15:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/089a9e47335f5cb7f3202332f741cb6ae967bb1c",
+      "metadata": {
+        "sha": "089a9e47335f5cb7f3202332f741cb6ae967bb1c"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:bf1e4bc214f5eed6da447687cecc8a28223b6f64",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document WooCommerce Store API search behaviour",
+      "occurred_at": "2026-11-20T10:14:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/bf1e4bc214f5eed6da447687cecc8a28223b6f64",
+      "metadata": {
+        "sha": "bf1e4bc214f5eed6da447687cecc8a28223b6f64"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:a109782fe3ef91a5d003f1f80057b3fd13efe0d5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document WooCommerce Store API search behaviour",
+      "occurred_at": "2026-11-20T10:14:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/a109782fe3ef91a5d003f1f80057b3fd13efe0d5",
+      "metadata": {
+        "sha": "a109782fe3ef91a5d003f1f80057b3fd13efe0d5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:dc5b34ad2aac11fee424050d1fab75458e531559",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document WooCommerce Store API search behaviour",
+      "occurred_at": "2026-11-20T10:14:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/dc5b34ad2aac11fee424050d1fab75458e531559",
+      "metadata": {
+        "sha": "dc5b34ad2aac11fee424050d1fab75458e531559"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:fbda5a8cb80b2397cd7cf6930b1e95561c91c04a",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test WooCommerce Store API product-name search",
+      "occurred_at": "2026-11-20T10:14:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/fbda5a8cb80b2397cd7cf6930b1e95561c91c04a",
+      "metadata": {
+        "sha": "fbda5a8cb80b2397cd7cf6930b1e95561c91c04a"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:fe6424ee9bd64285ab590cfa159e666f3e291a4b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Use WooCommerce Store API for partial product-name search",
+      "occurred_at": "2026-11-20T10:14:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/fe6424ee9bd64285ab590cfa159e666f3e291a4b",
+      "metadata": {
+        "sha": "fe6424ee9bd64285ab590cfa159e666f3e291a4b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ebb5ae048746e073278e146aeea59a10a43ccb89",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Verify SKU is displayed in WooCommerce product cards",
+      "occurred_at": "2026-11-20T10:13:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ebb5ae048746e073278e146aeea59a10a43ccb89",
+      "metadata": {
+        "sha": "ebb5ae048746e073278e146aeea59a10a43ccb89"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6c744d5e3806912b7361027cef08c5534a4732f1",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Clarify WooCommerce product matching behaviour",
+      "occurred_at": "2026-11-20T10:13:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6c744d5e3806912b7361027cef08c5534a4732f1",
+      "metadata": {
+        "sha": "6c744d5e3806912b7361027cef08c5534a4732f1"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:1dcd0d58f0ccba1449ce04edf2eea2369ec949e1",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Fix plugin readme formatting and WooCommerce documentation",
+      "occurred_at": "2026-11-20T10:13:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/1dcd0d58f0ccba1449ce04edf2eea2369ec949e1",
+      "metadata": {
+        "sha": "1dcd0d58f0ccba1449ce04edf2eea2369ec949e1"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:99b52740fa807f5d50382b650b4b2d53a9d1971c",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Fix WooCommerce integration documentation formatting",
+      "occurred_at": "2026-11-20T10:13:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/99b52740fa807f5d50382b650b4b2d53a9d1971c",
+      "metadata": {
+        "sha": "99b52740fa807f5d50382b650b4b2d53a9d1971c"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:96a9a40d0434532b2101a83760b31ff2a5a50c13",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Assert documented WooCommerce product-name query",
+      "occurred_at": "2026-11-20T10:13:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/96a9a40d0434532b2101a83760b31ff2a5a50c13",
+      "metadata": {
+        "sha": "96a9a40d0434532b2101a83760b31ff2a5a50c13"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:7383412e41826faf98ec4e1e6d89f9f54135b307",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Use documented WooCommerce product-name query arguments",
+      "occurred_at": "2026-11-20T10:12:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/7383412e41826faf98ec4e1e6d89f9f54135b307",
+      "metadata": {
+        "sha": "7383412e41826faf98ec4e1e6d89f9f54135b307"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:103c6975a2bfec7a24c8051917f8743b388cb848",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Assert SKU-first WooCommerce query strategy",
+      "occurred_at": "2026-11-20T10:11:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/103c6975a2bfec7a24c8051917f8743b388cb848",
+      "metadata": {
+        "sha": "103c6975a2bfec7a24c8051917f8743b388cb848"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:27f3fb77835e0ddf0eaf4519c9fedd577ab19d29",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Load browser test widget from prepared demo assets",
+      "occurred_at": "2026-11-20T10:11:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/27f3fb77835e0ddf0eaf4519c9fedd577ab19d29",
+      "metadata": {
+        "sha": "27f3fb77835e0ddf0eaf4519c9fedd577ab19d29"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6d65b6463fcf3366ff4a8ce4c5068ca678106f2e",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document server-side WooCommerce feature gate",
+      "occurred_at": "2026-11-20T10:10:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6d65b6463fcf3366ff4a8ce4c5068ca678106f2e",
+      "metadata": {
+        "sha": "6d65b6463fcf3366ff4a8ce4c5068ca678106f2e"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ec0824a4d4a52e51e4d88d2d78a80913eeab6e74",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document SKU-aware product search",
+      "occurred_at": "2026-11-20T10:10:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ec0824a4d4a52e51e4d88d2d78a80913eeab6e74",
+      "metadata": {
+        "sha": "ec0824a4d4a52e51e4d88d2d78a80913eeab6e74"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ba3258565ddefaf4a8cf846da4a9923f828472ff",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test WooCommerce product-search feature gate",
+      "occurred_at": "2026-11-20T10:10:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ba3258565ddefaf4a8cf846da4a9923f828472ff",
+      "metadata": {
+        "sha": "ba3258565ddefaf4a8cf846da4a9923f828472ff"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f874a9dc7109001193cd5c3c4ba0d751736edfea",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Enforce WooCommerce product-search setting server-side",
+      "occurred_at": "2026-11-20T10:10:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f874a9dc7109001193cd5c3c4ba0d751736edfea",
+      "metadata": {
+        "sha": "f874a9dc7109001193cd5c3c4ba0d751736edfea"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:20d654fdf70b201c1648f84bc25ffb7be4a51e4e",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update README for WooCommerce product search integration",
+      "occurred_at": "2026-11-20T10:09:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/20d654fdf70b201c1648f84bc25ffb7be4a51e4e",
+      "metadata": {
+        "sha": "20d654fdf70b201c1648f84bc25ffb7be4a51e4e"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:89109d58b22c4c191992d6935f1cb3d01b20f19b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add local WooCommerce compatibility diagnostics",
+      "occurred_at": "2026-11-20T10:09:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/89109d58b22c4c191992d6935f1cb3d01b20f19b",
+      "metadata": {
+        "sha": "89109d58b22c4c191992d6935f1cb3d01b20f19b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:829e92fd73a7c5fcfc30cfd0684f8a21af9c97ea",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Align widget tests with reusable product wording",
+      "occurred_at": "2026-11-20T10:09:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/829e92fd73a7c5fcfc30cfd0684f8a21af9c97ea",
+      "metadata": {
+        "sha": "829e92fd73a7c5fcfc30cfd0684f8a21af9c97ea"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:cdb45e215acb5d0e403b14821e03b2c4a36e5b89",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Remove Dimdian-only copy from reusable widget core",
+      "occurred_at": "2026-11-20T10:09:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/cdb45e215acb5d0e403b14821e03b2c4a36e5b89",
+      "metadata": {
+        "sha": "cdb45e215acb5d0e403b14821e03b2c4a36e5b89"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:8dba4ef40e735af1acf710711a4e28aa5e554248",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document SKU-aware WooCommerce search",
+      "occurred_at": "2026-11-20T10:08:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/8dba4ef40e735af1acf710711a4e28aa5e554248",
+      "metadata": {
+        "sha": "8dba4ef40e735af1acf710711a4e28aa5e554248"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:15a36ebf522d4dd9efcd8c4c72037dd781bd55a2",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Style product SKU metadata",
+      "occurred_at": "2026-11-20T10:08:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/15a36ebf522d4dd9efcd8c4c72037dd781bd55a2",
+      "metadata": {
+        "sha": "15a36ebf522d4dd9efcd8c4c72037dd781bd55a2"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:97ca7420f3bc0708088ace865afde098950543c9",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Show public SKU in WooCommerce product results",
+      "occurred_at": "2026-11-20T10:08:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/97ca7420f3bc0708088ace865afde098950543c9",
+      "metadata": {
+        "sha": "97ca7420f3bc0708088ace865afde098950543c9"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:db0543be3cce6bcabfbee5bd82a991abb484c6ed",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test WooCommerce SKU matching output",
+      "occurred_at": "2026-11-20T10:08:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/db0543be3cce6bcabfbee5bd82a991abb484c6ed",
+      "metadata": {
+        "sha": "db0543be3cce6bcabfbee5bd82a991abb484c6ed"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b2d34bdb6b0463c3f20ffc59f3f9c55b389e1c1b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add exact SKU matching for WooCommerce product search",
+      "occurred_at": "2026-11-20T10:07:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b2d34bdb6b0463c3f20ffc59f3f9c55b389e1c1b",
+      "metadata": {
+        "sha": "b2d34bdb6b0463c3f20ffc59f3f9c55b389e1c1b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:8380c9caf87e11039fc013bde7a7ad5e2df72760",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Isolate WooCommerce widget browser test fixture",
+      "occurred_at": "2026-11-20T10:07:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/8380c9caf87e11039fc013bde7a7ad5e2df72760",
+      "metadata": {
+        "sha": "8380c9caf87e11039fc013bde7a7ad5e2df72760"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b6ebab337035e4b8827163c0af146d270e65b263",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test WooCommerce product search widget flow",
+      "occurred_at": "2026-11-20T10:07:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b6ebab337035e4b8827163c0af146d270e65b263",
+      "metadata": {
+        "sha": "b6ebab337035e4b8827163c0af146d270e65b263"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c96d6017e4e1ad09d46b37b46709977c890d9e6c",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Run WooCommerce adapter tests in CI",
+      "occurred_at": "2026-11-20T10:06:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c96d6017e4e1ad09d46b37b46709977c890d9e6c",
+      "metadata": {
+        "sha": "c96d6017e4e1ad09d46b37b46709977c890d9e6c"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2b1306e1d6280e0ab246b57bfe33dec61c0cde8b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add focused WooCommerce adapter tests",
+      "occurred_at": "2026-11-20T10:06:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2b1306e1d6280e0ab246b57bfe33dec61c0cde8b",
+      "metadata": {
+        "sha": "2b1306e1d6280e0ab246b57bfe33dec61c0cde8b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:42e41c7477658d839a28ed9a9c1c01862ff0f7f4",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Fix optional WooCommerce endpoint binding in widget",
+      "occurred_at": "2026-11-20T10:05:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/42e41c7477658d839a28ed9a9c1c01862ff0f7f4",
+      "metadata": {
+        "sha": "42e41c7477658d839a28ed9a9c1c01862ff0f7f4"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:0ee6dd084bc25e40b575c66233210ef4710b32b0",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document optional WooCommerce product search",
+      "occurred_at": "2026-11-20T10:05:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/0ee6dd084bc25e40b575c66233210ef4710b32b0",
+      "metadata": {
+        "sha": "0ee6dd084bc25e40b575c66233210ef4710b32b0"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:e26c39f12afd8dfaec61fb162ed081f71697d63f",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document WooCommerce adapter and security boundaries",
+      "occurred_at": "2026-11-20T10:05:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/e26c39f12afd8dfaec61fb162ed081f71697d63f",
+      "metadata": {
+        "sha": "e26c39f12afd8dfaec61fb162ed081f71697d63f"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f483cdf9043a98ed23fef94300dc9b4b2c9282ba",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Style WooCommerce product search results",
+      "occurred_at": "2026-11-20T10:05:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f483cdf9043a98ed23fef94300dc9b4b2c9282ba",
+      "metadata": {
+        "sha": "f483cdf9043a98ed23fef94300dc9b4b2c9282ba"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:4790ec78e981c4d49d5459874cea2ce9e16ac559",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add product search and product enquiry flow",
+      "occurred_at": "2026-11-20T10:04:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/4790ec78e981c4d49d5459874cea2ce9e16ac559",
+      "metadata": {
+        "sha": "4790ec78e981c4d49d5459874cea2ce9e16ac559"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:193801425b154a3a8df7098724bc2ed95746cc2b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add optional WooCommerce catalogue adapter",
+      "occurred_at": "2026-11-20T10:04:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/193801425b154a3a8df7098724bc2ed95746cc2b",
+      "metadata": {
+        "sha": "193801425b154a3a8df7098724bc2ed95746cc2b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:85f2d4a4a766ae533a857463fce6284d71ad440e",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: surface installable WordPress connector in project README",
+      "occurred_at": "2026-11-20T09:59:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/85f2d4a4a766ae533a857463fce6284d71ad440e",
+      "metadata": {
+        "sha": "85f2d4a4a766ae533a857463fce6284d71ad440e"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6505346c1608412557fa5b4437d1152714aa3cfc",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "ci: lint WordPress plugin PHP in test workflow",
+      "occurred_at": "2026-11-20T09:59:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6505346c1608412557fa5b4437d1152714aa3cfc",
+      "metadata": {
+        "sha": "6505346c1608412557fa5b4437d1152714aa3cfc"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:173edd4c45085eb6790f22d0a7ca36191f1d6ec6",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: document ChatBridge WordPress plugin setup and scope",
+      "occurred_at": "2026-11-20T09:59:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/173edd4c45085eb6790f22d0a7ca36191f1d6ec6",
+      "metadata": {
+        "sha": "173edd4c45085eb6790f22d0a7ca36191f1d6ec6"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:49d980d100f4f9041229838c6bd34836856b63d4",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: add WordPress plugin readme and installation guide",
+      "occurred_at": "2026-11-20T09:59:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/49d980d100f4f9041229838c6bd34836856b63d4",
+      "metadata": {
+        "sha": "49d980d100f4f9041229838c6bd34836856b63d4"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:8fd616e39749fc09cb11ffc7f75b81700f5ac4a7",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "feat: add installable ChatBridge WordPress connector",
+      "occurred_at": "2026-11-20T09:59:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/8fd616e39749fc09cb11ffc7f75b81700f5ac4a7",
+      "metadata": {
+        "sha": "8fd616e39749fc09cb11ffc7f75b81700f5ac4a7"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:7cac399ab175512923e1e65118557dc8961eb93b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: clarify separate PHP and Pages deployment paths",
+      "occurred_at": "2026-11-20T09:53:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/7cac399ab175512923e1e65118557dc8961eb93b",
+      "metadata": {
+        "sha": "7cac399ab175512923e1e65118557dc8961eb93b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f46773688bd5263d0067ac4794b7129223ce3492",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: document safe operational health endpoint",
+      "occurred_at": "2026-11-20T09:52:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f46773688bd5263d0067ac4794b7129223ce3492",
+      "metadata": {
+        "sha": "f46773688bd5263d0067ac4794b7129223ce3492"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:1a2dbd78847e451d30bb72860d136382f59ebf7a",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: clarify exact-origin CORS and private config boundary",
+      "occurred_at": "2026-11-20T09:52:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/1a2dbd78847e451d30bb72860d136382f59ebf7a",
+      "metadata": {
+        "sha": "1a2dbd78847e451d30bb72860d136382f59ebf7a"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:bc9972f53a9e1862ae8d67afe3f85fd6cf0ce7c5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: clarify guest session token handling",
+      "occurred_at": "2026-11-20T09:52:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/bc9972f53a9e1862ae8d67afe3f85fd6cf0ce7c5",
+      "metadata": {
+        "sha": "bc9972f53a9e1862ae8d67afe3f85fd6cf0ce7c5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:af9d1031844a6d9f84ffe73230a76992b1c2af97",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: explain supported WhatsApp echo matching behavior",
+      "occurred_at": "2026-11-20T09:52:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/af9d1031844a6d9f84ffe73230a76992b1c2af97",
+      "metadata": {
+        "sha": "af9d1031844a6d9f84ffe73230a76992b1c2af97"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:00845fef7e9dc7b1005312067b738803985e997c",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: clarify message persistence and WhatsApp outbox boundary",
+      "occurred_at": "2026-11-20T09:52:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/00845fef7e9dc7b1005312067b738803985e997c",
+      "metadata": {
+        "sha": "00845fef7e9dc7b1005312067b738803985e997c"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6bd2da0df287fdba5c73f2c2f4c9daeeefbe180a",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: link owner troubleshooting and WordPress integration guides",
+      "occurred_at": "2026-11-20T09:52:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6bd2da0df287fdba5c73f2c2f4c9daeeefbe180a",
+      "metadata": {
+        "sha": "6bd2da0df287fdba5c73f2c2f4c9daeeefbe180a"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:89a4cc2b81bc812d325d6013a06be79282b604bc",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "test: cover read-only operational health endpoint",
+      "occurred_at": "2026-11-20T09:52:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/89a4cc2b81bc812d325d6013a06be79282b604bc",
+      "metadata": {
+        "sha": "89a4cc2b81bc812d325d6013a06be79282b604bc"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:9556f2479e7e50ce231f54a334d0f12603c41a48",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "feat: add safe read-only chat health endpoint",
+      "occurred_at": "2026-11-20T09:52:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/9556f2479e7e50ce231f54a334d0f12603c41a48",
+      "metadata": {
+        "sha": "9556f2479e7e50ce231f54a334d0f12603c41a48"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f4e2644b658d0305efe2b39e8ea668c757f698fb",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: document WordPress commerce integration boundaries",
+      "occurred_at": "2026-11-20T09:51:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f4e2644b658d0305efe2b39e8ea668c757f698fb",
+      "metadata": {
+        "sha": "f4e2644b658d0305efe2b39e8ea668c757f698fb"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:84661e0cedcbaca6ceced96949d61b610ce9cb27",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: add non-technical owner troubleshooting guide",
+      "occurred_at": "2026-11-20T09:51:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/84661e0cedcbaca6ceced96949d61b610ce9cb27",
+      "metadata": {
+        "sha": "84661e0cedcbaca6ceced96949d61b610ce9cb27"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 1,
+    "failures": []
+  }
+}
