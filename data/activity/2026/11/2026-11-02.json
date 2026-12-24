@@ -1,0 +1,1217 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:57.071Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-11-01T23:00:00.000Z",
+    "until": "2026-11-02T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 92,
+  "events": [
+    {
+      "id": "michaelkage/campus-plug67:pull_request:73:2026-11-02T17:35:48Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Clarify marketplace pickup and service booking journeys",
+      "occurred_at": "2026-11-02T17:35:48Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/73",
+      "metadata": {
+        "number": 73,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1e3dbf5311b9ac8f04dba14dd6c3f668327648ab",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Clarify marketplace pickup and service booking journeys (#73)",
+      "occurred_at": "2026-11-02T17:35:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1e3dbf5311b9ac8f04dba14dd6c3f668327648ab",
+      "metadata": {
+        "sha": "1e3dbf5311b9ac8f04dba14dd6c3f668327648ab"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6cdbd60d3d44be665dba14e6048f68cdc037c849",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix checkpoint validation formatting and syntax",
+      "occurred_at": "2026-11-02T17:33:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6cdbd60d3d44be665dba14e6048f68cdc037c849",
+      "metadata": {
+        "sha": "6cdbd60d3d44be665dba14e6048f68cdc037c849"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:951ea93efe50330dd2aeebde979f837c542e4389",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Include identity decision snapshot in checkpoint capture",
+      "occurred_at": "2026-11-02T17:32:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/951ea93efe50330dd2aeebde979f837c542e4389",
+      "metadata": {
+        "sha": "951ea93efe50330dd2aeebde979f837c542e4389"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4bc5e321a667aa88dda0b7a95979ae7081ef5765",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Complete identity decision checkpoint serialization and restore",
+      "occurred_at": "2026-11-02T17:32:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4bc5e321a667aa88dda0b7a95979ae7081ef5765",
+      "metadata": {
+        "sha": "4bc5e321a667aa88dda0b7a95979ae7081ef5765"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:79974dd745e01aa8befd10a436e2d12211b111ac",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Persist incomplete Mono feeds as sync warnings",
+      "occurred_at": "2026-11-02T17:32:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/79974dd745e01aa8befd10a436e2d12211b111ac",
+      "metadata": {
+        "sha": "79974dd745e01aa8befd10a436e2d12211b111ac"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:490b5014aa1a51e39c14bf3987fdb9646f513a86",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Replay identity decisions in chronological order during restore",
+      "occurred_at": "2026-11-02T17:31:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/490b5014aa1a51e39c14bf3987fdb9646f513a86",
+      "metadata": {
+        "sha": "490b5014aa1a51e39c14bf3987fdb9646f513a86"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1e5838fd28a9c718cc2358ae23fe0c1e6232fd50",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC identity decision and persistence systems",
+      "occurred_at": "2026-11-02T17:31:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1e5838fd28a9c718cc2358ae23fe0c1e6232fd50",
+      "metadata": {
+        "sha": "1e5838fd28a9c718cc2358ae23fe0c1e6232fd50"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fccef8e58553d1d9834df671371b8f3feb867967",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC identity decisions and replay-safe persistence",
+      "occurred_at": "2026-11-02T17:31:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fccef8e58553d1d9834df671371b8f3feb867967",
+      "metadata": {
+        "sha": "fccef8e58553d1d9834df671371b8f3feb867967"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1d6071e8a3e6ea7e0d6e155ac92bc06c03516164",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC identity decision and persistence APIs",
+      "occurred_at": "2026-11-02T17:31:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1d6071e8a3e6ea7e0d6e155ac92bc06c03516164",
+      "metadata": {
+        "sha": "1d6071e8a3e6ea7e0d6e155ac92bc06c03516164"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4ab96b8dc084c9aea03459ea2f693e44c74a8b9f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test NPC identity acceptance, rejection, replay and persistence",
+      "occurred_at": "2026-11-02T17:30:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4ab96b8dc084c9aea03459ea2f693e44c74a8b9f",
+      "metadata": {
+        "sha": "4ab96b8dc084c9aea03459ea2f693e44c74a8b9f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4b52062d649d5f88a5a8af7d17e5d68085cd42f9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add canonical NPC identity decision snapshot codec",
+      "occurred_at": "2026-11-02T17:30:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4b52062d649d5f88a5a8af7d17e5d68085cd42f9",
+      "metadata": {
+        "sha": "4b52062d649d5f88a5a8af7d17e5d68085cd42f9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9f823711c70fcbb8f0fb2485d9ee31f47e9d2b43",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist NPC identity decisions in world checkpoints",
+      "occurred_at": "2026-11-02T17:30:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9f823711c70fcbb8f0fb2485d9ee31f47e9d2b43",
+      "metadata": {
+        "sha": "9f823711c70fcbb8f0fb2485d9ee31f47e9d2b43"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:251fc6aad315a5a67865aa30b6f2ca6299599788",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Preserve baseline and evolved NPC traits in identity snapshots",
+      "occurred_at": "2026-11-02T17:29:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/251fc6aad315a5a67865aa30b6f2ca6299599788",
+      "metadata": {
+        "sha": "251fc6aad315a5a67865aa30b6f2ca6299599788"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:f5eaa5bef396ffd7e4a95fae12d1c7529f364ec6",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Defer balance mismatch warnings for incomplete Mono feeds",
+      "occurred_at": "2026-11-02T17:29:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/f5eaa5bef396ffd7e4a95fae12d1c7529f364ec6",
+      "metadata": {
+        "sha": "f5eaa5bef396ffd7e4a95fae12d1c7529f364ec6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:bd596d06d775c151eff0b4281c70871a5bba3294",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add replay-safe NPC identity decisions and persistence model",
+      "occurred_at": "2026-11-02T17:29:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/bd596d06d775c151eff0b4281c70871a5bba3294",
+      "metadata": {
+        "sha": "bd596d06d775c151eff0b4281c70871a5bba3294"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:11c0194f815fc8646c7942fc335edf2b9bd260ca",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Narrow session refresh failure test route",
+      "occurred_at": "2026-11-02T17:29:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/11c0194f815fc8646c7942fc335edf2b9bd260ca",
+      "metadata": {
+        "sha": "11c0194f815fc8646c7942fc335edf2b9bd260ca"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:742022dc73d1ae6c1c77fa2e3e642fdb7d5fc238",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix optional session response status narrowing",
+      "occurred_at": "2026-11-02T17:22:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/742022dc73d1ae6c1c77fa2e3e642fdb7d5fc238",
+      "metadata": {
+        "sha": "742022dc73d1ae6c1c77fa2e3e642fdb7d5fc238"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e5b0dc9df92e105b625e9da9817de3e76d220ad2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(ux): correct escrow copy assertion",
+      "occurred_at": "2026-11-02T17:21:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e5b0dc9df92e105b625e9da9817de3e76d220ad2",
+      "metadata": {
+        "sha": "e5b0dc9df92e105b625e9da9817de3e76d220ad2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:624fe398a3e273436ab2e353e93583cfc005f645",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Complete NPC identity evolution documentation",
+      "occurred_at": "2026-11-02T17:21:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/624fe398a3e273436ab2e353e93583cfc005f645",
+      "metadata": {
+        "sha": "624fe398a3e273436ab2e353e93583cfc005f645"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9f7db889e103db4a3fbd1fb961323dabeac156c6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC identity evolution module",
+      "occurred_at": "2026-11-02T17:20:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9f7db889e103db4a3fbd1fb961323dabeac156c6",
+      "metadata": {
+        "sha": "9f7db889e103db4a3fbd1fb961323dabeac156c6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:28e4ff587e7526d6e7d0de897059074b4c1280c5",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC identity evolution API",
+      "occurred_at": "2026-11-02T17:20:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/28e4ff587e7526d6e7d0de897059074b4c1280c5",
+      "metadata": {
+        "sha": "28e4ff587e7526d6e7d0de897059074b4c1280c5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7070a1ee18481195411cf0c131374ce1caeee1ed",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Handle session list HTTP errors during bootstrap",
+      "occurred_at": "2026-11-02T17:20:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7070a1ee18481195411cf0c131374ce1caeee1ed",
+      "metadata": {
+        "sha": "7070a1ee18481195411cf0c131374ce1caeee1ed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ca47bc02c775f6125f0ff2315a858a48c0630019",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test NPC identity evolution proposals",
+      "occurred_at": "2026-11-02T17:20:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ca47bc02c775f6125f0ff2315a858a48c0630019",
+      "metadata": {
+        "sha": "ca47bc02c775f6125f0ff2315a858a48c0630019"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c873a7d9edfa5a417db26e7972963789b2b81ef3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Implement deterministic NPC identity evolution proposals",
+      "occurred_at": "2026-11-02T17:19:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c873a7d9edfa5a417db26e7972963789b2b81ef3",
+      "metadata": {
+        "sha": "c873a7d9edfa5a417db26e7972963789b2b81ef3"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:78fb67ab8972bcd744dcacd49b83bafea7197fed",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update uk.json",
+      "occurred_at": "2026-11-02T16:21:22Z",
+      "actor": "Павло Погонець",
+      "url": "https://github.com/michaelkage/VibeStore/commit/78fb67ab8972bcd744dcacd49b83bafea7197fed",
+      "metadata": {
+        "sha": "78fb67ab8972bcd744dcacd49b83bafea7197fed"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:cbb25911cbb6ced6cc0bf4131f09b5e2f9317c1a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update German translation for deselect message",
+      "occurred_at": "2026-11-02T15:23:44Z",
+      "actor": "jgkirschbaum",
+      "url": "https://github.com/michaelkage/VibeStore/commit/cbb25911cbb6ced6cc0bf4131f09b5e2f9317c1a",
+      "metadata": {
+        "sha": "cbb25911cbb6ced6cc0bf4131f09b5e2f9317c1a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:21a319c02642600236187e63867cde1411f1cc2a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Clarify identity proposal boundary",
+      "occurred_at": "2026-11-02T14:07:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/21a319c02642600236187e63867cde1411f1cc2a",
+      "metadata": {
+        "sha": "21a319c02642600236187e63867cde1411f1cc2a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2082376996a9c1d2a427cc37d4943c2523a91bab",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Define NPC identity profiles",
+      "occurred_at": "2026-11-02T14:07:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2082376996a9c1d2a427cc37d4943c2523a91bab",
+      "metadata": {
+        "sha": "2082376996a9c1d2a427cc37d4943c2523a91bab"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6d1717a77682f71b72fa3999b23e8008bc4f0f7f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add identity evolution module",
+      "occurred_at": "2026-11-02T14:06:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6d1717a77682f71b72fa3999b23e8008bc4f0f7f",
+      "metadata": {
+        "sha": "6d1717a77682f71b72fa3999b23e8008bc4f0f7f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b60d823157f4028bce39bc4c0529df5886894f27",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add NPC identity evolution design note",
+      "occurred_at": "2026-11-02T14:05:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b60d823157f4028bce39bc4c0529df5886894f27",
+      "metadata": {
+        "sha": "b60d823157f4028bce39bc4c0529df5886894f27"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:34117640689d6e74db13aff0ccc9529fd7dc5baa",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Scope imported Mono transactions to their bank account",
+      "occurred_at": "2026-11-02T14:02:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/34117640689d6e74db13aff0ccc9529fd7dc5baa",
+      "metadata": {
+        "sha": "34117640689d6e74db13aff0ccc9529fd7dc5baa"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9020e0e134111028b12070aaec3d55a052abd934",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Handle seeded sessions in refresh retry test",
+      "occurred_at": "2026-11-02T14:01:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9020e0e134111028b12070aaec3d55a052abd934",
+      "metadata": {
+        "sha": "9020e0e134111028b12070aaec3d55a052abd934"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:72:2026-11-02T13:56:55Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix chat read receipts and participant-scoped message updates",
+      "occurred_at": "2026-11-02T13:56:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/72",
+      "metadata": {
+        "number": 72,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fbcc8b382f045fc23ccf54794b3500e7de8e9748",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix chat read receipts and participant-scoped message updates (#72)",
+      "occurred_at": "2026-11-02T13:56:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fbcc8b382f045fc23ccf54794b3500e7de8e9748",
+      "metadata": {
+        "sha": "fbcc8b382f045fc23ccf54794b3500e7de8e9748"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1a276852474d676d2f7fd249652d7386ac6aa617",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore: remove unreviewed journey regression file",
+      "occurred_at": "2026-11-02T13:54:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1a276852474d676d2f7fd249652d7386ac6aa617",
+      "metadata": {
+        "sha": "1a276852474d676d2f7fd249652d7386ac6aa617"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6f80c0ba137ea9a312b31e63f4369ebfa5e78149",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(ux): match escrow guidance assertion to copy",
+      "occurred_at": "2026-11-02T13:52:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6f80c0ba137ea9a312b31e63f4369ebfa5e78149",
+      "metadata": {
+        "sha": "6f80c0ba137ea9a312b31e63f4369ebfa5e78149"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e892832feef4a532dfc4ac1aa4ede3a1388665b3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Make session refresh failure test deterministic",
+      "occurred_at": "2026-11-02T13:43:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e892832feef4a532dfc4ac1aa4ede3a1388665b3",
+      "metadata": {
+        "sha": "e892832feef4a532dfc4ac1aa4ede3a1388665b3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c1b6c646b8157f08ca7dd02d6844985b5bb6121b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use distinct proposals in decision history snapshot test",
+      "occurred_at": "2026-11-02T13:41:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c1b6c646b8157f08ca7dd02d6844985b5bb6121b",
+      "metadata": {
+        "sha": "c1b6c646b8157f08ca7dd02d6844985b5bb6121b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6972854e9483ce9057b8a1ac164e9fd944ca8101",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix recursive goal decision batch validation",
+      "occurred_at": "2026-11-02T13:40:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6972854e9483ce9057b8a1ac164e9fd944ca8101",
+      "metadata": {
+        "sha": "6972854e9483ce9057b8a1ac164e9fd944ca8101"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:56ef755e4c9bc6e9e43bb8e6f0a525dbcf0ba033",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document goal review checkpoint integration",
+      "occurred_at": "2026-11-02T13:39:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/56ef755e4c9bc6e9e43bb8e6f0a525dbcf0ba033",
+      "metadata": {
+        "sha": "56ef755e4c9bc6e9e43bb8e6f0a525dbcf0ba033"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d7111e8cceadc00d25db707d11fdf5685351e8f5",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Validate goal review decisions against goals and world events",
+      "occurred_at": "2026-11-02T13:38:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d7111e8cceadc00d25db707d11fdf5685351e8f5",
+      "metadata": {
+        "sha": "d7111e8cceadc00d25db707d11fdf5685351e8f5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:642d86baddcc37b05f05bfbe9c96efb934de97a3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test goal review decision checkpoint persistence",
+      "occurred_at": "2026-11-02T13:38:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/642d86baddcc37b05f05bfbe9c96efb934de97a3",
+      "metadata": {
+        "sha": "642d86baddcc37b05f05bfbe9c96efb934de97a3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1cfacdf7e680cf3ddece9b4c8a0d0cdf4a52ba90",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist NPC goal review decisions in world checkpoints",
+      "occurred_at": "2026-11-02T13:37:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1cfacdf7e680cf3ddece9b4c8a0d0cdf4a52ba90",
+      "metadata": {
+        "sha": "1cfacdf7e680cf3ddece9b4c8a0d0cdf4a52ba90"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2ad6139255cc5049f8ad3c9afbb78ab45febc846",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document persistent goal review decisions",
+      "occurred_at": "2026-11-02T13:36:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2ad6139255cc5049f8ad3c9afbb78ab45febc846",
+      "metadata": {
+        "sha": "2ad6139255cc5049f8ad3c9afbb78ab45febc846"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:58645d078097ba5b8f2bc3676c5638acbf5253d3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document persistent NPC goal review decisions",
+      "occurred_at": "2026-11-02T13:36:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/58645d078097ba5b8f2bc3676c5638acbf5253d3",
+      "metadata": {
+        "sha": "58645d078097ba5b8f2bc3676c5638acbf5253d3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:39552d8c55cf71c21fdb284f17d33d756107e415",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export goal review decision ledger and snapshot",
+      "occurred_at": "2026-11-02T13:35:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/39552d8c55cf71c21fdb284f17d33d756107e415",
+      "metadata": {
+        "sha": "39552d8c55cf71c21fdb284f17d33d756107e415"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:79c9ad2a1edd28ece8bd88bad0ca2be0f743ec0d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Tidy goal decision validation imports",
+      "occurred_at": "2026-11-02T13:35:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/79c9ad2a1edd28ece8bd88bad0ca2be0f743ec0d",
+      "metadata": {
+        "sha": "79c9ad2a1edd28ece8bd88bad0ca2be0f743ec0d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f9acc99e7b6d2ffde504493f1b610ffa8be9f0c3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test append-only NPC goal review decision history",
+      "occurred_at": "2026-11-02T13:35:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f9acc99e7b6d2ffde504493f1b610ffa8be9f0c3",
+      "metadata": {
+        "sha": "f9acc99e7b6d2ffde504493f1b610ffa8be9f0c3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:beacce5b922060488324ebd20dc728ba48844956",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono transaction status persistence",
+      "occurred_at": "2026-11-02T13:35:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/beacce5b922060488324ebd20dc728ba48844956",
+      "metadata": {
+        "sha": "beacce5b922060488324ebd20dc728ba48844956"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:706aefbff4f129cd318161a131d6c00d6c33d351",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist NPC goal review decisions canonically",
+      "occurred_at": "2026-11-02T13:35:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/706aefbff4f129cd318161a131d6c00d6c33d351",
+      "metadata": {
+        "sha": "706aefbff4f129cd318161a131d6c00d6c33d351"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:746a7ba745b93f1a2682ac64162ec6ecfe328572",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add append-only NPC goal review decision ledger",
+      "occurred_at": "2026-11-02T13:34:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/746a7ba745b93f1a2682ac64162ec6ecfe328572",
+      "metadata": {
+        "sha": "746a7ba745b93f1a2682ac64162ec6ecfe328572"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:72d7b26f4c3d4b2f42e9a023007e90972478aa27",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Permit negative goal priority adjustments",
+      "occurred_at": "2026-11-02T13:34:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/72d7b26f4c3d4b2f42e9a023007e90972478aa27",
+      "metadata": {
+        "sha": "72d7b26f4c3d4b2f42e9a023007e90972478aa27"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3741e5b513f3efcf74742f252eee754c6c4599c5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: match session list requests with query params",
+      "occurred_at": "2026-11-02T13:32:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3741e5b513f3efcf74742f252eee754c6c4599c5",
+      "metadata": {
+        "sha": "3741e5b513f3efcf74742f252eee754c6c4599c5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ecb6adc51feef1d9ff78aafdfa685b939e865e05",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC goal review module",
+      "occurred_at": "2026-11-02T13:28:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ecb6adc51feef1d9ff78aafdfa685b939e865e05",
+      "metadata": {
+        "sha": "ecb6adc51feef1d9ff78aafdfa685b939e865e05"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3dc884c35258305b0a8aea4353368db00406e00a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document evidence-based NPC goal reassessment",
+      "occurred_at": "2026-11-02T13:28:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3dc884c35258305b0a8aea4353368db00406e00a",
+      "metadata": {
+        "sha": "3dc884c35258305b0a8aea4353368db00406e00a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9eddf78104b392ad94f8c5d1d93d61249c16eb47",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC goal review system",
+      "occurred_at": "2026-11-02T13:27:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9eddf78104b392ad94f8c5d1d93d61249c16eb47",
+      "metadata": {
+        "sha": "9eddf78104b392ad94f8c5d1d93d61249c16eb47"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:13d3b9ed910fa7c6d59fac09695f7bc87c953c44",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic NPC goal reassessment proposals",
+      "occurred_at": "2026-11-02T13:27:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/13d3b9ed910fa7c6d59fac09695f7bc87c953c44",
+      "metadata": {
+        "sha": "13d3b9ed910fa7c6d59fac09695f7bc87c953c44"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1ff459324307cfa9669334257f2c9fde776b3f58",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Allow goal review policies to lower priorities",
+      "occurred_at": "2026-11-02T13:27:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1ff459324307cfa9669334257f2c9fde776b3f58",
+      "metadata": {
+        "sha": "1ff459324307cfa9669334257f2c9fde776b3f58"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:37489e86964b108af0d5a62ca7968f7396ecd241",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add evidence-based NPC goal review proposals",
+      "occurred_at": "2026-11-02T13:27:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/37489e86964b108af0d5a62ca7968f7396ecd241",
+      "metadata": {
+        "sha": "37489e86964b108af0d5a62ca7968f7396ecd241"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f7461cba997456336bf00e7c1c8d668923a332b9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover session refresh retry flow",
+      "occurred_at": "2026-11-02T13:27:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f7461cba997456336bf00e7c1c8d668923a332b9",
+      "metadata": {
+        "sha": "f7461cba997456336bf00e7c1c8d668923a332b9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:4ca4c750e0f405bd3896ab5e7daa027c9b45a189",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Deduplicate Mono exchange transaction feeds",
+      "occurred_at": "2026-11-02T13:15:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/4ca4c750e0f405bd3896ab5e7daa027c9b45a189",
+      "metadata": {
+        "sha": "4ca4c750e0f405bd3896ab5e7daa027c9b45a189"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b7b42528c2e30b61de2c83f28ea86ee04dde5b15",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use tolerant float assertion for life capacity",
+      "occurred_at": "2026-11-02T13:12:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b7b42528c2e30b61de2c83f28ea86ee04dde5b15",
+      "metadata": {
+        "sha": "b7b42528c2e30b61de2c83f28ea86ee04dde5b15"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:bdcee7863adfaad1978d8e3c9314fbefd00396fd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document goal-aware daily routine system",
+      "occurred_at": "2026-11-02T13:12:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/bdcee7863adfaad1978d8e3c9314fbefd00396fd",
+      "metadata": {
+        "sha": "bdcee7863adfaad1978d8e3c9314fbefd00396fd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7067cb6a507490f73eec5d1011e4cfe6e40bbff4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document goal-aware daily routine influence",
+      "occurred_at": "2026-11-02T13:12:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7067cb6a507490f73eec5d1011e4cfe6e40bbff4",
+      "metadata": {
+        "sha": "7067cb6a507490f73eec5d1011e4cfe6e40bbff4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2f0f4c6b59055c311af28d155ebdaf0968c488f3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export goal-aware daily life adapter",
+      "occurred_at": "2026-11-02T13:12:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2f0f4c6b59055c311af28d155ebdaf0968c488f3",
+      "metadata": {
+        "sha": "2f0f4c6b59055c311af28d155ebdaf0968c488f3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e822ad51c85049549b1612358e13b6497df01e7f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test goal-driven routine influence and daily constraints",
+      "occurred_at": "2026-11-02T13:12:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e822ad51c85049549b1612358e13b6497df01e7f",
+      "metadata": {
+        "sha": "e822ad51c85049549b1612358e13b6497df01e7f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c41a92172f28dabf30da0bb0c4d45043dec24162",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add resource-aware goal influence on NPC daily routines",
+      "occurred_at": "2026-11-02T13:12:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c41a92172f28dabf30da0bb0c4d45043dec24162",
+      "metadata": {
+        "sha": "c41a92172f28dabf30da0bb0c4d45043dec24162"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:d9c1ce0caa570ffa3113a15ea61ba1228f0e1aa5",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono reconnect flow and sync lifecycle races",
+      "occurred_at": "2026-11-02T12:45:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/d9c1ce0caa570ffa3113a15ea61ba1228f0e1aa5",
+      "metadata": {
+        "sha": "d9c1ce0caa570ffa3113a15ea61ba1228f0e1aa5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:672aae38cf70c0d357bfa7b1e6992ea9804251f3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document goal persistence in composite checkpoints",
+      "occurred_at": "2026-11-02T12:38:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/672aae38cf70c0d357bfa7b1e6992ea9804251f3",
+      "metadata": {
+        "sha": "672aae38cf70c0d357bfa7b1e6992ea9804251f3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d41dc02b6d934aa86fc9000da3cc56c57fc6c6cb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document integrated goal checkpoint persistence",
+      "occurred_at": "2026-11-02T12:38:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d41dc02b6d934aa86fc9000da3cc56c57fc6c6cb",
+      "metadata": {
+        "sha": "d41dc02b6d934aa86fc9000da3cc56c57fc6c6cb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:edb9df8f96beb2cae2d0a0667d661b1b1e593ec0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test goal persistence in composite world checkpoints",
+      "occurred_at": "2026-11-02T12:38:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/edb9df8f96beb2cae2d0a0667d661b1b1e593ec0",
+      "metadata": {
+        "sha": "edb9df8f96beb2cae2d0a0667d661b1b1e593ec0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cc5ddf7c4a2673c52a2ab9b961ef463a3fdf4cb2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Integrate NPC goal state into world checkpoints",
+      "occurred_at": "2026-11-02T12:38:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cc5ddf7c4a2673c52a2ab9b961ef463a3fdf4cb2",
+      "metadata": {
+        "sha": "cc5ddf7c4a2673c52a2ab9b961ef463a3fdf4cb2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4978b3d8dc1f0597ad904d8199d2d95851f8c4c8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC goal persistence snapshots",
+      "occurred_at": "2026-11-02T12:35:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4978b3d8dc1f0597ad904d8199d2d95851f8c4c8",
+      "metadata": {
+        "sha": "4978b3d8dc1f0597ad904d8199d2d95851f8c4c8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a91e7a9ced768526efd6f8ef370e41898869e87c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export NPC goal persistence snapshots",
+      "occurred_at": "2026-11-02T12:35:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a91e7a9ced768526efd6f8ef370e41898869e87c",
+      "metadata": {
+        "sha": "a91e7a9ced768526efd6f8ef370e41898869e87c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:65c4c36082d3b018aea91b2d0fcbb014b60fd822",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC goal persistence",
+      "occurred_at": "2026-11-02T12:35:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/65c4c36082d3b018aea91b2d0fcbb014b60fd822",
+      "metadata": {
+        "sha": "65c4c36082d3b018aea91b2d0fcbb014b60fd822"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:145f4590fa6f355aeb3af32f30caabe533d44434",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test goal event replay persistence",
+      "occurred_at": "2026-11-02T12:35:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/145f4590fa6f355aeb3af32f30caabe533d44434",
+      "metadata": {
+        "sha": "145f4590fa6f355aeb3af32f30caabe533d44434"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8221f0d7454a989733095433d27a0d0c2186eed1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add goal event replay snapshot",
+      "occurred_at": "2026-11-02T12:35:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8221f0d7454a989733095433d27a0d0c2186eed1",
+      "metadata": {
+        "sha": "8221f0d7454a989733095433d27a0d0c2186eed1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:55b405d89e5d09d459b20e514b227fb6efbe519d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test NPC goal book persistence",
+      "occurred_at": "2026-11-02T12:35:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/55b405d89e5d09d459b20e514b227fb6efbe519d",
+      "metadata": {
+        "sha": "55b405d89e5d09d459b20e514b227fb6efbe519d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e94406e2bc0f3e604373d451c4e53d7d4e3ec306",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add canonical NPC goal book snapshot",
+      "occurred_at": "2026-11-02T12:35:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e94406e2bc0f3e604373d451c4e53d7d4e3ec306",
+      "metadata": {
+        "sha": "e94406e2bc0f3e604373d451c4e53d7d4e3ec306"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:99bea343d28f767f4f0955bb1c268f75d6b28eb7",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden Mono bank disconnect and sync lifecycle",
+      "occurred_at": "2026-11-02T12:35:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/99bea343d28f767f4f0955bb1c268f75d6b28eb7",
+      "metadata": {
+        "sha": "99bea343d28f767f4f0955bb1c268f75d6b28eb7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d803c223cb3d93a389334174073ee738dbe26bc8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document NPC goal event integration",
+      "occurred_at": "2026-11-02T12:33:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d803c223cb3d93a389334174073ee738dbe26bc8",
+      "metadata": {
+        "sha": "d803c223cb3d93a389334174073ee738dbe26bc8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a23c80716c2a0634580d17bc308914205d53712a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export explicit NPC goal event integration",
+      "occurred_at": "2026-11-02T12:33:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a23c80716c2a0634580d17bc308914205d53712a",
+      "metadata": {
+        "sha": "a23c80716c2a0634580d17bc308914205d53712a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c968da8e488e8a3cc64aa5a47f5c9dbfd5cc6b0d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document world-event goal progress integration",
+      "occurred_at": "2026-11-02T12:33:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c968da8e488e8a3cc64aa5a47f5c9dbfd5cc6b0d",
+      "metadata": {
+        "sha": "c968da8e488e8a3cc64aa5a47f5c9dbfd5cc6b0d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3fe90ac238c33405458e0671d19498370f56b223",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test deterministic NPC goal event progress",
+      "occurred_at": "2026-11-02T12:33:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3fe90ac238c33405458e0671d19498370f56b223",
+      "metadata": {
+        "sha": "3fe90ac238c33405458e0671d19498370f56b223"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:aeebf36b97a5577a63ad735f55fc43bed2b79f57",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add explicit world-event to NPC goal progress bridge",
+      "occurred_at": "2026-11-02T12:33:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/aeebf36b97a5577a63ad735f55fc43bed2b79f57",
+      "metadata": {
+        "sha": "aeebf36b97a5577a63ad735f55fc43bed2b79f57"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:37ea0d90d379360b4e4b70b9de79d64223869b86",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix session busy spinner frame",
+      "occurred_at": "2026-11-02T12:32:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/37ea0d90d379360b4e4b70b9de79d64223869b86",
+      "metadata": {
+        "sha": "37ea0d90d379360b4e4b70b9de79d64223869b86"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d9c24d7afd0affe3878c06446a14c4c944f414bf",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Handle session refresh failures in switcher",
+      "occurred_at": "2026-11-02T12:32:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d9c24d7afd0affe3878c06446a14c4c944f414bf",
+      "metadata": {
+        "sha": "d9c24d7afd0affe3878c06446a14c4c944f414bf"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:71:2026-11-02T12:30:31Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: close final theme contrast and radius gaps",
+      "occurred_at": "2026-11-02T12:30:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/71",
+      "metadata": {
+        "number": 71,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:19af3477beaab9010f3d951b4a87ee3eb945ef72",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: close final theme contrast and radius gaps (#71)",
+      "occurred_at": "2026-11-02T12:30:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/19af3477beaab9010f3d951b4a87ee3eb945ef72",
+      "metadata": {
+        "sha": "19af3477beaab9010f3d951b4a87ee3eb945ef72"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:da6c9ab841ad75bcd0383f8d43c163a2759aa9bf",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Guard desktop renderer startup diagnostics with a test",
+      "occurred_at": "2026-11-02T12:29:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/da6c9ab841ad75bcd0383f8d43c163a2759aa9bf",
+      "metadata": {
+        "sha": "da6c9ab841ad75bcd0383f8d43c163a2759aa9bf"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:827f8473a7e8d7c2ec521f3e9ca3d0083dca4dce",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update ru.json",
+      "occurred_at": "2026-11-02T06:43:17Z",
+      "actor": "solokot",
+      "url": "https://github.com/michaelkage/VibeStore/commit/827f8473a7e8d7c2ec521f3e9ca3d0083dca4dce",
+      "metadata": {
+        "sha": "827f8473a7e8d7c2ec521f3e9ca3d0083dca4dce"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 5,
+    "failures": []
+  }
+}
