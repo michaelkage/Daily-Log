@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:21:43.575Z",
+  "generated_at": "2026-12-24T14:30:00.096Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
@@ -10,7 +10,7 @@
   "data_quality": {
     "status": "degraded",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T14:21:35.826Z",
+    "latest_snapshot_at": "2026-12-24T14:29:51.496Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
@@ -105,27 +105,27 @@
     "failed_repository_scans": 0
   },
   "by_type": {
-    "commit": 75,
-    "pull_request": 28,
+    "commit": 78,
+    "pull_request": 51,
     "issue": 0,
     "release": 0
   },
   "by_repository": [
+    {
+      "repository": "michaelkage/OmniPocket",
+      "count": 37
+    },
     {
       "repository": "michaelkage/campus-plug67",
       "count": 34
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 26
+      "count": 28
     },
     {
       "repository": "michaelkage/NETWATCH",
       "count": 24
-    },
-    {
-      "repository": "michaelkage/OmniPocket",
-      "count": 13
     },
     {
       "repository": "michaelkage/Axiom",
@@ -159,7 +159,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 72
+      "count": 98
     }
   ],
   "by_weekday": [
@@ -169,7 +169,7 @@
     },
     {
       "weekday": "Thursday",
-      "count": 96
+      "count": 122
     }
   ],
   "by_hour": [
@@ -195,7 +195,7 @@
     },
     {
       "hour": 15,
-      "count": 30
+      "count": 56
     },
     {
       "hour": 20,
@@ -213,9 +213,14 @@
       "count": 32
     },
     {
+      "repository": "michaelkage/OmniPocket",
+      "type": "pull_request",
+      "count": 31
+    },
+    {
       "repository": "michaelkage/Daily-Log",
       "type": "commit",
-      "count": 26
+      "count": 28
     },
     {
       "repository": "michaelkage/NETWATCH",
@@ -229,13 +234,8 @@
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "type": "pull_request",
-      "count": 8
-    },
-    {
-      "repository": "michaelkage/OmniPocket",
       "type": "commit",
-      "count": 5
+      "count": 6
     },
     {
       "repository": "michaelkage/Axiom",
@@ -351,7 +351,7 @@
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
-        "count": 72,
+        "count": 98,
         "complete": false
       }
     ],
@@ -377,7 +377,7 @@
       {
         "start": "2026-12-01",
         "end": "2026-12-31",
-        "count": 103,
+        "count": 129,
         "complete": false
       }
     ],
@@ -717,9 +717,9 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 26,
+            "count": 28,
             "by_type": {
-              "commit": 26,
+              "commit": 28,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -1582,10 +1582,10 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 13,
+            "count": 37,
             "by_type": {
-              "commit": 5,
-              "pull_request": 8,
+              "commit": 6,
+              "pull_request": 31,
               "issue": 0,
               "release": 0
             },
@@ -2036,9 +2036,9 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 26,
+            "count": 28,
             "by_type": {
-              "commit": 26,
+              "commit": 28,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2301,10 +2301,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 13,
+            "count": 37,
             "by_type": {
-              "commit": 5,
-              "pull_request": 8,
+              "commit": 6,
+              "pull_request": 31,
               "issue": 0,
               "release": 0
             },
