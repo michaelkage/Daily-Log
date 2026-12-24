@@ -275,5 +275,5 @@ export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods, { lastAct
   }
   for (const items of Object.values(groups)) items.sort((a, b) => b.latest_week_events - a.latest_week_events || b.total_events - a.total_events || a.repository.localeCompare(b.repository));
   profiles.sort((a, b) => Math.abs(b.change) - Math.abs(a.change) || a.repository.localeCompare(b.repository));
-  return { available: true, comparison: { start: selected[0].start, end: selected.at(-1).end, weeks: selected.length }, counts: Object.fromEntries(Object.entries(groups).map(([status, items]) => [status, items.length])), groups, profiles };
+  return { available: true, comparison: { start: selected[0].start, end: asOf || selected.at(-1).end, weeks: selected.length }, counts: Object.fromEntries(Object.entries(groups).map(([status, items]) => [status, items.length])), groups, profiles };
 }
