@@ -27148,8 +27148,22 @@
   },
   "michaelkage/Life-Itself": {
     "repository": "michaelkage/Life-Itself",
-    "total_events": 2060,
+    "total_events": 2061,
     "events": [
+      {
+        "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T15:14:48Z",
+        "type": "pull_request",
+        "repository": "michaelkage/Life-Itself",
+        "owner": "michaelkage",
+        "title": "[WIP] Rust simulation foundation and Phase 1 gameplay contracts",
+        "occurred_at": "2026-12-24T15:14:48Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+        "metadata": {
+          "number": 37,
+          "action": "Updated"
+        }
+      },
       {
         "id": "michaelkage/Life-Itself:pull_request:37:2026-12-22T09:30:59Z",
         "type": "pull_request",
@@ -93896,12 +93910,12 @@
     "total_events": 702,
     "events": [
       {
-        "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T14:29:15Z",
+        "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T15:17:41Z",
         "type": "pull_request",
         "repository": "michaelkage/campus-plug67",
         "owner": "michaelkage",
         "title": "Polish Campus Plug navigation, marketplace and motion",
-        "occurred_at": "2026-12-24T14:29:15Z",
+        "occurred_at": "2026-12-24T15:17:41Z",
         "actor": "michaelkage",
         "url": "https://github.com/michaelkage/campus-plug67/pull/146",
         "metadata": {
@@ -111232,7 +111246,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/7",
         "metadata": {
           "number": 7,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111246,7 +111260,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/12",
         "metadata": {
           "number": 12,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111260,7 +111274,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/11",
         "metadata": {
           "number": 11,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111274,7 +111288,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/9",
         "metadata": {
           "number": 9,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111288,7 +111302,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/13",
         "metadata": {
           "number": 13,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111302,7 +111316,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/15",
         "metadata": {
           "number": 15,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111316,7 +111330,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/14",
         "metadata": {
           "number": 14,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111330,7 +111344,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/16",
         "metadata": {
           "number": 16,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111344,7 +111358,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/18",
         "metadata": {
           "number": 18,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111358,7 +111372,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/17",
         "metadata": {
           "number": 17,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111372,7 +111386,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/20",
         "metadata": {
           "number": 20,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111386,7 +111400,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/19",
         "metadata": {
           "number": 19,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111400,7 +111414,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/23",
         "metadata": {
           "number": 23,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111414,7 +111428,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/22",
         "metadata": {
           "number": 22,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111428,7 +111442,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/21",
         "metadata": {
           "number": 21,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111442,7 +111456,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/24",
         "metadata": {
           "number": 24,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111456,7 +111470,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/26",
         "metadata": {
           "number": 26,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111470,7 +111484,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/25",
         "metadata": {
           "number": 25,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111484,7 +111498,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/27",
         "metadata": {
           "number": 27,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -111498,7 +111512,7 @@
         "url": "https://github.com/michaelkage/OmniPocket/pull/28",
         "metadata": {
           "number": 28,
-          "action": "Merged"
+          "action": "Closed"
         }
       },
       {
@@ -123428,8 +123442,138 @@
   },
   "michaelkage/Daily-Log": {
     "repository": "michaelkage/Daily-Log",
-    "total_events": 170,
+    "total_events": 180,
     "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:561add16981db74d24b598cd52ae5b2c2cb3ffbc",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "docs(analytics): clarify calendar-day snapshot coverage",
+        "occurred_at": "2026-12-24T15:17:37Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/561add16981db74d24b598cd52ae5b2c2cb3ffbc",
+        "metadata": {
+          "sha": "561add16981db74d24b598cd52ae5b2c2cb3ffbc"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:7cddb1e848ca5b813e9df9574f6d0315529e2d56",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(github): include content decoder in syntax checks",
+        "occurred_at": "2026-12-24T15:17:18Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/7cddb1e848ca5b813e9df9574f6d0315529e2d56",
+        "metadata": {
+          "sha": "7cddb1e848ca5b813e9df9574f6d0315529e2d56"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:678f776c9bf95ecfca408f97b08c5d46912d3c96",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(github): assert large-file blob fallback is wired",
+        "occurred_at": "2026-12-24T15:17:12Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/678f776c9bf95ecfca408f97b08c5d46912d3c96",
+        "metadata": {
+          "sha": "678f776c9bf95ecfca408f97b08c5d46912d3c96"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:dbd102251dba6535c936edff2665efb3056ac26b",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(github): cover large file content decoding",
+        "occurred_at": "2026-12-24T15:17:05Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/dbd102251dba6535c936edff2665efb3056ac26b",
+        "metadata": {
+          "sha": "dbd102251dba6535c936edff2665efb3056ac26b"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:66c5dd2d914559e600aa5470b8c2eaf262253f06",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "feat(github): add validated GitHub content decoder",
+        "occurred_at": "2026-12-24T15:16:59Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/66c5dd2d914559e600aa5470b8c2eaf262253f06",
+        "metadata": {
+          "sha": "66c5dd2d914559e600aa5470b8c2eaf262253f06"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:5d5175deb46a34fcf4156314cb6ec6d156269c49",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(github): read large repository files through Git blob API",
+        "occurred_at": "2026-12-24T15:16:55Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/5d5175deb46a34fcf4156314cb6ec6d156269c49",
+        "metadata": {
+          "sha": "5d5175deb46a34fcf4156314cb6ec6d156269c49"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:519632969ad282509bec78e224bb2e4bcd678303",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(analytics): align portfolio fixture totals with repository events",
+        "occurred_at": "2026-12-24T15:15:47Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/519632969ad282509bec78e224bb2e4bcd678303",
+        "metadata": {
+          "sha": "519632969ad282509bec78e224bb2e4bcd678303"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:19e3cee97e8361e5911b926eb1aa77def9088ba7",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "feat(dashboard): show portfolio breadth and concentration shifts",
+        "occurred_at": "2026-12-24T15:15:16Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/19e3cee97e8361e5911b926eb1aa77def9088ba7",
+        "metadata": {
+          "sha": "19e3cee97e8361e5911b926eb1aa77def9088ba7"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:99a5c8375dec74959ebf61d65815de585cce1dfa",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(analytics): verify portfolio breadth and concentration metrics",
+        "occurred_at": "2026-12-24T15:14:56Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/99a5c8375dec74959ebf61d65815de585cce1dfa",
+        "metadata": {
+          "sha": "99a5c8375dec74959ebf61d65815de585cce1dfa"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:a12a7dc4999dbdcb2429dd185dde30d1830c5ce9",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "feat(analytics): measure portfolio breadth and activity concentration",
+        "occurred_at": "2026-12-24T15:14:48Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/a12a7dc4999dbdcb2429dd185dde30d1830c5ce9",
+        "metadata": {
+          "sha": "a12a7dc4999dbdcb2429dd185dde30d1830c5ce9"
+        }
+      },
       {
         "id": "michaelkage/Daily-Log:commit:27d0d2e395132ed90acb3a864ec641408ab2e30e",
         "type": "commit",
