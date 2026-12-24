@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:54.355Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-31T23:00:00.000Z",
+    "until": "2026-11-01T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 14,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:1d62064b3d5ae0b3d56daff820f180bba3284d45",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Translation: Update hu.json",
+      "occurred_at": "2026-11-01T08:39:20Z",
+      "actor": "summoner",
+      "url": "https://github.com/michaelkage/VibeStore/commit/1d62064b3d5ae0b3d56daff820f180bba3284d45",
+      "metadata": {
+        "sha": "1d62064b3d5ae0b3d56daff820f180bba3284d45"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:35c3e7fea4f341a716eca4bb3fc625319ce965ab",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3479 from ImranR98/dev",
+      "occurred_at": "2026-11-01T05:56:39Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/35c3e7fea4f341a716eca4bb3fc625319ce965ab",
+      "metadata": {
+        "sha": "35c3e7fea4f341a716eca4bb3fc625319ce965ab"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:eb8ae8a19c01f141d6b2c02c0d39adcd00b22d11",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update packages",
+      "occurred_at": "2026-11-01T05:54:05Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/eb8ae8a19c01f141d6b2c02c0d39adcd00b22d11",
+      "metadata": {
+        "sha": "eb8ae8a19c01f141d6b2c02c0d39adcd00b22d11"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fe931957901aa1f3315a4c70e1cf222bfbc171f9",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update Flutter to 3.47.9",
+      "occurred_at": "2026-11-01T05:28:37Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fe931957901aa1f3315a4c70e1cf222bfbc171f9",
+      "metadata": {
+        "sha": "fe931957901aa1f3315a4c70e1cf222bfbc171f9"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:2cb5736e5587ee07787546d6c10cda3b37eca269",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3457 from bercedev/feat/per-app-install-method",
+      "occurred_at": "2026-11-01T04:35:44Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/2cb5736e5587ee07787546d6c10cda3b37eca269",
+      "metadata": {
+        "sha": "2cb5736e5587ee07787546d6c10cda3b37eca269"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:5994c0d5711f8de7f71edb5e1e1e5bed98b03e9d",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update stale English certificate prompts in locales (#3460)",
+      "occurred_at": "2026-11-01T04:29:14Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/5994c0d5711f8de7f71edb5e1e1e5bed98b03e9d",
+      "metadata": {
+        "sha": "5994c0d5711f8de7f71edb5e1e1e5bed98b03e9d"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fa54c43491733f026fd61046e79f1a75950b2708",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Remove the superseded changelog link resolver (#3471)",
+      "occurred_at": "2026-11-01T04:29:14Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fa54c43491733f026fd61046e79f1a75950b2708",
+      "metadata": {
+        "sha": "fa54c43491733f026fd61046e79f1a75950b2708"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:f49e414a76193e34d7c42734e2c2033bcd43ec48",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge main into dev",
+      "occurred_at": "2026-11-01T04:28:54Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/f49e414a76193e34d7c42734e2c2033bcd43ec48",
+      "metadata": {
+        "sha": "f49e414a76193e34d7c42734e2c2033bcd43ec48"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:f1165fc462fe63ef6b444750570582b76577c9d3",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3460 from HotKids/codex/simplified-chinese-polish",
+      "occurred_at": "2026-11-01T04:26:42Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/f1165fc462fe63ef6b444750570582b76577c9d3",
+      "metadata": {
+        "sha": "f1165fc462fe63ef6b444750570582b76577c9d3"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e79c9e31fab3710f7c8bdbf620706c46b96a846f",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3462 from summoner001/main",
+      "occurred_at": "2026-11-01T04:26:33Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e79c9e31fab3710f7c8bdbf620706c46b96a846f",
+      "metadata": {
+        "sha": "e79c9e31fab3710f7c8bdbf620706c46b96a846f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:2bbdc208f9658b86e44e79ffc35b58f4dff78427",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3463 from solokot/main",
+      "occurred_at": "2026-11-01T04:26:27Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/2bbdc208f9658b86e44e79ffc35b58f4dff78427",
+      "metadata": {
+        "sha": "2bbdc208f9658b86e44e79ffc35b58f4dff78427"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:12c289b01cc79971892269f92ddbaff8f598c40b",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3471 from nyxiereal/fix/changelog-rendering",
+      "occurred_at": "2026-11-01T04:26:20Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/12c289b01cc79971892269f92ddbaff8f598c40b",
+      "metadata": {
+        "sha": "12c289b01cc79971892269f92ddbaff8f598c40b"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:916324f876f6df4bb30b1f57e36bc6cae6b34e63",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3472 from rauaap/main",
+      "occurred_at": "2026-11-01T04:26:05Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/916324f876f6df4bb30b1f57e36bc6cae6b34e63",
+      "metadata": {
+        "sha": "916324f876f6df4bb30b1f57e36bc6cae6b34e63"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:7d89128acd14902f1011de79fed76be927ecf0d5",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Remove the defunct APKCombo source (#3468)",
+      "occurred_at": "2026-11-01T00:50:50Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/7d89128acd14902f1011de79fed76be927ecf0d5",
+      "metadata": {
+        "sha": "7d89128acd14902f1011de79fed76be927ecf0d5"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 1,
+    "failures": []
+  }
+}
