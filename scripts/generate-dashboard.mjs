@@ -227,7 +227,7 @@ function extractActivitySummary(markdown) {
   const body = match[1];
   if (/No GitHub activity|No repositories had commits|No matching activity/i.test(body)) return "No GitHub activity recorded";
   const repositories = [...body.matchAll(/^### \[([^\]]+)\]/gm)].length;
-  const events = [...body.matchAll(/^\s*- (?:Commit|Updated PR|Merged PR|Closed PR|Opened PR|Updated issue|Closed issue|Opened issue|Published release)/gm)].length;
+  const events = [...body.matchAll(/^\s*- (?:Commit|[^\n]+ PR \[#|[^\n]+ issue \[#|Published release)/gm)].length;
   return repositories ? repositories + " repositories active · " + events + " events" : "";
 }
 function escapeCell(value) {
