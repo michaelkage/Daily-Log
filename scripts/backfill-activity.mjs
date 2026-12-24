@@ -117,7 +117,7 @@ for (const date of dates) {
         .replaceAll("{{GITHUB_ACTIVITY}}", "_Activity was collected from GitHub history._");
     }
     const block = renderActivityBlock(results, failures);
-    const marker = /<!-- ACTIVITY:START -->[\s\\S]*?<!-- ACTIVITY:END -->/;
+    const marker = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
     content = marker.test(content)
       ? content.replace(marker, block)
       : content.trimEnd() + "\n\n" + block + "\n";
