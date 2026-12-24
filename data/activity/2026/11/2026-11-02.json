@@ -1,28 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:35:57.071Z",
+  "generated_at": "2026-12-24T19:25:45.660Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-11-01T23:00:00.000Z",
     "until": "2026-11-02T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 92,
+  "total_events": 99,
   "events": [
-    {
-      "id": "michaelkage/campus-plug67:pull_request:73:2026-11-02T17:35:48Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Clarify marketplace pickup and service booking journeys",
-      "occurred_at": "2026-11-02T17:35:48Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/73",
-      "metadata": {
-        "number": 73,
-        "action": "Merged"
-      }
-    },
     {
       "id": "michaelkage/campus-plug67:commit:1e3dbf5311b9ac8f04dba14dd6c3f668327648ab",
       "type": "commit",
@@ -34,6 +20,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/1e3dbf5311b9ac8f04dba14dd6c3f668327648ab",
       "metadata": {
         "sha": "1e3dbf5311b9ac8f04dba14dd6c3f668327648ab"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34937369596",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Clarify marketplace pickup and service booking journeys",
+      "occurred_at": "2026-11-02T17:35:47Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/73",
+      "metadata": {
+        "number": 73,
+        "action": "Merged"
       }
     },
     {
@@ -86,6 +86,20 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/79974dd745e01aa8befd10a436e2d12211b111ac",
       "metadata": {
         "sha": "79974dd745e01aa8befd10a436e2d12211b111ac"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34937067876",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Persist incomplete Mono feeds as sync warnings",
+      "occurred_at": "2026-11-02T17:32:19Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "Merged"
       }
     },
     {
@@ -190,6 +204,20 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/251fc6aad315a5a67865aa30b6f2ca6299599788",
       "metadata": {
         "sha": "251fc6aad315a5a67865aa30b6f2ca6299599788"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34936829441",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Defer balance mismatch warnings for incomplete Mono feeds",
+      "occurred_at": "2026-11-02T17:29:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/17",
+      "metadata": {
+        "number": 17,
+        "action": "Merged"
       }
     },
     {
@@ -414,6 +442,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34917012112",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Scope imported Mono transactions to their bank account",
+      "occurred_at": "2026-11-02T14:02:22Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:34117640689d6e74db13aff0ccc9529fd7dc5baa",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -440,7 +482,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:72:2026-11-02T13:56:55Z",
+      "id": "michaelkage/campus-plug67:pull_request:34916518661",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -649,6 +691,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34914566880",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono transaction status persistence",
+      "occurred_at": "2026-11-02T13:35:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:beacce5b922060488324ebd20dc728ba48844956",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -818,6 +874,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34912702323",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Deduplicate Mono exchange transaction feeds",
+      "occurred_at": "2026-11-02T13:15:21Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:b7b42528c2e30b61de2c83f28ea86ee04dde5b15",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -893,6 +963,20 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/c41a92172f28dabf30da0bb0c4d45043dec24162",
       "metadata": {
         "sha": "c41a92172f28dabf30da0bb0c4d45043dec24162"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34910147667",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono reconnect flow and prevent unlink sync races",
+      "occurred_at": "2026-11-02T12:45:22Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/13",
+      "metadata": {
+        "number": 13,
+        "action": "Merged"
       }
     },
     {
@@ -1052,6 +1136,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34909315567",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden Mono bank disconnect and sync lifecycle",
+      "occurred_at": "2026-11-02T12:35:03Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:99bea343d28f767f4f0955bb1c268f75d6b28eb7",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -1156,7 +1254,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:71:2026-11-02T12:30:31Z",
+      "id": "michaelkage/campus-plug67:pull_request:34908928510",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
