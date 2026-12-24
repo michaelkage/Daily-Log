@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:37:02.678Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-11-25T23:00:00.000Z",
+    "until": "2026-11-26T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 36,
+  "events": [
+    {
+      "id": "michaelkage/OmniRoute:pull_request:8:2026-11-26T19:50:09Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: add one-click Render deployment to default README",
+      "occurred_at": "2026-11-26T19:50:09Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniRoute/pull/8",
+      "metadata": {
+        "number": 8,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2c569e51d885838e8e04517dd9aadb9ee2abc2bb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: add one-click Render deployment to default README",
+      "occurred_at": "2026-11-26T19:48:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2c569e51d885838e8e04517dd9aadb9ee2abc2bb",
+      "metadata": {
+        "sha": "2c569e51d885838e8e04517dd9aadb9ee2abc2bb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:pull_request:7:2026-11-26T19:36:04Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "Stream database imports and Neon snapshots within Render Free memory limits",
+      "occurred_at": "2026-11-26T19:36:04Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniRoute/pull/7",
+      "metadata": {
+        "number": 7,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:20:2026-11-26T19:23:50Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Tenant-scope staff provisioning and retention operations",
+      "occurred_at": "2026-11-26T19:23:50Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/20",
+      "metadata": {
+        "number": 20,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:19:2026-11-26T19:20:11Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Tenant-scope staff conversations, assignments and records",
+      "occurred_at": "2026-11-26T19:20:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/19",
+      "metadata": {
+        "number": 19,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:18:2026-11-26T19:14:20Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add tenant ownership constraints to staff persistence",
+      "occurred_at": "2026-11-26T19:14:20Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:34:2026-11-26T19:07:32Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Prevent rumour relays from inflating legal corroboration",
+      "occurred_at": "2026-11-26T19:07:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/34",
+      "metadata": {
+        "number": 34,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:124:2026-11-26T19:07:08Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add financial reconciliation queues to Admin Console",
+      "occurred_at": "2026-11-26T19:07:08Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/124",
+      "metadata": {
+        "number": 124,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:pull_request:11:2026-11-26T18:54:52Z",
+      "type": "pull_request",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Sign and verify artifacts before build completion",
+      "occurred_at": "2026-11-26T18:54:52Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/ForgeOS/pull/11",
+      "metadata": {
+        "number": 11,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:pull_request:10:2026-11-26T18:52:32Z",
+      "type": "pull_request",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add isolated Android OTA signing service",
+      "occurred_at": "2026-11-26T18:52:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/ForgeOS/pull/10",
+      "metadata": {
+        "number": 10,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:17:2026-11-26T18:35:13Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Bind staff HMAC assertions to a server-configured tenant",
+      "occurred_at": "2026-11-26T18:35:13Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/17",
+      "metadata": {
+        "number": 17,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:16:2026-11-26T12:52:19Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Scope WhatsApp outbound delivery and Meta credentials by tenant",
+      "occurred_at": "2026-11-26T12:52:19Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:130:2026-11-26T12:47:50Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add campus verification evidence retention on latest membership head",
+      "occurred_at": "2026-11-26T12:47:50Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/130",
+      "metadata": {
+        "number": 130,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:7a39d90660898e30c58e6a3638022157d64d97c0",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Revert guest image files accidentally committed to main",
+      "occurred_at": "2026-11-26T12:45:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/7a39d90660898e30c58e6a3638022157d64d97c0",
+      "metadata": {
+        "sha": "7a39d90660898e30c58e6a3638022157d64d97c0"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:9a504033a60d2a5354b1ca047b8303cfc78ed8b9",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Revert guest image files accidentally committed to main",
+      "occurred_at": "2026-11-26T12:45:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/9a504033a60d2a5354b1ca047b8303cfc78ed8b9",
+      "metadata": {
+        "sha": "9a504033a60d2a5354b1ca047b8303cfc78ed8b9"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:9690d46d50c66756f73d2b8548820e7406f4bde8",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Revert guest image files accidentally committed to main",
+      "occurred_at": "2026-11-26T12:45:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/9690d46d50c66756f73d2b8548820e7406f4bde8",
+      "metadata": {
+        "sha": "9690d46d50c66756f73d2b8548820e7406f4bde8"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:45aac4ad0cdf8627c0d4fcbdf54979a667bb8528",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Document immutable guest image build and service requirements",
+      "occurred_at": "2026-11-26T12:44:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/45aac4ad0cdf8627c0d4fcbdf54979a667bb8528",
+      "metadata": {
+        "sha": "45aac4ad0cdf8627c0d4fcbdf54979a667bb8528"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:f9f5941642a2149a509c65b6844586798a5ad224",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add guest agent environment example",
+      "occurred_at": "2026-11-26T12:44:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/f9f5941642a2149a509c65b6844586798a5ad224",
+      "metadata": {
+        "sha": "f9f5941642a2149a509c65b6844586798a5ad224"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:6b2561cc82f66c7c26177355f187cddf7b8da60b",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add root-only guest agent systemd unit",
+      "occurred_at": "2026-11-26T12:44:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/6b2561cc82f66c7c26177355f187cddf7b8da60b",
+      "metadata": {
+        "sha": "6b2561cc82f66c7c26177355f187cddf7b8da60b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:15:2026-11-26T12:40:23Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Resolve Meta webhooks to tenant-owned inbox jobs",
+      "occurred_at": "2026-11-26T12:40:23Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:121:2026-11-26T12:25:45Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(identity): add private campus membership evidence review",
+      "occurred_at": "2026-11-26T12:25:45Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/121",
+      "metadata": {
+        "number": 121,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:122:2026-11-26T12:25:04Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add automated campus verification evidence retention",
+      "occurred_at": "2026-11-26T12:25:04Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/122",
+      "metadata": {
+        "number": 122,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:125:2026-11-26T12:23:27Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add audited seller payout reconciliation to Admin Console",
+      "occurred_at": "2026-11-26T12:23:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/125",
+      "metadata": {
+        "number": 125,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:14:2026-11-26T12:23:24Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Scope WhatsApp provider events by tenant",
+      "occurred_at": "2026-11-26T12:23:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:129:2026-11-26T12:21:46Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add durable campus verification evidence retention on latest identity base",
+      "occurred_at": "2026-11-26T12:21:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/129",
+      "metadata": {
+        "number": 129,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:126:2026-11-26T12:07:37Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add authenticated audit trail for manual seller payout recovery",
+      "occurred_at": "2026-11-26T12:07:37Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/126",
+      "metadata": {
+        "number": 126,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:127:2026-11-26T12:07:12Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add campus verification evidence retention on current membership base",
+      "occurred_at": "2026-11-26T12:07:12Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/127",
+      "metadata": {
+        "number": 127,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:pull_request:7:2026-11-26T12:06:18Z",
+      "type": "pull_request",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add one-time guest bootstrap credential redemption",
+      "occurred_at": "2026-11-26T12:06:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/ForgeOS/pull/7",
+      "metadata": {
+        "number": 7,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:pull_request:6:2026-11-26T12:04:41Z",
+      "type": "pull_request",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add one-time guest bootstrap credential redemption",
+      "occurred_at": "2026-11-26T12:04:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/ForgeOS/pull/6",
+      "metadata": {
+        "number": 6,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:33:2026-11-26T12:01:37Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Make traffic recovery renewals and checkpoints atomic",
+      "occurred_at": "2026-11-26T12:01:37Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/33",
+      "metadata": {
+        "number": 33,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:13:2026-11-26T11:52:18Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "feat(tenancy): add tenant ownership to provider storage",
+      "occurred_at": "2026-11-26T11:52:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/13",
+      "metadata": {
+        "number": 13,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:pull_request:5:2026-11-26T11:51:37Z",
+      "type": "pull_request",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add signed Firecracker host-agent and guest bootstrap boundaries",
+      "occurred_at": "2026-11-26T11:51:37Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/ForgeOS/pull/5",
+      "metadata": {
+        "number": 5,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:pull_request:3:2026-11-26T10:48:57Z",
+      "type": "pull_request",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "VibeStore production foundation: discovery, source intelligence and secure sessions",
+      "occurred_at": "2026-11-26T10:48:57Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/VibeStore/pull/3",
+      "metadata": {
+        "number": 3,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ec0b57a948965b1191941f9d0d6b26abab744398",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Place rejected-recovery assertion against the Edge Function request",
+      "occurred_at": "2026-11-26T10:18:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ec0b57a948965b1191941f9d0d6b26abab744398",
+      "metadata": {
+        "sha": "ec0b57a948965b1191941f9d0d6b26abab744398"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:pull_request:4:2026-11-26T10:12:40Z",
+      "type": "pull_request",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Stop pinned source checkout immediately on cancellation",
+      "occurred_at": "2026-11-26T10:12:40Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/ForgeOS/pull/4",
+      "metadata": {
+        "number": 4,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:12:2026-11-26T10:12:15Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs(architecture): decide shared-database tenancy model",
+      "occurred_at": "2026-11-26T10:12:15Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "Updated"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 6,
+    "failures": []
+  }
+}
