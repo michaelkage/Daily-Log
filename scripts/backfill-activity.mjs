@@ -1,17 +1,23 @@
-import { activityApi, activityPaginate, getFile, putFile } from "./lib/github.mjs";
+import { activityApi, activityPaginate, getFile, getTree, putFile } from "./lib/github.mjs";
 import { getConfig } from "./lib/config.mjs";
 import { getNigeriaDate, getZonedDayWindowForDate } from "./lib/date.mjs";
-import { collectRepositoryActivity, discoverRepositories, parseRepositoryList } from "./lib/activity.mjs";
+import { collectRepositoryActivity, discoverRepositories, parseRepositoryList, renderActivityBlock } from "./lib/activity.mjs";
 import { normalizeActivity, preserveFailedRepositoryEvents } from "./lib/schema.mjs";
 
 const config = getConfig();
 const repository = process.env.GITHUB_REPOSITORY;
 if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
-const days = Number(process.env.BACKFILL_DAYS ?? 30);
+const days = Number(process.env.BACKFILL_DAYS ?? 90);
 if (!Number.isInteger(days) || days < 1 || days > 365) throw new Error("BACKFILL_DAYS must be an integer between 1 and 365.");
 const api = Object.assign((path) => activityApi(path), { paginate: activityPaginate });
 const repositories = await discoverRepositories(api, repository, parseRepositoryList([...config.repositories, process.env.GH_ACTIVITY_REPOS ?? ""]), Boolean(process.env.GH_ACTIVITY_TOKEN));
 if (!repositories.length) throw new Error("No repositories are configured for historical backfill.");
+const tree = await getTree();
+if (tree.truncated) throw new Error("Git tree response was truncated; refusing to calculate archive day numbers.");
+const archivePattern = /^logs\/\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.md$/;
+let archiveDayNumber = (tree.tree ?? []).filter((item) => archivePattern.test(item.path)).length + 1;
+const template = await getFile("template.md");
+if (!template) throw new Error("template.md is missing.");
 const today = getNigeriaDate();
 const [year, month, day] = today.split("-").map(Number);
 const cursor = new Date(Date.UTC(year, month - 1, day));
@@ -41,10 +47,29 @@ for (let offset = days - 1; offset >= 0; offset -= 1) {
   }
   const snapshot = normalizeActivity(results, { owner: config.account.owner, window });
   snapshot.collection = { repositories_scanned: repositories.length, repositories_with_activity: results.length, failures };
-  const path = config.journal.structuredDataPath.replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);
-  const existing = await getFile(path);
-  preserveFailedRepositoryEvents(snapshot, existing?.content, failures);
-  await putFile(path, JSON.stringify(snapshot, null, 2) + "\n", "data(backfill): snapshot " + date, existing?.sha);
+  const dataPath = config.journal.structuredDataPath.replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);
+  const existingSnapshot = await getFile(dataPath);
+  preserveFailedRepositoryEvents(snapshot, existingSnapshot?.content, failures);
+  await putFile(dataPath, JSON.stringify(snapshot, null, 2) + "\n", "data(backfill): snapshot " + date, existingSnapshot?.sha);
+
+  const archivePath = config.journal.archivePath.replace("{year}", date.slice(0, 4)).replace("{month}", date.slice(5, 7)).replace("{date}", date);
+  const existingEntry = await getFile(archivePath);
+  if (existingEntry || results.length > 0) {
+    let content = existingEntry?.content;
+    if (!existingEntry) {
+      content = template.content
+        .replaceAll("{{DATE}}", date)
+        .replaceAll("{{DAY_NUMBER}}", String(archiveDayNumber++))
+        .replaceAll("{{GITHUB_ACTIVITY}}", "_Activity was collected from GitHub history._");
+    }
+    const block = renderActivityBlock(results, failures);
+    const marker = /<!-- ACTIVITY:START -->[\\s\\S]*?<!-- ACTIVITY:END -->/;
+    content = marker.test(content)
+      ? content.replace(marker, block)
+      : content.trimEnd() + "\\n\\n" + block + "\\n";
+    await putFile(archivePath, content, "chore(backfill): archive activity for " + date, existingEntry?.sha);
+  }
+
   written += snapshot.total_events;
   console.log(date + ": " + snapshot.total_events + " events across " + results.length + " active repositories.");
 }
