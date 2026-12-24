@@ -1,78 +1,279 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T08:07:03Z",
+  "generated_at": "2026-12-24T14:37:59.513Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-16T23:00:00.000Z",
-    "until": "2026-12-17T08:07:03Z",
+    "until": "2026-12-17T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 31,
+  "total_events": 81,
   "events": [
     {
-      "id": "michaelkage/Axiom:pull_request:31",
+      "id": "michaelkage/Axiom:pull_request:33:2026-12-17T18:08:11Z",
       "type": "pull_request",
       "repository": "michaelkage/Axiom",
       "owner": "michaelkage",
-      "title": "Build deterministic Rust execution runtime foundation",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/Axiom/pull/31",
+      "title": "Add durable cloud execution dispatch, recovery and model budget enforcement",
+      "occurred_at": "2026-12-17T18:08:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Axiom/pull/33",
       "metadata": {
-        "number": 31,
+        "number": 33,
         "action": "Updated"
       }
     },
     {
-      "id": "michaelkage/Axiom:pull_request:30",
+      "id": "michaelkage/Axiom:pull_request:34:2026-12-17T17:24:07Z",
       "type": "pull_request",
       "repository": "michaelkage/Axiom",
       "owner": "michaelkage",
-      "title": "Consolidate gateway security and product readiness without regressing runtime",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/Axiom/pull/30",
+      "title": "feat(cloud): establish durable execution ledger foundation",
+      "occurred_at": "2026-12-17T17:24:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Axiom/pull/34",
       "metadata": {
-        "number": 30,
+        "number": 34,
         "action": "Updated"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:134",
+      "id": "michaelkage/campus-plug67:pull_request:140:2026-12-17T17:20:44Z",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "fix\\(finance\\): route cancelled post-release refund retries safely",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/campus-plug67/pull/134",
+      "title": "Correct Phase 18 production readiness evidence",
+      "occurred_at": "2026-12-17T17:20:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/140",
       "metadata": {
-        "number": 134,
+        "number": 140,
         "action": "Closed"
       }
     },
     {
-      "id": "michaelkage/ForgeOS:pull_request:12",
+      "id": "michaelkage/NETWATCH:pull_request:23:2026-12-17T17:06:09Z",
       "type": "pull_request",
-      "repository": "michaelkage/ForgeOS",
+      "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
-      "title": "Capture and persist immutable Android source lockfiles",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/ForgeOS/pull/12",
+      "title": "feat(android): add configurable outage and latency alerts",
+      "occurred_at": "2026-12-17T17:06:09Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/23",
       "metadata": {
-        "number": 12,
-        "action": "Updated"
+        "number": 23,
+        "action": "Merged"
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:35",
+      "id": "michaelkage/NETWATCH:commit:ddf8b30ef3d4d004f6a3923ad2da1c4571281676",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat(android): add configurable outage and latency alerts (#23)",
+      "occurred_at": "2026-12-17T17:06:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/ddf8b30ef3d4d004f6a3923ad2da1c4571281676",
+      "metadata": {
+        "sha": "ddf8b30ef3d4d004f6a3923ad2da1c4571281676"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:0b584ac061eba1203671ba2ae136d121f247a01f",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore: keep analytics implementation on feature branch",
+      "occurred_at": "2026-12-17T16:32:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/0b584ac061eba1203671ba2ae136d121f247a01f",
+      "metadata": {
+        "sha": "0b584ac061eba1203671ba2ae136d121f247a01f"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:f8d32ad39b3d277f67be501e63544048ec753bbd",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore: keep analytics implementation on feature branch",
+      "occurred_at": "2026-12-17T16:32:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/f8d32ad39b3d277f67be501e63544048ec753bbd",
+      "metadata": {
+        "sha": "f8d32ad39b3d277f67be501e63544048ec753bbd"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:db1e4c468e7f347f56b433dc72080b2cbce51286",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(analytics): cover timezone-aware activity aggregation",
+      "occurred_at": "2026-12-17T16:32:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/db1e4c468e7f347f56b433dc72080b2cbce51286",
+      "metadata": {
+        "sha": "db1e4c468e7f347f56b433dc72080b2cbce51286"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:6bdef7878d870cdfe5112699bc7e537a63328585",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(analytics): extract timezone-aware activity aggregation",
+      "occurred_at": "2026-12-17T16:32:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6bdef7878d870cdfe5112699bc7e537a63328585",
+      "metadata": {
+        "sha": "6bdef7878d870cdfe5112699bc7e537a63328585"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:139:2026-12-17T16:30:01Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Enable production validation for integration PRs",
+      "occurred_at": "2026-12-17T16:30:01Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/139",
+      "metadata": {
+        "number": 139,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:75b4dfc97c1b6841bc218eee6c41190990ffd53f",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat(android): add protocol-aware TCP DNS and HTTPS probes (#22)",
+      "occurred_at": "2026-12-17T16:07:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/75b4dfc97c1b6841bc218eee6c41190990ffd53f",
+      "metadata": {
+        "sha": "75b4dfc97c1b6841bc218eee6c41190990ffd53f"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:22:2026-12-17T16:07:50Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat(android): add protocol-aware TCP DNS and HTTPS probes",
+      "occurred_at": "2026-12-17T16:07:50Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/22",
+      "metadata": {
+        "number": 22,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:a7f2b202922c79d27b60e29b9d9e029ee3d1ccd4",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add Android endpoint parser unit tests (#21)",
+      "occurred_at": "2026-12-17T13:37:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/a7f2b202922c79d27b60e29b9d9e029ee3d1ccd4",
+      "metadata": {
+        "sha": "a7f2b202922c79d27b60e29b9d9e029ee3d1ccd4"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:21:2026-12-17T13:37:14Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add Android endpoint parser unit tests",
+      "occurred_at": "2026-12-17T13:37:14Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/21",
+      "metadata": {
+        "number": 21,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:20:2026-12-17T12:15:52Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add per-target TCP ports to Android monitoring",
+      "occurred_at": "2026-12-17T12:15:52Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/20",
+      "metadata": {
+        "number": 20,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:96cbb42e10cae73af599ee8dd66df5ef0e167a35",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add per-target TCP ports to Android monitoring (#20)",
+      "occurred_at": "2026-12-17T12:15:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/96cbb42e10cae73af599ee8dd66df5ef0e167a35",
+      "metadata": {
+        "sha": "96cbb42e10cae73af599ee8dd66df5ef0e167a35"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:137:2026-12-17T12:11:18Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Document isolated Supabase backup restoration drill",
+      "occurred_at": "2026-12-17T12:11:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/137",
+      "metadata": {
+        "number": 137,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:c8d0288503c2d8d9a73d71b08b1d5833ef826b11",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add configurable Android probe interval (#19)",
+      "occurred_at": "2026-12-17T12:06:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/c8d0288503c2d8d9a73d71b08b1d5833ef826b11",
+      "metadata": {
+        "sha": "c8d0288503c2d8d9a73d71b08b1d5833ef826b11"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:19:2026-12-17T12:06:29Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add configurable Android probe interval",
+      "occurred_at": "2026-12-17T12:06:29Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/19",
+      "metadata": {
+        "number": 19,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:35:2026-12-17T12:02:34Z",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
       "title": "Scope investigations and criminal files to individual incidents",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
+      "occurred_at": "2026-12-17T12:02:34Z",
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Life-Itself/pull/35",
       "metadata": {
         "number": 35,
@@ -80,183 +281,662 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:commit:21ef852",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
+      "id": "michaelkage/OmniRoute:pull_request:15:2026-12-17T10:28:29Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniRoute",
       "owner": "michaelkage",
-      "title": "Add Android multi-target monitoring and persistent history \\(#11\\)",
-      "occurred_at": "2026-12-17T08:04:13Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/21ef852cea14596a11561e32001d16b47e60a5cc",
+      "title": "feat(rust): introduce modular local inference and gateway workspace",
+      "occurred_at": "2026-12-17T10:28:29Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniRoute/pull/15",
       "metadata": {
-        "sha": "21ef852"
+        "number": 15,
+        "action": "Updated"
       }
     },
     {
-      "id": "michaelkage/NETWATCH:commit:1bea60b",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
+      "id": "michaelkage/campus-plug67:pull_request:136:2026-12-17T10:24:04Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "Add lightweight Termux terminal dashboard \\(#9\\)",
-      "occurred_at": "2026-12-17T07:51:55Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/1bea60bc482ec823a3fad1b848fdb7d84e89db1f",
+      "title": "Add two-user financial ledger RLS regression",
+      "occurred_at": "2026-12-17T10:24:04Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/136",
       "metadata": {
-        "sha": "1bea60b"
+        "number": 136,
+        "action": "Closed"
       }
     },
     {
-      "id": "michaelkage/NETWATCH:commit:5eb0101",
+      "id": "michaelkage/NETWATCH:commit:ade510c73fa140e538239ffb17acf03ce2e6fa81",
       "type": "commit",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
-      "title": "Add native Android app and debug APK pipeline \\(#10\\)",
-      "occurred_at": "2026-12-17T07:51:39Z",
+      "title": "Add full Android probe history CSV export (#18)",
+      "occurred_at": "2026-12-17T10:15:10Z",
       "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/5eb0101420c447634798c58bc3a5e4d09cca5169",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/ade510c73fa140e538239ffb17acf03ce2e6fa81",
       "metadata": {
-        "sha": "5eb0101"
+        "sha": "ade510c73fa140e538239ffb17acf03ce2e6fa81"
       }
     },
     {
-      "id": "michaelkage/NETWATCH:commit:13d6d9e",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat\\(ui\\): adapt dashboard layout to available width \\(#8\\)",
-      "occurred_at": "2026-12-17T07:32:25Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/13d6d9e4e4497dc157188ac2be74eb371ed09fcd",
-      "metadata": {
-        "sha": "13d6d9e"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:3ff02b1",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat\\(ui\\): improve chart readability and metric units \\(#7\\)",
-      "occurred_at": "2026-12-17T07:27:42Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/3ff02b14c7a945c9a22c91151492483850f0b962",
-      "metadata": {
-        "sha": "3ff02b1"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:0d03222",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat\\(ui\\): add focused dashboard telemetry panels \\(#6\\)",
-      "occurred_at": "2026-12-16T20:23:39Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/0d03222811341a0406f73dbceec012011431a8bf",
-      "metadata": {
-        "sha": "0d03222"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:838311b",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "refine\\(ui\\): improve orbit control clarity and idle efficiency \\(#5\\)",
-      "occurred_at": "2026-12-16T20:20:30Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/838311bd656915a0737722d839d9c25f187d2cac",
-      "metadata": {
-        "sha": "838311b"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:481400c",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat: add JARVIS-style network command centre \\(#4\\)",
-      "occurred_at": "2026-12-16T20:13:02Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/481400cfb6d49478fdacbda96d49c65eb8b68253",
-      "metadata": {
-        "sha": "481400c"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:25fc31e",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "fix: rebuild NETWATCH layout for readability and small screens \\(#3\\)",
-      "occurred_at": "2026-12-16T19:47:14Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/25fc31e050067181f6a7abb8d4d0412de2c7f683",
-      "metadata": {
-        "sha": "25fc31e"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:091801e",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat: add opt-out update checks and fix Windows installer PATH \\(#2\\)",
-      "occurred_at": "2026-12-16T19:33:00Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/091801e7f67ed187b2ad114dce6b57361b68241c",
-      "metadata": {
-        "sha": "091801e"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:4c1c14d",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat: establish cross-platform Netwatch foundation \\(#1\\)",
-      "occurred_at": "2026-12-16T19:27:50Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/4c1c14dc39e537966333aec9bc993ba55155d468",
-      "metadata": {
-        "sha": "4c1c14d"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:a4a2257",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Initial commit",
-      "occurred_at": "2026-12-16T11:46:25Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/a4a225798911b94baf20872a3b2492cd70dc44b5",
-      "metadata": {
-        "sha": "a4a2257"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:12",
+      "id": "michaelkage/NETWATCH:pull_request:18:2026-12-17T10:15:10Z",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
-      "title": "Publish Android APK and Termux installer with desktop releases",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/NETWATCH/pull/12",
+      "title": "Add full Android probe history CSV export",
+      "occurred_at": "2026-12-17T10:15:10Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:135:2026-12-17T09:53:20Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Validate cancelled post-release refund retry finalization",
+      "occurred_at": "2026-12-17T09:53:20Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/135",
+      "metadata": {
+        "number": 135,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:pull_request:12:2026-12-17T09:51:06Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(migration): isolate Neon bucket CORS provisioning",
+      "occurred_at": "2026-12-17T09:51:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniRoute/pull/12",
       "metadata": {
         "number": 12,
         "action": "Updated"
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:11",
+      "id": "michaelkage/NETWATCH:pull_request:17:2026-12-17T09:49:44Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add Android per-target history filters and latency trend",
+      "occurred_at": "2026-12-17T09:49:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/17",
+      "metadata": {
+        "number": 17,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:2248dccd47a29c2630cf8c05d288f48a4c42893d",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add Android per-target history filters and latency trend (#17)",
+      "occurred_at": "2026-12-17T09:49:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/2248dccd47a29c2630cf8c05d288f48a4c42893d",
+      "metadata": {
+        "sha": "2248dccd47a29c2630cf8c05d288f48a4c42893d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:pull_request:32:2026-12-17T09:41:23Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Integrate the Rust execution kernel with the Electron desktop host",
+      "occurred_at": "2026-12-17T09:41:23Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Axiom/pull/32",
+      "metadata": {
+        "number": 32,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:8b341addeea18bf224a48e3c7b2765926df4bf54",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add native Android recent probe history browser (#16)",
+      "occurred_at": "2026-12-17T09:27:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/8b341addeea18bf224a48e3c7b2765926df4bf54",
+      "metadata": {
+        "sha": "8b341addeea18bf224a48e3c7b2765926df4bf54"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:16:2026-12-17T09:27:43Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add native Android recent probe history browser",
+      "occurred_at": "2026-12-17T09:27:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:15:2026-12-17T09:18:05Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Document current Android capabilities and release artifacts",
+      "occurred_at": "2026-12-17T09:18:05Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:fe03d1edbfbe9f991a9f9c366edea5a120d041f1",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Document current Android capabilities and release artifacts (#15)",
+      "occurred_at": "2026-12-17T09:18:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/fe03d1edbfbe9f991a9f9c366edea5a120d041f1",
+      "metadata": {
+        "sha": "fe03d1edbfbe9f991a9f9c366edea5a120d041f1"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:13:2026-12-17T09:13:23Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Validate complete release packaging on main",
+      "occurred_at": "2026-12-17T09:13:23Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/13",
+      "metadata": {
+        "number": 13,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:c2d1e3b07d2f3ea2676f45e50ed6bc9abae057d5",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Run full cross-platform packaging on main (#13)",
+      "occurred_at": "2026-12-17T09:13:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/c2d1e3b07d2f3ea2676f45e50ed6bc9abae057d5",
+      "metadata": {
+        "sha": "c2d1e3b07d2f3ea2676f45e50ed6bc9abae057d5"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:14:2026-12-17T08:58:47Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add NETWATCH showcase website and GitHub Pages deployment",
+      "occurred_at": "2026-12-17T08:58:47Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:01e2b891d0ad6815ec01604d0b87cb053b634f8f",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add NETWATCH showcase site and GitHub Pages deployment (#14)",
+      "occurred_at": "2026-12-17T08:58:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/01e2b891d0ad6815ec01604d0b87cb053b634f8f",
+      "metadata": {
+        "sha": "01e2b891d0ad6815ec01604d0b87cb053b634f8f"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:36c16fca0589db2a51f773b387785ccd8d320b96",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: align website checks with activity dashboard",
+      "occurred_at": "2026-12-17T08:56:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/36c16fca0589db2a51f773b387785ccd8d320b96",
+      "metadata": {
+        "sha": "36c16fca0589db2a51f773b387785ccd8d320b96"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:d9944691bc87a28ddeb42ab8c1cebdd3365f61db",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Include Android APK and Termux installer in unified releases (#12)",
+      "occurred_at": "2026-12-17T08:36:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/d9944691bc87a28ddeb42ab8c1cebdd3365f61db",
+      "metadata": {
+        "sha": "d9944691bc87a28ddeb42ab8c1cebdd3365f61db"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:12:2026-12-17T08:36:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Publish Android APK and Termux installer with desktop releases",
+      "occurred_at": "2026-12-17T08:36:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:8aa41d130ee4e8d3cbc9485e80241e617e414c08",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "Rename Pages workflow for the activity website",
+      "occurred_at": "2026-12-17T08:36:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/8aa41d130ee4e8d3cbc9485e80241e617e414c08",
+      "metadata": {
+        "sha": "8aa41d130ee4e8d3cbc9485e80241e617e414c08"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:f5d4df76fc2b8e6f8ca6a1c120143a0e1045ac49",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "Keep release discovery lightweight",
+      "occurred_at": "2026-12-17T08:36:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/f5d4df76fc2b8e6f8ca6a1c120143a0e1045ac49",
+      "metadata": {
+        "sha": "f5d4df76fc2b8e6f8ca6a1c120143a0e1045ac49"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:acb3216a682acf0782b3fe0f1dc44ed820c9c23b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "Correct release endpoint paths",
+      "occurred_at": "2026-12-17T08:36:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/acb3216a682acf0782b3fe0f1dc44ed820c9c23b",
+      "metadata": {
+        "sha": "acb3216a682acf0782b3fe0f1dc44ed820c9c23b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:4ad632710c86aeb4baccbf78bc31550e86d83de6",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "Add recent releases to activity dashboard",
+      "occurred_at": "2026-12-17T08:35:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/4ad632710c86aeb4baccbf78bc31550e86d83de6",
+      "metadata": {
+        "sha": "4ad632710c86aeb4baccbf78bc31550e86d83de6"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:d581d22032a4af8de915e4c2a4ac53a29d816777",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "Fix homepage activity counters",
+      "occurred_at": "2026-12-17T08:32:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d581d22032a4af8de915e4c2a4ac53a29d816777",
+      "metadata": {
+        "sha": "d581d22032a4af8de915e4c2a4ac53a29d816777"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:7db9861fda061a3dd8f1c64f32dd08385aa8d708",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "Make live GitHub activity the Pages homepage",
+      "occurred_at": "2026-12-17T08:31:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7db9861fda061a3dd8f1c64f32dd08385aa8d708",
+      "metadata": {
+        "sha": "7db9861fda061a3dd8f1c64f32dd08385aa8d708"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5c2fcc5ce1dbd47764fc6959bf8c3c3ffa41c092",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "Add dedicated How it works documentation page",
+      "occurred_at": "2026-12-17T08:31:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5c2fcc5ce1dbd47764fc6959bf8c3c3ffa41c092",
+      "metadata": {
+        "sha": "5c2fcc5ce1dbd47764fc6959bf8c3c3ffa41c092"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:6478a86b81248dd30f9872c9f2ff659187a325b1",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs(readme): explain daily Nigeria-local capture timing",
+      "occurred_at": "2026-12-17T08:25:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6478a86b81248dd30f9872c9f2ff659187a325b1",
+      "metadata": {
+        "sha": "6478a86b81248dd30f9872c9f2ff659187a325b1"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:af2743021f1c686c7ed5451e616aa6b59370a0d0",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs(dashboard): document Nigeria-local capture schedule",
+      "occurred_at": "2026-12-17T08:25:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/af2743021f1c686c7ed5451e616aa6b59370a0d0",
+      "metadata": {
+        "sha": "af2743021f1c686c7ed5451e616aa6b59370a0d0"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:deaf86e04508cde80a9b0e6a766965f32daae5f1",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(activity): cover Nigeria-local daily windows",
+      "occurred_at": "2026-12-17T08:24:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/deaf86e04508cde80a9b0e6a766965f32daae5f1",
+      "metadata": {
+        "sha": "deaf86e04508cde80a9b0e6a766965f32daae5f1"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:b6bd8fac0d11c5062331fbcdba98ceb5a9de9586",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(schedule): collect activity near end of Nigeria day",
+      "occurred_at": "2026-12-17T08:24:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/b6bd8fac0d11c5062331fbcdba98ceb5a9de9586",
+      "metadata": {
+        "sha": "b6bd8fac0d11c5062331fbcdba98ceb5a9de9586"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:311108a171c0001a5baeeb20b00818aedc01a317",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): calculate streaks in Nigeria local time",
+      "occurred_at": "2026-12-17T08:24:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/311108a171c0001a5baeeb20b00818aedc01a317",
+      "metadata": {
+        "sha": "311108a171c0001a5baeeb20b00818aedc01a317"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:987b5871b8c6e0001493d5e3c9bcae337ad02c9c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(activity): collect a complete Nigeria-local calendar day",
+      "occurred_at": "2026-12-17T08:24:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/987b5871b8c6e0001493d5e3c9bcae337ad02c9c",
+      "metadata": {
+        "sha": "987b5871b8c6e0001493d5e3c9bcae337ad02c9c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:21813f7867130cccfc3d84b2721c2aa9e0ec9c66",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(logs): date entries using Africa/Lagos calendar",
+      "occurred_at": "2026-12-17T08:24:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/21813f7867130cccfc3d84b2721c2aa9e0ec9c66",
+      "metadata": {
+        "sha": "21813f7867130cccfc3d84b2721c2aa9e0ec9c66"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:6277bed1f642d3493759da5ede9436af18b78124",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(activity): define Nigeria-local daily collection window",
+      "occurred_at": "2026-12-17T08:24:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6277bed1f642d3493759da5ede9436af18b78124",
+      "metadata": {
+        "sha": "6277bed1f642d3493759da5ede9436af18b78124"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:abe111c5aa0e1525602640e37171971c55d1bed9",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(dashboard): validate activity-backed README summaries",
+      "occurred_at": "2026-12-17T08:18:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/abe111c5aa0e1525602640e37171971c55d1bed9",
+      "metadata": {
+        "sha": "abe111c5aa0e1525602640e37171971c55d1bed9"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:acb26047353b94fdf03b209d1a1f79203f3c672a",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(pages): repair activity renderer JavaScript parsing",
+      "occurred_at": "2026-12-17T08:18:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/acb26047353b94fdf03b209d1a1f79203f3c672a",
+      "metadata": {
+        "sha": "acb26047353b94fdf03b209d1a1f79203f3c672a"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:a0a12790c54a0d2acc6d7505ae5b3f60aa793ae2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs(readme): surface captured activity in recent entries",
+      "occurred_at": "2026-12-17T08:16:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/a0a12790c54a0d2acc6d7505ae5b3f60aa793ae2",
+      "metadata": {
+        "sha": "a0a12790c54a0d2acc6d7505ae5b3f60aa793ae2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ff1c03860110d1d35bd2101dc942819f37a3add5",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): harden activity summary parsing",
+      "occurred_at": "2026-12-17T08:16:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ff1c03860110d1d35bd2101dc942819f37a3add5",
+      "metadata": {
+        "sha": "ff1c03860110d1d35bd2101dc942819f37a3add5"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:deb714eb99ae438d017c2cfeb27cff21bb3353aa",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(activity): correct feed extraction and JSON newline serialization",
+      "occurred_at": "2026-12-17T08:16:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/deb714eb99ae438d017c2cfeb27cff21bb3353aa",
+      "metadata": {
+        "sha": "deb714eb99ae438d017c2cfeb27cff21bb3353aa"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:45999bca20b8ee0124b40f2ee8d051bd3fd2c835",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): derive README highlights from captured GitHub activity",
+      "occurred_at": "2026-12-17T08:15:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/45999bca20b8ee0124b40f2ee8d051bd3fd2c835",
+      "metadata": {
+        "sha": "45999bca20b8ee0124b40f2ee8d051bd3fd2c835"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5dc5562ef1e9480d4f9a14bdc5fb1c2e876fd863",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(pages): prevent GitHub API panels from hanging indefinitely",
+      "occurred_at": "2026-12-17T08:15:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5dc5562ef1e9480d4f9a14bdc5fb1c2e876fd863",
+      "metadata": {
+        "sha": "5dc5562ef1e9480d4f9a14bdc5fb1c2e876fd863"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:976edd4a89896eef5f587fbd7c5a73df070867cc",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs: publish current activity feed to GitHub Pages",
+      "occurred_at": "2026-12-17T08:10:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/976edd4a89896eef5f587fbd7c5a73df070867cc",
+      "metadata": {
+        "sha": "976edd4a89896eef5f587fbd7c5a73df070867cc"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2294ce94c037b78c726e93cba74519e11d3d893d",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat: display live GitHub activity on Pages",
+      "occurred_at": "2026-12-17T08:09:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2294ce94c037b78c726e93cba74519e11d3d893d",
+      "metadata": {
+        "sha": "2294ce94c037b78c726e93cba74519e11d3d893d"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:c4451b09240e22caa4920c073324705ce35ea552",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat: publish activity feed data for GitHub Pages",
+      "occurred_at": "2026-12-17T08:09:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/c4451b09240e22caa4920c073324705ce35ea552",
+      "metadata": {
+        "sha": "c4451b09240e22caa4920c073324705ce35ea552"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:c716aa3c3dfe7121909febd67eeb4c55d12d48f8",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(activity): cover full activity collection",
+      "occurred_at": "2026-12-17T08:05:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/c716aa3c3dfe7121909febd67eeb4c55d12d48f8",
+      "metadata": {
+        "sha": "c716aa3c3dfe7121909febd67eeb4c55d12d48f8"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:a44b58cd0aff3a5a2165fd70d884f3eb12e06630",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(activity): clarify empty activity reporting",
+      "occurred_at": "2026-12-17T08:04:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/a44b58cd0aff3a5a2165fd70d884f3eb12e06630",
+      "metadata": {
+        "sha": "a44b58cd0aff3a5a2165fd70d884f3eb12e06630"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:28008fce42838737bfe1f67a067083cd261d9e30",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(activity): correct activity collector parsing",
+      "occurred_at": "2026-12-17T08:04:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/28008fce42838737bfe1f67a067083cd261d9e30",
+      "metadata": {
+        "sha": "28008fce42838737bfe1f67a067083cd261d9e30"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:21ef852cea14596a11561e32001d16b47e60a5cc",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add Android multi-target monitoring and persistent history (#11)",
+      "occurred_at": "2026-12-17T08:04:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/21ef852cea14596a11561e32001d16b47e60a5cc",
+      "metadata": {
+        "sha": "21ef852cea14596a11561e32001d16b47e60a5cc"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:11:2026-12-17T08:04:13Z",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
       "title": "Add multi-target Android monitoring and local history",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
+      "occurred_at": "2026-12-17T08:04:13Z",
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/NETWATCH/pull/11",
       "metadata": {
         "number": 11,
@@ -264,13 +944,40 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:9",
+      "id": "michaelkage/Daily-Log:commit:591e4cb08228bd58fcc55835f6f1d7bb883eb6af",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(activity): track pull requests issues and releases",
+      "occurred_at": "2026-12-17T08:04:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/591e4cb08228bd58fcc55835f6f1d7bb883eb6af",
+      "metadata": {
+        "sha": "591e4cb08228bd58fcc55835f6f1d7bb883eb6af"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:pull_request:31:2026-12-17T08:02:51Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Build deterministic Rust execution runtime foundation",
+      "occurred_at": "2026-12-17T08:02:51Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Axiom/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:9:2026-12-17T07:51:56Z",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
       "title": "Add lightweight Termux terminal dashboard",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
+      "occurred_at": "2026-12-17T07:51:56Z",
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/NETWATCH/pull/9",
       "metadata": {
         "number": 9,
@@ -278,13 +985,39 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:10",
+      "id": "michaelkage/NETWATCH:commit:1bea60bc482ec823a3fad1b848fdb7d84e89db1f",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add lightweight Termux terminal dashboard (#9)",
+      "occurred_at": "2026-12-17T07:51:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/1bea60bc482ec823a3fad1b848fdb7d84e89db1f",
+      "metadata": {
+        "sha": "1bea60bc482ec823a3fad1b848fdb7d84e89db1f"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:5eb0101420c447634798c58bc3a5e4d09cca5169",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add native Android app and debug APK pipeline (#10)",
+      "occurred_at": "2026-12-17T07:51:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/5eb0101420c447634798c58bc3a5e4d09cca5169",
+      "metadata": {
+        "sha": "5eb0101420c447634798c58bc3a5e4d09cca5169"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:10:2026-12-17T07:51:39Z",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
       "title": "Add native Android app and debug APK pipeline",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
+      "occurred_at": "2026-12-17T07:51:39Z",
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/NETWATCH/pull/10",
       "metadata": {
         "number": 10,
@@ -292,13 +1025,27 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:8",
+      "id": "michaelkage/campus-plug67:pull_request:134:2026-12-17T07:47:21Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): route cancelled post-release refund retries safely",
+      "occurred_at": "2026-12-17T07:47:21Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/134",
+      "metadata": {
+        "number": 134,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:8:2026-12-17T07:32:26Z",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
-      "title": "feat\\(ui\\): make dashboard sections responsive",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
+      "title": "feat(ui): make dashboard sections responsive",
+      "occurred_at": "2026-12-17T07:32:26Z",
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/NETWATCH/pull/8",
       "metadata": {
         "number": 8,
@@ -306,13 +1053,26 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:7",
+      "id": "michaelkage/NETWATCH:commit:13d6d9e4e4497dc157188ac2be74eb371ed09fcd",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat(ui): adapt dashboard layout to available width (#8)",
+      "occurred_at": "2026-12-17T07:32:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/13d6d9e4e4497dc157188ac2be74eb371ed09fcd",
+      "metadata": {
+        "sha": "13d6d9e4e4497dc157188ac2be74eb371ed09fcd"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:7:2026-12-17T07:27:43Z",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
-      "title": "feat\\(ui\\): improve chart readability and metric units",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
+      "title": "feat(ui): improve chart readability and metric units",
+      "occurred_at": "2026-12-17T07:27:43Z",
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/NETWATCH/pull/7",
       "metadata": {
         "number": 7,
@@ -320,116 +1080,22 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:6",
-      "type": "pull_request",
+      "id": "michaelkage/NETWATCH:commit:3ff02b14c7a945c9a22c91151492483850f0b962",
+      "type": "commit",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
-      "title": "feat\\(ui\\): add focused dashboard telemetry panels",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/NETWATCH/pull/6",
+      "title": "feat(ui): improve chart readability and metric units (#7)",
+      "occurred_at": "2026-12-17T07:27:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/3ff02b14c7a945c9a22c91151492483850f0b962",
       "metadata": {
-        "number": 6,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:5",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "refine\\(ui\\): improve orbit control clarity and idle efficiency",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/NETWATCH/pull/5",
-      "metadata": {
-        "number": 5,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:4",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat: add JARVIS-style network command centre",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/NETWATCH/pull/4",
-      "metadata": {
-        "number": 4,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:3",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "fix: rebuild NETWATCH layout for readability and small screens",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/NETWATCH/pull/3",
-      "metadata": {
-        "number": 3,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:2",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat: add opt-out update checks and fix Windows installer PATH",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/NETWATCH/pull/2",
-      "metadata": {
-        "number": 2,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:1",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat: establish cross-platform Netwatch foundation",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/NETWATCH/pull/1",
-      "metadata": {
-        "number": 1,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/OmniLauncher:pull_request:1",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniLauncher",
-      "owner": "michaelkage",
-      "title": "Build Omni's declarative launcher engine and optional access layer",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/OmniLauncher/pull/1",
-      "metadata": {
-        "number": 1,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/OmniRoute:pull_request:15",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniRoute",
-      "owner": "michaelkage",
-      "title": "feat\\(rust\\): introduce modular local inference and gateway workspace",
-      "occurred_at": "2026-12-17T08:07:03Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/OmniRoute/pull/15",
-      "metadata": {
-        "number": 15,
-        "action": "Updated"
+        "sha": "3ff02b14c7a945c9a22c91151492483850f0b962"
       }
     }
-  ]
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 6,
+    "failures": []
+  }
 }
