@@ -1,6 +1,6 @@
 {
   "requested_days": 90,
   "timezone": "Africa/Lagos",
-  "purpose": "Initial historical snapshot and daily archive backfill",
+  "purpose": "Rebuild historical activity using source event IDs, exact event timestamps, and verified actor attribution",
   "requested_at": "2026-12-24"
 }
