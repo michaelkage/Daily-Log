@@ -41,6 +41,7 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
   const counts = new Map();
   const repositoryCounts = new Map();
   const repositoryTypeCounts = new Map();
+  const repositoryLastActiveDates = new Map();
   for (const event of events) {
     if (!event || typeof event.occurred_at !== "string") continue;
     const timestamp = Date.parse(event.occurred_at);
@@ -51,6 +52,7 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
     if (typeof event.repository === "string" && event.repository.trim()) {
       const key = JSON.stringify([event.repository, day]);
       repositoryCounts.set(key, (repositoryCounts.get(key) || 0) + 1);
+      if (day > (repositoryLastActiveDates.get(event.repository) || "")) repositoryLastActiveDates.set(event.repository, day);
       const typeKey = JSON.stringify([event.repository, day, event.type]);
       repositoryTypeCounts.set(typeKey, (repositoryTypeCounts.get(typeKey) || 0) + 1);
     }
@@ -100,7 +102,7 @@ export function buildHistoricalTrends(events, timezone = "Africa/Lagos", { from,
   }));
 
   const portfolio_focus = buildPortfolioFocus(repository_weekly, weekly);
-  const project_lifecycle = buildProjectLifecycle(repository_weekly, weekly);
+  const project_lifecycle = buildProjectLifecycle(repository_weekly, weekly, { lastActiveDates: repositoryLastActiveDates, asOf: to });
 
   return {
     weekly,
@@ -224,11 +226,12 @@ export function buildPortfolioFocus(repositoryWeekly, weeklyPeriods) {
 }
 
 /** Classifies repository activity using complete weeks only. */
-export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
+export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods, { lastActiveDates = new Map(), asOf = null } = {}) {
   if (!Array.isArray(repositoryWeekly) || !Array.isArray(weeklyPeriods)) throw new TypeError("repositoryWeekly and weeklyPeriods must be arrays");
-  const complete = weeklyPeriods.filter(period => period?.complete === true);
-  if (complete.length < 5) return { available: false, reason: "insufficient_history", periods_required: 5, periods_available: complete.length, groups: { emerging: [], sustained: [], dormant: [], returning: [] } };
-  const selected = complete.slice(-5);
+  // Lifecycle uses the latest five calendar weeks, including the in-progress week.
+  // Excluding that partial week made active repositories appear stale until Sunday.
+  const selected = weeklyPeriods.slice(-5);
+  if (selected.length < 5) return { available: false, reason: "insufficient_history", periods_required: 5, periods_available: selected.length, groups: { emerging: [], sustained: [], dormant: [], returning: [] } };
   const groups = { emerging: [], sustained: [], dormant: [], returning: [] };
   const profiles = [];
   for (const item of repositoryWeekly) {
@@ -239,7 +242,7 @@ export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
     const latestActive = counts.at(-1) > 0;
     const hadPriorActivity = counts.slice(0, -1).some(count => count > 0);
     const lastActiveIndex = counts.findLastIndex(count => count > 0);
-    const project = { repository: item.repository, total_events: totalEvents, latest_week_events: counts.at(-1), active_weeks_recent: counts.filter(count => count > 0).length, last_active_week: selected[lastActiveIndex].start, weeks_since_activity: counts.length - 1 - lastActiveIndex, window: { start: selected[0].start, end: selected.at(-1).end } };
+    const project = { repository: item.repository, total_events: totalEvents, latest_week_events: counts.at(-1), active_weeks_recent: counts.filter(count => count > 0).length, last_active_date: lastActiveDates.get(item.repository) || selected[lastActiveIndex].start, last_active_week: selected[lastActiveIndex].start, weeks_since_activity: counts.length - 1 - lastActiveIndex, window: { start: selected[0].start, end: asOf || selected.at(-1).end } };
     const previousWindowEvents = counts.slice(-4, -2).reduce((sum, count) => sum + count, 0);
     const currentWindowEvents = counts.slice(-2).reduce((sum, count) => sum + count, 0);
     const trendChange = currentWindowEvents - previousWindowEvents;
