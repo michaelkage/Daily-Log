@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:16:54.598Z",
+  "generated_at": "2026-12-24T19:17:29.371Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10074,
-    "commit": 9659,
+    "total": 10077,
+    "commit": 9662,
     "pull_request": 413,
     "issue": 0,
     "release": 2
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 204
+      "count": 207
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -102,6 +102,45 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:7f987765b7f6bb7b942a9792c280bea95b61dff9",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: cover cross-snapshot event deduplication",
+      "occurred_at": "2026-12-24T19:17:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7f987765b7f6bb7b942a9792c280bea95b61dff9",
+      "metadata": {
+        "sha": "7f987765b7f6bb7b942a9792c280bea95b61dff9"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:288de3ec4cafdd954777c4518957fd48dd82fdd3",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: guard against duplicate merge lifecycle events",
+      "occurred_at": "2026-12-24T19:16:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/288de3ec4cafdd954777c4518957fd48dd82fdd3",
+      "metadata": {
+        "sha": "288de3ec4cafdd954777c4518957fd48dd82fdd3"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:0b7c46801bca9664ca48994a1000f2ed070fa263",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: align activity fixtures with event collection",
+      "occurred_at": "2026-12-24T19:16:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/0b7c46801bca9664ca48994a1000f2ed070fa263",
+      "metadata": {
+        "sha": "0b7c46801bca9664ca48994a1000f2ed070fa263"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:96a1886bd14e35d0fd1ddd244c8d49d1b9369fe9",
       "type": "commit",
@@ -6671,54 +6710,12 @@
         "number": 5,
         "action": "Closed"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:7:2026-12-22T11:56:32Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(analytics): add project lifecycle intelligence",
-      "occurred_at": "2026-12-22T11:56:32Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/7",
-      "metadata": {
-        "number": 7,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:6:2026-12-22T11:56:30Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat: build production-ready activity data foundation",
-      "occurred_at": "2026-12-22T11:56:30Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/6",
-      "metadata": {
-        "number": 6,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:4:2026-12-22T11:56:29Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Discover repositories automatically for daily activity logs",
-      "occurred_at": "2026-12-22T11:56:29Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/4",
-      "metadata": {
-        "number": 4,
-        "action": "Merged"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:16:45.852Z",
+    "latest_snapshot_at": "2026-12-24T19:17:20.486Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
