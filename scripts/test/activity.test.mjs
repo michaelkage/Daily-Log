@@ -98,6 +98,38 @@ test("collects every page from activity endpoints when pagination is available",
   assert.ok(calls.some(path => path.endsWith("/releases")));
 });
 
+test("uses the committer timestamp consistently for commit activity windows and dates", async () => {
+  const api = async (path) => {
+    if (path === "/repos/acme/timestamps") return { html_url: "https://github.com/acme/timestamps" };
+    if (path.includes("/commits?")) return [
+      {
+        sha: "committed-in-window",
+        commit: {
+          message: "Rebased change",
+          author: { name: "Dev", date: "2026-12-10T10:00:00.000Z" },
+          committer: { name: "Dev", date: "2026-12-16T10:00:00.000Z" },
+        },
+      },
+      {
+        sha: "authored-in-window-only",
+        commit: {
+          message: "Old commit",
+          author: { name: "Dev", date: "2026-12-16T11:00:00.000Z" },
+          committer: { name: "Dev", date: "2026-12-15T23:59:59.000Z" },
+        },
+      },
+    ];
+    if (path.includes("/pulls?")) return [];
+    if (path.includes("/issues?")) return [];
+    if (path.includes("/releases")) return [];
+    throw new Error("Unexpected API path: " + path);
+  };
+  const result = await collectRepositoryActivity(api, "acme/timestamps", since, until);
+  assert.equal(result.commits.length, 1);
+  assert.equal(result.commits[0].sha, "committed-in-window");
+  assert.equal(result.commits[0].date, "2026-12-16T10:00:00.000Z");
+});
+
 test("ignores GitHub Actions bot activity instead of treating automation commits as engineering work", async () => {
   const api = async (path) => {
     if (path === "/repos/acme/automated") return { html_url: "https://github.com/acme/automated" };
