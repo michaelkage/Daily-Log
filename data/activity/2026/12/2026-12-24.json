@@ -1,14 +1,417 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:21:35.826Z",
+  "generated_at": "2026-12-24T14:29:51.496Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-23T23:00:00.000Z",
-    "until": "2026-12-24T14:21:33.512Z",
+    "until": "2026-12-24T14:29:48.813Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 72,
+  "total_events": 98,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:b87182b8e312e4a7c9ade20fe90b469552940920",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(backfill): rebuild historical daily archive entries",
+      "occurred_at": "2026-12-24T14:29:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/b87182b8e312e4a7c9ade20fe90b469552940920",
+      "metadata": {
+        "sha": "b87182b8e312e4a7c9ade20fe90b469552940920"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(collector): preserve complete historical activity metadata",
+      "occurred_at": "2026-12-24T14:29:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8",
+      "metadata": {
+        "sha": "ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T14:29:15Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Polish Campus Plug navigation, marketplace and motion",
+      "occurred_at": "2026-12-24T14:29:15Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
+      "metadata": {
+        "number": 146,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:de42ceb56fe18aa0e56f9ef2e33a9bbfa557ae95",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "docs: align native Android roadmap with delivered features",
+      "occurred_at": "2026-12-24T14:26:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/de42ceb56fe18aa0e56f9ef2e33a9bbfa557ae95",
+      "metadata": {
+        "sha": "de42ceb56fe18aa0e56f9ef2e33a9bbfa557ae95"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:7:2026-12-24T14:24:17Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: production-harden OmniPocket across bank, domain, testing and operations",
+      "occurred_at": "2026-12-24T14:24:17Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/7",
+      "metadata": {
+        "number": 7,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:12:2026-12-24T14:24:16Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden Mono bank disconnect and sync lifecycle",
+      "occurred_at": "2026-12-24T14:24:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:11:2026-12-24T14:24:16Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent deleted bank transactions from reappearing",
+      "occurred_at": "2026-12-24T14:24:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/11",
+      "metadata": {
+        "number": 11,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:9:2026-12-24T14:24:16Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard Mono sync against malformed transaction responses",
+      "occurred_at": "2026-12-24T14:24:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/9",
+      "metadata": {
+        "number": 9,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:13:2026-12-24T14:24:15Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono reconnect flow and prevent unlink sync races",
+      "occurred_at": "2026-12-24T14:24:15Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/13",
+      "metadata": {
+        "number": 13,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:15:2026-12-24T14:24:11Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono transaction status persistence",
+      "occurred_at": "2026-12-24T14:24:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:14:2026-12-24T14:24:11Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Deduplicate Mono exchange transaction feeds",
+      "occurred_at": "2026-12-24T14:24:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:16:2026-12-24T14:24:07Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Scope imported Mono transactions to their bank account",
+      "occurred_at": "2026-12-24T14:24:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:18:2026-12-24T14:24:06Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Persist incomplete Mono feeds as sync warnings",
+      "occurred_at": "2026-12-24T14:24:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:17:2026-12-24T14:24:06Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Defer balance mismatch warnings for incomplete Mono feeds",
+      "occurred_at": "2026-12-24T14:24:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/17",
+      "metadata": {
+        "number": 17,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:20:2026-12-24T14:24:05Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent stale Mono link sessions from reactivating banks",
+      "occurred_at": "2026-12-24T14:24:05Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/20",
+      "metadata": {
+        "number": 20,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:19:2026-12-24T14:24:05Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent delayed Mono webhooks from reactivating unlinked banks",
+      "occurred_at": "2026-12-24T14:24:05Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/19",
+      "metadata": {
+        "number": 19,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:23:2026-12-24T14:23:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Log Mono exchange sync event write failures",
+      "occurred_at": "2026-12-24T14:23:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/23",
+      "metadata": {
+        "number": 23,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:22:2026-12-24T14:23:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject stale Mono webhook link references",
+      "occurred_at": "2026-12-24T14:23:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/22",
+      "metadata": {
+        "number": 22,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:21:2026-12-24T14:23:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Retry Mono webhooks when bank lookup fails",
+      "occurred_at": "2026-12-24T14:23:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/21",
+      "metadata": {
+        "number": 21,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:24:2026-12-24T14:23:35Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Mark Mono webhook events processed after handling",
+      "occurred_at": "2026-12-24T14:23:35Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/24",
+      "metadata": {
+        "number": 24,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:26:2026-12-24T14:23:34Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Log failed Mono link session status writes",
+      "occurred_at": "2026-12-24T14:23:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/26",
+      "metadata": {
+        "number": 26,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:25:2026-12-24T14:23:34Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Handle connection lookup errors during Mono link recovery",
+      "occurred_at": "2026-12-24T14:23:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/25",
+      "metadata": {
+        "number": 25,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:27:2026-12-24T14:23:33Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject unknown Mono transaction directions safely",
+      "occurred_at": "2026-12-24T14:23:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/27",
+      "metadata": {
+        "number": 27,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:28:2026-12-24T14:23:32Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject malformed Mono transaction amounts",
+      "occurred_at": "2026-12-24T14:23:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/28",
+      "metadata": {
+        "number": 28,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:30:2026-12-24T14:23:31Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:23:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/30",
+      "metadata": {
+        "number": 30,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:29:2026-12-24T14:23:31Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:23:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/29",
+      "metadata": {
+        "number": 29,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:32:2026-12-24T14:23:30Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: prevent cross-tab ledger overwrites",
+      "occurred_at": "2026-12-24T14:23:30Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/32",
+      "metadata": {
+        "number": 32,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:31:2026-12-24T14:23:29Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:23:29Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:36:2026-12-24T14:23:06Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T14:23:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "Merged"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:26f8a65f42bbf4ce3415eb2bf03ce87312008379",
       "type": "commit",
@@ -33,20 +436,6 @@
       "url": "https://github.com/michaelkage/Daily-Log/commit/413a611d549f11987341ce96b64f828189df7de9",
       "metadata": {
         "sha": "413a611d549f11987341ce96b64f828189df7de9"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T14:20:19Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Polish Campus Plug navigation, marketplace and motion",
-      "occurred_at": "2026-12-24T14:20:19Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
-      "metadata": {
-        "number": 146,
-        "action": "Updated"
       }
     },
     {
@@ -362,20 +751,6 @@
       }
     },
     {
-      "id": "michaelkage/OmniPocket:pull_request:31:2026-12-24T14:12:31Z",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniPocket",
-      "owner": "michaelkage",
-      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
-      "occurred_at": "2026-12-24T14:12:31Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
-      "metadata": {
-        "number": 31,
-        "action": "Closed"
-      }
-    },
-    {
       "id": "michaelkage/OmniPocket:commit:58ef9c8128812457f2b57ad558697654ba998552",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -386,20 +761,6 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/58ef9c8128812457f2b57ad558697654ba998552",
       "metadata": {
         "sha": "58ef9c8128812457f2b57ad558697654ba998552"
-      }
-    },
-    {
-      "id": "michaelkage/OmniPocket:pull_request:36:2026-12-24T14:11:51Z",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniPocket",
-      "owner": "michaelkage",
-      "title": "feat: port normalized IndexedDB storage foundation",
-      "occurred_at": "2026-12-24T14:11:51Z",
-      "actor": null,
-      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
-      "metadata": {
-        "number": 36,
-        "action": "Merged"
       }
     },
     {
@@ -825,7 +1186,7 @@
       "owner": "michaelkage",
       "title": "Add real financial statistics and historical charts",
       "occurred_at": "2026-12-24T12:35:25Z",
-      "actor": null,
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/OmniPocket/pull/35",
       "metadata": {
         "number": 35,
@@ -852,7 +1213,7 @@
       "owner": "michaelkage",
       "title": "Add recurring transactions and calendar-based activity",
       "occurred_at": "2026-12-24T12:29:16Z",
-      "actor": null,
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/OmniPocket/pull/34",
       "metadata": {
         "number": 34,
@@ -866,7 +1227,7 @@
       "owner": "michaelkage",
       "title": "Build native Android OmniPocket wealth experience",
       "occurred_at": "2026-12-24T12:28:45Z",
-      "actor": null,
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/OmniPocket/pull/33",
       "metadata": {
         "number": 33,
@@ -893,7 +1254,7 @@
       "owner": "michaelkage",
       "title": "Fix Mono transaction sync deduplication",
       "occurred_at": "2026-12-24T12:24:02Z",
-      "actor": null,
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/OmniPocket/pull/8",
       "metadata": {
         "number": 8,
@@ -907,7 +1268,7 @@
       "owner": "michaelkage",
       "title": "Final green validation",
       "occurred_at": "2026-12-24T12:24:00Z",
-      "actor": null,
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/OmniPocket/pull/2",
       "metadata": {
         "number": 2,
@@ -921,7 +1282,7 @@
       "owner": "michaelkage",
       "title": "fix: guard scheduled Mono transaction sync",
       "occurred_at": "2026-12-24T12:22:36Z",
-      "actor": null,
+      "actor": "michaelkage",
       "url": "https://github.com/michaelkage/OmniPocket/pull/10",
       "metadata": {
         "number": 10,
