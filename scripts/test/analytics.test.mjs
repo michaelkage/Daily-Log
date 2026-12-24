@@ -192,10 +192,10 @@ test("project lifecycle requires five complete weeks and ignores partial periods
 
 test("portfolio focus reports project breadth, new activity and concentration shifts", () => {
   const weeks = [
-    { start: "2026-11-02", end: "2026-11-08", count: 20, complete: true },
-    { start: "2026-11-09", end: "2026-11-15", count: 20, complete: true },
-    { start: "2026-11-16", end: "2026-11-22", count: 20, complete: true },
-    { start: "2026-11-23", end: "2026-11-29", count: 20, complete: true },
+    { start: "2026-11-02", end: "2026-11-08", count: 10, complete: true },
+    { start: "2026-11-09", end: "2026-11-15", count: 10, complete: true },
+    { start: "2026-11-16", end: "2026-11-22", count: 10, complete: true },
+    { start: "2026-11-23", end: "2026-11-29", count: 10, complete: true },
   ];
   const project = (repository, counts) => ({
     repository,
