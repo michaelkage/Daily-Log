@@ -42,6 +42,7 @@ test("captures PR, issue and release activity even when there are no commits", a
     if (path.includes("/commits?")) return [];
     if (path.includes("/issues/events")) return [
       { id: 7001, event: "merged", created_at: "2026-12-16T12:00:00.000Z", actor: { login: "reviewer" }, issue: { number: 7, title: "Ship feature", html_url: "https://github.com/acme/project/pull/7", pull_request: { merged_at: "2026-12-16T12:00:00.000Z" } } },
+      { id: 7002, event: "closed", created_at: "2026-12-16T12:00:01.000Z", actor: { login: "reviewer" }, issue: { number: 7, title: "Ship feature", html_url: "https://github.com/acme/project/pull/7", pull_request: { merged_at: "2026-12-16T12:00:00.000Z" } } },
       { id: 9001, event: "opened", created_at: "2026-12-16T13:00:00.000Z", actor: { login: "reporter" }, issue: { number: 9, title: "Track regression", html_url: "https://github.com/acme/project/issues/9" } },
     ];
     if (path.includes("/releases")) return [{
