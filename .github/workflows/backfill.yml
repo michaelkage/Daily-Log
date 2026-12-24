@@ -6,14 +6,14 @@ on:
       days:
         description: Number of Lagos calendar days to backfill (1–365)
         required: true
-        default: "30"
+        default: "90"
         type: number
 
 permissions:
   contents: write
 
 concurrency:
-  group: daily-log-backfill
+  group: daily-log-data-collection
   cancel-in-progress: false
 
 jobs:
