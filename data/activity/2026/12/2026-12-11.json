@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:37:43.535Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-12-10T23:00:00.000Z",
+    "until": "2026-12-11T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 10,
+  "events": [
+    {
+      "id": "michaelkage/DropKeep:commit:5ad215bd38338973f7786dc5eed43e7f7906ee7f",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(cloud): document attachment upload gate",
+      "occurred_at": "2026-12-11T15:31:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/5ad215bd38338973f7786dc5eed43e7f7906ee7f",
+      "metadata": {
+        "sha": "5ad215bd38338973f7786dc5eed43e7f7906ee7f"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:2cd4e0ca16ab02906be3bb64f26945d3e7be8ac9",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): prevent syncing attachment metadata before upload",
+      "occurred_at": "2026-12-11T15:31:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/2cd4e0ca16ab02906be3bb64f26945d3e7be8ac9",
+      "metadata": {
+        "sha": "2cd4e0ca16ab02906be3bb64f26945d3e7be8ac9"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:ee45733e755b0bcbb40cc210c3e14be74ef46e0b",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): block note sync until attachments are uploaded",
+      "occurred_at": "2026-12-11T15:31:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/ee45733e755b0bcbb40cc210c3e14be74ef46e0b",
+      "metadata": {
+        "sha": "ee45733e755b0bcbb40cc210c3e14be74ef46e0b"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:83bc93f8f45c922386c8b1c844a7fa225d23cc86",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): assert history is normalized separately",
+      "occurred_at": "2026-12-11T15:30:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/83bc93f8f45c922386c8b1c844a7fa225d23cc86",
+      "metadata": {
+        "sha": "83bc93f8f45c922386c8b1c844a7fa225d23cc86"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:934930b3ab67b5b6f23acd6eaa4abfaf4951cffa",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): keep immutable history in separate records",
+      "occurred_at": "2026-12-11T15:30:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/934930b3ab67b5b6f23acd6eaa4abfaf4951cffa",
+      "metadata": {
+        "sha": "934930b3ab67b5b6f23acd6eaa4abfaf4951cffa"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:010223372c35a9cacd08d62d1aebe092f0d444c4",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs: clarify cloud storage implementation status",
+      "occurred_at": "2026-12-11T15:30:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/010223372c35a9cacd08d62d1aebe092f0d444c4",
+      "metadata": {
+        "sha": "010223372c35a9cacd08d62d1aebe092f0d444c4"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:fe5666e4188d34c3151d0728f7973caee13ba6dc",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(cloud): record provider contract implementation status",
+      "occurred_at": "2026-12-11T15:30:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/fe5666e4188d34c3151d0728f7973caee13ba6dc",
+      "metadata": {
+        "sha": "fe5666e4188d34c3151d0728f7973caee13ba6dc"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:2e061332abd866fd946925f16c9745c8ad3dac0a",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): cover provider config and serialization safeguards",
+      "occurred_at": "2026-12-11T15:30:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/2e061332abd866fd946925f16c9745c8ad3dac0a",
+      "metadata": {
+        "sha": "2e061332abd866fd946925f16c9745c8ad3dac0a"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:07c64d81b11596375b0aa256453e56d99d174935",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): accept root project and API origins",
+      "occurred_at": "2026-12-11T15:29:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/07c64d81b11596375b0aa256453e56d99d174935",
+      "metadata": {
+        "sha": "07c64d81b11596375b0aa256453e56d99d174935"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:43565f2a9c343a7d490b0037d632985da1ba4226",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(cloud): define provider-neutral storage contract",
+      "occurred_at": "2026-12-11T15:29:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/43565f2a9c343a7d490b0037d632985da1ba4226",
+      "metadata": {
+        "sha": "43565f2a9c343a7d490b0037d632985da1ba4226"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 1,
+    "failures": []
+  }
+}
