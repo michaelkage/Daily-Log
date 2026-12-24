@@ -247,6 +247,8 @@ export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
     let trendStatus = "insufficient_signal";
     if (previousWindowEvents === 0 && currentWindowEvents > 0) trendStatus = "new_activity";
     else if (previousWindowEvents >= 2 && currentWindowEvents === 0) trendStatus = "declining";
+    // A material drop below the minimum activity floor is still a decline, not missing signal.
+    else if (previousWindowEvents >= 3 && currentWindowEvents < 3) trendStatus = "declining";
     else if (previousWindowEvents >= 3 && currentWindowEvents >= 3) {
       if (trendChangePercent >= 30) trendStatus = "growing";
       else if (trendChangePercent <= -30) trendStatus = "declining";

@@ -225,3 +225,23 @@ test("portfolio focus reports project breadth, new activity and concentration sh
   assert.equal(result.portfolio.concentration_current, 0.5);
 });
 
+
+test("recognizes material declines even when the current window falls below the signal floor", () => {
+  const weeks = Array.from({ length: 5 }, (_, index) => ({
+    start: ["2026-11-16", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-14"][index],
+    end: ["2026-11-22", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-20"][index],
+    complete: true,
+  }));
+  const project = (repository, counts) => ({
+    repository,
+    periods: weeks.map((period, index) => ({ ...period, count: counts[index] })),
+  });
+  const result = buildProjectLifecycle([
+    project("owner/material-decline", [100, 100, 100, 1, 1]),
+    project("owner/low-volume", [1, 1, 1, 1, 1]),
+  ], weeks);
+  const trend = repository => result.profiles.find(item => item.repository === repository);
+  assert.equal(trend("owner/material-decline").status, "declining");
+  assert.equal(trend("owner/material-decline").change, -198);
+  assert.equal(trend("owner/low-volume").status, "insufficient_signal");
+});
