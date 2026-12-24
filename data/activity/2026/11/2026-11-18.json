@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:36:39.518Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-11-17T23:00:00.000Z",
+    "until": "2026-11-18T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 11,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:6ab2b01d3b45d29bd76fc53a683b03d58ebff665",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Translation: Complete and update French localization (fr.json)",
+      "occurred_at": "2026-11-18T22:18:03Z",
+      "actor": "Mickaël",
+      "url": "https://github.com/michaelkage/VibeStore/commit/6ab2b01d3b45d29bd76fc53a683b03d58ebff665",
+      "metadata": {
+        "sha": "6ab2b01d3b45d29bd76fc53a683b03d58ebff665"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:13752c10a655fd4df2c1f517d4dd6caffed17aea",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Implement habit hooks and dashboard component",
+      "occurred_at": "2026-11-18T18:54:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/13752c10a655fd4df2c1f517d4dd6caffed17aea",
+      "metadata": {
+        "sha": "13752c10a655fd4df2c1f517d4dd6caffed17aea"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ea9bf3c3150ec21434713344fdb95b024b721831",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Implement core domain types, database layer, and components",
+      "occurred_at": "2026-11-18T18:15:25Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ea9bf3c3150ec21434713344fdb95b024b721831",
+      "metadata": {
+        "sha": "ea9bf3c3150ec21434713344fdb95b024b721831"
+      }
+    },
+    {
+      "id": "michaelkage/Vanguard:commit:13a44c33577975d821205a8bdcd6abc98865f798",
+      "type": "commit",
+      "repository": "michaelkage/Vanguard",
+      "owner": "michaelkage",
+      "title": "Add Android instrumentation tests for RoomEventRepository",
+      "occurred_at": "2026-11-18T17:49:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Vanguard/commit/13a44c33577975d821205a8bdcd6abc98865f798",
+      "metadata": {
+        "sha": "13a44c33577975d821205a8bdcd6abc98865f798"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ca4fe85f7410f9b45f0c3b14dc14eae1cb4f6807",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Clarify website-only support limitation in owner guide",
+      "occurred_at": "2026-11-18T17:39:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ca4fe85f7410f9b45f0c3b14dc14eae1cb4f6807",
+      "metadata": {
+        "sha": "ca4fe85f7410f9b45f0c3b14dc14eae1cb4f6807"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:01188b6b3e4cd3ce1767ad96030f2d28e74d5bee",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document Dimdian production setup and owner handover",
+      "occurred_at": "2026-11-18T17:39:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/01188b6b3e4cd3ce1767ad96030f2d28e74d5bee",
+      "metadata": {
+        "sha": "01188b6b3e4cd3ce1767ad96030f2d28e74d5bee"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d28a31247a5f0316d8a64a03d7b81b8a1c46b544",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Separate Pages build and deployment jobs",
+      "occurred_at": "2026-11-18T17:33:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d28a31247a5f0316d8a64a03d7b81b8a1c46b544",
+      "metadata": {
+        "sha": "d28a31247a5f0316d8a64a03d7b81b8a1c46b544"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d60d4d9038c8d000d677b4456c640fba0a73e9d8",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add GitHub Pages mock site and browser-tested widget demo",
+      "occurred_at": "2026-11-18T17:33:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d60d4d9038c8d000d677b4456c640fba0a73e9d8",
+      "metadata": {
+        "sha": "d60d4d9038c8d000d677b4456c640fba0a73e9d8"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:fdb1b06c720fc5191b5489f8892496994595d865",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Preserve failure as terminal delivery state",
+      "occurred_at": "2026-11-18T17:20:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/fdb1b06c720fc5191b5489f8892496994595d865",
+      "metadata": {
+        "sha": "fdb1b06c720fc5191b5489f8892496994595d865"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:0930c3a1677be0f461cefdf882bc7ccd324b2ecc",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Reject malformed international phone input",
+      "occurred_at": "2026-11-18T17:18:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/0930c3a1677be0f461cefdf882bc7ccd324b2ecc",
+      "metadata": {
+        "sha": "0930c3a1677be0f461cefdf882bc7ccd324b2ecc"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:e9fb8505aaa9578fe5471dd28cd7f517328f68f7",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Harden WhatsApp delivery state and retry boundaries",
+      "occurred_at": "2026-11-18T17:17:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/e9fb8505aaa9578fe5471dd28cd7f517328f68f7",
+      "metadata": {
+        "sha": "e9fb8505aaa9578fe5471dd28cd7f517328f68f7"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 4,
+    "failures": []
+  }
+}
