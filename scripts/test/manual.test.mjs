@@ -53,8 +53,8 @@ test("how-it-works manual has one self-contained inline JavaScript program that 
 });
 
 test("dashboard displays verified GitHub activity actors", () => {
-  assert.match(dashboardScript, /const actorLabel=event=>event\\.actor\\?" · by "\\+event\\.actor:""/);
-  assert.match(dashboardScript, /esc\\(actorLabel\\(event\\)\\)/);
+  assert.ok(dashboardScript.includes('const actorLabel=event=>event.actor?" · by "+event.actor:"";'));
+  assert.ok(dashboardScript.includes("esc(actorLabel(event))"));
   assert.match(activityCollector, /paginateRecent: activityPaginateRecent/);
 });
 
