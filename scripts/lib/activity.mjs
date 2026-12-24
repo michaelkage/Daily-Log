@@ -39,14 +39,13 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
   const inWindow = (value) => Boolean(value && value >= sinceIso && value <= untilIso);
 
   const paginate = typeof api.paginate === "function" ? api.paginate : async (path) => api(path);
-  const [repository, commits, pulls, issues, releases] = await Promise.all([
+  const [repository, commits, issueEvents, releases] = await Promise.all([
     api(base),
     paginate(base + "/commits?" + new URLSearchParams({ since: sinceIso, until: untilIso })),
-    paginate(base + "/pulls?state=all&sort=updated&direction=desc"),
-    paginate(base + "/issues?" + new URLSearchParams({ state: "all", since: sinceIso, sort: "updated", direction: "desc" })),
+    paginate(base + "/issues/events"),
     paginate(base + "/releases"),
   ]);
-  if (!Array.isArray(commits) || !Array.isArray(pulls) || !Array.isArray(issues) || !Array.isArray(releases)) {
+  if (!Array.isArray(commits) || !Array.isArray(issueEvents) || !Array.isArray(releases)) {
     throw new Error("One or more activity endpoints returned an invalid response.");
   }
 
@@ -64,23 +63,37 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
     }];
   });
 
-  const recentPulls = pulls.filter((item) => !isBotActor(item.user?.login) && inWindow(item.updated_at)).map((item) => ({
-    number: item.number,
-    title: item.title,
-    action: item.merged_at && inWindow(item.merged_at) ? "Merged" : item.state === "closed" ? "Closed" : "Updated",
-    actor: item.user?.login ?? null,
-    url: item.html_url,
-    updatedAt: item.updated_at,
-  }));
+  const trackedIssueActions = new Set([
+    "opened", "closed", "reopened", "merged", "assigned", "unassigned",
+    "labeled", "unlabeled", "milestoned", "demilestoned", "renamed",
+    "review_requested", "review_request_removed", "ready_for_review",
+    "converted_to_draft", "locked", "unlocked", "head_ref_deleted",
+    "head_ref_restored", "base_ref_changed",
+  ]);
+  const recentPulls = [];
+  const recentIssues = [];
+  for (const event of issueEvents) {
+    const issue = event.issue;
+    const action = String(event.event ?? "").toLowerCase();
+    const actor = event.actor?.login ?? null;
+    if (!issue || !trackedIssueActions.has(action) || !inWindow(event.created_at) || isBotActor(actor)) continue;
 
-  const recentIssues = issues.filter((item) => !item.pull_request && !isBotActor(item.user?.login) && inWindow(item.updated_at)).map((item) => ({
-    number: item.number,
-    title: item.title,
-    action: inWindow(item.closed_at) ? "Closed" : inWindow(item.created_at) ? "Opened" : item.state === "closed" ? "Closed/updated" : "Updated",
-    actor: item.user?.login ?? null,
-    url: item.html_url,
-    updatedAt: item.updated_at,
-  }));
+    // GitHub emits both "merged" and "closed" for a merged pull request.
+    // Keep the explicit merge event so one merge is counted only once.
+    if (issue.pull_request && action === "closed" && issue.pull_request.merged_at) continue;
+
+    const record = {
+      eventId: String(event.id ?? ""),
+      number: issue.number,
+      title: issue.title,
+      action: action.replaceAll("_", " ").replace(/\\b\\w/g, (letter) => letter.toUpperCase()),
+      actor,
+      url: issue.html_url,
+      createdAt: event.created_at,
+    };
+    if (issue.pull_request) recentPulls.push(record);
+    else recentIssues.push(record);
+  }
 
   const recentReleases = releases.filter((item) => !isBotActor(item.author?.login) && inWindow(item.published_at)).map((item) => ({
     title: item.name || item.tag_name,
