@@ -1,44 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:37:48.847Z",
+  "generated_at": "2026-12-24T19:27:28.825Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-12T23:00:00.000Z",
     "until": "2026-12-13T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 3,
+  "total_events": 17,
   "events": [
     {
-      "id": "michaelkage/ForgeOS:pull_request:8:2026-12-13T19:06:59Z",
-      "type": "pull_request",
-      "repository": "michaelkage/ForgeOS",
-      "owner": "michaelkage",
-      "title": "Implement Linux Firecracker host daemon and guest runtime",
-      "occurred_at": "2026-12-13T19:06:59Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/ForgeOS/pull/8",
-      "metadata": {
-        "number": 8,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/ForgeOS:pull_request:9:2026-12-13T19:05:18Z",
-      "type": "pull_request",
-      "repository": "michaelkage/ForgeOS",
-      "owner": "michaelkage",
-      "title": "Add immutable Android ROM build worker",
-      "occurred_at": "2026-12-13T19:05:18Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/ForgeOS/pull/9",
-      "metadata": {
-        "number": 9,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:132:2026-12-13T19:02:26Z",
+      "id": "michaelkage/campus-plug67:pull_request:39216811453",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -50,11 +22,219 @@
         "number": 132,
         "action": "Closed"
       }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:877f4a9ec0fe163dc3bb76ddbc735d52bd8c13ff",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(test): remove duplicated trailing refund assertions",
+      "occurred_at": "2026-12-13T18:06:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/877f4a9ec0fe163dc3bb76ddbc735d52bd8c13ff",
+      "metadata": {
+        "sha": "877f4a9ec0fe163dc3bb76ddbc735d52bd8c13ff"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:16ae5e895cd206f87076fc3fbf315d9090e24aba",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert post-release refund operator audit binding",
+      "occurred_at": "2026-12-13T18:05:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/16ae5e895cd206f87076fc3fbf315d9090e24aba",
+      "metadata": {
+        "sha": "16ae5e895cd206f87076fc3fbf315d9090e24aba"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:48e5baf7c39e91e057d0b1cb043cc6787d40b6c2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert audited refund finalization identity",
+      "occurred_at": "2026-12-13T18:05:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/48e5baf7c39e91e057d0b1cb043cc6787d40b6c2",
+      "metadata": {
+        "sha": "48e5baf7c39e91e057d0b1cb043cc6787d40b6c2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ce67cd1c3667ba740f049dd6a949b8c46cbfd67f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): pass authenticated admin to refund finalizer",
+      "occurred_at": "2026-12-13T18:05:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ce67cd1c3667ba740f049dd6a949b8c46cbfd67f",
+      "metadata": {
+        "sha": "ce67cd1c3667ba740f049dd6a949b8c46cbfd67f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b9fd6db2264b706ee9495397801b0d4852ef1cc1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): retain verified operator on refund finalization",
+      "occurred_at": "2026-12-13T18:05:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b9fd6db2264b706ee9495397801b0d4852ef1cc1",
+      "metadata": {
+        "sha": "b9fd6db2264b706ee9495397801b0d4852ef1cc1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ae11406f4f851fb32b95b7e15728bec12681b3e5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs(finance): document guarded post-release refund policy",
+      "occurred_at": "2026-12-13T18:04:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ae11406f4f851fb32b95b7e15728bec12681b3e5",
+      "metadata": {
+        "sha": "ae11406f4f851fb32b95b7e15728bec12681b3e5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7bce0daaf23103cbe73a5108466bcdb1e19aaa88",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): update refund lifecycle assertion count",
+      "occurred_at": "2026-12-13T18:04:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7bce0daaf23103cbe73a5108466bcdb1e19aaa88",
+      "metadata": {
+        "sha": "7bce0daaf23103cbe73a5108466bcdb1e19aaa88"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7432813fa7c440c3fbb51b85b8e58ee8bd539650",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(test): restore post-release refund claim assertion",
+      "occurred_at": "2026-12-13T18:04:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7432813fa7c440c3fbb51b85b8e58ee8bd539650",
+      "metadata": {
+        "sha": "7432813fa7c440c3fbb51b85b8e58ee8bd539650"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9cf2f89254ac79fc87a94c884cef5c3b5c4fbb2e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(test): repair post-release refund reference assertion",
+      "occurred_at": "2026-12-13T18:03:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9cf2f89254ac79fc87a94c884cef5c3b5c4fbb2e",
+      "metadata": {
+        "sha": "9cf2f89254ac79fc87a94c884cef5c3b5c4fbb2e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0eaa02db9d9c0d006924be9b3465c623ab26880a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): reject null refund state in post-release finalizer",
+      "occurred_at": "2026-12-13T18:03:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0eaa02db9d9c0d006924be9b3465c623ab26880a",
+      "metadata": {
+        "sha": "0eaa02db9d9c0d006924be9b3465c623ab26880a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0d77e7a9ab1e6b3b6589b3a498a677af4e7e1f6d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): enforce post-release refund safety invariants",
+      "occurred_at": "2026-12-13T18:03:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0d77e7a9ab1e6b3b6589b3a498a677af4e7e1f6d",
+      "metadata": {
+        "sha": "0d77e7a9ab1e6b3b6589b3a498a677af4e7e1f6d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4342b585d4fb5a337821bc34df4b87b893953ed2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover safe post-release refund lifecycle",
+      "occurred_at": "2026-12-13T18:02:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4342b585d4fb5a337821bc34df4b87b893953ed2",
+      "metadata": {
+        "sha": "4342b585d4fb5a337821bc34df4b87b893953ed2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:175de1af111e2de5854673325276a65c545dbf05",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): keep inventory reserved until refund success",
+      "occurred_at": "2026-12-13T18:02:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/175de1af111e2de5854673325276a65c545dbf05",
+      "metadata": {
+        "sha": "175de1af111e2de5854673325276a65c545dbf05"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c45ef6e47465bd3cf00703c91ce18c1f13a5132c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): fail closed on missing payout state",
+      "occurred_at": "2026-12-13T18:02:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c45ef6e47465bd3cf00703c91ce18c1f13a5132c",
+      "metadata": {
+        "sha": "c45ef6e47465bd3cf00703c91ce18c1f13a5132c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8ab35ae99c1a982838259d6307e8a97ef845a929",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): route eligible post-release refunds through guarded finalizer",
+      "occurred_at": "2026-12-13T18:02:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8ab35ae99c1a982838259d6307e8a97ef845a929",
+      "metadata": {
+        "sha": "8ab35ae99c1a982838259d6307e8a97ef845a929"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:07ae014ebabb47464ae041990369a724029bb455",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): allow safe post-release refunds after payout reconciliation",
+      "occurred_at": "2026-12-13T18:01:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/07ae014ebabb47464ae041990369a724029bb455",
+      "metadata": {
+        "sha": "07ae014ebabb47464ae041990369a724029bb455"
+      }
     }
   ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 2,
+    "repositories_with_activity": 1,
     "failures": []
   }
 }
