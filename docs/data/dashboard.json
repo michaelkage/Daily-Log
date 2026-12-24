@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:18:47.837Z",
+  "generated_at": "2026-12-24T19:19:25.291Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10084,
-    "commit": 9669,
+    "total": 10087,
+    "commit": 9672,
     "pull_request": 413,
     "issue": 0,
     "release": 2
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 214
+      "count": 217
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -102,6 +102,45 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:0193775846685d2e942ad19e2fdae354b093adac",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: correct actor label script formatting",
+      "occurred_at": "2026-12-24T19:19:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/0193775846685d2e942ad19e2fdae354b093adac",
+      "metadata": {
+        "sha": "0193775846685d2e942ad19e2fdae354b093adac"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:92f64434d4a2693d0804e74063d6ed5fe325a71e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat: show verified activity actors in dashboard feed",
+      "occurred_at": "2026-12-24T19:19:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/92f64434d4a2693d0804e74063d6ed5fe325a71e",
+      "metadata": {
+        "sha": "92f64434d4a2693d0804e74063d6ed5fe325a71e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:fa2257da12ad8dd9e3bb9e8358538dfb5e2a98ef",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: exclude bot-authored issue events",
+      "occurred_at": "2026-12-24T19:18:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/fa2257da12ad8dd9e3bb9e8358538dfb5e2a98ef",
+      "metadata": {
+        "sha": "fa2257da12ad8dd9e3bb9e8358538dfb5e2a98ef"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:0a7fb3217fd4c95cb04561e4c14d4a04bc373f39",
       "type": "commit",
@@ -6668,51 +6707,12 @@
         "number": 104,
         "action": "Merged"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:74bc562e7f479b5ce47e7cf89b4a94b77c4550a7",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(ci): reconcile department migration history before deploy",
-      "occurred_at": "2026-12-23T12:52:28Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/74bc562e7f479b5ce47e7cf89b4a94b77c4550a7",
-      "metadata": {
-        "sha": "74bc562e7f479b5ce47e7cf89b4a94b77c4550a7"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:d4d1c024367b7b5a6dfd5bc4e62d44eedd0773ae",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(domain): establish shared domain contracts (#104)",
-      "occurred_at": "2026-12-23T12:49:32Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/d4d1c024367b7b5a6dfd5bc4e62d44eedd0773ae",
-      "metadata": {
-        "sha": "d4d1c024367b7b5a6dfd5bc4e62d44eedd0773ae"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:820fd15628b8cd566ad29ede5512f80c17ecc079",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Harden offline escrow handoff against legacy QR bypass (#103)",
-      "occurred_at": "2026-12-23T12:49:28Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/820fd15628b8cd566ad29ede5512f80c17ecc079",
-      "metadata": {
-        "sha": "820fd15628b8cd566ad29ede5512f80c17ecc079"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:18:38.898Z",
+    "latest_snapshot_at": "2026-12-24T19:19:16.353Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
