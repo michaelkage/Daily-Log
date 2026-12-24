@@ -1,14 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:34:18.567Z",
+  "generated_at": "2026-12-24T19:24:11.290Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-09-26T23:00:00.000Z",
     "until": "2026-09-27T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 33,
+  "total_events": 35,
   "events": [
+    {
+      "id": "michaelkage/ForgeOS:commit:b2a98bf5b4f995cf6b55e64799532a61094ede5e",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Track more projects for crdroid",
+      "occurred_at": "2026-09-27T21:03:00Z",
+      "actor": "Pranav Vashi",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/b2a98bf5b4f995cf6b55e64799532a61094ede5e",
+      "metadata": {
+        "sha": "b2a98bf5b4f995cf6b55e64799532a61094ede5e"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:faf1078e78db8604a4a79bb7ae45d32afacc011e",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Initial tracking",
+      "occurred_at": "2026-09-27T21:03:00Z",
+      "actor": "Pranav Vashi",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/faf1078e78db8604a4a79bb7ae45d32afacc011e",
+      "metadata": {
+        "sha": "faf1078e78db8604a4a79bb7ae45d32afacc011e"
+      }
+    },
     {
       "id": "michaelkage/Terranova:commit:b1549847a44b6cde0595d19eac394fc1dbc150a1",
       "type": "commit",
@@ -231,20 +257,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:7:2026-09-27T13:03:35Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix: unblock settings production build",
-      "occurred_at": "2026-09-27T13:03:35Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/7",
-      "metadata": {
-        "number": 7,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:38d38da7b416d2456f5e6466521556d01dfb9f88",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -258,16 +270,16 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:6:2026-09-27T13:01:55Z",
+      "id": "michaelkage/campus-plug67:pull_request:31931533160",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "feat: complete admin, UI and UX upgrade",
-      "occurred_at": "2026-09-27T13:01:55Z",
+      "title": "fix: unblock settings production build",
+      "occurred_at": "2026-09-27T13:03:31Z",
       "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/6",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/7",
       "metadata": {
-        "number": 6,
+        "number": 7,
         "action": "Merged"
       }
     },
@@ -285,16 +297,16 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:5:2026-09-27T12:55:26Z",
+      "id": "michaelkage/campus-plug67:pull_request:31931480036",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "feat: platform integrity and production hardening v1",
-      "occurred_at": "2026-09-27T12:55:26Z",
+      "title": "feat: complete admin, UI and UX upgrade",
+      "occurred_at": "2026-09-27T13:01:50Z",
       "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/5",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/6",
       "metadata": {
-        "number": 5,
+        "number": 6,
         "action": "Merged"
       }
     },
@@ -309,6 +321,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/ac4d6c35f20eec4bbe1ca0d3de2999701c4ebc6a",
       "metadata": {
         "sha": "ac4d6c35f20eec4bbe1ca0d3de2999701c4ebc6a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:31931191318",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat: platform integrity and production hardening v1",
+      "occurred_at": "2026-09-27T12:54:21Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/5",
+      "metadata": {
+        "number": 5,
+        "action": "Merged"
       }
     },
     {
