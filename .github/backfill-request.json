@@ -1,0 +1,6 @@
+{
+  "requested_days": 90,
+  "timezone": "Africa/Lagos",
+  "purpose": "Initial historical snapshot and daily archive backfill",
+  "requested_at": "2026-12-24"
+}
