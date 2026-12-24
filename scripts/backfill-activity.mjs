@@ -63,10 +63,10 @@ for (let offset = days - 1; offset >= 0; offset -= 1) {
         .replaceAll("{{GITHUB_ACTIVITY}}", "_Activity was collected from GitHub history._");
     }
     const block = renderActivityBlock(results, failures);
-    const marker = /<!-- ACTIVITY:START -->[\\s\\S]*?<!-- ACTIVITY:END -->/;
+    const marker = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
     content = marker.test(content)
       ? content.replace(marker, block)
-      : content.trimEnd() + "\\n\\n" + block + "\\n";
+      : content.trimEnd() + "\n\n" + block + "\n";
     await putFile(archivePath, content, "chore(backfill): archive activity for " + date, existingEntry?.sha);
   }
 
