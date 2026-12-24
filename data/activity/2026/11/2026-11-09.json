@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:36:12.372Z",
+  "generated_at": "2026-12-24T19:25:59.401Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-11-08T23:00:00.000Z",
     "until": "2026-11-09T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 316,
+  "total_events": 378,
   "events": [
     {
       "id": "michaelkage/Life-Itself:commit:d75ffeac200586cf125cb0869be4d9ff5f03e454",
@@ -62,6 +62,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:13299d2fbfe820a55250d5d6fd763c22cdffce45",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): switch Safe Swap to buyer rotating offline voucher",
+      "occurred_at": "2026-11-09T22:09:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/13299d2fbfe820a55250d5d6fd763c22cdffce45",
+      "metadata": {
+        "sha": "13299d2fbfe820a55250d5d6fd763c22cdffce45"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:f8542bd29c739b2dd94149cad7edf23efe3eb320",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -72,6 +85,19 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/f8542bd29c739b2dd94149cad7edf23efe3eb320",
       "metadata": {
         "sha": "f8542bd29c739b2dd94149cad7edf23efe3eb320"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:99ed0c01ada1b9b0ce57f0cbce10d415e709742f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): derive WebAuthn response type from verifier",
+      "occurred_at": "2026-11-09T22:09:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/99ed0c01ada1b9b0ce57f0cbce10d415e709742f",
+      "metadata": {
+        "sha": "99ed0c01ada1b9b0ce57f0cbce10d415e709742f"
       }
     },
     {
@@ -88,6 +114,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:eca626096f1bb9b0f3bd80e77b221641a1f928b4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(escrow): preserve duress control without legacy online QR",
+      "occurred_at": "2026-11-09T22:08:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/eca626096f1bb9b0f3bd80e77b221641a1f928b4",
+      "metadata": {
+        "sha": "eca626096f1bb9b0f3bd80e77b221641a1f928b4"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:792db6eaf8e5805e595910fd7b35912dea0e7ac8",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -98,6 +137,58 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/792db6eaf8e5805e595910fd7b35912dea0e7ac8",
       "metadata": {
         "sha": "792db6eaf8e5805e595910fd7b35912dea0e7ac8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5f83ecf3b50262c3f7900a222775c4c2274602f0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs(escrow): document offline voucher protocol and trust boundaries",
+      "occurred_at": "2026-11-09T22:08:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5f83ecf3b50262c3f7900a222775c4c2274602f0",
+      "metadata": {
+        "sha": "5f83ecf3b50262c3f7900a222775c4c2274602f0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:53a73f9bed661f4221cc4709bcda5cc00af8f107",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): guard buyer-confirmed offline handoff buffer",
+      "occurred_at": "2026-11-09T22:08:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/53a73f9bed661f4221cc4709bcda5cc00af8f107",
+      "metadata": {
+        "sha": "53a73f9bed661f4221cc4709bcda5cc00af8f107"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5f163cb9f9d6b3cc58278118543c6e5bd701fcec",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): stabilize offline status and camera scan lifecycle",
+      "occurred_at": "2026-11-09T22:08:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5f163cb9f9d6b3cc58278118543c6e5bd701fcec",
+      "metadata": {
+        "sha": "5f163cb9f9d6b3cc58278118543c6e5bd701fcec"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9e05c281d5b2c46dd8f5f256f210912d576e476b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): report inspection state from current transaction status",
+      "occurred_at": "2026-11-09T22:08:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9e05c281d5b2c46dd8f5f256f210912d576e476b",
+      "metadata": {
+        "sha": "9e05c281d5b2c46dd8f5f256f210912d576e476b"
       }
     },
     {
@@ -114,6 +205,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:7c658d4423ec0dc7b2a4c2cc9f3405fb970cab0f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): add rotating QR handoff and offline passkey receipt UI",
+      "occurred_at": "2026-11-09T22:08:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7c658d4423ec0dc7b2a4c2cc9f3405fb970cab0f",
+      "metadata": {
+        "sha": "7c658d4423ec0dc7b2a4c2cc9f3405fb970cab0f"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:93b64770e121ac9c15b7816b2ca65657e73010b7",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -124,6 +228,19 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/93b64770e121ac9c15b7816b2ca65657e73010b7",
       "metadata": {
         "sha": "93b64770e121ac9c15b7816b2ca65657e73010b7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:480deae2852f2cd557944ec033f8874d8ce6b6e9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): let either device sync while preserving buyer inspection time",
+      "occurred_at": "2026-11-09T22:07:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/480deae2852f2cd557944ec033f8874d8ce6b6e9",
+      "metadata": {
+        "sha": "480deae2852f2cd557944ec033f8874d8ce6b6e9"
       }
     },
     {
@@ -140,6 +257,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:200f17258371c43b311e8aadf4d9e0b99032bfe3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): return buyer confirmation state after receipt sync",
+      "occurred_at": "2026-11-09T22:07:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/200f17258371c43b311e8aadf4d9e0b99032bfe3",
+      "metadata": {
+        "sha": "200f17258371c43b311e8aadf4d9e0b99032bfe3"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:4ce534ca5150555547bdba037e3977fc4f88f31a",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -153,6 +283,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:33ac5dffa8907135310dd5e66f6e9dd00e4fa9cc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): add offline voucher verification and receipt outbox",
+      "occurred_at": "2026-11-09T22:07:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/33ac5dffa8907135310dd5e66f6e9dd00e4fa9cc",
+      "metadata": {
+        "sha": "33ac5dffa8907135310dd5e66f6e9dd00e4fa9cc"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:eae2896801cc60eab53897ed277ca3f196de32ce",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -163,6 +306,19 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/eae2896801cc60eab53897ed277ca3f196de32ce",
       "metadata": {
         "sha": "eae2896801cc60eab53897ed277ca3f196de32ce"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:014a7a0da2a54a14e8f140271abd161d0e1ba206",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): require buyer sync before inspection timer starts",
+      "occurred_at": "2026-11-09T22:07:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/014a7a0da2a54a14e8f140271abd161d0e1ba206",
+      "metadata": {
+        "sha": "014a7a0da2a54a14e8f140271abd161d0e1ba206"
       }
     },
     {
@@ -231,6 +387,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:fcda67a27f32550fd1a128417a815b945e0af55d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): bind offline passkey receipts to rotating QR proof",
+      "occurred_at": "2026-11-09T22:06:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fcda67a27f32550fd1a128417a815b945e0af55d",
+      "metadata": {
+        "sha": "fcda67a27f32550fd1a128417a815b945e0af55d"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:36a5198de7d26826094f4b03ab9d169ecac8933b",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -244,6 +413,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:71917857e350ab40e238981aa4f1688626c2c48c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(escrow): ensure Vault schema exists before extension",
+      "occurred_at": "2026-11-09T22:05:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/71917857e350ab40e238981aa4f1688626c2c48c",
+      "metadata": {
+        "sha": "71917857e350ab40e238981aa4f1688626c2c48c"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:edbe03b8f817555d23756641834e7106a3642d00",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -254,6 +436,58 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/edbe03b8f817555d23756641834e7106a3642d00",
       "metadata": {
         "sha": "edbe03b8f817555d23756641834e7106a3642d00"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dd822a271a746aaf2d95071ef373b7936a4a3e4d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): validate Paystack funds and serialize voucher locks",
+      "occurred_at": "2026-11-09T22:05:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dd822a271a746aaf2d95071ef373b7936a4a3e4d",
+      "metadata": {
+        "sha": "dd822a271a746aaf2d95071ef373b7936a4a3e4d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5437e85bc00020577f31c1bc030a4b5c2c88b808",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): return consistent reconciliation state",
+      "occurred_at": "2026-11-09T22:05:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5437e85bc00020577f31c1bc030a4b5c2c88b808",
+      "metadata": {
+        "sha": "5437e85bc00020577f31c1bc030a4b5c2c88b808"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ffc7d7c39ff31545198785a31ef0c02c6927cd9b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): keep offline reconciliation status aligned with transaction state",
+      "occurred_at": "2026-11-09T22:05:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ffc7d7c39ff31545198785a31ef0c02c6927cd9b",
+      "metadata": {
+        "sha": "ffc7d7c39ff31545198785a31ef0c02c6927cd9b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:44a6280a0f1e23aa9d037b76be30f3baa3746d42",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(security): grant service role explicit offline escrow access",
+      "occurred_at": "2026-11-09T22:04:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/44a6280a0f1e23aa9d037b76be30f3baa3746d42",
+      "metadata": {
+        "sha": "44a6280a0f1e23aa9d037b76be30f3baa3746d42"
       }
     },
     {
@@ -283,6 +517,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:de553a103dce0d944612f513d89c65d6629450b5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): assert offline voucher RP ID binding",
+      "occurred_at": "2026-11-09T22:04:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/de553a103dce0d944612f513d89c65d6629450b5",
+      "metadata": {
+        "sha": "de553a103dce0d944612f513d89c65d6629450b5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b6e9d5e51536617c700f7f0248fd74f229e4240b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): recheck meetup arrival before receipt acceptance",
+      "occurred_at": "2026-11-09T22:04:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b6e9d5e51536617c700f7f0248fd74f229e4240b",
+      "metadata": {
+        "sha": "b6e9d5e51536617c700f7f0248fd74f229e4240b"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:50b277616a72ad6345ae54e9663b9a1e161aafab",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -306,6 +566,45 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/20a6737c557265d932e66c4ad5cca382da77986a",
       "metadata": {
         "sha": "20a6737c557265d932e66c4ad5cca382da77986a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dbe405cf384ad65b05da8721b2fa10de9b95a953",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(escrow): remove superseded offline voucher schema draft",
+      "occurred_at": "2026-11-09T22:04:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dbe405cf384ad65b05da8721b2fa10de9b95a953",
+      "metadata": {
+        "sha": "dbe405cf384ad65b05da8721b2fa10de9b95a953"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:af3d7fe9d31ebd410f337f70c70b585f7539c40c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(escrow): ensure Supabase Vault is enabled",
+      "occurred_at": "2026-11-09T22:04:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/af3d7fe9d31ebd410f337f70c70b585f7539c40c",
+      "metadata": {
+        "sha": "af3d7fe9d31ebd410f337f70c70b585f7539c40c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4f56117f9be6bcb540d05100fd1f1631d6057da7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): preserve outstanding offline handoff receipts",
+      "occurred_at": "2026-11-09T22:04:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4f56117f9be6bcb540d05100fd1f1631d6057da7",
+      "metadata": {
+        "sha": "4f56117f9be6bcb540d05100fd1f1631d6057da7"
       }
     },
     {
@@ -348,6 +647,47 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:35619402571",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T22:03:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35619399186",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T22:03:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ce2d507ac84075198076858eb6727552a5f22b2d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): validate signed voucher claims before receipt sync",
+      "occurred_at": "2026-11-09T22:03:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ce2d507ac84075198076858eb6727552a5f22b2d",
+      "metadata": {
+        "sha": "ce2d507ac84075198076858eb6727552a5f22b2d"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:3cb55e3b685fcaaa77f79c0ef856d7a90e8df044",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -358,6 +698,34 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/3cb55e3b685fcaaa77f79c0ef856d7a90e8df044",
       "metadata": {
         "sha": "3cb55e3b685fcaaa77f79c0ef856d7a90e8df044"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35619360920",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T22:03:14Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35619355069",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T22:03:10Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
       }
     },
     {
@@ -374,6 +742,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:bc357a38d8b9988b5f9ccc3c671144b07515cf6c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): prevent duplicate offline receipts per transaction",
+      "occurred_at": "2026-11-09T22:03:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bc357a38d8b9988b5f9ccc3c671144b07515cf6c",
+      "metadata": {
+        "sha": "bc357a38d8b9988b5f9ccc3c671144b07515cf6c"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:9315dd479398d0dc60d1b97f611c1612a757f1c7",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -384,6 +765,45 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/9315dd479398d0dc60d1b97f611c1612a757f1c7",
       "metadata": {
         "sha": "9315dd479398d0dc60d1b97f611c1612a757f1c7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:007371302f713254d4ae59d3cd3c424c9a82a2f1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): add signed offline voucher and atomic receipt reconciliation",
+      "occurred_at": "2026-11-09T22:02:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/007371302f713254d4ae59d3cd3c424c9a82a2f1",
+      "metadata": {
+        "sha": "007371302f713254d4ae59d3cd3c424c9a82a2f1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3b151673e8c8f4fa24d3f300808756c1f923ccce",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): bind offline passkey assertions to signed RP ID",
+      "occurred_at": "2026-11-09T22:02:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3b151673e8c8f4fa24d3f300808756c1f923ccce",
+      "metadata": {
+        "sha": "3b151673e8c8f4fa24d3f300808756c1f923ccce"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b33b159987112a0762a409d5c5ebdbf9d72cbbad",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): return client errors for malformed offline receipts",
+      "occurred_at": "2026-11-09T22:02:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b33b159987112a0762a409d5c5ebdbf9d72cbbad",
+      "metadata": {
+        "sha": "b33b159987112a0762a409d5c5ebdbf9d72cbbad"
       }
     },
     {
@@ -400,6 +820,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:31a04f5d35529509bacebd520138d7e90a1f8370",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(deploy): guard offline escrow release ordering",
+      "occurred_at": "2026-11-09T22:02:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/31a04f5d35529509bacebd520138d7e90a1f8370",
+      "metadata": {
+        "sha": "31a04f5d35529509bacebd520138d7e90a1f8370"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:7193f50da9e518c7ca04173b35ea67708138734d",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -410,6 +843,32 @@
       "url": "https://github.com/michaelkage/Axiom/commit/7193f50da9e518c7ca04173b35ea67708138734d",
       "metadata": {
         "sha": "7193f50da9e518c7ca04173b35ea67708138734d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:42cd4356be683672d5a88b30903541f8f2b8d5af",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(deploy): wait for offline escrow before publishing UI",
+      "occurred_at": "2026-11-09T22:02:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/42cd4356be683672d5a88b30903541f8f2b8d5af",
+      "metadata": {
+        "sha": "42cd4356be683672d5a88b30903541f8f2b8d5af"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:00a3078dfbbe58d20490903edd4ad6b5ce3a8d75",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(deploy): health-check offline escrow function",
+      "occurred_at": "2026-11-09T22:02:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/00a3078dfbbe58d20490903edd4ad6b5ce3a8d75",
+      "metadata": {
+        "sha": "00a3078dfbbe58d20490903edd4ad6b5ce3a8d75"
       }
     },
     {
@@ -436,6 +895,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/c7fe8c0b95374693c57419c96d64e4a4d1a015d3",
       "metadata": {
         "sha": "c7fe8c0b95374693c57419c96d64e4a4d1a015d3"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c46d11263a83acd7f34da9ef78134b72460f61c3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): harden offline receipt idempotency and key validation",
+      "occurred_at": "2026-11-09T22:01:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c46d11263a83acd7f34da9ef78134b72460f61c3",
+      "metadata": {
+        "sha": "c46d11263a83acd7f34da9ef78134b72460f61c3"
       }
     },
     {
@@ -491,6 +963,45 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:df279c5e3c9cda4b1fa5a4f695c335a1cb3ecafb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): wire offline voucher checks into platform suite",
+      "occurred_at": "2026-11-09T22:01:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/df279c5e3c9cda4b1fa5a4f695c335a1cb3ecafb",
+      "metadata": {
+        "sha": "df279c5e3c9cda4b1fa5a4f695c335a1cb3ecafb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0f37bf40d429a6411324761af3915c1946de3236",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): add offline voucher protocol regression checks",
+      "occurred_at": "2026-11-09T22:01:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0f37bf40d429a6411324761af3915c1946de3236",
+      "metadata": {
+        "sha": "0f37bf40d429a6411324761af3915c1946de3236"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f308b21a24a0946354dff85110564f8cca274ab7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(supabase): configure offline escrow function auth",
+      "occurred_at": "2026-11-09T22:01:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f308b21a24a0946354dff85110564f8cca274ab7",
+      "metadata": {
+        "sha": "f308b21a24a0946354dff85110564f8cca274ab7"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:e2a073f0a7e8821b81fee4df89e129319951daf9",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -514,6 +1025,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/c61dc536032b8081cc0f341bc3c70769d5ff1ecb",
       "metadata": {
         "sha": "c61dc536032b8081cc0f341bc3c70769d5ff1ecb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6c741a0cf4ccf4b344b7f070084ae8af915fe2fc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): validate offline receipt zone and clock skew",
+      "occurred_at": "2026-11-09T22:00:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6c741a0cf4ccf4b344b7f070084ae8af915fe2fc",
+      "metadata": {
+        "sha": "6c741a0cf4ccf4b344b7f070084ae8af915fe2fc"
       }
     },
     {
@@ -595,6 +1119,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:0f8a606624b8bb0a2a0eedcc1ad7972fb7e74f81",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): add offline voucher signing and passkey receipt sync",
+      "occurred_at": "2026-11-09T22:00:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0f8a606624b8bb0a2a0eedcc1ad7972fb7e74f81",
+      "metadata": {
+        "sha": "0f8a606624b8bb0a2a0eedcc1ad7972fb7e74f81"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:5af6c304073b1ed5f53cfe2fb23712c79fcca1d2",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -670,6 +1207,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/78eb09f8523e7a7f450560be39684d734ba02d10",
       "metadata": {
         "sha": "78eb09f8523e7a7f450560be39684d734ba02d10"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:be4742f64e0a5d813786d7259c7eaeb9f30c43e9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): add signed offline voucher and receipt ledger",
+      "occurred_at": "2026-11-09T21:58:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/be4742f64e0a5d813786d7259c7eaeb9f30c43e9",
+      "metadata": {
+        "sha": "be4742f64e0a5d813786d7259c7eaeb9f30c43e9"
       }
     },
     {
@@ -998,7 +1548,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:92:2026-11-09T21:52:18Z",
+      "id": "michaelkage/campus-plug67:pull_request:35618451419",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1022,6 +1572,34 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/0da44666ac485afbaaf9aa0b0bc2c8f3d9c285b0",
       "metadata": {
         "sha": "0da44666ac485afbaaf9aa0b0bc2c8f3d9c285b0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35618230869",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:49:39Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35618226824",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:49:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
       }
     },
     {
@@ -1116,6 +1694,90 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:35618151528",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:48:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35618148575",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:48:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35618058835",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:47:38Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35618055545",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:47:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35618008486",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:47:02Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35618005309",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:47:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:ee442710d34b8d21081aff477ef727c163a1188a",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -1155,6 +1817,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:35617836440",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:44:58Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:eec3bcb7a39b411b4fb737c3747de0ca6ad0a876",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -1181,7 +1857,35 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:91:2026-11-09T21:43:33Z",
+      "id": "michaelkage/OmniPocket:pull_request:35617833275",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:44:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35617822416",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: prevent cross-tab ledger overwrites",
+      "occurred_at": "2026-11-09T21:44:48Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/32",
+      "metadata": {
+        "number": 32,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:35617709781",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1273,6 +1977,34 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:35617290931",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:38:56Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35617287339",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:38:53Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:4ef4b80c64418117b296e839b716d13fa305db74",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1322,6 +2054,48 @@
       "url": "https://github.com/michaelkage/Axiom/commit/b0cea38cff6174bc8927d5235645666a51ccc869",
       "metadata": {
         "sha": "b0cea38cff6174bc8927d5235645666a51ccc869"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35617092241",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:36:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35617085338",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:36:29Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35616971803",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:35:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/30",
+      "metadata": {
+        "number": 30,
+        "action": "Closed"
       }
     },
     {
@@ -1478,6 +2252,20 @@
       "url": "https://github.com/michaelkage/Axiom/commit/037899a4f51ff225e3abefe3be9fc22864c68899",
       "metadata": {
         "sha": "037899a4f51ff225e3abefe3be9fc22864c68899"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35616357579",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:27:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/29",
+      "metadata": {
+        "number": 29,
+        "action": "Closed"
       }
     },
     {
@@ -2573,6 +3361,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:35614339535",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:04:29Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/29",
+      "metadata": {
+        "number": 29,
+        "action": "Renamed"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:8a588ee975b878199698f4d4116239c14d0624a1",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -3012,6 +3814,20 @@
       "url": "https://github.com/michaelkage/Axiom/commit/81a6253346cfb257c3e393a68d2f2a4b43b09c2c",
       "metadata": {
         "sha": "81a6253346cfb257c3e393a68d2f2a4b43b09c2c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35613964856",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-11-09T21:00:09Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/29",
+      "metadata": {
+        "number": 29,
+        "action": "Renamed"
       }
     },
     {
@@ -3496,6 +4312,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:35613312910",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add two-hour escrow inspection buffer for QR handoffs",
+      "occurred_at": "2026-11-09T20:52:48Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/91",
+      "metadata": {
+        "number": 91,
+        "action": "Renamed"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:6fa116c0a43045e28170e4d2a8e6276f00cf3841",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -3834,7 +4664,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:90:2026-11-09T20:24:08Z",
+      "id": "michaelkage/campus-plug67:pull_request:35610817571",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
