@@ -90,6 +90,18 @@ export async function activityApi(path, options = {}) {
 export async function activityPaginate(path) {
   return paginate(path, activityToken);
 }
+export async function activityPaginateRecent(path, sinceIso) {
+  if (!Number.isFinite(Date.parse(sinceIso))) throw new TypeError("A valid event cutoff timestamp is required.");
+  const output = [];
+  for (let page = 1; page <= config.github.maxPagesPerEndpoint; page += 1) {
+    const separator = path.includes("?") ? "&" : "?";
+    const batch = await api(path + separator + "per_page=100&page=" + page, {}, activityToken);
+    if (!Array.isArray(batch)) throw new Error("Expected a paginated array response from " + path);
+    output.push(...batch.filter((event) => event?.created_at && event.created_at >= sinceIso));
+    if (batch.length < 100 || batch.every((event) => !event?.created_at || event.created_at < sinceIso)) return output;
+  }
+  throw new Error("Recent-event pagination safety limit exceeded for " + path + "; refusing to publish incomplete data.");
+}
 
 export async function getFile(path) {
   try {
