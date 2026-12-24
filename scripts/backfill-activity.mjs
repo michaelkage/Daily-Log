@@ -62,8 +62,8 @@ async function worker() {
         const dayResult = {
           ...result,
           commits: result.commits.filter((item) => localDate(item.date) === date),
-          pulls: result.pulls.filter((item) => localDate(item.updatedAt) === date),
-          issues: result.issues.filter((item) => localDate(item.updatedAt) === date),
+          pulls: result.pulls.filter((item) => localDate(item.createdAt) === date),
+          issues: result.issues.filter((item) => localDate(item.createdAt) === date),
           releases: result.releases.filter((item) => localDate(item.publishedAt) === date),
         };
         if (dayResult.commits.length || dayResult.pulls.length || dayResult.issues.length || dayResult.releases.length) {
