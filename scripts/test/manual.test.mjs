@@ -95,7 +95,8 @@ test("scheduled activity collector wires the authenticated API and respects conc
 
 test("dashboard analytics use a rolling Lagos calendar window and deduplicate events", () => {
   assert.match(dashboardGenerator, /windowStartDate\.setUTCDate\(windowStartDate\.getUTCDate\(\) - \(config\.dashboard\.recentEntries - 1\)\)/);
-  assert.match(dashboardGenerator, /entry\.date >= windowStart && entry\.date <= windowEnd/);
+  assert.match(dashboardGenerator, /const windowDates = \[\]/);
+  assert.match(dashboardGenerator, /summarizeSnapshotQuality\(windowDates, validSnapshots/);
   assert.match(dashboardGenerator, /eventDateFormatter = new Intl\.DateTimeFormat\("en-CA", \{[\s\S]*?timeZone: config\.timezone/);
   assert.match(dashboardGenerator, /new Map\(events\.map\(\(event\) => \[event\.id, event\]\)\)/);
   assert.match(dashboardGenerator, /window: \{ days: config\.dashboard\.recentEntries, from: windowStart, to: windowEnd, timezone: config\.timezone \}/);
