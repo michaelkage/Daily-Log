@@ -1,4 +1,4 @@
-import { activityApi, activityPaginate, getFile, putFile } from "./lib/github.mjs";
+import { activityApi, activityPaginate, getFile, getTree, putFile } from "./lib/github.mjs";
 import { getConfig } from "./lib/config.mjs";
 import { normalizeActivity, preserveFailedRepositoryEvents } from "./lib/schema.mjs";
 import { getNigeriaDayWindow } from "./lib/date.mjs";
@@ -73,7 +73,7 @@ if (entry || results.length > 0) {
     const tree = await getTree();
     if (tree.truncated) throw new Error("Git tree response was truncated; refusing to calculate an incorrect day number.");
     const dates = (tree.tree ?? [])
-      .map((item) => item.path.match(/^logs\\/\\d{4}\\/\\d{2}\\/(\\d{4}-\\d{2}-\\d{2})\\.md$/)?.[1])
+      .map((item) => item.path.match(/^logs\/\d{4}\/\d{2}\/(\d{4}-\d{2}-\d{2})\.md$/)?.[1])
       .filter(Boolean);
     content = template.content
       .replaceAll("{{DATE}}", date)
@@ -81,9 +81,9 @@ if (entry || results.length > 0) {
       .replaceAll("{{GITHUB_ACTIVITY}}", "_Activity will be collected automatically._");
   }
   const block = renderActivityBlock(results, failures);
-  const pattern = /<!-- ACTIVITY:START -->[\\s\\S]*?<!-- ACTIVITY:END -->/;
+  const pattern = /<!-- ACTIVITY:START -->[\s\S]*?<!-- ACTIVITY:END -->/;
   if (pattern.test(content)) content = content.replace(pattern, block);
-  else content = content.trimEnd() + "\\n\\n" + block + "\\n";
+  else content = content.trimEnd() + "\n\n" + block + "\n";
   await putFile(path, content, "chore(log): capture " + date + " portfolio activity", entry?.sha);
 } else {
   console.log("No human-authored portfolio activity for " + date + "; skipped creating an empty Markdown entry.");
