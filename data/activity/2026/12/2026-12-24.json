@@ -1,14 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:33:15.861Z",
+  "generated_at": "2026-12-24T14:38:15.419Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-23T23:00:00.000Z",
-    "until": "2026-12-24T14:33:13.557Z",
+    "until": "2026-12-24T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 109,
+  "total_events": 111,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:27d0d2e395132ed90acb3a864ec641408ab2e30e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(backfill): request initial 90-day history rebuild",
+      "occurred_at": "2026-12-24T14:33:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/27d0d2e395132ed90acb3a864ec641408ab2e30e",
+      "metadata": {
+        "sha": "27d0d2e395132ed90acb3a864ec641408ab2e30e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:adcbd424b687cfc852419d52c982644541e8c51b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(backfill): support controlled initial history rebuild trigger",
+      "occurred_at": "2026-12-24T14:33:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/adcbd424b687cfc852419d52c982644541e8c51b",
+      "metadata": {
+        "sha": "adcbd424b687cfc852419d52c982644541e8c51b"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:934c53ee27017666f8261ff7b812347ab0f0ff6f",
       "type": "commit",
@@ -216,7 +242,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/7",
       "metadata": {
         "number": 7,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -230,7 +256,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/12",
       "metadata": {
         "number": 12,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -244,7 +270,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/11",
       "metadata": {
         "number": 11,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -258,7 +284,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/9",
       "metadata": {
         "number": 9,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -272,7 +298,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/13",
       "metadata": {
         "number": 13,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -286,7 +312,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/15",
       "metadata": {
         "number": 15,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -300,7 +326,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/14",
       "metadata": {
         "number": 14,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -314,7 +340,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/16",
       "metadata": {
         "number": 16,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -328,7 +354,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/18",
       "metadata": {
         "number": 18,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -342,7 +368,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/17",
       "metadata": {
         "number": 17,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -356,7 +382,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/20",
       "metadata": {
         "number": 20,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -370,7 +396,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/19",
       "metadata": {
         "number": 19,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -384,7 +410,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/23",
       "metadata": {
         "number": 23,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -398,7 +424,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/22",
       "metadata": {
         "number": 22,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -412,7 +438,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/21",
       "metadata": {
         "number": 21,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -426,7 +452,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/24",
       "metadata": {
         "number": 24,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -440,7 +466,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/26",
       "metadata": {
         "number": 26,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -454,7 +480,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/25",
       "metadata": {
         "number": 25,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -468,7 +494,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/27",
       "metadata": {
         "number": 27,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
@@ -482,7 +508,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/28",
       "metadata": {
         "number": 28,
-        "action": "Closed"
+        "action": "Merged"
       }
     },
     {
