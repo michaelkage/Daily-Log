@@ -1,4 +1,504 @@
 {
+  "michaelkage/Daily-Log": {
+    "repository": "michaelkage/Daily-Log",
+    "total_events": 38,
+    "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:934c53ee27017666f8261ff7b812347ab0f0ff6f",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(backfill): remove malformed regex escaping and harden archive writes",
+        "occurred_at": "2026-12-24T14:33:01Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/934c53ee27017666f8261ff7b812347ab0f0ff6f",
+        "metadata": {
+          "sha": "934c53ee27017666f8261ff7b812347ab0f0ff6f"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(backfill): correct activity block marker matching",
+        "occurred_at": "2026-12-24T14:32:28Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4",
+        "metadata": {
+          "sha": "1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(backfill): correct regex and newline escaping",
+        "occurred_at": "2026-12-24T14:32:17Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
+        "metadata": {
+          "sha": "913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "perf(backfill): collect the historical range once per repository",
+        "occurred_at": "2026-12-24T14:32:05Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
+        "metadata": {
+          "sha": "37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:aa1da8ae22e28c8584350b8e56d4468150a88a59",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(backfill): include historical collector in syntax validation",
+        "occurred_at": "2026-12-24T14:30:44Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/aa1da8ae22e28c8584350b8e56d4468150a88a59",
+        "metadata": {
+          "sha": "aa1da8ae22e28c8584350b8e56d4468150a88a59"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:943165ecf450a10268dadb3959fd1b7f6d93c224",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(collector): cover release metadata required by backfill",
+        "occurred_at": "2026-12-24T14:30:30Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/943165ecf450a10268dadb3959fd1b7f6d93c224",
+        "metadata": {
+          "sha": "943165ecf450a10268dadb3959fd1b7f6d93c224"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:50a4e534a8b9ebe2f96d1690f269d04ec8119d24",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(pages): deploy after historical backfill completes",
+        "occurred_at": "2026-12-24T14:30:17Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/50a4e534a8b9ebe2f96d1690f269d04ec8119d24",
+        "metadata": {
+          "sha": "50a4e534a8b9ebe2f96d1690f269d04ec8119d24"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:da78119440bba2941f00ed670c7d68c17e5c3e2a",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(workflows): serialize daily collection with historical backfill",
+        "occurred_at": "2026-12-24T14:30:12Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/da78119440bba2941f00ed670c7d68c17e5c3e2a",
+        "metadata": {
+          "sha": "da78119440bba2941f00ed670c7d68c17e5c3e2a"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:613337aee91497dd92d0fb581a613599fdf3804c",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(backfill): default to a 90-day history rebuild",
+        "occurred_at": "2026-12-24T14:29:59Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/613337aee91497dd92d0fb581a613599fdf3804c",
+        "metadata": {
+          "sha": "613337aee91497dd92d0fb581a613599fdf3804c"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:454d8ed5f30837a1da3cc904e549e56bcd03e1f8",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(backfill): preserve real Markdown line breaks",
+        "occurred_at": "2026-12-24T14:29:49Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/454d8ed5f30837a1da3cc904e549e56bcd03e1f8",
+        "metadata": {
+          "sha": "454d8ed5f30837a1da3cc904e549e56bcd03e1f8"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:b87182b8e312e4a7c9ade20fe90b469552940920",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "feat(backfill): rebuild historical daily archive entries",
+        "occurred_at": "2026-12-24T14:29:39Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/b87182b8e312e4a7c9ade20fe90b469552940920",
+        "metadata": {
+          "sha": "b87182b8e312e4a7c9ade20fe90b469552940920"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(collector): preserve complete historical activity metadata",
+        "occurred_at": "2026-12-24T14:29:28Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8",
+        "metadata": {
+          "sha": "ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:26f8a65f42bbf4ce3415eb2bf03ce87312008379",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "docs(log): remove unused manual placeholders from automated entry",
+        "occurred_at": "2026-12-24T14:21:23Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/26f8a65f42bbf4ce3415eb2bf03ce87312008379",
+        "metadata": {
+          "sha": "26f8a65f42bbf4ce3415eb2bf03ce87312008379"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:413a611d549f11987341ce96b64f828189df7de9",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "docs(log): make automated activity the primary daily entry",
+        "occurred_at": "2026-12-24T14:21:21Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/413a611d549f11987341ce96b64f828189df7de9",
+        "metadata": {
+          "sha": "413a611d549f11987341ce96b64f828189df7de9"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:4756870b26d45a8f8c0f1546faf36cdbb59bfa89",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(automation): run collector after pipeline code changes",
+        "occurred_at": "2026-12-24T14:19:56Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/4756870b26d45a8f8c0f1546faf36cdbb59bfa89",
+        "metadata": {
+          "sha": "4756870b26d45a8f8c0f1546faf36cdbb59bfa89"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:bc49c2694698fe0aa513769fa117b612df39901c",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(data): remove self-generated bot activity",
+        "occurred_at": "2026-12-24T14:19:50Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/bc49c2694698fe0aa513769fa117b612df39901c",
+        "metadata": {
+          "sha": "bc49c2694698fe0aa513769fa117b612df39901c"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:61e1eef51a419539c3ef1c754d1ae372e65109a2",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(data): remove self-generated bot activity",
+        "occurred_at": "2026-12-24T14:19:47Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/61e1eef51a419539c3ef1c754d1ae372e65109a2",
+        "metadata": {
+          "sha": "61e1eef51a419539c3ef1c754d1ae372e65109a2"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:dab6e5bb8e25a1715c926485c21dc4da991a61e7",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(data): remove self-generated bot activity",
+        "occurred_at": "2026-12-24T14:19:44Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/dab6e5bb8e25a1715c926485c21dc4da991a61e7",
+        "metadata": {
+          "sha": "dab6e5bb8e25a1715c926485c21dc4da991a61e7"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:e260ddb97c9d15a1e125904ee76a738764014a4c",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(data): remove self-generated bot activity",
+        "occurred_at": "2026-12-24T14:19:38Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/e260ddb97c9d15a1e125904ee76a738764014a4c",
+        "metadata": {
+          "sha": "e260ddb97c9d15a1e125904ee76a738764014a4c"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:bee6a8e4b0d7842b2091590486177c21bd59d3ac",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(data): remove self-generated bot activity",
+        "occurred_at": "2026-12-24T14:19:35Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/bee6a8e4b0d7842b2091590486177c21bd59d3ac",
+        "metadata": {
+          "sha": "bee6a8e4b0d7842b2091590486177c21bd59d3ac"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:5041a7248d14c9a211e69a0ae503702cba90d567",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(data): remove self-generated bot activity",
+        "occurred_at": "2026-12-24T14:19:32Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/5041a7248d14c9a211e69a0ae503702cba90d567",
+        "metadata": {
+          "sha": "5041a7248d14c9a211e69a0ae503702cba90d567"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:92072bc27745f3b5e67131b1eb005c0f093dc5f5",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(log): remove automation-only empty entry",
+        "occurred_at": "2026-12-24T14:19:25Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/92072bc27745f3b5e67131b1eb005c0f093dc5f5",
+        "metadata": {
+          "sha": "92072bc27745f3b5e67131b1eb005c0f093dc5f5"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:597b7522dc0b4e63ec530affe65c8a2972e1d9f1",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(log): remove automation-only empty entry",
+        "occurred_at": "2026-12-24T14:19:23Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/597b7522dc0b4e63ec530affe65c8a2972e1d9f1",
+        "metadata": {
+          "sha": "597b7522dc0b4e63ec530affe65c8a2972e1d9f1"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:257d0798f127eaafa1d5c2c47aa10c71078271d2",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(log): remove automation-only empty entry",
+        "occurred_at": "2026-12-24T14:19:21Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/257d0798f127eaafa1d5c2c47aa10c71078271d2",
+        "metadata": {
+          "sha": "257d0798f127eaafa1d5c2c47aa10c71078271d2"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:71a3678edb3e3f830d5df45925a40929cc2e65da",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(log): remove automation-only empty entry",
+        "occurred_at": "2026-12-24T14:19:19Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/71a3678edb3e3f830d5df45925a40929cc2e65da",
+        "metadata": {
+          "sha": "71a3678edb3e3f830d5df45925a40929cc2e65da"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:c9de03319ddebbfacb716dc561d6971ba49ffc7f",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(log): remove automation-only empty entry",
+        "occurred_at": "2026-12-24T14:19:17Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/c9de03319ddebbfacb716dc561d6971ba49ffc7f",
+        "metadata": {
+          "sha": "c9de03319ddebbfacb716dc561d6971ba49ffc7f"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:678cc0d6afc6718c20e1ea8129fb43b09d9dc43e",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(log): remove automation-only empty entry",
+        "occurred_at": "2026-12-24T14:19:15Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/678cc0d6afc6718c20e1ea8129fb43b09d9dc43e",
+        "metadata": {
+          "sha": "678cc0d6afc6718c20e1ea8129fb43b09d9dc43e"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "chore(log): remove automation-only empty entry",
+        "occurred_at": "2026-12-24T14:19:13Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2",
+        "metadata": {
+          "sha": "5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:e14e53861bc752bd368cd5743c9b4490af75ccb2",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(analytics): cover calendar-day snapshot completeness",
+        "occurred_at": "2026-12-24T14:17:26Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/e14e53861bc752bd368cd5743c9b4490af75ccb2",
+        "metadata": {
+          "sha": "e14e53861bc752bd368cd5743c9b4490af75ccb2"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:2f8a40b8b96834cbd276abfcc259f5b29333b66d",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(analytics): include zero-activity days in snapshot coverage",
+        "occurred_at": "2026-12-24T14:17:24Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/2f8a40b8b96834cbd276abfcc259f5b29333b66d",
+        "metadata": {
+          "sha": "2f8a40b8b96834cbd276abfcc259f5b29333b66d"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:846033e79d7d3e4ffcd000e29c2e9d8d4bea9475",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(collector): define GitHub bot actor predicate",
+        "occurred_at": "2026-12-24T14:16:56Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/846033e79d7d3e4ffcd000e29c2e9d8d4bea9475",
+        "metadata": {
+          "sha": "846033e79d7d3e4ffcd000e29c2e9d8d4bea9475"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:ebe08ccdb988e8966b45b3b4bbfa3af8af96c496",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(collector): parse archive paths without escaped regex",
+        "occurred_at": "2026-12-24T14:16:26Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/ebe08ccdb988e8966b45b3b4bbfa3af8af96c496",
+        "metadata": {
+          "sha": "ebe08ccdb988e8966b45b3b4bbfa3af8af96c496"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(collector): safely create logs only for human activity",
+        "occurred_at": "2026-12-24T14:15:52Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5",
+        "metadata": {
+          "sha": "fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:355e3b66f297c54972e6862fbeabb30dc423695e",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(pages): deploy after scheduled data refresh",
+        "occurred_at": "2026-12-24T14:15:34Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/355e3b66f297c54972e6862fbeabb30dc423695e",
+        "metadata": {
+          "sha": "355e3b66f297c54972e6862fbeabb30dc423695e"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:5e08387ebef6e935ce775a358cd498c65f547afb",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(automation): stop generating empty daily entries",
+        "occurred_at": "2026-12-24T14:15:32Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/5e08387ebef6e935ce775a358cd498c65f547afb",
+        "metadata": {
+          "sha": "5e08387ebef6e935ce775a358cd498c65f547afb"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:9312bc3f26a202c57302f78bd5f91e3c1d1df8b1",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(journal): create entries only for real activity",
+        "occurred_at": "2026-12-24T14:15:30Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/9312bc3f26a202c57302f78bd5f91e3c1d1df8b1",
+        "metadata": {
+          "sha": "9312bc3f26a202c57302f78bd5f91e3c1d1df8b1"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:025617d10b533df19c9ed57409816193a7c838e3",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test(collector): reject automation-only activity",
+        "occurred_at": "2026-12-24T14:15:27Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/025617d10b533df19c9ed57409816193a7c838e3",
+        "metadata": {
+          "sha": "025617d10b533df19c9ed57409816193a7c838e3"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:4e7a54f7d24472fe962d549abee32f4f7ad8356d",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix(collector): ignore bot-generated activity",
+        "occurred_at": "2026-12-24T14:15:25Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/4e7a54f7d24472fe962d549abee32f4f7ad8356d",
+        "metadata": {
+          "sha": "4e7a54f7d24472fe962d549abee32f4f7ad8356d"
+        }
+      }
+    ]
+  },
   "michaelkage/OmniPocket": {
     "repository": "michaelkage/OmniPocket",
     "total_events": 38,
@@ -526,493 +1026,6 @@
         "url": "https://github.com/michaelkage/OmniPocket/commit/e129a86f81e13afeae685a9d138acf25c5ae888a",
         "metadata": {
           "sha": "e129a86f81e13afeae685a9d138acf25c5ae888a"
-        }
-      }
-    ]
-  },
-  "michaelkage/Daily-Log": {
-    "repository": "michaelkage/Daily-Log",
-    "total_events": 37,
-    "events": [
-      {
-        "id": "michaelkage/Daily-Log:commit:1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(backfill): correct activity block marker matching",
-        "occurred_at": "2026-12-24T14:32:28Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4",
-        "metadata": {
-          "sha": "1f19ba0dbdffb23cc7cfe4cf0f0408dda0909dc4"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(backfill): correct regex and newline escaping",
-        "occurred_at": "2026-12-24T14:32:17Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
-        "metadata": {
-          "sha": "913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "perf(backfill): collect the historical range once per repository",
-        "occurred_at": "2026-12-24T14:32:05Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
-        "metadata": {
-          "sha": "37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:aa1da8ae22e28c8584350b8e56d4468150a88a59",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "test(backfill): include historical collector in syntax validation",
-        "occurred_at": "2026-12-24T14:30:44Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/aa1da8ae22e28c8584350b8e56d4468150a88a59",
-        "metadata": {
-          "sha": "aa1da8ae22e28c8584350b8e56d4468150a88a59"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:943165ecf450a10268dadb3959fd1b7f6d93c224",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "test(collector): cover release metadata required by backfill",
-        "occurred_at": "2026-12-24T14:30:30Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/943165ecf450a10268dadb3959fd1b7f6d93c224",
-        "metadata": {
-          "sha": "943165ecf450a10268dadb3959fd1b7f6d93c224"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:50a4e534a8b9ebe2f96d1690f269d04ec8119d24",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(pages): deploy after historical backfill completes",
-        "occurred_at": "2026-12-24T14:30:17Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/50a4e534a8b9ebe2f96d1690f269d04ec8119d24",
-        "metadata": {
-          "sha": "50a4e534a8b9ebe2f96d1690f269d04ec8119d24"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:da78119440bba2941f00ed670c7d68c17e5c3e2a",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(workflows): serialize daily collection with historical backfill",
-        "occurred_at": "2026-12-24T14:30:12Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/da78119440bba2941f00ed670c7d68c17e5c3e2a",
-        "metadata": {
-          "sha": "da78119440bba2941f00ed670c7d68c17e5c3e2a"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:613337aee91497dd92d0fb581a613599fdf3804c",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(backfill): default to a 90-day history rebuild",
-        "occurred_at": "2026-12-24T14:29:59Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/613337aee91497dd92d0fb581a613599fdf3804c",
-        "metadata": {
-          "sha": "613337aee91497dd92d0fb581a613599fdf3804c"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:454d8ed5f30837a1da3cc904e549e56bcd03e1f8",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(backfill): preserve real Markdown line breaks",
-        "occurred_at": "2026-12-24T14:29:49Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/454d8ed5f30837a1da3cc904e549e56bcd03e1f8",
-        "metadata": {
-          "sha": "454d8ed5f30837a1da3cc904e549e56bcd03e1f8"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:b87182b8e312e4a7c9ade20fe90b469552940920",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "feat(backfill): rebuild historical daily archive entries",
-        "occurred_at": "2026-12-24T14:29:39Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/b87182b8e312e4a7c9ade20fe90b469552940920",
-        "metadata": {
-          "sha": "b87182b8e312e4a7c9ade20fe90b469552940920"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(collector): preserve complete historical activity metadata",
-        "occurred_at": "2026-12-24T14:29:28Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8",
-        "metadata": {
-          "sha": "ec293f23f6b6d30a2b6c1d14feaffe91d2909fb8"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:26f8a65f42bbf4ce3415eb2bf03ce87312008379",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "docs(log): remove unused manual placeholders from automated entry",
-        "occurred_at": "2026-12-24T14:21:23Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/26f8a65f42bbf4ce3415eb2bf03ce87312008379",
-        "metadata": {
-          "sha": "26f8a65f42bbf4ce3415eb2bf03ce87312008379"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:413a611d549f11987341ce96b64f828189df7de9",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "docs(log): make automated activity the primary daily entry",
-        "occurred_at": "2026-12-24T14:21:21Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/413a611d549f11987341ce96b64f828189df7de9",
-        "metadata": {
-          "sha": "413a611d549f11987341ce96b64f828189df7de9"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:4756870b26d45a8f8c0f1546faf36cdbb59bfa89",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(automation): run collector after pipeline code changes",
-        "occurred_at": "2026-12-24T14:19:56Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/4756870b26d45a8f8c0f1546faf36cdbb59bfa89",
-        "metadata": {
-          "sha": "4756870b26d45a8f8c0f1546faf36cdbb59bfa89"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:bc49c2694698fe0aa513769fa117b612df39901c",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(data): remove self-generated bot activity",
-        "occurred_at": "2026-12-24T14:19:50Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/bc49c2694698fe0aa513769fa117b612df39901c",
-        "metadata": {
-          "sha": "bc49c2694698fe0aa513769fa117b612df39901c"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:61e1eef51a419539c3ef1c754d1ae372e65109a2",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(data): remove self-generated bot activity",
-        "occurred_at": "2026-12-24T14:19:47Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/61e1eef51a419539c3ef1c754d1ae372e65109a2",
-        "metadata": {
-          "sha": "61e1eef51a419539c3ef1c754d1ae372e65109a2"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:dab6e5bb8e25a1715c926485c21dc4da991a61e7",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(data): remove self-generated bot activity",
-        "occurred_at": "2026-12-24T14:19:44Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/dab6e5bb8e25a1715c926485c21dc4da991a61e7",
-        "metadata": {
-          "sha": "dab6e5bb8e25a1715c926485c21dc4da991a61e7"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:e260ddb97c9d15a1e125904ee76a738764014a4c",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(data): remove self-generated bot activity",
-        "occurred_at": "2026-12-24T14:19:38Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/e260ddb97c9d15a1e125904ee76a738764014a4c",
-        "metadata": {
-          "sha": "e260ddb97c9d15a1e125904ee76a738764014a4c"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:bee6a8e4b0d7842b2091590486177c21bd59d3ac",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(data): remove self-generated bot activity",
-        "occurred_at": "2026-12-24T14:19:35Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/bee6a8e4b0d7842b2091590486177c21bd59d3ac",
-        "metadata": {
-          "sha": "bee6a8e4b0d7842b2091590486177c21bd59d3ac"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:5041a7248d14c9a211e69a0ae503702cba90d567",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(data): remove self-generated bot activity",
-        "occurred_at": "2026-12-24T14:19:32Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/5041a7248d14c9a211e69a0ae503702cba90d567",
-        "metadata": {
-          "sha": "5041a7248d14c9a211e69a0ae503702cba90d567"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:92072bc27745f3b5e67131b1eb005c0f093dc5f5",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(log): remove automation-only empty entry",
-        "occurred_at": "2026-12-24T14:19:25Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/92072bc27745f3b5e67131b1eb005c0f093dc5f5",
-        "metadata": {
-          "sha": "92072bc27745f3b5e67131b1eb005c0f093dc5f5"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:597b7522dc0b4e63ec530affe65c8a2972e1d9f1",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(log): remove automation-only empty entry",
-        "occurred_at": "2026-12-24T14:19:23Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/597b7522dc0b4e63ec530affe65c8a2972e1d9f1",
-        "metadata": {
-          "sha": "597b7522dc0b4e63ec530affe65c8a2972e1d9f1"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:257d0798f127eaafa1d5c2c47aa10c71078271d2",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(log): remove automation-only empty entry",
-        "occurred_at": "2026-12-24T14:19:21Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/257d0798f127eaafa1d5c2c47aa10c71078271d2",
-        "metadata": {
-          "sha": "257d0798f127eaafa1d5c2c47aa10c71078271d2"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:71a3678edb3e3f830d5df45925a40929cc2e65da",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(log): remove automation-only empty entry",
-        "occurred_at": "2026-12-24T14:19:19Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/71a3678edb3e3f830d5df45925a40929cc2e65da",
-        "metadata": {
-          "sha": "71a3678edb3e3f830d5df45925a40929cc2e65da"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:c9de03319ddebbfacb716dc561d6971ba49ffc7f",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(log): remove automation-only empty entry",
-        "occurred_at": "2026-12-24T14:19:17Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/c9de03319ddebbfacb716dc561d6971ba49ffc7f",
-        "metadata": {
-          "sha": "c9de03319ddebbfacb716dc561d6971ba49ffc7f"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:678cc0d6afc6718c20e1ea8129fb43b09d9dc43e",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(log): remove automation-only empty entry",
-        "occurred_at": "2026-12-24T14:19:15Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/678cc0d6afc6718c20e1ea8129fb43b09d9dc43e",
-        "metadata": {
-          "sha": "678cc0d6afc6718c20e1ea8129fb43b09d9dc43e"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "chore(log): remove automation-only empty entry",
-        "occurred_at": "2026-12-24T14:19:13Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2",
-        "metadata": {
-          "sha": "5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:e14e53861bc752bd368cd5743c9b4490af75ccb2",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "test(analytics): cover calendar-day snapshot completeness",
-        "occurred_at": "2026-12-24T14:17:26Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/e14e53861bc752bd368cd5743c9b4490af75ccb2",
-        "metadata": {
-          "sha": "e14e53861bc752bd368cd5743c9b4490af75ccb2"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:2f8a40b8b96834cbd276abfcc259f5b29333b66d",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(analytics): include zero-activity days in snapshot coverage",
-        "occurred_at": "2026-12-24T14:17:24Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/2f8a40b8b96834cbd276abfcc259f5b29333b66d",
-        "metadata": {
-          "sha": "2f8a40b8b96834cbd276abfcc259f5b29333b66d"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:846033e79d7d3e4ffcd000e29c2e9d8d4bea9475",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(collector): define GitHub bot actor predicate",
-        "occurred_at": "2026-12-24T14:16:56Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/846033e79d7d3e4ffcd000e29c2e9d8d4bea9475",
-        "metadata": {
-          "sha": "846033e79d7d3e4ffcd000e29c2e9d8d4bea9475"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:ebe08ccdb988e8966b45b3b4bbfa3af8af96c496",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(collector): parse archive paths without escaped regex",
-        "occurred_at": "2026-12-24T14:16:26Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/ebe08ccdb988e8966b45b3b4bbfa3af8af96c496",
-        "metadata": {
-          "sha": "ebe08ccdb988e8966b45b3b4bbfa3af8af96c496"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(collector): safely create logs only for human activity",
-        "occurred_at": "2026-12-24T14:15:52Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5",
-        "metadata": {
-          "sha": "fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:355e3b66f297c54972e6862fbeabb30dc423695e",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(pages): deploy after scheduled data refresh",
-        "occurred_at": "2026-12-24T14:15:34Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/355e3b66f297c54972e6862fbeabb30dc423695e",
-        "metadata": {
-          "sha": "355e3b66f297c54972e6862fbeabb30dc423695e"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:5e08387ebef6e935ce775a358cd498c65f547afb",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(automation): stop generating empty daily entries",
-        "occurred_at": "2026-12-24T14:15:32Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/5e08387ebef6e935ce775a358cd498c65f547afb",
-        "metadata": {
-          "sha": "5e08387ebef6e935ce775a358cd498c65f547afb"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:9312bc3f26a202c57302f78bd5f91e3c1d1df8b1",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(journal): create entries only for real activity",
-        "occurred_at": "2026-12-24T14:15:30Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/9312bc3f26a202c57302f78bd5f91e3c1d1df8b1",
-        "metadata": {
-          "sha": "9312bc3f26a202c57302f78bd5f91e3c1d1df8b1"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:025617d10b533df19c9ed57409816193a7c838e3",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "test(collector): reject automation-only activity",
-        "occurred_at": "2026-12-24T14:15:27Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/025617d10b533df19c9ed57409816193a7c838e3",
-        "metadata": {
-          "sha": "025617d10b533df19c9ed57409816193a7c838e3"
-        }
-      },
-      {
-        "id": "michaelkage/Daily-Log:commit:4e7a54f7d24472fe962d549abee32f4f7ad8356d",
-        "type": "commit",
-        "repository": "michaelkage/Daily-Log",
-        "owner": "michaelkage",
-        "title": "fix(collector): ignore bot-generated activity",
-        "occurred_at": "2026-12-24T14:15:25Z",
-        "actor": "Michael Kage",
-        "url": "https://github.com/michaelkage/Daily-Log/commit/4e7a54f7d24472fe962d549abee32f4f7ad8356d",
-        "metadata": {
-          "sha": "4e7a54f7d24472fe962d549abee32f4f7ad8356d"
         }
       }
     ]
