@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:38:12.830Z",
+  "generated_at": "2026-12-24T19:27:52.183Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-22T23:00:00.000Z",
     "until": "2026-12-23T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 224,
+  "total_events": 228,
   "events": [
     {
       "id": "michaelkage/campus-plug67:commit:16b9ca5975da5cd3ceb009d3ee3a66e1206a5f7b",
@@ -23,7 +23,7 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:4:2026-12-23T20:10:17Z",
+      "id": "michaelkage/DadPay:pull_request:40480614177",
       "type": "pull_request",
       "repository": "michaelkage/DadPay",
       "owner": "michaelkage",
@@ -50,20 +50,6 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:3:2026-12-23T20:05:31Z",
-      "type": "pull_request",
-      "repository": "michaelkage/DadPay",
-      "owner": "michaelkage",
-      "title": "Improve DadPay UX, accessibility hierarchy and landing page",
-      "occurred_at": "2026-12-23T20:05:31Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/DadPay/pull/3",
-      "metadata": {
-        "number": 3,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/DadPay:commit:4bda82f7ff53cfba17b540b39dcfef5931e2e7f3",
       "type": "commit",
       "repository": "michaelkage/DadPay",
@@ -77,12 +63,26 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:2:2026-12-23T19:49:39Z",
+      "id": "michaelkage/DadPay:pull_request:40479695406",
+      "type": "pull_request",
+      "repository": "michaelkage/DadPay",
+      "owner": "michaelkage",
+      "title": "Improve DadPay UX, accessibility hierarchy and landing page",
+      "occurred_at": "2026-12-23T20:02:12Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DadPay/pull/3",
+      "metadata": {
+        "number": 3,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/DadPay:pull_request:40477903634",
       "type": "pull_request",
       "repository": "michaelkage/DadPay",
       "owner": "michaelkage",
       "title": "Redesign DadPay landing page with a real icon system",
-      "occurred_at": "2026-12-23T19:49:39Z",
+      "occurred_at": "2026-12-23T19:46:05Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/DadPay/pull/2",
       "metadata": {
@@ -117,20 +117,6 @@
       }
     },
     {
-      "id": "michaelkage/DadPay:pull_request:1:2026-12-23T19:22:29Z",
-      "type": "pull_request",
-      "repository": "michaelkage/DadPay",
-      "owner": "michaelkage",
-      "title": "DadPay: transparent docs, landing page and Android diagnostics improvements",
-      "occurred_at": "2026-12-23T19:22:29Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/DadPay/pull/1",
-      "metadata": {
-        "number": 1,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/DadPay:commit:30ff6b1ae675f65fced1e77da891c0442c66c836",
       "type": "commit",
       "repository": "michaelkage/DadPay",
@@ -141,6 +127,20 @@
       "url": "https://github.com/michaelkage/DadPay/commit/30ff6b1ae675f65fced1e77da891c0442c66c836",
       "metadata": {
         "sha": "30ff6b1ae675f65fced1e77da891c0442c66c836"
+      }
+    },
+    {
+      "id": "michaelkage/DadPay:pull_request:40474832314",
+      "type": "pull_request",
+      "repository": "michaelkage/DadPay",
+      "owner": "michaelkage",
+      "title": "DadPay: transparent docs, landing page and Android diagnostics improvements",
+      "occurred_at": "2026-12-23T19:18:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DadPay/pull/1",
+      "metadata": {
+        "number": 1,
+        "action": "Merged"
       }
     },
     {
@@ -2393,7 +2393,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:110:2026-12-23T13:02:20Z",
+      "id": "michaelkage/campus-plug67:pull_request:40428421536",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2511,7 +2511,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:109:2026-12-23T13:00:08Z",
+      "id": "michaelkage/campus-plug67:pull_request:40428155775",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2525,7 +2525,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:108:2026-12-23T13:00:06Z",
+      "id": "michaelkage/campus-plug67:pull_request:40428152259",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2669,35 +2669,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:105:2026-12-23T12:57:24Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "refactor(data): centralize application query runtime",
-      "occurred_at": "2026-12-23T12:57:24Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/105",
-      "metadata": {
-        "number": 105,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:103:2026-12-23T12:57:01Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Harden offline escrow handoff against legacy QR bypass",
-      "occurred_at": "2026-12-23T12:57:01Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/103",
-      "metadata": {
-        "number": 103,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:107:2026-12-23T12:57:00Z",
+      "id": "michaelkage/campus-plug67:pull_request:40427770363",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2737,7 +2709,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:106:2026-12-23T12:56:00Z",
+      "id": "michaelkage/campus-plug67:pull_request:40427646942",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2816,6 +2788,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40427584017",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(data): centralize application query runtime",
+      "occurred_at": "2026-12-23T12:55:30Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/105",
+      "metadata": {
+        "number": 105,
+        "action": "Closed"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:4845fd3ee30dc20999af98fd27465aea4a94349f",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2855,17 +2841,31 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:104:2026-12-23T12:53:03Z",
+      "id": "michaelkage/campus-plug67:pull_request:40427285642",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "feat(domain): establish shared domain contracts",
-      "occurred_at": "2026-12-23T12:53:03Z",
+      "title": "refactor(data): centralize application query runtime",
+      "occurred_at": "2026-12-23T12:53:07Z",
       "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/104",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/105",
       "metadata": {
-        "number": 104,
-        "action": "Merged"
+        "number": 105,
+        "action": "Ready For Review"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40427282140",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(data): centralize application query runtime",
+      "occurred_at": "2026-12-23T12:53:05Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/105",
+      "metadata": {
+        "number": 105,
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -2895,6 +2895,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40426847208",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(domain): establish shared domain contracts",
+      "occurred_at": "2026-12-23T12:49:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/104",
+      "metadata": {
+        "number": 104,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:820fd15628b8cd566ad29ede5512f80c17ecc079",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2905,6 +2919,48 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/820fd15628b8cd566ad29ede5512f80c17ecc079",
       "metadata": {
         "sha": "820fd15628b8cd566ad29ede5512f80c17ecc079"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40426839249",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden offline escrow handoff against legacy QR bypass",
+      "occurred_at": "2026-12-23T12:49:28Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/103",
+      "metadata": {
+        "number": 103,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40426828795",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(domain): establish shared domain contracts",
+      "occurred_at": "2026-12-23T12:49:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/104",
+      "metadata": {
+        "number": 104,
+        "action": "Ready For Review"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40426823892",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden offline escrow handoff against legacy QR bypass",
+      "occurred_at": "2026-12-23T12:49:21Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/103",
+      "metadata": {
+        "number": 103,
+        "action": "Ready For Review"
       }
     },
     {
@@ -2921,7 +2977,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:145:2026-12-23T12:48:21Z",
+      "id": "michaelkage/campus-plug67:pull_request:40426699187",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
