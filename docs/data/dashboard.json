@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:15:47.649Z",
+  "generated_at": "2026-12-24T15:16:20.681Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 9921,
-    "commit": 9567,
+    "total": 9922,
+    "commit": 9568,
     "pull_request": 352,
     "issue": 0,
     "release": 2
@@ -54,7 +54,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 173
+      "count": 174
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -102,6 +102,19 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:519632969ad282509bec78e224bb2e4bcd678303",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(analytics): align portfolio fixture totals with repository events",
+      "occurred_at": "2026-12-24T15:15:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/519632969ad282509bec78e224bb2e4bcd678303",
+      "metadata": {
+        "sha": "519632969ad282509bec78e224bb2e4bcd678303"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:19e3cee97e8361e5911b926eb1aa77def9088ba7",
       "type": "commit",
@@ -6685,25 +6698,12 @@
       "metadata": {
         "sha": "deaf86e04508cde80a9b0e6a766965f32daae5f1"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:b6bd8fac0d11c5062331fbcdba98ceb5a9de9586",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(schedule): collect activity near end of Nigeria day",
-      "occurred_at": "2026-12-17T08:24:19Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/b6bd8fac0d11c5062331fbcdba98ceb5a9de9586",
-      "metadata": {
-        "sha": "b6bd8fac0d11c5062331fbcdba98ceb5a9de9586"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T15:15:37.384Z",
+    "latest_snapshot_at": "2026-12-24T15:16:10.986Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
