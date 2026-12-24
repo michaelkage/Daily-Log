@@ -1,4 +1,4 @@
-import { activityApi, activityPaginate, getFile, getTree, putFile } from "./lib/github.mjs";
+import { activityApi, activityPaginate, activityPaginateRecent, getFile, getTree, putFile } from "./lib/github.mjs";
 import { getConfig } from "./lib/config.mjs";
 import { getNigeriaDate, getZonedDayWindowForDate } from "./lib/date.mjs";
 import { collectRepositoryActivity, discoverRepositories, parseRepositoryList, renderActivityBlock } from "./lib/activity.mjs";
@@ -15,7 +15,7 @@ if (!Number.isInteger(days) || days < 1 || days > 365) {
   throw new Error("BACKFILL_DAYS must be an integer between 1 and 365.");
 }
 
-const api = Object.assign((path) => activityApi(path), { paginate: activityPaginate });
+const api = Object.assign((path) => activityApi(path), { paginate: activityPaginate, paginateRecent: activityPaginateRecent });
 const repositories = await discoverRepositories(
   api,
   repository,
