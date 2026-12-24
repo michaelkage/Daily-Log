@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:15:41.489Z",
+  "generated_at": "2026-12-24T19:16:24.238Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,9 +9,9 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 9975,
-    "commit": 9654,
-    "pull_request": 319,
+    "total": 10071,
+    "commit": 9656,
+    "pull_request": 413,
     "issue": 0,
     "release": 2
   },
@@ -22,7 +22,7 @@
     },
     {
       "repository": "michaelkage/Life-Itself",
-      "count": 2060
+      "count": 2066
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -34,7 +34,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 756
+      "count": 795
     },
     {
       "repository": "michaelkage/VibeStore",
@@ -42,7 +42,7 @@
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 470
+      "count": 519
     },
     {
       "repository": "michaelkage/ForgeOS",
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 199
+      "count": 201
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -103,6 +103,32 @@
   ],
   "events": [
     {
+      "id": "michaelkage/Daily-Log:commit:2ccc0557e436795293663426b46ba20ad6d7cb07",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: verify real actor attribution for issue events",
+      "occurred_at": "2026-12-24T19:16:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2ccc0557e436795293663426b46ba20ad6d7cb07",
+      "metadata": {
+        "sha": "2ccc0557e436795293663426b46ba20ad6d7cb07"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:bc0d0d6c3c6ddc88b64d0cdacd8f32cfde20dfdf",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: deduplicate activity using GitHub event IDs",
+      "occurred_at": "2026-12-24T19:15:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bc0d0d6c3c6ddc88b64d0cdacd8f32cfde20dfdf",
+      "metadata": {
+        "sha": "bc0d0d6c3c6ddc88b64d0cdacd8f32cfde20dfdf"
+      }
+    },
+    {
       "id": "michaelkage/Daily-Log:commit:0a9dd9a7ebd8b71918978d891f9dfe25151b2b64",
       "type": "commit",
       "repository": "michaelkage/Daily-Log",
@@ -113,6 +139,20 @@
       "url": "https://github.com/michaelkage/Daily-Log/commit/0a9dd9a7ebd8b71918978d891f9dfe25151b2b64",
       "metadata": {
         "sha": "0a9dd9a7ebd8b71918978d891f9dfe25151b2b64"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40615540298",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Polish Campus Plug navigation, marketplace and motion",
+      "occurred_at": "2026-12-24T19:14:20Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
+      "metadata": {
+        "number": 146,
+        "action": "merged"
       }
     },
     {
@@ -324,6 +364,34 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40606077870",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: add safe profile data access paths",
+      "occurred_at": "2026-12-24T17:31:13Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/79",
+      "metadata": {
+        "number": 79,
+        "action": "merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40606077666",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Protect private profile data behind owner-only access",
+      "occurred_at": "2026-12-24T17:31:13Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/81",
+      "metadata": {
+        "number": 81,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:1673a6a2d71f00c02cfddd151f708e26ec2e6bef",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -350,6 +418,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40605395333",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): implement offline voucher and receipt handoff",
+      "occurred_at": "2026-12-24T17:23:56Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/93",
+      "metadata": {
+        "number": 93,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:b49378e732fec9a6a169d55f75532ea7b474035a",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -360,6 +442,34 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/b49378e732fec9a6a169d55f75532ea7b474035a",
       "metadata": {
         "sha": "b49378e732fec9a6a169d55f75532ea7b474035a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40605318474",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add real escrow lifecycle database integration tests",
+      "occurred_at": "2026-12-24T17:23:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/100",
+      "metadata": {
+        "number": 100,
+        "action": "merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40605318266",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Complete escrow lifecycle database integration coverage",
+      "occurred_at": "2026-12-24T17:23:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/102",
+      "metadata": {
+        "number": 102,
+        "action": "merged"
       }
     },
     {
@@ -376,6 +486,62 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40604848083",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add payout reconciliation and operator audit to financial operations",
+      "occurred_at": "2026-12-24T17:18:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/131",
+      "metadata": {
+        "number": 131,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604842459",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Rebase audited seller payout recovery on current payout foundation",
+      "occurred_at": "2026-12-24T17:18:03Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/128",
+      "metadata": {
+        "number": 128,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604829631",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add authenticated audit trail for manual seller payout recovery",
+      "occurred_at": "2026-12-24T17:17:56Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/126",
+      "metadata": {
+        "number": 126,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604813632",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add audited seller payout reconciliation to Admin Console",
+      "occurred_at": "2026-12-24T17:17:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/125",
+      "metadata": {
+        "number": 125,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:2e207a36ddbc2dbbe7015e63fe13707cbe07b9dd",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -386,6 +552,34 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/2e207a36ddbc2dbbe7015e63fe13707cbe07b9dd",
       "metadata": {
         "sha": "2e207a36ddbc2dbbe7015e63fe13707cbe07b9dd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604292397",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add audited seller payout reconciliation to Admin Console",
+      "occurred_at": "2026-12-24T17:12:23Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/125",
+      "metadata": {
+        "number": 125,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604286939",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add financial reconciliation queues to Admin Console",
+      "occurred_at": "2026-12-24T17:12:19Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/124",
+      "metadata": {
+        "number": 124,
+        "action": "merged"
       }
     },
     {
@@ -402,6 +596,48 @@
       }
     },
     {
+      "id": "michaelkage/Life-Itself:pull_request:40604246555",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
+      "occurred_at": "2026-12-24T17:11:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "renamed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604247304",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add financial reconciliation queues to Admin Console",
+      "occurred_at": "2026-12-24T17:11:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/124",
+      "metadata": {
+        "number": 124,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604244289",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Complete accessibility audit for service and community workflows",
+      "occurred_at": "2026-12-24T17:11:53Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/123",
+      "metadata": {
+        "number": 123,
+        "action": "closed"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:554b626d4ad13e4eb1414e76786c8c1f451c10b6",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -412,6 +648,62 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/554b626d4ad13e4eb1414e76786c8c1f451c10b6",
       "metadata": {
         "sha": "554b626d4ad13e4eb1414e76786c8c1f451c10b6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604141027",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add campus verification evidence retention on latest membership head",
+      "occurred_at": "2026-12-24T17:10:51Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/130",
+      "metadata": {
+        "number": 130,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604136026",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add durable campus verification evidence retention on latest identity base",
+      "occurred_at": "2026-12-24T17:10:48Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/129",
+      "metadata": {
+        "number": 129,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604125135",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add campus verification evidence retention on current membership base",
+      "occurred_at": "2026-12-24T17:10:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/127",
+      "metadata": {
+        "number": 127,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40604119560",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add automated campus verification evidence retention",
+      "occurred_at": "2026-12-24T17:10:38Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/122",
+      "metadata": {
+        "number": 122,
+        "action": "closed"
       }
     },
     {
@@ -428,6 +720,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40604002743",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(identity): add private campus membership evidence review",
+      "occurred_at": "2026-12-24T17:09:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/121",
+      "metadata": {
+        "number": 121,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:36cb553f72aa2468b0c687ff6f426a6961d211a3",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -438,6 +744,34 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/36cb553f72aa2468b0c687ff6f426a6961d211a3",
       "metadata": {
         "sha": "36cb553f72aa2468b0c687ff6f426a6961d211a3"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603958989",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(identity): add private campus membership evidence review",
+      "occurred_at": "2026-12-24T17:09:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/121",
+      "metadata": {
+        "number": 121,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603951972",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore: consolidate agent guidance and document production readiness",
+      "occurred_at": "2026-12-24T17:09:02Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/120",
+      "metadata": {
+        "number": 120,
+        "action": "merged"
       }
     },
     {
@@ -454,6 +788,34 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40603916023",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore: consolidate agent guidance and document production readiness",
+      "occurred_at": "2026-12-24T17:08:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/120",
+      "metadata": {
+        "number": 120,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603896400",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(security): make listing location verification honest and resilient",
+      "occurred_at": "2026-12-24T17:08:30Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/119",
+      "metadata": {
+        "number": 119,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:2ffb871e864458e8e475f5bc0ea6d12dbcca3261",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -464,6 +826,34 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/2ffb871e864458e8e475f5bc0ea6d12dbcca3261",
       "metadata": {
         "sha": "2ffb871e864458e8e475f5bc0ea6d12dbcca3261"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603720600",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(security): make listing location verification honest and resilient",
+      "occurred_at": "2026-12-24T17:06:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/119",
+      "metadata": {
+        "number": 119,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603717040",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(a11y): establish design system accessibility foundations",
+      "occurred_at": "2026-12-24T17:06:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/118",
+      "metadata": {
+        "number": 118,
+        "action": "closed"
       }
     },
     {
@@ -480,6 +870,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40603692613",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(workspace): unify student dashboard and personal activity",
+      "occurred_at": "2026-12-24T17:06:26Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/117",
+      "metadata": {
+        "number": 117,
+        "action": "closed"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:d910d5c3ee83be63f3f874af8f24afaaaf6fa0a6",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -490,6 +894,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/d910d5c3ee83be63f3f874af8f24afaaaf6fa0a6",
       "metadata": {
         "sha": "d910d5c3ee83be63f3f874af8f24afaaaf6fa0a6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603682534",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(institutions): add verified multi-university identity",
+      "occurred_at": "2026-12-24T17:06:20Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/116",
+      "metadata": {
+        "number": 116,
+        "action": "closed"
       }
     },
     {
@@ -506,6 +924,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40603664062",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(trust): harden reputation scoring and safety signals",
+      "occurred_at": "2026-12-24T17:06:08Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/115",
+      "metadata": {
+        "number": 115,
+        "action": "closed"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:c7cf0df53ac1d32cee246e416c4c040e9e81fc7c",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -516,6 +948,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/c7cf0df53ac1d32cee246e416c4c040e9e81fc7c",
       "metadata": {
         "sha": "c7cf0df53ac1d32cee246e416c4c040e9e81fc7c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603652728",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(offline): add durable offline synchronization engine",
+      "occurred_at": "2026-12-24T17:06:01Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/114",
+      "metadata": {
+        "number": 114,
+        "action": "closed"
       }
     },
     {
@@ -532,6 +978,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40603633820",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(notifications): synchronize unread state and read receipts",
+      "occurred_at": "2026-12-24T17:05:50Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/113",
+      "metadata": {
+        "number": 113,
+        "action": "closed"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:239d3e03cba27713e10a5c2150da58c1c249c322",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -542,6 +1002,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/239d3e03cba27713e10a5c2150da58c1c249c322",
       "metadata": {
         "sha": "239d3e03cba27713e10a5c2150da58c1c249c322"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603623641",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(chat): make unread state exact and realtime",
+      "occurred_at": "2026-12-24T17:05:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/112",
+      "metadata": {
+        "number": 112,
+        "action": "closed"
       }
     },
     {
@@ -558,6 +1032,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40603580554",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(services): add Campus Wallet escrow to service bookings",
+      "occurred_at": "2026-12-24T17:05:17Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/111",
+      "metadata": {
+        "number": 111,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:ad194b85e8300c100042d8888aba7aaa65c1b5fd",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -568,6 +1056,34 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/ad194b85e8300c100042d8888aba7aaa65c1b5fd",
       "metadata": {
         "sha": "ad194b85e8300c100042d8888aba7aaa65c1b5fd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603536895",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(services): add Campus Wallet escrow to service bookings",
+      "occurred_at": "2026-12-24T17:04:51Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/111",
+      "metadata": {
+        "number": 111,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603506831",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Consolidate foundational marketplace milestones into main",
+      "occurred_at": "2026-12-24T17:04:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/147",
+      "metadata": {
+        "number": 147,
+        "action": "merged"
       }
     },
     {
@@ -584,6 +1100,62 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40603018823",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Begin Rust re-architecture with audited domain core",
+      "occurred_at": "2026-12-24T16:59:23Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/144",
+      "metadata": {
+        "number": 144,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40603011308",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Begin Rust re-architecture with audited domain core",
+      "occurred_at": "2026-12-24T16:59:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/144",
+      "metadata": {
+        "number": 144,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40602982764",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(a11y): establish design system accessibility foundations",
+      "occurred_at": "2026-12-24T16:59:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/118",
+      "metadata": {
+        "number": 118,
+        "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:40602964871",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(a11y): establish design system accessibility foundations",
+      "occurred_at": "2026-12-24T16:58:48Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/118",
+      "metadata": {
+        "number": 118,
+        "action": "base ref changed"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:aa82d4a1f8798ff218eee676a13c430b1f13ce1e",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -597,6 +1169,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:40602888733",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "build(deps): bump dompurify from 3.4.17 to 3.5.1 in the npm_and_yarn group across 1 directory",
+      "occurred_at": "2026-12-24T16:57:57Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/133",
+      "metadata": {
+        "number": 133,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:29f1345e3bf25308fa565fa9f2a6e9fbbb0f8a60",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -607,6 +1193,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/29f1345e3bf25308fa565fa9f2a6e9fbbb0f8a60",
       "metadata": {
         "sha": "29f1345e3bf25308fa565fa9f2a6e9fbbb0f8a60"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:40602494179",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
+      "occurred_at": "2026-12-24T16:53:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "renamed"
       }
     },
     {
@@ -727,6 +1327,20 @@
       }
     },
     {
+      "id": "michaelkage/Life-Itself:pull_request:40599609443",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
+      "occurred_at": "2026-12-24T16:24:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "renamed"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:d2697ee6520b122d291666eaffb31acca6a39882",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -763,6 +1377,34 @@
       "url": "https://github.com/michaelkage/Daily-Log/commit/fdd5893fc746456da5b2f9f329660d35d88aa33e",
       "metadata": {
         "sha": "fdd5893fc746456da5b2f9f329660d35d88aa33e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:40595119126",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
+      "occurred_at": "2026-12-24T15:39:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "renamed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:40593709708",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
+      "occurred_at": "2026-12-24T15:25:04Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "renamed"
       }
     },
     {
@@ -958,6 +1600,20 @@
       "url": "https://github.com/michaelkage/Daily-Log/commit/a12a7dc4999dbdcb2429dd185dde30d1830c5ce9",
       "metadata": {
         "sha": "a12a7dc4999dbdcb2429dd185dde30d1830c5ce9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:40592458575",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
+      "occurred_at": "2026-12-24T15:12:49Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "renamed"
       }
     },
     {
@@ -1231,6 +1887,356 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/de42ceb56fe18aa0e56f9ef2e33a9bbfa557ae95",
       "metadata": {
         "sha": "de42ceb56fe18aa0e56f9ef2e33a9bbfa557ae95"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587343051",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: production-harden OmniPocket across bank, domain, testing and operations",
+      "occurred_at": "2026-12-24T14:24:17Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/7",
+      "metadata": {
+        "number": 7,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587342418",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard Mono sync against malformed transaction responses",
+      "occurred_at": "2026-12-24T14:24:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/9",
+      "metadata": {
+        "number": 9,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587341549",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent deleted bank transactions from reappearing",
+      "occurred_at": "2026-12-24T14:24:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/11",
+      "metadata": {
+        "number": 11,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587340568",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden Mono bank disconnect and sync lifecycle",
+      "occurred_at": "2026-12-24T14:24:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587339954",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono reconnect flow and prevent unlink sync races",
+      "occurred_at": "2026-12-24T14:24:15Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/13",
+      "metadata": {
+        "number": 13,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587331870",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Deduplicate Mono exchange transaction feeds",
+      "occurred_at": "2026-12-24T14:24:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587331377",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono transaction status persistence",
+      "occurred_at": "2026-12-24T14:24:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587323150",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Scope imported Mono transactions to their bank account",
+      "occurred_at": "2026-12-24T14:24:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587322153",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Defer balance mismatch warnings for incomplete Mono feeds",
+      "occurred_at": "2026-12-24T14:24:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/17",
+      "metadata": {
+        "number": 17,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587321468",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Persist incomplete Mono feeds as sync warnings",
+      "occurred_at": "2026-12-24T14:24:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587320000",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent delayed Mono webhooks from reactivating unlinked banks",
+      "occurred_at": "2026-12-24T14:24:05Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/19",
+      "metadata": {
+        "number": 19,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587319384",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent stale Mono link sessions from reactivating banks",
+      "occurred_at": "2026-12-24T14:24:05Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/20",
+      "metadata": {
+        "number": 20,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587262541",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Retry Mono webhooks when bank lookup fails",
+      "occurred_at": "2026-12-24T14:23:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/21",
+      "metadata": {
+        "number": 21,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587261923",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject stale Mono webhook link references",
+      "occurred_at": "2026-12-24T14:23:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/22",
+      "metadata": {
+        "number": 22,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587261158",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Log Mono exchange sync event write failures",
+      "occurred_at": "2026-12-24T14:23:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/23",
+      "metadata": {
+        "number": 23,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587259208",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Mark Mono webhook events processed after handling",
+      "occurred_at": "2026-12-24T14:23:35Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/24",
+      "metadata": {
+        "number": 24,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587258288",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Handle connection lookup errors during Mono link recovery",
+      "occurred_at": "2026-12-24T14:23:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/25",
+      "metadata": {
+        "number": 25,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587256854",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Log failed Mono link session status writes",
+      "occurred_at": "2026-12-24T14:23:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/26",
+      "metadata": {
+        "number": 26,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587255183",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject unknown Mono transaction directions safely",
+      "occurred_at": "2026-12-24T14:23:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/27",
+      "metadata": {
+        "number": 27,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587253138",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject malformed Mono transaction amounts",
+      "occurred_at": "2026-12-24T14:23:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/28",
+      "metadata": {
+        "number": 28,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587250544",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:23:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/30",
+      "metadata": {
+        "number": 30,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587250431",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:23:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/29",
+      "metadata": {
+        "number": 29,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587249902",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: prevent cross-tab ledger overwrites",
+      "occurred_at": "2026-12-24T14:23:30Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/32",
+      "metadata": {
+        "number": 32,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587247149",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:23:29Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "head ref deleted"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40587198740",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T14:23:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "head ref deleted"
       }
     },
     {
@@ -1598,6 +2604,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:40585897209",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:12:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "closed"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:c82eca5860afbf5b98c627759187cda3d9ddd3a6",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -1621,6 +2641,34 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/58ef9c8128812457f2b57ad558697654ba998552",
       "metadata": {
         "sha": "58ef9c8128812457f2b57ad558697654ba998552"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40585816211",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T14:11:51Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "merged"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40585785535",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T14:11:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "ready for review"
       }
     },
     {
@@ -1845,6 +2893,34 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:40580881487",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:27:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40580783361",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:26:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:e553aad05162507a49b0390fe8629dde659ea2e4",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -1972,6 +3048,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/bbb88d27e77ec9a9e5697b2dc3e50b99a2aed3a0",
       "metadata": {
         "sha": "bbb88d27e77ec9a9e5697b2dc3e50b99a2aed3a0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40580475723",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:22:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
       }
     },
     {
@@ -2183,6 +3273,48 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:40580088023",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:19:02Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40580058312",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:18:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40580012458",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:18:17Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:877cf1c7204c3835ec21422c370848232a3b73c2",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2235,6 +3367,104 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:40579279144",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:11:05Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40579192798",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:10:15Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40579033508",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:08:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40578892713",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:07:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40578823818",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:06:38Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40578742555",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:05:52Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40578677592",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T13:05:14Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "reopened"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:6a22cf0a0f11221b0f754cd68b7ae20089675192",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2245,6 +3475,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/6a22cf0a0f11221b0f754cd68b7ae20089675192",
       "metadata": {
         "sha": "6a22cf0a0f11221b0f754cd68b7ae20089675192"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40575452503",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add real financial statistics and historical charts",
+      "occurred_at": "2026-12-24T12:32:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/35",
+      "metadata": {
+        "number": 35,
+        "action": "merged"
       }
     },
     {
@@ -2261,6 +3505,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:40574864472",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add recurring transactions and calendar-based activity",
+      "occurred_at": "2026-12-24T12:26:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/34",
+      "metadata": {
+        "number": 34,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:12054f494a499ccc5533f25b5b84628ed59ed81f",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -2271,6 +3529,48 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/12054f494a499ccc5533f25b5b84628ed59ed81f",
       "metadata": {
         "sha": "12054f494a499ccc5533f25b5b84628ed59ed81f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40574600597",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono transaction sync deduplication",
+      "occurred_at": "2026-12-24T12:24:02Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/8",
+      "metadata": {
+        "number": 8,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40574597455",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Final green validation",
+      "occurred_at": "2026-12-24T12:24:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/2",
+      "metadata": {
+        "number": 2,
+        "action": "closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40574456983",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: guard scheduled Mono transaction sync",
+      "occurred_at": "2026-12-24T12:22:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/10",
+      "metadata": {
+        "number": 10,
+        "action": "merged"
       }
     },
     {
@@ -2287,6 +3587,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:40573971556",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Build native Android OmniPocket wealth experience",
+      "occurred_at": "2026-12-24T12:17:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/33",
+      "metadata": {
+        "number": 33,
+        "action": "merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:e129a86f81e13afeae685a9d138acf25c5ae888a",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -2297,6 +3611,34 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/e129a86f81e13afeae685a9d138acf25c5ae888a",
       "metadata": {
         "sha": "e129a86f81e13afeae685a9d138acf25c5ae888a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40573962132",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Build native Android OmniPocket wealth experience",
+      "occurred_at": "2026-12-24T12:17:40Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/33",
+      "metadata": {
+        "number": 33,
+        "action": "ready for review"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:40567922561",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Build native Android OmniPocket wealth experience",
+      "occurred_at": "2026-12-24T11:18:52Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/33",
+      "metadata": {
+        "number": 33,
+        "action": "renamed"
       }
     },
     {
@@ -5374,1278 +6716,12 @@
         "number": 1,
         "action": "Merged"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:8:2026-12-22T11:56:12Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): introduce typed core and native analytics foundation",
-      "occurred_at": "2026-12-22T11:56:12Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/8",
-      "metadata": {
-        "number": 8,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:29:2026-12-22T09:44:25Z",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Build asynchronous Rust monitoring engine and native CLI",
-      "occurred_at": "2026-12-22T09:44:25Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/NETWATCH/pull/29",
-      "metadata": {
-        "number": 29,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:4675d65c28011fdddae0f78cc7ee5a38e4ee9b5c",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(github): make discovered repositories serializable",
-      "occurred_at": "2026-12-22T09:41:06Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/4675d65c28011fdddae0f78cc7ee5a38e4ee9b5c",
-      "metadata": {
-        "sha": "4675d65c28011fdddae0f78cc7ee5a38e4ee9b5c"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:def86f57cac3ecfabee624a3c92fc5a9e75aab34",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "refactor(collector): group normalized event payload fields",
-      "occurred_at": "2026-12-22T09:39:43Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/def86f57cac3ecfabee624a3c92fc5a9e75aab34",
-      "metadata": {
-        "sha": "def86f57cac3ecfabee624a3c92fc5a9e75aab34"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:face495455cb7c7a6dbc20cc7f46cafba93c1501",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(collector): borrow commit timestamps for window filtering",
-      "occurred_at": "2026-12-22T09:38:38Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/face495455cb7c7a6dbc20cc7f46cafba93c1501",
-      "metadata": {
-        "sha": "face495455cb7c7a6dbc20cc7f46cafba93c1501"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:9bab9c9eb5a1a38f51e7a04217365ecdf850002a",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(collector): declare Tokio runtime dependency",
-      "occurred_at": "2026-12-22T09:38:32Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/9bab9c9eb5a1a38f51e7a04217365ecdf850002a",
-      "metadata": {
-        "sha": "9bab9c9eb5a1a38f51e7a04217365ecdf850002a"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:8ccc89fb29bf46d25c69a345804b292fe71f8b7e",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): finish rustfmt layout for retry logic",
-      "occurred_at": "2026-12-22T09:37:26Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/8ccc89fb29bf46d25c69a345804b292fe71f8b7e",
-      "metadata": {
-        "sha": "8ccc89fb29bf46d25c69a345804b292fe71f8b7e"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:707476551e325a85a2caeb3c1a12d1842892c268",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Merge pull request #8 from michaelkage/feat/rust-core-foundation",
-      "occurred_at": "2026-12-22T09:36:28Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/707476551e325a85a2caeb3c1a12d1842892c268",
-      "metadata": {
-        "sha": "707476551e325a85a2caeb3c1a12d1842892c268"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:32f636daa0be34aa84c1bdda7baa426479a0f8f5",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(github): retry secondary rate limits without Retry-After",
-      "occurred_at": "2026-12-22T09:35:36Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/32f636daa0be34aa84c1bdda7baa426479a0f8f5",
-      "metadata": {
-        "sha": "32f636daa0be34aa84c1bdda7baa426479a0f8f5"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:b078cf2b26799d5bf07ccf65e6a1121355b6eb1b",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt formatting across workspace",
-      "occurred_at": "2026-12-22T09:35:04Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/b078cf2b26799d5bf07ccf65e6a1121355b6eb1b",
-      "metadata": {
-        "sha": "b078cf2b26799d5bf07ccf65e6a1121355b6eb1b"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:fe2e5a795f4833bf1625379a3508a9c04672b1d2",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt formatting across workspace",
-      "occurred_at": "2026-12-22T09:35:02Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/fe2e5a795f4833bf1625379a3508a9c04672b1d2",
-      "metadata": {
-        "sha": "fe2e5a795f4833bf1625379a3508a9c04672b1d2"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2cb17976800d398921a247bc1d434200683a7356",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt formatting across workspace",
-      "occurred_at": "2026-12-22T09:34:59Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2cb17976800d398921a247bc1d434200683a7356",
-      "metadata": {
-        "sha": "2cb17976800d398921a247bc1d434200683a7356"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:cc2520c37358946abb6dbfafc6e8c21cf25c9c34",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt formatting across workspace",
-      "occurred_at": "2026-12-22T09:34:56Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/cc2520c37358946abb6dbfafc6e8c21cf25c9c34",
-      "metadata": {
-        "sha": "cc2520c37358946abb6dbfafc6e8c21cf25c9c34"
-      }
-    },
-    {
-      "id": "michaelkage/OmniLauncher:pull_request:1:2026-12-22T09:34:31Z",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniLauncher",
-      "owner": "michaelkage",
-      "title": "Build Omni's declarative launcher engine and optional access layer",
-      "occurred_at": "2026-12-22T09:34:31Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniLauncher/pull/1",
-      "metadata": {
-        "number": 1,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-22T09:30:59Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Life-Itself",
-      "owner": "michaelkage",
-      "title": "[WIP] Establish deterministic Rust simulation workspace",
-      "occurred_at": "2026-12-22T09:30:59Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
-      "metadata": {
-        "number": 37,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Axiom:pull_request:36:2026-12-22T09:29:38Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Axiom",
-      "owner": "michaelkage",
-      "title": "perf(runtime): streaming integrity and bounded worker supervision",
-      "occurred_at": "2026-12-22T09:29:38Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Axiom/pull/36",
-      "metadata": {
-        "number": 36,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:c1fad2e3096a74e5bc172874456d8beef164d29a",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(cli): retain prior events for repositories with collection failures",
-      "occurred_at": "2026-12-22T09:17:17Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/c1fad2e3096a74e5bc172874456d8beef164d29a",
-      "metadata": {
-        "sha": "c1fad2e3096a74e5bc172874456d8beef164d29a"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:e5860d31771cc6e072d3c5d70f2d0787770f93af",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(collector): preserve distinct activity occurrences across snapshots",
-      "occurred_at": "2026-12-22T09:17:08Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/e5860d31771cc6e072d3c5d70f2d0787770f93af",
-      "metadata": {
-        "sha": "e5860d31771cc6e072d3c5d70f2d0787770f93af"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:1b83018bdc74a99c78045c3827806c53c861f0fb",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(github): prevent bearer token forwarding to external hosts",
-      "occurred_at": "2026-12-22T09:17:00Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/1b83018bdc74a99c78045c3827806c53c861f0fb",
-      "metadata": {
-        "sha": "1b83018bdc74a99c78045c3827806c53c861f0fb"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:4c1573fbe6edfb27f8d8508a6126f9e92a8a63d5",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): report invalid collection windows with precise error type",
-      "occurred_at": "2026-12-21T21:35:56Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/4c1573fbe6edfb27f8d8508a6126f9e92a8a63d5",
-      "metadata": {
-        "sha": "4c1573fbe6edfb27f8d8508a6126f9e92a8a63d5"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:9672bb4d4a980ab79549d83a9c5f31369460c92c",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): distinguish invalid collection windows from repository names",
-      "occurred_at": "2026-12-21T21:35:51Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/9672bb4d4a980ab79549d83a9c5f31369460c92c",
-      "metadata": {
-        "sha": "9672bb4d4a980ab79549d83a9c5f31369460c92c"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:144:2026-12-21T21:35:26Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Begin Rust re-architecture with audited domain core",
-      "occurred_at": "2026-12-21T21:35:26Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/144",
-      "metadata": {
-        "number": 144,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:7dcf789b67cee07540cfe239f8de224adb569541",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "docs(rust): document end-to-end native collection workflow",
-      "occurred_at": "2026-12-21T21:34:16Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/7dcf789b67cee07540cfe239f8de224adb569541",
-      "metadata": {
-        "sha": "7dcf789b67cee07540cfe239f8de224adb569541"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:e510f71cca772607d6d7a843160c7b9507ca1c95",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): retry GitHub secondary rate limits using Retry-After",
-      "occurred_at": "2026-12-21T21:34:10Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/e510f71cca772607d6d7a843160c7b9507ca1c95",
-      "metadata": {
-        "sha": "e510f71cca772607d6d7a843160c7b9507ca1c95"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:1aa000d94077bebbabe292e653d3dbb35269ea99",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): keep collector CLI compatible with declared MSRV",
-      "occurred_at": "2026-12-21T21:34:00Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/1aa000d94077bebbabe292e653d3dbb35269ea99",
-      "metadata": {
-        "sha": "1aa000d94077bebbabe292e653d3dbb35269ea99"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2a597f8812c22de43fadd362751820ab08e12c7e",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add end-to-end snapshot collection command",
-      "occurred_at": "2026-12-21T21:33:53Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2a597f8812c22de43fadd362751820ab08e12c7e",
-      "metadata": {
-        "sha": "2a597f8812c22de43fadd362751820ab08e12c7e"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:32e4fad642d19163c7cab0333ec88437d3f1edcd",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): connect collector engine to native CLI",
-      "occurred_at": "2026-12-21T21:33:43Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/32e4fad642d19163c7cab0333ec88437d3f1edcd",
-      "metadata": {
-        "sha": "32e4fad642d19163c7cab0333ec88437d3f1edcd"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:6c31e534290f867970e553f9b560854431a2eb26",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement concurrent GitHub activity collection",
-      "occurred_at": "2026-12-21T21:33:10Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/6c31e534290f867970e553f9b560854431a2eb26",
-      "metadata": {
-        "sha": "6c31e534290f867970e553f9b560854431a2eb26"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:08add5cbf2a8570330c990792460db3fecee2491",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement concurrent GitHub activity collection",
-      "occurred_at": "2026-12-21T21:33:07Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/08add5cbf2a8570330c990792460db3fecee2491",
-      "metadata": {
-        "sha": "08add5cbf2a8570330c990792460db3fecee2491"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:5c9757968b1fe44cca14baf1cfab7b5db655115f",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement concurrent GitHub activity collection",
-      "occurred_at": "2026-12-21T21:33:04Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/5c9757968b1fe44cca14baf1cfab7b5db655115f",
-      "metadata": {
-        "sha": "5c9757968b1fe44cca14baf1cfab7b5db655115f"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:8501d83ddad935ae81658f835a698bdc3351d44b",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement concurrent GitHub activity collection",
-      "occurred_at": "2026-12-21T21:33:02Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/8501d83ddad935ae81658f835a698bdc3351d44b",
-      "metadata": {
-        "sha": "8501d83ddad935ae81658f835a698bdc3351d44b"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:6b39284ff6f87c717ffd5d536c6b26ff2522e55c",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement concurrent GitHub activity collection",
-      "occurred_at": "2026-12-21T21:33:00Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/6b39284ff6f87c717ffd5d536c6b26ff2522e55c",
-      "metadata": {
-        "sha": "6b39284ff6f87c717ffd5d536c6b26ff2522e55c"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:d307dea4df38f84f3a5afeb37ee8628629e0df81",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add repository collection engine workspace crate",
-      "occurred_at": "2026-12-21T21:32:58Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/d307dea4df38f84f3a5afeb37ee8628629e0df81",
-      "metadata": {
-        "sha": "d307dea4df38f84f3a5afeb37ee8628629e0df81"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:d76020475163e3b75b981286c5bee10d2193f217",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "docs(rust): add authenticated repository discovery command",
-      "occurred_at": "2026-12-21T21:31:50Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/d76020475163e3b75b981286c5bee10d2193f217",
-      "metadata": {
-        "sha": "d76020475163e3b75b981286c5bee10d2193f217"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:d1ef6224c919161e0ead3986111012bcf4dd28d2",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): expose paginated repository discovery in CLI",
-      "occurred_at": "2026-12-21T21:31:45Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/d1ef6224c919161e0ead3986111012bcf4dd28d2",
-      "metadata": {
-        "sha": "d1ef6224c919161e0ead3986111012bcf4dd28d2"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:80a71c4f556756d26764a0641ce973ea94ab1269",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): wire GitHub client into native CLI",
-      "occurred_at": "2026-12-21T21:31:38Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/80a71c4f556756d26764a0641ce973ea94ab1269",
-      "metadata": {
-        "sha": "80a71c4f556756d26764a0641ce973ea94ab1269"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:ccacb6571c91f81a17b6f61055f2b4b91fffbbe6",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): remove duplicate GitHub crate dependency",
-      "occurred_at": "2026-12-21T21:31:27Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/ccacb6571c91f81a17b6f61055f2b4b91fffbbe6",
-      "metadata": {
-        "sha": "ccacb6571c91f81a17b6f61055f2b4b91fffbbe6"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:d6e5761024fc828bd1fcf9b3be40ef0ed722724c",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "docs(rust): document GitHub client and collection boundary",
-      "occurred_at": "2026-12-21T21:31:15Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/d6e5761024fc828bd1fcf9b3be40ef0ed722724c",
-      "metadata": {
-        "sha": "d6e5761024fc828bd1fcf9b3be40ef0ed722724c"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:ab92af794818065605848627623929c2230e6565",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement complete authenticated repository discovery",
-      "occurred_at": "2026-12-21T21:30:57Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/ab92af794818065605848627623929c2230e6565",
-      "metadata": {
-        "sha": "ab92af794818065605848627623929c2230e6565"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:bfa2c204c2e487e11038bf5ef7f70dd6212dd3ec",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): export typed GitHub repository metadata",
-      "occurred_at": "2026-12-21T21:30:52Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/bfa2c204c2e487e11038bf5ef7f70dd6212dd3ec",
-      "metadata": {
-        "sha": "bfa2c204c2e487e11038bf5ef7f70dd6212dd3ec"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:49688d89db09f9a0dc5192f9eca8be964c21c5d4",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed GitHub repository metadata",
-      "occurred_at": "2026-12-21T21:30:47Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/49688d89db09f9a0dc5192f9eca8be964c21c5d4",
-      "metadata": {
-        "sha": "49688d89db09f9a0dc5192f9eca8be964c21c5d4"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:34b23e474c937a2d652def97867d9e1c3facdf35",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): declare JSON error dependency for GitHub client",
-      "occurred_at": "2026-12-21T21:30:30Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/34b23e474c937a2d652def97867d9e1c3facdf35",
-      "metadata": {
-        "sha": "34b23e474c937a2d652def97867d9e1c3facdf35"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:d04c67155ffd8cb770f46c97e26beeaec3c29de4",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): honor configured GitHub client user agent",
-      "occurred_at": "2026-12-21T21:30:21Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/d04c67155ffd8cb770f46c97e26beeaec3c29de4",
-      "metadata": {
-        "sha": "d04c67155ffd8cb770f46c97e26beeaec3c29de4"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:da4cf88459fe168ee74a2db266458e4b16649e82",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
-      "occurred_at": "2026-12-21T21:30:13Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/da4cf88459fe168ee74a2db266458e4b16649e82",
-      "metadata": {
-        "sha": "da4cf88459fe168ee74a2db266458e4b16649e82"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2fc912baea8b420c345a535cf4e38bd848f18492",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
-      "occurred_at": "2026-12-21T21:30:11Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2fc912baea8b420c345a535cf4e38bd848f18492",
-      "metadata": {
-        "sha": "2fc912baea8b420c345a535cf4e38bd848f18492"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2c18cccacd328d8b8f3158252be855a341197171",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
-      "occurred_at": "2026-12-21T21:30:09Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2c18cccacd328d8b8f3158252be855a341197171",
-      "metadata": {
-        "sha": "2c18cccacd328d8b8f3158252be855a341197171"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:979868163e37d2a04be85c34beae16862587339a",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
-      "occurred_at": "2026-12-21T21:30:07Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/979868163e37d2a04be85c34beae16862587339a",
-      "metadata": {
-        "sha": "979868163e37d2a04be85c34beae16862587339a"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:29a153c21f678aaaa7d481a6b452e14caf595126",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add networking dependencies and GitHub client workspace crate",
-      "occurred_at": "2026-12-21T21:29:50Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/29a153c21f678aaaa7d481a6b452e14caf595126",
-      "metadata": {
-        "sha": "29a153c21f678aaaa7d481a6b452e14caf595126"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:85751042335e613fa6d1980ea39175ee4640f584",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): resolve Clippy findings and scope CI concurrency",
-      "occurred_at": "2026-12-21T21:29:40Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/85751042335e613fa6d1980ea39175ee4640f584",
-      "metadata": {
-        "sha": "85751042335e613fa6d1980ea39175ee4640f584"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:7f975cb33be28f136747bacfdfce07f8dc09320d",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): resolve Clippy findings and scope CI concurrency",
-      "occurred_at": "2026-12-21T21:29:38Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/7f975cb33be28f136747bacfdfce07f8dc09320d",
-      "metadata": {
-        "sha": "7f975cb33be28f136747bacfdfce07f8dc09320d"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:4b6ac269faea3fcb0929a98119de898b345599e9",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): resolve Clippy findings and scope CI concurrency",
-      "occurred_at": "2026-12-21T21:29:36Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/4b6ac269faea3fcb0929a98119de898b345599e9",
-      "metadata": {
-        "sha": "4b6ac269faea3fcb0929a98119de898b345599e9"
-      }
-    },
-    {
-      "id": "michaelkage/OmniRoute:pull_request:18:2026-12-21T21:25:12Z",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniRoute",
-      "owner": "michaelkage",
-      "title": "perf(rust): add optimized release profile and quantization benchmarks",
-      "occurred_at": "2026-12-21T21:25:12Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniRoute/pull/18",
-      "metadata": {
-        "number": 18,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:50c9b4ffb07f4fd4d0a03fc8892a41db7685c895",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): re-export the activity schema version constant",
-      "occurred_at": "2026-12-21T21:14:44Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/50c9b4ffb07f4fd4d0a03fc8892a41db7685c895",
-      "metadata": {
-        "sha": "50c9b4ffb07f4fd4d0a03fc8892a41db7685c895"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:626729f074cc781249d63476cb0ff327d09acd4a",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt layout to CLI and benchmarks",
-      "occurred_at": "2026-12-21T21:14:07Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/626729f074cc781249d63476cb0ff327d09acd4a",
-      "metadata": {
-        "sha": "626729f074cc781249d63476cb0ff327d09acd4a"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:06287401fe9c42867667a487223a170f724e1243",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt layout to CLI and benchmarks",
-      "occurred_at": "2026-12-21T21:14:05Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/06287401fe9c42867667a487223a170f724e1243",
-      "metadata": {
-        "sha": "06287401fe9c42867667a487223a170f724e1243"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:d9de4176702d517b9dff05d4945811f07ea57a0b",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): format and refine analytics implementation",
-      "occurred_at": "2026-12-21T21:13:35Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/d9de4176702d517b9dff05d4945811f07ea57a0b",
-      "metadata": {
-        "sha": "d9de4176702d517b9dff05d4945811f07ea57a0b"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:543f41281026378942e94241b022335fb6668acb",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt formatting to core and contract tests",
-      "occurred_at": "2026-12-21T21:13:24Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/543f41281026378942e94241b022335fb6668acb",
-      "metadata": {
-        "sha": "543f41281026378942e94241b022335fb6668acb"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:ebabd99a35b0b9f840e187c4089c86ed32eb62f6",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt formatting to core and contract tests",
-      "occurred_at": "2026-12-21T21:13:22Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/ebabd99a35b0b9f840e187c4089c86ed32eb62f6",
-      "metadata": {
-        "sha": "ebabd99a35b0b9f840e187c4089c86ed32eb62f6"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:0634a0f400ad75e563adaada8e7bc87a0bfac245",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "style(rust): apply rustfmt formatting to core and contract tests",
-      "occurred_at": "2026-12-21T21:13:19Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/0634a0f400ad75e563adaada8e7bc87a0bfac245",
-      "metadata": {
-        "sha": "0634a0f400ad75e563adaada8e7bc87a0bfac245"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:25e056dc266d299ea6856a8893cecc7136e5e108",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "perf(rust): remove per-event date string allocation and match sparse analytics output",
-      "occurred_at": "2026-12-21T21:12:54Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/25e056dc266d299ea6856a8893cecc7136e5e108",
-      "metadata": {
-        "sha": "25e056dc266d299ea6856a8893cecc7136e5e108"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:73a520577feaad4f854e5ba441f237243eba9ac0",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): make event kinds deterministically orderable",
-      "occurred_at": "2026-12-21T21:12:28Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/73a520577feaad4f854e5ba441f237243eba9ac0",
-      "metadata": {
-        "sha": "73a520577feaad4f854e5ba441f237243eba9ac0"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:06c54989e6b8b86e65b3491a9314fcf2ec3aadc2",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): tighten public types and remove avoidable path allocations",
-      "occurred_at": "2026-12-21T21:12:24Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/06c54989e6b8b86e65b3491a9314fcf2ec3aadc2",
-      "metadata": {
-        "sha": "06c54989e6b8b86e65b3491a9314fcf2ec3aadc2"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:46e934311d60d5266b04ea7338738868f27a7bfc",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): tighten public types and remove avoidable path allocations",
-      "occurred_at": "2026-12-21T21:12:22Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/46e934311d60d5266b04ea7338738868f27a7bfc",
-      "metadata": {
-        "sha": "46e934311d60d5266b04ea7338738868f27a7bfc"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:82acbecab81fd82766d203c7425eafb37da87260",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(rust): tighten public types and remove avoidable path allocations",
-      "occurred_at": "2026-12-21T21:12:20Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/82acbecab81fd82766d203c7425eafb37da87260",
-      "metadata": {
-        "sha": "82acbecab81fd82766d203c7425eafb37da87260"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:01e9ce0d30f6ad7ab7194b4f69bc3fe98337122d",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:14Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/01e9ce0d30f6ad7ab7194b4f69bc3fe98337122d",
-      "metadata": {
-        "sha": "01e9ce0d30f6ad7ab7194b4f69bc3fe98337122d"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:8b470c9998dca57ed241248acecb609d0bb34b11",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:12Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/8b470c9998dca57ed241248acecb609d0bb34b11",
-      "metadata": {
-        "sha": "8b470c9998dca57ed241248acecb609d0bb34b11"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:f5eb1aad2c107981ea63e74e0a428d1dca450bae",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:09Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/f5eb1aad2c107981ea63e74e0a428d1dca450bae",
-      "metadata": {
-        "sha": "f5eb1aad2c107981ea63e74e0a428d1dca450bae"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:49d646637cee85415fcdc0d2ce362a9779c34320",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:07Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/49d646637cee85415fcdc0d2ce362a9779c34320",
-      "metadata": {
-        "sha": "49d646637cee85415fcdc0d2ce362a9779c34320"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:875a2cfd3fe71df65d7ecb5e01875a1155ce5e81",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:05Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/875a2cfd3fe71df65d7ecb5e01875a1155ce5e81",
-      "metadata": {
-        "sha": "875a2cfd3fe71df65d7ecb5e01875a1155ce5e81"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:eab97cbbbe4176f72ac8f08e20f08651323419ab",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:03Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/eab97cbbbe4176f72ac8f08e20f08651323419ab",
-      "metadata": {
-        "sha": "eab97cbbbe4176f72ac8f08e20f08651323419ab"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2f74463b77123c8ec3e593f316ceced25814a507",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add Criterion benchmark dependency",
-      "occurred_at": "2026-12-21T21:11:52Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2f74463b77123c8ec3e593f316ceced25814a507",
-      "metadata": {
-        "sha": "2f74463b77123c8ec3e593f316ceced25814a507"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:068f9b70acbb4b4d406bd2079ac471cd4e1a0bed",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:22Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/068f9b70acbb4b4d406bd2079ac471cd4e1a0bed",
-      "metadata": {
-        "sha": "068f9b70acbb4b4d406bd2079ac471cd4e1a0bed"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:f8c580c4d4a7a915bc33df3eedd19f21740ba0f8",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:19Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/f8c580c4d4a7a915bc33df3eedd19f21740ba0f8",
-      "metadata": {
-        "sha": "f8c580c4d4a7a915bc33df3eedd19f21740ba0f8"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2c439c59e01fad2428ac804305e41094af4999a2",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:18Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2c439c59e01fad2428ac804305e41094af4999a2",
-      "metadata": {
-        "sha": "2c439c59e01fad2428ac804305e41094af4999a2"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:a6d176f7dc4687ec7948cf4f7791d87500ac729e",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:15Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/a6d176f7dc4687ec7948cf4f7791d87500ac729e",
-      "metadata": {
-        "sha": "a6d176f7dc4687ec7948cf4f7791d87500ac729e"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:2351791f536c691efb12162334aecc254b7621ca",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:13Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/2351791f536c691efb12162334aecc254b7621ca",
-      "metadata": {
-        "sha": "2351791f536c691efb12162334aecc254b7621ca"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:4bee13187316150cd722dd7cba6fec4afc7a375b",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:11Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/4bee13187316150cd722dd7cba6fec4afc7a375b",
-      "metadata": {
-        "sha": "4bee13187316150cd722dd7cba6fec4afc7a375b"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:a405756d6093e0a589910278e83d8ffb06618f44",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:09Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/a405756d6093e0a589910278e83d8ffb06618f44",
-      "metadata": {
-        "sha": "a405756d6093e0a589910278e83d8ffb06618f44"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:067226d3508525d5daddce59e3bb0a1c981e818e",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): add typed core and analytics foundation",
-      "occurred_at": "2026-12-21T21:11:07Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/067226d3508525d5daddce59e3bb0a1c981e818e",
-      "metadata": {
-        "sha": "067226d3508525d5daddce59e3bb0a1c981e818e"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:143:2026-12-21T21:07:10Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Restrict privileged operations to protected main branch",
-      "occurred_at": "2026-12-21T21:07:10Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/143",
-      "metadata": {
-        "number": 143,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:28:2026-12-21T19:03:03Z",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Fix Termux installation and add Android release workflow",
-      "occurred_at": "2026-12-21T19:03:03Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/NETWATCH/pull/28",
-      "metadata": {
-        "number": 28,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:04892028fd1c36b73c3ee779f3971f95c99616f3",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Fix Termux installation and add Android release workflow (#28)",
-      "occurred_at": "2026-12-21T18:59:47Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/04892028fd1c36b73c3ee779f3971f95c99616f3",
-      "metadata": {
-        "sha": "04892028fd1c36b73c3ee779f3971f95c99616f3"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:27:2026-12-21T18:57:39Z",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Bound Android probe history retention",
-      "occurred_at": "2026-12-21T18:57:39Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/NETWATCH/pull/27",
-      "metadata": {
-        "number": 27,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:3a1070c1a02f176233fd8523de9536e4032e320a",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Bound Android probe history retention (#27)",
-      "occurred_at": "2026-12-21T18:57:38Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/3a1070c1a02f176233fd8523de9536e4032e320a",
-      "metadata": {
-        "sha": "3a1070c1a02f176233fd8523de9536e4032e320a"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:26:2026-12-18T14:46:48Z",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Show last probe timestamp for each Android target",
-      "occurred_at": "2026-12-18T14:46:48Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/NETWATCH/pull/26",
-      "metadata": {
-        "number": 26,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:75a9988e4d3370cf78d212f50c87a18c2461eb0e",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Show last probe timestamp for each Android target (#26)",
-      "occurred_at": "2026-12-18T14:46:47Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/75a9988e4d3370cf78d212f50c87a18c2461eb0e",
-      "metadata": {
-        "sha": "75a9988e4d3370cf78d212f50c87a18c2461eb0e"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:afa0543755ff2b6be61aa336c47c20ebd9d95c1a",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(analytics): add project lifecycle intelligence",
-      "occurred_at": "2026-12-18T14:41:44Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/afa0543755ff2b6be61aa336c47c20ebd9d95c1a",
-      "metadata": {
-        "sha": "afa0543755ff2b6be61aa336c47c20ebd9d95c1a"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:4ff8c38b0fafbf865272bd451f05e09bbc6eb0e8",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat: build production-ready activity data foundation",
-      "occurred_at": "2026-12-18T14:38:41Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/4ff8c38b0fafbf865272bd451f05e09bbc6eb0e8",
-      "metadata": {
-        "sha": "4ff8c38b0fafbf865272bd451f05e09bbc6eb0e8"
-      }
-    },
-    {
-      "id": "michaelkage/Axiom:pull_request:35:2026-12-18T14:28:49Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Axiom",
-      "owner": "michaelkage",
-      "title": "feat(cloud): enforce autonomous session safety circuit breakers",
-      "occurred_at": "2026-12-18T14:28:49Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Axiom/pull/35",
-      "metadata": {
-        "number": 35,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:138:2026-12-18T14:24:16Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Harden per-function Supabase JWT config validation",
-      "occurred_at": "2026-12-18T14:24:16Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/138",
-      "metadata": {
-        "number": 138,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/Life-Itself:pull_request:36:2026-12-18T14:21:04Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Life-Itself",
-      "owner": "michaelkage",
-      "title": "Build production blueprint foundation and live world console",
-      "occurred_at": "2026-12-18T14:21:04Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Life-Itself/pull/36",
-      "metadata": {
-        "number": 36,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/OmniRoute:pull_request:17:2026-12-18T11:46:16Z",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniRoute",
-      "owner": "michaelkage",
-      "title": "feat(deploy): add API-only headless runtime profile",
-      "occurred_at": "2026-12-18T11:46:16Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniRoute/pull/17",
-      "metadata": {
-        "number": 17,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/ForgeOS:pull_request:12:2026-12-18T11:38:37Z",
-      "type": "pull_request",
-      "repository": "michaelkage/ForgeOS",
-      "owner": "michaelkage",
-      "title": "Capture and persist immutable Android source lockfiles",
-      "occurred_at": "2026-12-18T11:38:37Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/ForgeOS/pull/12",
-      "metadata": {
-        "number": 12,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:142:2026-12-18T11:37:29Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Restrict production deployment and maintenance to main",
-      "occurred_at": "2026-12-18T11:37:29Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/142",
-      "metadata": {
-        "number": 142,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:commit:f1436e3cbded94e136dc835ee6b7636bbd0d603a",
-      "type": "commit",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Schedule Android probes independently with bounded concurrency (#25)",
-      "occurred_at": "2026-12-18T11:18:49Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/NETWATCH/commit/f1436e3cbded94e136dc835ee6b7636bbd0d603a",
-      "metadata": {
-        "sha": "f1436e3cbded94e136dc835ee6b7636bbd0d603a"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:25:2026-12-18T11:18:49Z",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "Schedule Android probes independently with bounded concurrency",
-      "occurred_at": "2026-12-18T11:18:49Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/NETWATCH/pull/25",
-      "metadata": {
-        "number": 25,
-        "action": "Merged"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:15:32.605Z",
+    "latest_snapshot_at": "2026-12-24T19:16:16.463Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
