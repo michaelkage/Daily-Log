@@ -65,6 +65,7 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
     number: item.number,
     title: item.title,
     action: item.merged_at && inWindow(item.merged_at) ? "Merged" : item.state === "closed" ? "Closed" : "Updated",
+    actor: item.user?.login ?? null,
     url: item.html_url,
     updatedAt: item.updated_at,
   }));
@@ -73,12 +74,16 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
     number: item.number,
     title: item.title,
     action: inWindow(item.closed_at) ? "Closed" : inWindow(item.created_at) ? "Opened" : item.state === "closed" ? "Closed/updated" : "Updated",
+    actor: item.user?.login ?? null,
     url: item.html_url,
     updatedAt: item.updated_at,
   }));
 
   const recentReleases = releases.filter((item) => !isBotActor(item.author?.login) && inWindow(item.published_at)).map((item) => ({
     title: item.name || item.tag_name,
+    tagName: item.tag_name,
+    publishedAt: item.published_at,
+    author: item.author?.login ?? null,
     url: item.html_url,
   }));
 
