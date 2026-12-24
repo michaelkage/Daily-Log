@@ -12,14 +12,15 @@ const typeName=type=>({commit:"Commit",pull_request:"Pull request",issue:"Issue"
 const repoName=value=>String(value||"").split("/").pop()||"Unknown project";
 function renderRecent(events){
  const root=$("recent-activity");
- const recent=events.slice(0,8);
+ const featured=events.filter(event=>String(event.repository||"").toLowerCase()!=="michaelkage/daily-log");
+ const recent=(featured.length?featured:events).slice(0,6);
  if(!recent.length){root.innerHTML='<li class="empty">No recent activity was found in this snapshot.</li>';return}
- root.innerHTML=recent.map(event=>'<li><time datetime="'+esc(event.occurred_at)+'">'+esc(date(event.occurred_at))+'</time><div class="activity-main"><a href="'+esc(event.url||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled activity")+'</a><span class="activity-meta">'+esc(repoName(event.repository))+' · '+esc(event.actor||"GitHub activity")+'</span></div><span class="event-kind">'+esc(typeName(event.type))+'</span></li>').join("");
+ root.innerHTML=recent.map(event=>'<li><time datetime="'+esc(event.occurred_at)+'">'+esc(date(event.occurred_at))+'</time><div class="activity-main"><a href="'+esc(event.url||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled activity")+'</a><span class="activity-meta">'+esc(repoName(event.repository))+' · '+esc(typeName(event.type))+'</span></div><span class="event-kind">'+esc(typeName(event.type))+'</span></li>').join("");
 }
 function renderProjects(repositories){
  const root=$("project-highlights");
  if(!repositories.length){root.innerHTML='<p class="empty">No project activity is available for this period.</p>';return}
- const selected=repositories.slice(0,6),max=Math.max(1,...selected.map(item=>Number(item.count)||0));
+ const selected=repositories.filter(item=>String(item.repository||"").toLowerCase()!=="michaelkage/daily-log").slice(0,6),max=Math.max(1,...selected.map(item=>Number(item.count)||0));
  root.innerHTML=selected.map(item=>{
   const count=Number(item.count)||0,share=Math.max(0,Math.min(100,count/max*100));
   return '<article class="project-item"><div class="project-item-head"><a href="./repository.html?repo='+encodeURIComponent(item.repository)+'">'+esc(repoName(item.repository))+'</a><strong>'+count.toLocaleString()+'</strong></div><div class="project-track" role="img" aria-label="'+esc(count+' recorded events')+'"><div class="project-fill" style="width:'+share+'%"></div></div></article>';
