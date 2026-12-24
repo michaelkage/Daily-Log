@@ -116,10 +116,13 @@ const windowEnd = getNigeriaDate();
 const windowStartDate = new Date(windowEnd + "T00:00:00.000Z");
 windowStartDate.setUTCDate(windowStartDate.getUTCDate() - (config.dashboard.recentEntries - 1));
 const windowStart = windowStartDate.toISOString().slice(0, 10);
-const windowEntries = entries.filter((entry) => entry.date >= windowStart && entry.date <= windowEnd);
-const snapshots = await Promise.all(windowEntries.map(async (entry) => {
-  const [year, month] = entry.date.split("-");
-  const snapshotPath = "data/activity/" + year + "/" + month + "/" + entry.date + ".json";
+const windowDates = [];
+for (const cursor = new Date(windowStart + "T00:00:00.000Z"); cursor <= new Date(windowEnd + "T00:00:00.000Z"); cursor.setUTCDate(cursor.getUTCDate() + 1)) {
+  windowDates.push(cursor.toISOString().slice(0, 10));
+}
+const snapshots = await Promise.all(windowDates.map(async (date) => {
+  const [year, month] = date.split("-");
+  const snapshotPath = "data/activity/" + year + "/" + month + "/" + date + ".json";
   const snapshot = await getFile(snapshotPath);
   if (!snapshot) return null;
   try {
@@ -129,14 +132,14 @@ const snapshots = await Promise.all(windowEntries.map(async (entry) => {
       console.warn("Skipping invalid activity snapshot: " + snapshotPath + " — " + validation.errors.join("; "));
       return null;
     }
-    return { ...payload, date: entry.date };
+    return { ...payload, date };
   } catch {
     console.warn("Skipping invalid activity snapshot: " + snapshotPath);
     return null;
   }
 }));
 const validSnapshots = snapshots.filter(Boolean);
-const dataQuality = summarizeSnapshotQuality(windowEntries.map((entry) => entry.date), validSnapshots, { now: new Date(), freshnessThresholdHours: config.dashboard.freshnessThresholdHours });
+const dataQuality = summarizeSnapshotQuality(windowDates, validSnapshots, { now: new Date(), freshnessThresholdHours: config.dashboard.freshnessThresholdHours });
 const eventDateFormatter = new Intl.DateTimeFormat("en-CA", {
   timeZone: config.timezone, year: "numeric", month: "2-digit", day: "2-digit",
 });
