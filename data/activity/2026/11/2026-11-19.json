@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:36:42.119Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-11-18T23:00:00.000Z",
+    "until": "2026-11-19T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 33,
+  "events": [
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ddb58f2dfca8afb63fcf46ec42c8096298f89802",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document widget quick starts and connection diagnostics",
+      "occurred_at": "2026-11-19T20:56:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ddb58f2dfca8afb63fcf46ec42c8096298f89802",
+      "metadata": {
+        "sha": "ddb58f2dfca8afb63fcf46ec42c8096298f89802"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:074303c451b8a6c2b4df2be35dbba0148b44fe44",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Align browser checks with connection diagnostics console",
+      "occurred_at": "2026-11-19T20:56:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/074303c451b8a6c2b4df2be35dbba0148b44fe44",
+      "metadata": {
+        "sha": "074303c451b8a6c2b4df2be35dbba0148b44fe44"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:22cab5ea745882f0e930f0949ad5b0bc54f1a537",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Correct international phone validation in widget",
+      "occurred_at": "2026-11-19T20:56:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/22cab5ea745882f0e930f0949ad5b0bc54f1a537",
+      "metadata": {
+        "sha": "22cab5ea745882f0e930f0949ad5b0bc54f1a537"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d92c3a6189b16603b255b54b00195fbe31499548",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Allow secure browser-side webhook handshake diagnostics",
+      "occurred_at": "2026-11-19T20:55:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d92c3a6189b16603b255b54b00195fbe31499548",
+      "metadata": {
+        "sha": "d92c3a6189b16603b255b54b00195fbe31499548"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:9c9e27f965e6d1bbe38834f9a0254478d5381870",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Cover widget quick replies and connection diagnostics",
+      "occurred_at": "2026-11-19T20:55:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/9c9e27f965e6d1bbe38834f9a0254478d5381870",
+      "metadata": {
+        "sha": "9c9e27f965e6d1bbe38834f9a0254478d5381870"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2241949a4d947f89af8ecda738fc97f6e69abbf9",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add webhook handshake diagnostics to connection console",
+      "occurred_at": "2026-11-19T20:55:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2241949a4d947f89af8ecda738fc97f6e69abbf9",
+      "metadata": {
+        "sha": "2241949a4d947f89af8ecda738fc97f6e69abbf9"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:520f4fdfa9fc142f8df204ddf9f8e5336b1d579d",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Polish widget quick actions and responsive styling",
+      "occurred_at": "2026-11-19T20:55:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/520f4fdfa9fc142f8df204ddf9f8e5336b1d579d",
+      "metadata": {
+        "sha": "520f4fdfa9fc142f8df204ddf9f8e5336b1d579d"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:089b6a51e88c39bbadb306ce970b5ce591b22a5b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Improve widget guidance, consent validation and accessibility",
+      "occurred_at": "2026-11-19T20:55:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/089b6a51e88c39bbadb306ce970b5ce591b22a5b",
+      "metadata": {
+        "sha": "089b6a51e88c39bbadb306ce970b5ce591b22a5b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c53c0adbebe6d5a3c8fb69df5354b6c19c99976d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(chat): keep response actions above message content",
+      "occurred_at": "2026-11-19T20:54:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c53c0adbebe6d5a3c8fb69df5354b6c19c99976d",
+      "metadata": {
+        "sha": "c53c0adbebe6d5a3c8fb69df5354b6c19c99976d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:622c4a67582584037e81d8cae3b952b04bd2faba",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(mobile): keep bottom navigation above composer",
+      "occurred_at": "2026-11-19T20:54:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/622c4a67582584037e81d8cae3b952b04bd2faba",
+      "metadata": {
+        "sha": "622c4a67582584037e81d8cae3b952b04bd2faba"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0d0927f41e8797d5dd53fdb2d0771bcacdaebdfe",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(mobile): preserve model in chat history fixture",
+      "occurred_at": "2026-11-19T20:54:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0d0927f41e8797d5dd53fdb2d0771bcacdaebdfe",
+      "metadata": {
+        "sha": "0d0927f41e8797d5dd53fdb2d0771bcacdaebdfe"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f1a132d9bf600a6b965529ac250f81527d05b6fe",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Clarify webhook monitor readiness",
+      "occurred_at": "2026-11-19T20:47:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f1a132d9bf600a6b965529ac250f81527d05b6fe",
+      "metadata": {
+        "sha": "f1a132d9bf600a6b965529ac250f81527d05b6fe"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:8e100a1eaded3456f828b42ec24ed83c55e0ab15",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Clarify deployed Supabase setup steps",
+      "occurred_at": "2026-11-19T20:47:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/8e100a1eaded3456f828b42ec24ed83c55e0ab15",
+      "metadata": {
+        "sha": "8e100a1eaded3456f828b42ec24ed83c55e0ab15"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:bbd10735fcb697121a7543ebd12ede833d3cd9d6",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update Supabase deployment status",
+      "occurred_at": "2026-11-19T20:46:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/bbd10735fcb697121a7543ebd12ede833d3cd9d6",
+      "metadata": {
+        "sha": "bbd10735fcb697121a7543ebd12ede833d3cd9d6"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:bd34327c25ecf53d48704338219767bf1183acb6",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document deployed Dimdian Supabase webhook services",
+      "occurred_at": "2026-11-19T20:46:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/bd34327c25ecf53d48704338219767bf1183acb6",
+      "metadata": {
+        "sha": "bd34327c25ecf53d48704338219767bf1183acb6"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:220f8afecea14b66b1e94b17ead23c735811e272",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test preconfigured Supabase monitor endpoint",
+      "occurred_at": "2026-11-19T20:46:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/220f8afecea14b66b1e94b17ead23c735811e272",
+      "metadata": {
+        "sha": "220f8afecea14b66b1e94b17ead23c735811e272"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d1524eb40905098c9d9cb64928f5a1920d7c9f28",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Connect webhook monitor to Dimdian Supabase project",
+      "occurred_at": "2026-11-19T20:46:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d1524eb40905098c9d9cb64928f5a1920d7c9f28",
+      "metadata": {
+        "sha": "d1524eb40905098c9d9cb64928f5a1920d7c9f28"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6ed238a0071e8bf689bf808144bfde18c3bfcc6b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document optional WhatsApp phone-number filter",
+      "occurred_at": "2026-11-19T20:09:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6ed238a0071e8bf689bf808144bfde18c3bfcc6b",
+      "metadata": {
+        "sha": "6ed238a0071e8bf689bf808144bfde18c3bfcc6b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:66baa7e906714c33a890d3dcec0e1ec5e622c174",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document Embedded Signup v4 and Coexistence prerequisites",
+      "occurred_at": "2026-11-19T20:09:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/66baa7e906714c33a890d3dcec0e1ec5e622c174",
+      "metadata": {
+        "sha": "66baa7e906714c33a890d3dcec0e1ec5e622c174"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ee51fafe4ec9fa648b70ce83b88dc2c82dd7e533",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Use constant-time comparison for Meta verification token",
+      "occurred_at": "2026-11-19T20:09:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ee51fafe4ec9fa648b70ce83b88dc2c82dd7e533",
+      "metadata": {
+        "sha": "ee51fafe4ec9fa648b70ce83b88dc2c82dd7e533"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b07e80e0ee4ba098a2febf8fb7b5befe3f83f27a",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test static WhatsApp owner console",
+      "occurred_at": "2026-11-19T20:09:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b07e80e0ee4ba098a2febf8fb7b5befe3f83f27a",
+      "metadata": {
+        "sha": "b07e80e0ee4ba098a2febf8fb7b5befe3f83f27a"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ad6f19ad5ee9fda096898839abb1c35f3bf06588",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document isolated Supabase WhatsApp test integration",
+      "occurred_at": "2026-11-19T20:08:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ad6f19ad5ee9fda096898839abb1c35f3bf06588",
+      "metadata": {
+        "sha": "ad6f19ad5ee9fda096898839abb1c35f3bf06588"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:96c8b74b7fb814f549127348492a172407833062",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Verify Meta webhook signatures against exact raw bytes",
+      "occurred_at": "2026-11-19T20:08:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/96c8b74b7fb814f549127348492a172407833062",
+      "metadata": {
+        "sha": "96c8b74b7fb814f549127348492a172407833062"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:cb91bc3fb51066928fcb61072106b4ddd9ce442f",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Remove misplaced per-function Supabase config",
+      "occurred_at": "2026-11-19T20:08:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/cb91bc3fb51066928fcb61072106b4ddd9ce442f",
+      "metadata": {
+        "sha": "cb91bc3fb51066928fcb61072106b4ddd9ce442f"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:865ae4384fd673aab655701fd353b9486b86f3a4",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document owner-only WhatsApp event monitor",
+      "occurred_at": "2026-11-19T20:08:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/865ae4384fd673aab655701fd353b9486b86f3a4",
+      "metadata": {
+        "sha": "865ae4384fd673aab655701fd353b9486b86f3a4"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2c18f96af608b123472d691cd979181e21b366f5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Configure both Supabase integration functions",
+      "occurred_at": "2026-11-19T20:08:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2c18f96af608b123472d691cd979181e21b366f5",
+      "metadata": {
+        "sha": "2c18f96af608b123472d691cd979181e21b366f5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:5c483410a3ef9327317bcd590f4ae79d1c347487",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add owner-only WhatsApp webhook test console",
+      "occurred_at": "2026-11-19T20:07:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/5c483410a3ef9327317bcd590f4ae79d1c347487",
+      "metadata": {
+        "sha": "5c483410a3ef9327317bcd590f4ae79d1c347487"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ac4bbfbdfa36dd21f647d16808d7f98f2c59e6a3",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Configure private event viewer function authentication",
+      "occurred_at": "2026-11-19T20:07:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ac4bbfbdfa36dd21f647d16808d7f98f2c59e6a3",
+      "metadata": {
+        "sha": "ac4bbfbdfa36dd21f647d16808d7f98f2c59e6a3"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:aad322faeaa87e794cba3637fd3fa75af026fecc",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add private Meta webhook event viewer API",
+      "occurred_at": "2026-11-19T20:07:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/aad322faeaa87e794cba3637fd3fa75af026fecc",
+      "metadata": {
+        "sha": "aad322faeaa87e794cba3637fd3fa75af026fecc"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:4bac37f38e48df5e3012c90ab4b3ff517411d7c5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document Supabase mock-site integration setup",
+      "occurred_at": "2026-11-19T20:07:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/4bac37f38e48df5e3012c90ab4b3ff517411d7c5",
+      "metadata": {
+        "sha": "4bac37f38e48df5e3012c90ab4b3ff517411d7c5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b08aef971a632829aab02c24556236a0542abeef",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add isolated Supabase webhook event schema",
+      "occurred_at": "2026-11-19T20:07:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b08aef971a632829aab02c24556236a0542abeef",
+      "metadata": {
+        "sha": "b08aef971a632829aab02c24556236a0542abeef"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6b3e1b6377401cb2db50e6ec69d3e98613b43901",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Configure public Meta webhook authentication boundary",
+      "occurred_at": "2026-11-19T20:07:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6b3e1b6377401cb2db50e6ec69d3e98613b43901",
+      "metadata": {
+        "sha": "6b3e1b6377401cb2db50e6ec69d3e98613b43901"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b8492ef8fb0ca62bdb6124bc6a08aeab442a486d",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add isolated Supabase Meta webhook endpoint",
+      "occurred_at": "2026-11-19T20:07:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b8492ef8fb0ca62bdb6124bc6a08aeab442a486d",
+      "metadata": {
+        "sha": "b8492ef8fb0ca62bdb6124bc6a08aeab442a486d"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 2,
+    "failures": []
+  }
+}
