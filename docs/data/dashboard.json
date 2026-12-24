@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:20:36.349Z",
+  "generated_at": "2026-12-24T19:21:53.022Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10090,
-    "commit": 9675,
+    "total": 10093,
+    "commit": 9678,
     "pull_request": 413,
     "issue": 0,
     "release": 2
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 220
+      "count": 223
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -102,6 +102,45 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:f2961bff098403b61a46f453f42baae6f3887067",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: assert actor labels without fragile regex escaping",
+      "occurred_at": "2026-12-24T19:21:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/f2961bff098403b61a46f453f42baae6f3887067",
+      "metadata": {
+        "sha": "f2961bff098403b61a46f453f42baae6f3887067"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:fe260c0e0c6ab6775b4a429d041caaed87f5482b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: verify actor attribution is visible in dashboard",
+      "occurred_at": "2026-12-24T19:21:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/fe260c0e0c6ab6775b4a429d041caaed87f5482b",
+      "metadata": {
+        "sha": "fe260c0e0c6ab6775b4a429d041caaed87f5482b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:dc3ba5bee18e929888420fc2ee95d72e8e9b608a",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: restore dashboard script line break",
+      "occurred_at": "2026-12-24T19:20:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/dc3ba5bee18e929888420fc2ee95d72e8e9b608a",
+      "metadata": {
+        "sha": "dc3ba5bee18e929888420fc2ee95d72e8e9b608a"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:6b812821c215b60715f38b94e182885e408aa705",
       "type": "commit",
@@ -6667,51 +6706,12 @@
       "metadata": {
         "sha": "b8a1dc5320617870e3e575581189a3fd660fd1d0"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:1fcc4ad0e5329b2051c75c10848018775a0dc5de",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(escrow): mark legacy completed state terminal",
-      "occurred_at": "2026-12-23T12:55:45Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/1fcc4ad0e5329b2051c75c10848018775a0dc5de",
-      "metadata": {
-        "sha": "1fcc4ad0e5329b2051c75c10848018775a0dc5de"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:112a3147d3ba01f3643f6e2bff4c2204f784c5ad",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(escrow): preserve legacy completed transaction state",
-      "occurred_at": "2026-12-23T12:55:44Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/112a3147d3ba01f3643f6e2bff4c2204f784c5ad",
-      "metadata": {
-        "sha": "112a3147d3ba01f3643f6e2bff4c2204f784c5ad"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4845fd3ee30dc20999af98fd27465aea4a94349f",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "refactor(data): centralize canonical query keys",
-      "occurred_at": "2026-12-23T12:53:31Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4845fd3ee30dc20999af98fd27465aea4a94349f",
-      "metadata": {
-        "sha": "4845fd3ee30dc20999af98fd27465aea4a94349f"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:20:28.272Z",
+    "latest_snapshot_at": "2026-12-24T19:21:44.556Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
