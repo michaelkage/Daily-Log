@@ -246,7 +246,7 @@ export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
     const trendChangePercent = previousWindowEvents === 0 ? null : Math.round(trendChange / previousWindowEvents * 100);
     let trendStatus = "insufficient_signal";
     if (previousWindowEvents === 0 && currentWindowEvents > 0) trendStatus = "new_activity";
-    else if (previousWindowEvents >= 3 && currentWindowEvents === 0) trendStatus = "declining";
+    else if (previousWindowEvents >= 2 && currentWindowEvents === 0) trendStatus = "declining";
     else if (previousWindowEvents >= 3 && currentWindowEvents >= 3) {
       if (trendChangePercent >= 30) trendStatus = "growing";
       else if (trendChangePercent <= -30) trendStatus = "declining";
