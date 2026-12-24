@@ -1,0 +1,1787 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:14.967Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-16T23:00:00.000Z",
+    "until": "2026-10-17T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 136,
+  "events": [
+    {
+      "id": "michaelkage/Life-Itself:commit:34aaf697335032a4b5ad4a237a09bdb567552fb6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: align port status with merged main branch",
+      "occurred_at": "2026-10-17T16:44:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/34aaf697335032a4b5ad4a237a09bdb567552fb6",
+      "metadata": {
+        "sha": "34aaf697335032a4b5ad4a237a09bdb567552fb6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f2adadf592cd897fa1b5826f05e3e56ac54da03c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: align port status with merged main branch",
+      "occurred_at": "2026-10-17T16:44:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f2adadf592cd897fa1b5826f05e3e56ac54da03c",
+      "metadata": {
+        "sha": "f2adadf592cd897fa1b5826f05e3e56ac54da03c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8a238f7b855f3670c17f6063ac2a8ceb94be5613",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: align port status with merged main branch",
+      "occurred_at": "2026-10-17T16:43:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8a238f7b855f3670c17f6063ac2a8ceb94be5613",
+      "metadata": {
+        "sha": "8a238f7b855f3670c17f6063ac2a8ceb94be5613"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d4881f925c84d3f6c6645859e7aad0e38fb306a6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "docs: align port status with merged main branch",
+      "occurred_at": "2026-10-17T16:43:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d4881f925c84d3f6c6645859e7aad0e38fb306a6",
+      "metadata": {
+        "sha": "d4881f925c84d3f6c6645859e7aad0e38fb306a6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:82e859c12cb56509eef91ee76930a28937ab9d49",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "ci: validate portable simulation core on Windows",
+      "occurred_at": "2026-10-17T16:43:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/82e859c12cb56509eef91ee76930a28937ab9d49",
+      "metadata": {
+        "sha": "82e859c12cb56509eef91ee76930a28937ab9d49"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:1:2026-10-17T16:43:07Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Draft: Port simulation core foundations and gossip propagation to C++",
+      "occurred_at": "2026-10-17T16:43:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/1",
+      "metadata": {
+        "number": 1,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c9a1804c0035d3b35faa04f6c53a4afcc3bc5498",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Merge pull request #1 from michaelkage/feature/cpp-simulation-foundation",
+      "occurred_at": "2026-10-17T16:42:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c9a1804c0035d3b35faa04f6c53a4afcc3bc5498",
+      "metadata": {
+        "sha": "c9a1804c0035d3b35faa04f6c53a4afcc3bc5498"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1591cd55e0c2b4195cb41ea9e1967d3eb8f56d5e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(authz): keep relay token management authenticated when login is disabled (#16976)",
+      "occurred_at": "2026-10-17T16:10:35Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1591cd55e0c2b4195cb41ea9e1967d3eb8f56d5e",
+      "metadata": {
+        "sha": "1591cd55e0c2b4195cb41ea9e1967d3eb8f56d5e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:852f18502d597a0c5015abaeb847329d9789855a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): remove OpenCode Free while preserving Zen and Go (#16310)",
+      "occurred_at": "2026-10-17T16:05:52Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/852f18502d597a0c5015abaeb847329d9789855a",
+      "metadata": {
+        "sha": "852f18502d597a0c5015abaeb847329d9789855a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5413a24d7e213ca286e4ac7cd2fab311aff0f2db",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(relay): key the per-client throttle on the pipeline-stamped client IP, not forwarding headers (#16975)",
+      "occurred_at": "2026-10-17T15:59:17Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5413a24d7e213ca286e4ac7cd2fab311aff0f2db",
+      "metadata": {
+        "sha": "5413a24d7e213ca286e4ac7cd2fab311aff0f2db"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ab04570812263fb399488ab8847810a3c2295d0d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci: one hosted run per ref for the lock guard and Scorecard (#16967)",
+      "occurred_at": "2026-10-17T15:59:06Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ab04570812263fb399488ab8847810a3c2295d0d",
+      "metadata": {
+        "sha": "ab04570812263fb399488ab8847810a3c2295d0d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ab0da96a179d9cf77b2e9296b3b0a7e94d0b7f67",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Remove duplicate visibility assertions",
+      "occurred_at": "2026-10-17T15:54:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ab0da96a179d9cf77b2e9296b3b0a7e94d0b7f67",
+      "metadata": {
+        "sha": "ab0da96a179d9cf77b2e9296b3b0a7e94d0b7f67"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:071015a51be567f8f4062ff026424383ebb73b52",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Remove duplicate visibility regression test",
+      "occurred_at": "2026-10-17T15:54:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/071015a51be567f8f4062ff026424383ebb73b52",
+      "metadata": {
+        "sha": "071015a51be567f8f4062ff026424383ebb73b52"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3d3566be74a24d9895ebb12e927d294ddbc93226",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test conflicting gossip identities and description sharpening",
+      "occurred_at": "2026-10-17T15:54:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3d3566be74a24d9895ebb12e927d294ddbc93226",
+      "metadata": {
+        "sha": "3d3566be74a24d9895ebb12e927d294ddbc93226"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1145e2f77bc8327d443472ec56e89166bcf875f8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document gossip port behavior and validation status",
+      "occurred_at": "2026-10-17T15:54:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1145e2f77bc8327d443472ec56e89166bcf875f8",
+      "metadata": {
+        "sha": "1145e2f77bc8327d443472ec56e89166bcf875f8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:082e6995f640466d9f829e7dc6a0ca7db9b0684c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Cover gossip transmission threshold boundaries",
+      "occurred_at": "2026-10-17T15:54:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/082e6995f640466d9f829e7dc6a0ca7db9b0684c",
+      "metadata": {
+        "sha": "082e6995f640466d9f829e7dc6a0ca7db9b0684c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0bac8f4ebd9c53db8018add115abb668cbadf823",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add CI for Python and C++ simulation core",
+      "occurred_at": "2026-10-17T15:53:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0bac8f4ebd9c53db8018add115abb668cbadf823",
+      "metadata": {
+        "sha": "0bac8f4ebd9c53db8018add115abb668cbadf823"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3ed16df8a96c0dc687769cae1bf407bb8e0d8295",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Align rumour corroboration counts with Python reference",
+      "occurred_at": "2026-10-17T15:53:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3ed16df8a96c0dc687769cae1bf407bb8e0d8295",
+      "metadata": {
+        "sha": "3ed16df8a96c0dc687769cae1bf407bb8e0d8295"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e985b4dc510790daae5f2336d1fd822f934e9dca",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Expand gossip corroboration and police-response tests",
+      "occurred_at": "2026-10-17T15:53:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e985b4dc510790daae5f2336d1fd822f934e9dca",
+      "metadata": {
+        "sha": "e985b4dc510790daae5f2336d1fd822f934e9dca"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:411aead932f5dc3f51ea9e41262378f4ace31e25",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(i18n): fix the Bosnian AGENTS.md mirror, keep literal code spans verbatim, sync base drift (#16503)",
+      "occurred_at": "2026-10-17T14:48:53Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/411aead932f5dc3f51ea9e41262378f4ace31e25",
+      "metadata": {
+        "sha": "411aead932f5dc3f51ea9e41262378f4ace31e25"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ca7ece814024cb0d95a7be3013055965e95637cb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(ci): require full admission for Mergify candidates (#16957)",
+      "occurred_at": "2026-10-17T14:26:21Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ca7ece814024cb0d95a7be3013055965e95637cb",
+      "metadata": {
+        "sha": "ca7ece814024cb0d95a7be3013055965e95637cb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c35d0ced1a6c5abb2228fdb579618154a8a67c72",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(settings): scheduled wakeups for Codex OAuth accounts (#16965)",
+      "occurred_at": "2026-10-17T14:23:27Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c35d0ced1a6c5abb2228fdb579618154a8a67c72",
+      "metadata": {
+        "sha": "c35d0ced1a6c5abb2228fdb579618154a8a67c72"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:dc9cab36b74b317f841d6c92755be46c96b9ff5d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): apply API-key connection scope to direct /v1 media and embedding routes (#16499)",
+      "occurred_at": "2026-10-17T14:19:13Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/dc9cab36b74b317f841d6c92755be46c96b9ff5d",
+      "metadata": {
+        "sha": "dc9cab36b74b317f841d6c92755be46c96b9ff5d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1fe360a883c57dbdaf56745b850f975e7df9d801",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(search): add Parallel web search and fetch provider (#16960)",
+      "occurred_at": "2026-10-17T14:12:39Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1fe360a883c57dbdaf56745b850f975e7df9d801",
+      "metadata": {
+        "sha": "1fe360a883c57dbdaf56745b850f975e7df9d801"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7c92b155f76e51f72bf2bb98e6286607ace0644e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(providers): optional custom ID suffix for compatible provider nodes (#16961)",
+      "occurred_at": "2026-10-17T13:50:00Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7c92b155f76e51f72bf2bb98e6286607ace0644e",
+      "metadata": {
+        "sha": "7c92b155f76e51f72bf2bb98e6286607ace0644e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:dea8829965b1c49a5a8151589513f3c346f1bc23",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(opencode): alias over-length tool names (>64 chars) for OpenCode Zen/Go (#16531)",
+      "occurred_at": "2026-10-17T13:44:52Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/dea8829965b1c49a5a8151589513f3c346f1bc23",
+      "metadata": {
+        "sha": "dea8829965b1c49a5a8151589513f3c346f1bc23"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5e019c2231a313761e29c8a2cccd69b2bbe6dd8c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(api): discovery filters on /v1/models and POST /v1/models/query shortlist (#16945)",
+      "occurred_at": "2026-10-17T13:42:54Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5e019c2231a313761e29c8a2cccd69b2bbe6dd8c",
+      "metadata": {
+        "sha": "5e019c2231a313761e29c8a2cccd69b2bbe6dd8c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5fb4528e84f51c83225ca2b04376c0af371aa9f8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(providers): manual \"Ping now\" for Codex OAuth connections (#16954)",
+      "occurred_at": "2026-10-17T13:40:55Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5fb4528e84f51c83225ca2b04376c0af371aa9f8",
+      "metadata": {
+        "sha": "5fb4528e84f51c83225ca2b04376c0af371aa9f8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:9c67fe735d0ffc7a1c22a4a7eaa264810ab4a7b1",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test: align release regressions with current catalog and UI contracts (#16944)",
+      "occurred_at": "2026-10-17T13:21:57Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/9c67fe735d0ffc7a1c22a4a7eaa264810ab4a7b1",
+      "metadata": {
+        "sha": "9c67fe735d0ffc7a1c22a4a7eaa264810ab4a7b1"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:8be2fec3f58782488b8059e1a334a900a363a6a6",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(quality): bind admission skills and shared instruction dependencies (#16854)",
+      "occurred_at": "2026-10-17T13:21:18Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/8be2fec3f58782488b8059e1a334a900a363a6a6",
+      "metadata": {
+        "sha": "8be2fec3f58782488b8059e1a334a900a363a6a6"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ef11fcde6f03a30e4fc92030ac86b7d06145390c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(usage): qualify upstream Ollama balance endpoint (#16936)",
+      "occurred_at": "2026-10-17T13:16:11Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ef11fcde6f03a30e4fc92030ac86b7d06145390c",
+      "metadata": {
+        "sha": "ef11fcde6f03a30e4fc92030ac86b7d06145390c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2cbdcd7fddd80076edc96a70a493b6b4b1dfae88",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): reveal streamed pages while the tab is hidden (#16245) (#16930)",
+      "occurred_at": "2026-10-17T13:09:15Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2cbdcd7fddd80076edc96a70a493b6b4b1dfae88",
+      "metadata": {
+        "sha": "2cbdcd7fddd80076edc96a70a493b6b4b1dfae88"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:cfd2d27c6735cdb5673b9b1ae5cbbb3041782717",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(i18n): reconcile release guide translations (#16924)",
+      "occurred_at": "2026-10-17T13:09:04Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/cfd2d27c6735cdb5673b9b1ae5cbbb3041782717",
+      "metadata": {
+        "sha": "cfd2d27c6735cdb5673b9b1ae5cbbb3041782717"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:abf0a373ee906998cfafbce808e64f9f7bdf3031",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auto-combo): stop per-candidate registry scans and DB reads on the auto/* request path (#16814) (#16933)",
+      "occurred_at": "2026-10-17T13:08:53Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/abf0a373ee906998cfafbce808e64f9f7bdf3031",
+      "metadata": {
+        "sha": "abf0a373ee906998cfafbce808e64f9f7bdf3031"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:870817855698efa87b4792312540ac61121bc599",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(routing): require consent and caller authorization for model fallback (#16810)",
+      "occurred_at": "2026-10-17T13:08:43Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/870817855698efa87b4792312540ac61121bc599",
+      "metadata": {
+        "sha": "870817855698efa87b4792312540ac61121bc599"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d60921778e17ae5712e035a7b87656e1ea22c2a7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(dashboard): copyable connection ID chip and docs for per-request account pinning (#16963)",
+      "occurred_at": "2026-10-17T13:08:19Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d60921778e17ae5712e035a7b87656e1ea22c2a7",
+      "metadata": {
+        "sha": "d60921778e17ae5712e035a7b87656e1ea22c2a7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3c67b0e7d342459489f9ff3eb1dbde121c77025c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(search): forward allow-listed Exa and Tavily provider_options fields (#16950)",
+      "occurred_at": "2026-10-17T13:08:07Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3c67b0e7d342459489f9ff3eb1dbde121c77025c",
+      "metadata": {
+        "sha": "3c67b0e7d342459489f9ff3eb1dbde121c77025c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:84ee9b0f742ed2661e344a85ebaffc24698fe5ae",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(cursor): lock the KV blob ack request_metadata echo with round-trip tests (#16949)",
+      "occurred_at": "2026-10-17T13:07:55Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/84ee9b0f742ed2661e344a85ebaffc24698fe5ae",
+      "metadata": {
+        "sha": "84ee9b0f742ed2661e344a85ebaffc24698fe5ae"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a7890fa4dacc288ab6035f67ae8a42a19a8b0350",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(translator): keep a client-sent service_tier through the Anthropic → OpenAI pivot (#16946)",
+      "occurred_at": "2026-10-17T13:07:44Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a7890fa4dacc288ab6035f67ae8a42a19a8b0350",
+      "metadata": {
+        "sha": "a7890fa4dacc288ab6035f67ae8a42a19a8b0350"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7b3f7546af6350f0737913ff3842e6e010057562",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(models): preserve namespaces in resolved capability lookups (#16939)",
+      "occurred_at": "2026-10-17T13:07:32Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7b3f7546af6350f0737913ff3842e6e010057562",
+      "metadata": {
+        "sha": "7b3f7546af6350f0737913ff3842e6e010057562"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ce9563fd21e5a5035eea0c086817a87220c3d3ee",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(combos): keep snapshot weights within percentage budget (#16942)",
+      "occurred_at": "2026-10-17T13:07:21Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ce9563fd21e5a5035eea0c086817a87220c3d3ee",
+      "metadata": {
+        "sha": "ce9563fd21e5a5035eea0c086817a87220c3d3ee"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:cc64d056a7b0418ad0fff970a010ed1eb76dbc48",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(golden): add the daoxe and nan providers to the translate-path golden (#16962)",
+      "occurred_at": "2026-10-17T13:07:11Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/cc64d056a7b0418ad0fff970a010ed1eb76dbc48",
+      "metadata": {
+        "sha": "cc64d056a7b0418ad0fff970a010ed1eb76dbc48"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:73c4d17e98ba7be36f9cc0f898e677fc7061105e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(i18n): use the canonical 提供者 for provider in the zh Zed tool description (#16964)",
+      "occurred_at": "2026-10-17T13:07:01Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/73c4d17e98ba7be36f9cc0f898e677fc7061105e",
+      "metadata": {
+        "sha": "73c4d17e98ba7be36f9cc0f898e677fc7061105e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b8ac5835762f6b4d7a253eae1501ef7ad5f28482",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add versioned world snapshots and update engine status docs",
+      "occurred_at": "2026-10-17T12:52:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b8ac5835762f6b4d7a253eae1501ef7ad5f28482",
+      "metadata": {
+        "sha": "b8ac5835762f6b4d7a253eae1501ef7ad5f28482"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:62343a190c0b8b3a8b08b9be0e44176e1872f5cb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(ci): base-relative check:boundary:ratchet on PR events (--base-ref) (#16968)",
+      "occurred_at": "2026-10-17T12:51:55Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/62343a190c0b8b3a8b08b9be0e44176e1872f5cb",
+      "metadata": {
+        "sha": "62343a190c0b8b3a8b08b9be0e44176e1872f5cb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c10c315d1d94b6c522af47330b1690714562937c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Port remaining simulation systems and coordinate world steps",
+      "occurred_at": "2026-10-17T12:47:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c10c315d1d94b6c522af47330b1690714562937c",
+      "metadata": {
+        "sha": "c10c315d1d94b6c522af47330b1690714562937c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:2af383e3f0619d1d4457b3205d11f67c9b66bf28",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Wire district dynamics into portable C++ build",
+      "occurred_at": "2026-10-17T12:44:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/2af383e3f0619d1d4457b3205d11f67c9b66bf28",
+      "metadata": {
+        "sha": "2af383e3f0619d1d4457b3205d11f67c9b66bf28"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:83000e242495e14fdfe75304d00387fa7673e0f2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test district dynamics and scar hysteresis",
+      "occurred_at": "2026-10-17T12:44:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/83000e242495e14fdfe75304d00387fa7673e0f2",
+      "metadata": {
+        "sha": "83000e242495e14fdfe75304d00387fa7673e0f2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8c015b53f9e0cc29dffeac9e8ff1c630d9b8b5d1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Port district dynamics and city scars",
+      "occurred_at": "2026-10-17T12:43:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8c015b53f9e0cc29dffeac9e8ff1c630d9b8b5d1",
+      "metadata": {
+        "sha": "8c015b53f9e0cc29dffeac9e8ff1c630d9b8b5d1"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5270f7989dbdfa08583854813237c5786b3518d5",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add portable district dynamics interface",
+      "occurred_at": "2026-10-17T12:43:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5270f7989dbdfa08583854813237c5786b3518d5",
+      "metadata": {
+        "sha": "5270f7989dbdfa08583854813237c5786b3518d5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c93637c9c3cca780fb75f3e36c4bec347cd36099",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix gossip corroboration memory targeting",
+      "occurred_at": "2026-10-17T12:43:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c93637c9c3cca780fb75f3e36c4bec347cd36099",
+      "metadata": {
+        "sha": "c93637c9c3cca780fb75f3e36c4bec347cd36099"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:991109eb26afb1df49546f3b918b77763fe2249f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add regression for gossip memory targeting",
+      "occurred_at": "2026-10-17T12:43:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/991109eb26afb1df49546f3b918b77763fe2249f",
+      "metadata": {
+        "sha": "991109eb26afb1df49546f3b918b77763fe2249f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ce3a5a4e4d848f7c3b6f9aa127732bf8b41d4c8d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(db): envelope the extraApiKeys pool and legacy provider_specific_data secrets, mask them in provider responses (#16966)",
+      "occurred_at": "2026-10-17T12:39:17Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ce3a5a4e4d848f7c3b6f9aa127732bf8b41d4c8d",
+      "metadata": {
+        "sha": "ce3a5a4e4d848f7c3b6f9aa127732bf8b41d4c8d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4f0cda9ae968ae7a461b92208d0b7131e0bb945f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(skills): validate skills.sh install inputs before building the GitHub raw URL (#16959)",
+      "occurred_at": "2026-10-17T12:38:49Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4f0cda9ae968ae7a461b92208d0b7131e0bb945f",
+      "metadata": {
+        "sha": "4f0cda9ae968ae7a461b92208d0b7131e0bb945f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:09ee32dfdb7edae159b840ce92537828dbd4e54b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(ws): live dashboard WebSocket requires a management-scoped API key and refuses proxied loopback event publishers (#16955)",
+      "occurred_at": "2026-10-17T12:38:19Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/09ee32dfdb7edae159b840ce92537828dbd4e54b",
+      "metadata": {
+        "sha": "09ee32dfdb7edae159b840ce92537828dbd4e54b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2ed641ed82eea59d0a2caf840f1722ab2332197b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(security): require an operator credential to prune backups or change retention (#16958)",
+      "occurred_at": "2026-10-17T12:37:39Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2ed641ed82eea59d0a2caf840f1722ab2332197b",
+      "metadata": {
+        "sha": "2ed641ed82eea59d0a2caf840f1722ab2332197b"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:45a4fb8a2dd27e7a5967eb83f7ffdc16b026c6fc",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "readme: include faceunlock build flag",
+      "occurred_at": "2026-10-17T09:01:12Z",
+      "actor": "Lup Gabriel",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/45a4fb8a2dd27e7a5967eb83f7ffdc16b026c6fc",
+      "metadata": {
+        "sha": "45a4fb8a2dd27e7a5967eb83f7ffdc16b026c6fc"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fae71a4d965c8fdb52ed54188a2cf130b821999a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3395 from solokot/main",
+      "occurred_at": "2026-10-17T07:34:31Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fae71a4d965c8fdb52ed54188a2cf130b821999a",
+      "metadata": {
+        "sha": "fae71a4d965c8fdb52ed54188a2cf130b821999a"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:03661ff8e4e603e500050e617a68f006c6cf139d",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3394 from summoner001/main",
+      "occurred_at": "2026-10-17T07:03:33Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/03661ff8e4e603e500050e617a68f006c6cf139d",
+      "metadata": {
+        "sha": "03661ff8e4e603e500050e617a68f006c6cf139d"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:0467bbb4ec03784b3dec8efedeb985642c35d359",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update ru.json",
+      "occurred_at": "2026-10-17T07:01:56Z",
+      "actor": "solokot",
+      "url": "https://github.com/michaelkage/VibeStore/commit/0467bbb4ec03784b3dec8efedeb985642c35d359",
+      "metadata": {
+        "sha": "0467bbb4ec03784b3dec8efedeb985642c35d359"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:dfde423e2516db0139b9ac6c24c347e8ca23554f",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Translation: Update hu.json",
+      "occurred_at": "2026-10-17T06:55:18Z",
+      "actor": "summoner",
+      "url": "https://github.com/michaelkage/VibeStore/commit/dfde423e2516db0139b9ac6c24c347e8ca23554f",
+      "metadata": {
+        "sha": "dfde423e2516db0139b9ac6c24c347e8ca23554f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:d6b4cca6c3a11275988882ddb976794c559c0eb0",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Translation: Update hu.json",
+      "occurred_at": "2026-10-17T06:51:47Z",
+      "actor": "summoner",
+      "url": "https://github.com/michaelkage/VibeStore/commit/d6b4cca6c3a11275988882ddb976794c559c0eb0",
+      "metadata": {
+        "sha": "d6b4cca6c3a11275988882ddb976794c559c0eb0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3c3edb9ef32f7273c0de848af261f2cc7926f9fb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(db): encrypt nested provider metadata credentials at rest (#16863)",
+      "occurred_at": "2026-10-17T06:35:21Z",
+      "actor": "Fabio Junior Gruchovski",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3c3edb9ef32f7273c0de848af261f2cc7926f9fb",
+      "metadata": {
+        "sha": "3c3edb9ef32f7273c0de848af261f2cc7926f9fb"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:d334c7acf25f5d913fd88eff9d886cbe96d275e0",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3393 from ImranR98/dev",
+      "occurred_at": "2026-10-17T06:22:47Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/d334c7acf25f5d913fd88eff9d886cbe96d275e0",
+      "metadata": {
+        "sha": "d334c7acf25f5d913fd88eff9d886cbe96d275e0"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:8e24c2d08d57d2e6d8281123054b401549fa616b",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Increment version",
+      "occurred_at": "2026-10-17T06:17:46Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/8e24c2d08d57d2e6d8281123054b401549fa616b",
+      "metadata": {
+        "sha": "8e24c2d08d57d2e6d8281123054b401549fa616b"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fb480b6c87ba74daf78659b66802d207ba506d46",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Scope HTML release-date extraction to the selected APK block (#3364)",
+      "occurred_at": "2026-10-17T06:13:04Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fb480b6c87ba74daf78659b66802d207ba506d46",
+      "metadata": {
+        "sha": "fb480b6c87ba74daf78659b66802d207ba506d46"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:1cce81fa07a05e236562a6497ebd76c370a0982e",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Read F-Droid page metadata and handle archive errors (#2529, #779, #3372)",
+      "occurred_at": "2026-10-17T06:13:00Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/1cce81fa07a05e236562a6497ebd76c370a0982e",
+      "metadata": {
+        "sha": "1cce81fa07a05e236562a6497ebd76c370a0982e"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:836109db041162eb8a968fc48a9bcf55210ce8fd",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Use all assets when latest-asset dates have no APK entries (#3339)",
+      "occurred_at": "2026-10-17T06:12:55Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/836109db041162eb8a968fc48a9bcf55210ce8fd",
+      "metadata": {
+        "sha": "836109db041162eb8a968fc48a9bcf55210ce8fd"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:7f87740ce337ff14c9d93144daab4c5252a8308a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Fit aggregated error notifications inside Android's text limit (#3362)",
+      "occurred_at": "2026-10-17T06:12:52Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/7f87740ce337ff14c9d93144daab4c5252a8308a",
+      "metadata": {
+        "sha": "7f87740ce337ff14c9d93144daab4c5252a8308a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a139bce79d9e72ac0a61902ed50693682bb94346",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(settings): selective provider-account transfer with sealed file and import preview (#16877)",
+      "occurred_at": "2026-10-17T06:01:32Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a139bce79d9e72ac0a61902ed50693682bb94346",
+      "metadata": {
+        "sha": "a139bce79d9e72ac0a61902ed50693682bb94346"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c4b2ea25f6fd45372dddfc0ced8b218691e2d95f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(providers): add DaoXE OpenAI-compatible gateway (#16889)",
+      "occurred_at": "2026-10-17T05:57:23Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c4b2ea25f6fd45372dddfc0ced8b218691e2d95f",
+      "metadata": {
+        "sha": "c4b2ea25f6fd45372dddfc0ced8b218691e2d95f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:759b3484935c182670c416b95d2b6cf34dcf25fd",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci(nightly-schemathesis): give the webpack backend-only build time to finish (#16953)",
+      "occurred_at": "2026-10-17T05:42:40Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/759b3484935c182670c416b95d2b6cf34dcf25fd",
+      "metadata": {
+        "sha": "759b3484935c182670c416b95d2b6cf34dcf25fd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c75b18bc37ed32a81b3bdff50e2f82a82de460f0",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci: Turbopack back on the self-hosted build slot (64 GB); webpack stays elsewhere (#16941)",
+      "occurred_at": "2026-10-17T05:09:50Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c75b18bc37ed32a81b3bdff50e2f82a82de460f0",
+      "metadata": {
+        "sha": "c75b18bc37ed32a81b3bdff50e2f82a82de460f0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0ab2f0dc8c559bd495ef23214239a92035d6bd3b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(guardrails): per-type PII selection, custom masking patterns and detection counters (#16902)",
+      "occurred_at": "2026-10-17T05:02:50Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0ab2f0dc8c559bd495ef23214239a92035d6bd3b",
+      "metadata": {
+        "sha": "0ab2f0dc8c559bd495ef23214239a92035d6bd3b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4dd677860f64f099f511ec048ba237d14c346642",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(providers): Qwen Cloud Token Plan TTS and per-model reasoning-effort enums (#16886)",
+      "occurred_at": "2026-10-17T04:49:40Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4dd677860f64f099f511ec048ba237d14c346642",
+      "metadata": {
+        "sha": "4dd677860f64f099f511ec048ba237d14c346642"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:40bb17c876fbdea5f97fc3fe71dda73fefdccb63",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update ja.json",
+      "occurred_at": "2026-10-17T04:28:24Z",
+      "actor": "bluefly000",
+      "url": "https://github.com/michaelkage/VibeStore/commit/40bb17c876fbdea5f97fc3fe71dda73fefdccb63",
+      "metadata": {
+        "sha": "40bb17c876fbdea5f97fc3fe71dda73fefdccb63"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:858d6022270b73489dfa8d89eee6fcc9a6a9e214",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(image): Muse Image 1.0 generation and edits on the Muse Code provider (#16871)",
+      "occurred_at": "2026-10-17T04:24:49Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/858d6022270b73489dfa8d89eee6fcc9a6a9e214",
+      "metadata": {
+        "sha": "858d6022270b73489dfa8d89eee6fcc9a6a9e214"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7ff5f6e9b6af688ce0f9e4ccbcb51e3abc845d97",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(providers): add NaN.Builders API-key provider (chat, embeddings, audio, images, rerank, quota usage) (#16912)",
+      "occurred_at": "2026-10-17T04:12:42Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7ff5f6e9b6af688ce0f9e4ccbcb51e3abc845d97",
+      "metadata": {
+        "sha": "7ff5f6e9b6af688ce0f9e4ccbcb51e3abc845d97"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7447492f38315195d1c33d8a53be3f8f474fae04",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(updater): Docker-aware dashboard update with a socket-free host trigger file (#16907)",
+      "occurred_at": "2026-10-17T04:10:56Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7447492f38315195d1c33d8a53be3f8f474fae04",
+      "metadata": {
+        "sha": "7447492f38315195d1c33d8a53be3f8f474fae04"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:906fb59a05ee28607dfe4a31a7764125df53fdef",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(quality): re-seed the open-sse → src boundary ceiling at the release tip (771 → 774, base-red #15306) (#16904)",
+      "occurred_at": "2026-10-17T03:50:14Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/906fb59a05ee28607dfe4a31a7764125df53fdef",
+      "metadata": {
+        "sha": "906fb59a05ee28607dfe4a31a7764125df53fdef"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:dbb9c0da9772f5d4bb8d18ef4013ff3b82b22fca",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3391 from ImranR98/dev",
+      "occurred_at": "2026-10-17T03:38:48Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/dbb9c0da9772f5d4bb8d18ef4013ff3b82b22fca",
+      "metadata": {
+        "sha": "dbb9c0da9772f5d4bb8d18ef4013ff3b82b22fca"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0e4d05641321946cd9ed6ecf8dd6fa92075a72c7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(kiro): route API-key connections to the Amazon Q region and auto-detect it at import (#16497)",
+      "occurred_at": "2026-10-17T03:35:52Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0e4d05641321946cd9ed6ecf8dd6fa92075a72c7",
+      "metadata": {
+        "sha": "0e4d05641321946cd9ed6ecf8dd6fa92075a72c7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5d19073bd862d849d27d7de98202aec3014cd85e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(compression): antislop UI and copy/human output styles (#16916)",
+      "occurred_at": "2026-10-17T03:35:38Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5d19073bd862d849d27d7de98202aec3014cd85e",
+      "metadata": {
+        "sha": "5d19073bd862d849d27d7de98202aec3014cd85e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0422e9a4b9040e2ad100b3ea1877f51e843ac6c8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): retain inactive API-key group restrictions (#16416) (#16808)",
+      "occurred_at": "2026-10-17T03:35:24Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0422e9a4b9040e2ad100b3ea1877f51e843ac6c8",
+      "metadata": {
+        "sha": "0422e9a4b9040e2ad100b3ea1877f51e843ac6c8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:63d5e3e96d5537cdf6beb3e22acaf1e379f2ff67",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(anthropic): retain explicit Opus 4.5 provider and effort aliases (#16811)",
+      "occurred_at": "2026-10-17T03:35:13Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/63d5e3e96d5537cdf6beb3e22acaf1e379f2ff67",
+      "metadata": {
+        "sha": "63d5e3e96d5537cdf6beb3e22acaf1e379f2ff67"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:330c3d0ccb9fc303691abc31425dc063b1b9dbe8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(ci): reject incomplete scoped TypeScript compiler results (#16849)",
+      "occurred_at": "2026-10-17T03:35:02Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/330c3d0ccb9fc303691abc31425dc063b1b9dbe8",
+      "metadata": {
+        "sha": "330c3d0ccb9fc303691abc31425dc063b1b9dbe8"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:c6499cbec88790f8436ebce4b7e7713dabc21361",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Disable swipe actions by default (#3039)",
+      "occurred_at": "2026-10-17T03:34:43Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/c6499cbec88790f8436ebce4b7e7713dabc21361",
+      "metadata": {
+        "sha": "c6499cbec88790f8436ebce4b7e7713dabc21361"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1be47b727d831748c7009de7ff17cfd7c27e1f63",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(memory): dispose Qdrant save status work on unmount (#16848)",
+      "occurred_at": "2026-10-17T03:34:43Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1be47b727d831748c7009de7ff17cfd7c27e1f63",
+      "metadata": {
+        "sha": "1be47b727d831748c7009de7ff17cfd7c27e1f63"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e47cf6466d242b2ceb1ed7ec0b6b6b6a5c34197e",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Polish disabled app handling (#3375)",
+      "occurred_at": "2026-10-17T03:34:41Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e47cf6466d242b2ceb1ed7ec0b6b6b6a5c34197e",
+      "metadata": {
+        "sha": "e47cf6466d242b2ceb1ed7ec0b6b6b6a5c34197e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5470b56b3ccfd5a1c54d49b9844928528dc2bbe7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(dev): read-only PR babysitting helpers — ci-discriminate.sh and audit-worktree.sh (#16903)",
+      "occurred_at": "2026-10-17T03:34:30Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5470b56b3ccfd5a1c54d49b9844928528dc2bbe7",
+      "metadata": {
+        "sha": "5470b56b3ccfd5a1c54d49b9844928528dc2bbe7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2edaf4254f5f03cd1aa43db446ebc2b8e1f8d6cc",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(cli-tools): write an OmniRoute model catalog when applying Codex settings (#16910)",
+      "occurred_at": "2026-10-17T03:34:16Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2edaf4254f5f03cd1aa43db446ebc2b8e1f8d6cc",
+      "metadata": {
+        "sha": "2edaf4254f5f03cd1aa43db446ebc2b8e1f8d6cc"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:75bf98ffb453b3cb69ad31f3749f9dfa4d1e32df",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): single source for provider-limit quota colour thresholds (#16893)",
+      "occurred_at": "2026-10-17T03:34:11Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/75bf98ffb453b3cb69ad31f3749f9dfa4d1e32df",
+      "metadata": {
+        "sha": "75bf98ffb453b3cb69ad31f3749f9dfa4d1e32df"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3f129c4f95619a909efd010e88a18a126c04ebbe",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(usage): read Ollama Cloud quota from the documented /api/balance (#16732)",
+      "occurred_at": "2026-10-17T03:33:38Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3f129c4f95619a909efd010e88a18a126c04ebbe",
+      "metadata": {
+        "sha": "3f129c4f95619a909efd010e88a18a126c04ebbe"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:dde27f4964872c9b43cfd5b8f532693f6c018af6",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(security): machine credentials cannot change login settings or security policy (#16897)",
+      "occurred_at": "2026-10-17T03:31:41Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/dde27f4964872c9b43cfd5b8f532693f6c018af6",
+      "metadata": {
+        "sha": "dde27f4964872c9b43cfd5b8f532693f6c018af6"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:16d9205b83dacbb16d6cccb375db66aa69da2738",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(api-keys): add per-key enforced model routing (#16921)",
+      "occurred_at": "2026-10-17T03:25:41Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/16d9205b83dacbb16d6cccb375db66aa69da2738",
+      "metadata": {
+        "sha": "16d9205b83dacbb16d6cccb375db66aa69da2738"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a13f337d16ad33b04c1c6668bc160067fac54e30",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(resilience): concurrency-limit 429s fail over without escalating backoff (#16911)",
+      "occurred_at": "2026-10-17T03:25:36Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a13f337d16ad33b04c1c6668bc160067fac54e30",
+      "metadata": {
+        "sha": "a13f337d16ad33b04c1c6668bc160067fac54e30"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:16d87339d3b38eb3c7db86bcfd4ef8761bee573a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(dev): typecheck-touched.sh and a concurrency-safe new-worktree.sh (#16905)",
+      "occurred_at": "2026-10-17T02:58:24Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/16d87339d3b38eb3c7db86bcfd4ef8761bee573a",
+      "metadata": {
+        "sha": "16d87339d3b38eb3c7db86bcfd4ef8761bee573a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:07f782613a25e9e19f76716b63e744bbc58106a7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "refactor(sse): extract request guards, failure handling and post-translation finalize out of chatCore (slice 2) (#16901)",
+      "occurred_at": "2026-10-17T02:58:13Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/07f782613a25e9e19f76716b63e744bbc58106a7",
+      "metadata": {
+        "sha": "07f782613a25e9e19f76716b63e744bbc58106a7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:316358d5021325448b4f4b66780205acf968336f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(security): require an operator credential to restore a backup (#16899)",
+      "occurred_at": "2026-10-17T02:58:03Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/316358d5021325448b4f4b66780205acf968336f",
+      "metadata": {
+        "sha": "316358d5021325448b4f4b66780205acf968336f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f25544ea680b29863049627852bedb96ea4a69b9",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(db): store gateway API keys encrypted at rest and authenticate by hash only (#16898)",
+      "occurred_at": "2026-10-17T02:57:51Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f25544ea680b29863049627852bedb96ea4a69b9",
+      "metadata": {
+        "sha": "f25544ea680b29863049627852bedb96ea4a69b9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:fd20c882254dd52aaa457193dc7d0baa691c07d2",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(providers): Baseten opt-in thinking via chat_template_args and per-model effort clamp (#16879)",
+      "occurred_at": "2026-10-17T02:57:40Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/fd20c882254dd52aaa457193dc7d0baa691c07d2",
+      "metadata": {
+        "sha": "fd20c882254dd52aaa457193dc7d0baa691c07d2"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:bdc64e66dadf106407f384ac443bec40d7f93189",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(video): list the Vertex Veo 3.1 / 3.1 Fast GA model ids (#16894)",
+      "occurred_at": "2026-10-17T02:57:30Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/bdc64e66dadf106407f384ac443bec40d7f93189",
+      "metadata": {
+        "sha": "bdc64e66dadf106407f384ac443bec40d7f93189"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:b155ee1bbda45ffefda04b7c43585d745950eacf",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): console log follows the tail only while the reader is at it (#16891)",
+      "occurred_at": "2026-10-17T02:57:19Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/b155ee1bbda45ffefda04b7c43585d745950eacf",
+      "metadata": {
+        "sha": "b155ee1bbda45ffefda04b7c43585d745950eacf"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:cf4180392aaa714a4689b6383a21c8954053030e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(dashboard): per-connection decode speed (tok/s, TTFT) on quota cards (#16920)",
+      "occurred_at": "2026-10-17T02:57:08Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/cf4180392aaa714a4689b6383a21c8954053030e",
+      "metadata": {
+        "sha": "cf4180392aaa714a4689b6383a21c8954053030e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:6f793088a4460c1392afbe5f276a59cac679d5ce",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(cli): omniroute setup-zed — Zed OpenAI-compatible provider + catalog card (#16919)",
+      "occurred_at": "2026-10-17T02:56:53Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/6f793088a4460c1392afbe5f276a59cac679d5ce",
+      "metadata": {
+        "sha": "6f793088a4460c1392afbe5f276a59cac679d5ce"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:b01e5071b2de9c1aee5ac67f88e043d4ecedabf9",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(usage): show the Codex Luna Reserve quota rows (#16915)",
+      "occurred_at": "2026-10-17T02:56:42Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/b01e5071b2de9c1aee5ac67f88e043d4ecedabf9",
+      "metadata": {
+        "sha": "b01e5071b2de9c1aee5ac67f88e043d4ecedabf9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ac7435a40ea2b5b13cbd7ed1bef90b720eebac0d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(models): list Gemini 4 Argon on the Gemini API provider and price it (#16913)",
+      "occurred_at": "2026-10-17T02:56:32Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ac7435a40ea2b5b13cbd7ed1bef90b720eebac0d",
+      "metadata": {
+        "sha": "ac7435a40ea2b5b13cbd7ed1bef90b720eebac0d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:829875241192a98f6b4bf6404492218e3d707ca8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): flag DeepSeek API Flash models as vision-capable (#16908)",
+      "occurred_at": "2026-10-17T02:56:22Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/829875241192a98f6b4bf6404492218e3d707ca8",
+      "metadata": {
+        "sha": "829875241192a98f6b4bf6404492218e3d707ca8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d8b28db843c244c635bb0c670cf67ed13eeabb8f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): skip output-style prompts on turns that carry media (#16906)",
+      "occurred_at": "2026-10-17T02:56:12Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d8b28db843c244c635bb0c670cf67ed13eeabb8f",
+      "metadata": {
+        "sha": "d8b28db843c244c635bb0c670cf67ed13eeabb8f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f08ad37b31a67b749c1083ff7c8f8aec9c5081f3",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(codex): count a quota auto-ping only after a completed Responses event (#16892)",
+      "occurred_at": "2026-10-17T02:56:00Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f08ad37b31a67b749c1083ff7c8f8aec9c5081f3",
+      "metadata": {
+        "sha": "f08ad37b31a67b749c1083ff7c8f8aec9c5081f3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0823c28ca306ab33cc4d72d4d9b09776acf9e818",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(translator): qualify namespaced Responses tool_choice to the flattened tool name (#16917)",
+      "occurred_at": "2026-10-17T02:55:50Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0823c28ca306ab33cc4d72d4d9b09776acf9e818",
+      "metadata": {
+        "sha": "0823c28ca306ab33cc4d72d4d9b09776acf9e818"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:8d6942873f74ad0a8ffe2fed3bdcf5942ae0c67d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(usage): report Command Code cache-write tokens (#16914)",
+      "occurred_at": "2026-10-17T02:55:39Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/8d6942873f74ad0a8ffe2fed3bdcf5942ae0c67d",
+      "metadata": {
+        "sha": "8d6942873f74ad0a8ffe2fed3bdcf5942ae0c67d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e1920cdd376dcc64d8e7bffec34006dbc9bf8082",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(translator): honor response.done terminal status on Responses→Chat streams (#16909)",
+      "occurred_at": "2026-10-17T02:55:27Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e1920cdd376dcc64d8e7bffec34006dbc9bf8082",
+      "metadata": {
+        "sha": "e1920cdd376dcc64d8e7bffec34006dbc9bf8082"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a20f8212a6d4fea7b537f42f42324db45db991a4",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(skills): regenerate omni-providers and omni-inference endpoint references (base-red #15306) (#16890)",
+      "occurred_at": "2026-10-17T02:55:14Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a20f8212a6d4fea7b537f42f42324db45db991a4",
+      "metadata": {
+        "sha": "a20f8212a6d4fea7b537f42f42324db45db991a4"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:6a17d53788e9c983029e7f0a5e5b43d2fc42c97d",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3389 from ImranR98/dev",
+      "occurred_at": "2026-10-17T02:11:32Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/6a17d53788e9c983029e7f0a5e5b43d2fc42c97d",
+      "metadata": {
+        "sha": "6a17d53788e9c983029e7f0a5e5b43d2fc42c97d"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:317d269a1396a05985fc1899e3c79383bb461259",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge remote-tracking branch 'origin/main' into dev",
+      "occurred_at": "2026-10-17T02:07:11Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/317d269a1396a05985fc1899e3c79383bb461259",
+      "metadata": {
+        "sha": "317d269a1396a05985fc1899e3c79383bb461259"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:790fabb9c100ca524f5b2345250f5c471bfdde27",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Standardize section headers, spacing, padding and radii",
+      "occurred_at": "2026-10-17T02:00:02Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/790fabb9c100ca524f5b2345250f5c471bfdde27",
+      "metadata": {
+        "sha": "790fabb9c100ca524f5b2345250f5c471bfdde27"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:821d5c6996ac83b6f7c25046674827213dbccf52",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Drop the redundant view-details suffix from the update-health link",
+      "occurred_at": "2026-10-17T01:51:38Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/821d5c6996ac83b6f7c25046674827213dbccf52",
+      "metadata": {
+        "sha": "821d5c6996ac83b6f7c25046674827213dbccf52"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:23e9b8ea626dcf10c64626a50ff4e0e4bed5a84a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add sections to app options and focus them from Update health",
+      "occurred_at": "2026-10-17T01:39:58Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/23e9b8ea626dcf10c64626a50ff4e0e4bed5a84a",
+      "metadata": {
+        "sha": "23e9b8ea626dcf10c64626a50ff4e0e4bed5a84a"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e67e258cfca50dddebc28802d753fe7372435f16",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Clarify update-health wording and fix its heuristics",
+      "occurred_at": "2026-10-17T01:32:08Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e67e258cfca50dddebc28802d753fe7372435f16",
+      "metadata": {
+        "sha": "e67e258cfca50dddebc28802d753fe7372435f16"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:76e905b15f07a9673a5da95bf64f28e95b24f2ea",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): refresh Antigravity and AGY models (#12608)",
+      "occurred_at": "2026-10-17T01:31:13Z",
+      "actor": "backryun",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/76e905b15f07a9673a5da95bf64f28e95b24f2ea",
+      "metadata": {
+        "sha": "76e905b15f07a9673a5da95bf64f28e95b24f2ea"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:5a379111b2f252dac0cc95acdaf1ac2c790e0dbc",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Rename the possibly-broken feature to \"update health\"",
+      "occurred_at": "2026-10-17T01:28:24Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/5a379111b2f252dac0cc95acdaf1ac2c790e0dbc",
+      "metadata": {
+        "sha": "5a379111b2f252dac0cc95acdaf1ac2c790e0dbc"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:bbc36fd6809bd2c69b1f2fe3ceffc3f78219591a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Say app config instead of source on the Possibly broken link (#1753)",
+      "occurred_at": "2026-10-17T01:00:02Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/bbc36fd6809bd2c69b1f2fe3ceffc3f78219591a",
+      "metadata": {
+        "sha": "bbc36fd6809bd2c69b1f2fe3ceffc3f78219591a"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:02c21a6379f484b3643285b39767ac4e638e1b40",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Match Possibly broken rows to the main app list style (#1753)",
+      "occurred_at": "2026-10-17T00:57:56Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/02c21a6379f484b3643285b39767ac4e638e1b40",
+      "metadata": {
+        "sha": "02c21a6379f484b3643285b39767ac4e638e1b40"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:32130fca348767f97bdd976ce4c5db876675125a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(usage): record image generation/edit usage per API key and connection (#14619)",
+      "occurred_at": "2026-10-17T00:57:30Z",
+      "actor": "小妍儿 ✨",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/32130fca348767f97bdd976ce4c5db876675125a",
+      "metadata": {
+        "sha": "32130fca348767f97bdd976ce4c5db876675125a"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:9d586ade9b5b2f2948ed0ec1329da1e75e3d4e75",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Surface possibly-broken sources in the UI (#1753)",
+      "occurred_at": "2026-10-17T00:53:06Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/9d586ade9b5b2f2948ed0ec1329da1e75e3d4e75",
+      "metadata": {
+        "sha": "9d586ade9b5b2f2948ed0ec1329da1e75e3d4e75"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:73ae198b7ee43c5bbdb6c1577cd1f7e978820e4f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): accumulate tool-call name deltas and resolve declared names leaf-aware (#16106)",
+      "occurred_at": "2026-10-17T00:41:45Z",
+      "actor": "Alp",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/73ae198b7ee43c5bbdb6c1577cd1f7e978820e4f",
+      "metadata": {
+        "sha": "73ae198b7ee43c5bbdb6c1577cd1f7e978820e4f"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:ccd3e026fee1204b77d97ce34296879b1bca046e",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Track source health signals for possibly-broken detection",
+      "occurred_at": "2026-10-17T00:33:20Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/ccd3e026fee1204b77d97ce34296879b1bca046e",
+      "metadata": {
+        "sha": "ccd3e026fee1204b77d97ce34296879b1bca046e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a504993ba893d59cd1f644843dc7993962d45958",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "[needs-vps] fix(dashboard): clarify sidebar hierarchy and navigation (#12869)",
+      "occurred_at": "2026-10-17T00:25:59Z",
+      "actor": "Yuri Gui",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a504993ba893d59cd1f644843dc7993962d45958",
+      "metadata": {
+        "sha": "a504993ba893d59cd1f644843dc7993962d45958"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:edd3e51aac1f1dd938012fb092201eea6a4fa311",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Filter F-Droid APKs by device architecture using page nativecode (#2529, #779)",
+      "occurred_at": "2026-10-17T00:12:46Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/edd3e51aac1f1dd938012fb092201eea6a4fa311",
+      "metadata": {
+        "sha": "edd3e51aac1f1dd938012fb092201eea6a4fa311"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:366589e7574bfc1b64c9540c450c754388f5f88f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(guardrails): apply API-key routing policy to the audio and video bridges (#16492)",
+      "occurred_at": "2026-10-16T23:53:34Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/366589e7574bfc1b64c9540c450c754388f5f88f",
+      "metadata": {
+        "sha": "366589e7574bfc1b64c9540c450c754388f5f88f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a7e534408d2ab7b2072a184ce0beed9e4384e419",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(resilience): lock the model on a 401 that names it as unsupported, not the connection (#16380) (#16388)",
+      "occurred_at": "2026-10-16T23:33:11Z",
+      "actor": "skygunner",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a7e534408d2ab7b2072a184ce0beed9e4384e419",
+      "metadata": {
+        "sha": "a7e534408d2ab7b2072a184ce0beed9e4384e419"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:5a3775d3f3600158f925acb1bfd4930c89c87774",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Merge pull request #3388 from ImranR98/dev",
+      "occurred_at": "2026-10-16T23:23:10Z",
+      "actor": "Imran R.",
+      "url": "https://github.com/michaelkage/VibeStore/commit/5a3775d3f3600158f925acb1bfd4930c89c87774",
+      "metadata": {
+        "sha": "5a3775d3f3600158f925acb1bfd4930c89c87774"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:1b5974d7b475b95ca629a44134b3f300e11c0b1a",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Hide the Downloads export rows on Android 9 and older",
+      "occurred_at": "2026-10-16T23:20:52Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/1b5974d7b475b95ca629a44134b3f300e11c0b1a",
+      "metadata": {
+        "sha": "1b5974d7b475b95ca629a44134b3f300e11c0b1a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0c294a00f897489bba45a04f2c2b45097c1ca954",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(codex): select accounts by their synced model inventory (#15133)",
+      "occurred_at": "2026-10-16T23:14:51Z",
+      "actor": "Jan Leon",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0c294a00f897489bba45a04f2c2b45097c1ca954",
+      "metadata": {
+        "sha": "0c294a00f897489bba45a04f2c2b45097c1ca954"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e1f46dc6cd926f6ae3f1e0ca3c404de9f4c88ed0",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Make TV first-class: focus every page and add Downloads exports",
+      "occurred_at": "2026-10-16T23:14:22Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e1f46dc6cd926f6ae3f1e0ca3c404de9f4c88ed0",
+      "metadata": {
+        "sha": "e1f46dc6cd926f6ae3f1e0ca3c404de9f4c88ed0"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 4,
+    "failures": []
+  }
+}
