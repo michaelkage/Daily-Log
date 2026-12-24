@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:35:17.711Z",
+  "generated_at": "2026-12-24T19:25:06.344Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-10-17T23:00:00.000Z",
     "until": "2026-10-18T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 212,
+  "total_events": 213,
   "events": [
     {
       "id": "michaelkage/OmniRoute:commit:20d9b0403e4056ec16445661e38706f7f5b4d255",
@@ -1406,11 +1406,24 @@
       "repository": "michaelkage/VibeStore",
       "owner": "michaelkage",
       "title": "Use a dark launch theme on Android TV (#281)",
-      "occurred_at": "2026-10-18T07:46:44Z",
+      "occurred_at": "2026-10-18T08:26:53Z",
       "actor": "Mohit Ghune",
       "url": "https://github.com/michaelkage/VibeStore/commit/8c1000de3e2b6667e585420f8a5a056958fd7c49",
       "metadata": {
         "sha": "8c1000de3e2b6667e585420f8a5a056958fd7c49"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:4cc4604a30c5b93bcfc31c3b0ba4b284a6c4e056",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add a global version trimming regex setting (#3368)",
+      "occurred_at": "2026-10-18T07:18:24Z",
+      "actor": "christophybarth",
+      "url": "https://github.com/michaelkage/VibeStore/commit/4cc4604a30c5b93bcfc31c3b0ba4b284a6c4e056",
+      "metadata": {
+        "sha": "4cc4604a30c5b93bcfc31c3b0ba4b284a6c4e056"
       }
     },
     {
@@ -1674,6 +1687,19 @@
       }
     },
     {
+      "id": "michaelkage/VibeStore:commit:096af93245164136171e2e475a32fe564f5dc553",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Keep marked-updated versions across incomplete package loads (#3215)",
+      "occurred_at": "2026-10-18T06:00:00Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/096af93245164136171e2e475a32fe564f5dc553",
+      "metadata": {
+        "sha": "096af93245164136171e2e475a32fe564f5dc553"
+      }
+    },
+    {
       "id": "michaelkage/VibeStore:commit:88696b28ad4d04bf117afd14a71a3da5a50f6721",
       "type": "commit",
       "repository": "michaelkage/VibeStore",
@@ -1684,19 +1710,6 @@
       "url": "https://github.com/michaelkage/VibeStore/commit/88696b28ad4d04bf117afd14a71a3da5a50f6721",
       "metadata": {
         "sha": "88696b28ad4d04bf117afd14a71a3da5a50f6721"
-      }
-    },
-    {
-      "id": "michaelkage/VibeStore:commit:096af93245164136171e2e475a32fe564f5dc553",
-      "type": "commit",
-      "repository": "michaelkage/VibeStore",
-      "owner": "michaelkage",
-      "title": "Keep marked-updated versions across incomplete package loads (#3215)",
-      "occurred_at": "2026-10-18T05:44:45Z",
-      "actor": "ImranR",
-      "url": "https://github.com/michaelkage/VibeStore/commit/096af93245164136171e2e475a32fe564f5dc553",
-      "metadata": {
-        "sha": "096af93245164136171e2e475a32fe564f5dc553"
       }
     },
     {
@@ -2004,7 +2017,7 @@
       "repository": "michaelkage/VibeStore",
       "owner": "michaelkage",
       "title": "Add an optional Galaxy Store installation source for Samsung apps",
-      "occurred_at": "2026-10-18T04:33:42Z",
+      "occurred_at": "2026-10-18T04:34:26Z",
       "actor": "JOEY",
       "url": "https://github.com/michaelkage/VibeStore/commit/a652ee0819e131acdecf2b0ef91cb2954a7a0c9e",
       "metadata": {
