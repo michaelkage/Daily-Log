@@ -189,3 +189,32 @@ test("project lifecycle requires five complete weeks and ignores partial periods
   assert.equal(result.periods_available, 4);
   assert.throws(() => buildProjectLifecycle(null, []), /must be arrays/);
 });
+
+test("portfolio focus reports project breadth, new activity and concentration shifts", () => {
+  const weeks = [
+    { start: "2026-11-02", end: "2026-11-08", count: 20, complete: true },
+    { start: "2026-11-09", end: "2026-11-15", count: 20, complete: true },
+    { start: "2026-11-16", end: "2026-11-22", count: 20, complete: true },
+    { start: "2026-11-23", end: "2026-11-29", count: 20, complete: true },
+  ];
+  const project = (repository, counts) => ({
+    repository,
+    periods: weeks.map((period, index) => ({ ...period, count: counts[index] })),
+  });
+  const result = buildPortfolioFocus([
+    project("owner/steady", [5, 5, 5, 5]),
+    project("owner/cooling", [5, 5, 0, 0]),
+    project("owner/new", [0, 0, 5, 5]),
+    project("owner/quiet", [0, 0, 0, 0]),
+  ], weeks);
+  assert.equal(result.portfolio.previous_active_repositories, 2);
+  assert.equal(result.portfolio.current_active_repositories, 2);
+  assert.deepEqual(result.portfolio.newly_active_repositories, ["owner/new"]);
+  assert.deepEqual(result.portfolio.inactive_repositories, ["owner/cooling"]);
+  assert.equal(result.portfolio.top_three_share_previous_percent, 100);
+  assert.equal(result.portfolio.top_three_share_current_percent, 100);
+  assert.equal(result.portfolio.top_three_share_change_points, 0);
+  assert.equal(result.portfolio.concentration_previous, 0.5);
+  assert.equal(result.portfolio.concentration_current, 0.5);
+});
+
