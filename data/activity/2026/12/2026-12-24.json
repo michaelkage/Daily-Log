@@ -1,14 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:30:55.676Z",
+  "generated_at": "2026-12-24T14:32:21.919Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-23T23:00:00.000Z",
-    "until": "2026-12-24T14:30:52.836Z",
+    "until": "2026-12-24T14:32:19.375Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 105,
+  "total_events": 107,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(backfill): correct regex and newline escaping",
+      "occurred_at": "2026-12-24T14:32:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e",
+      "metadata": {
+        "sha": "913f06c4bf7ad8152b6a70a6a3a5c49f10770f8e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf(backfill): collect the historical range once per repository",
+      "occurred_at": "2026-12-24T14:32:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462",
+      "metadata": {
+        "sha": "37ba0d25dc6b187e54ceda3d1bfb2164fcc0c462"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:aa1da8ae22e28c8584350b8e56d4468150a88a59",
       "type": "commit",
