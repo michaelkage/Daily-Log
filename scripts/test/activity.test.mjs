@@ -64,6 +64,9 @@ test("captures PR, issue and release activity even when there are no commits", a
   assert.equal(result.issues.length, 1);
   assert.equal(result.issues[0].action, "Opened");
   assert.equal(result.releases.length, 1);
+  assert.equal(result.releases[0].tagName, "v1.2.0");
+  assert.equal(result.releases[0].publishedAt, "2026-12-16T14:00:00.000Z");
+  assert.equal(result.releases[0].author, null);
   assert.ok(calls.some((path) => path.includes("/issues?")));
 });
 
