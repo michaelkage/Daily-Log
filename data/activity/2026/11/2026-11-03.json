@@ -1,14 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:36:00.060Z",
+  "generated_at": "2026-12-24T19:25:48.174Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-11-02T23:00:00.000Z",
     "until": "2026-11-03T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 372,
+  "total_events": 435,
   "events": [
+    {
+      "id": "michaelkage/ForgeOS:commit:e4b71068f6ee045ff30e4865a8d82f4047eb78ea",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Fork hardware/broadcom/wlan",
+      "occurred_at": "2026-11-03T22:50:50Z",
+      "actor": "Nolen Johnson",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/e4b71068f6ee045ff30e4865a8d82f4047eb78ea",
+      "metadata": {
+        "sha": "e4b71068f6ee045ff30e4865a8d82f4047eb78ea"
+      }
+    },
     {
       "id": "michaelkage/OmniPocket:commit:924c537f3806598cd26afcafc4d4ad08c31a50f0",
       "type": "commit",
@@ -153,7 +166,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:89:2026-11-03T19:23:51Z",
+      "id": "michaelkage/campus-plug67:pull_request:35056697059",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -687,6 +700,32 @@
       }
     },
     {
+      "id": "michaelkage/ForgeOS:commit:066d774032bb08744adbadef7beded94e90a5899",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Fork system/gsid for 2026-11 ASB",
+      "occurred_at": "2026-11-03T17:52:42Z",
+      "actor": "Michael Bestas",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/066d774032bb08744adbadef7beded94e90a5899",
+      "metadata": {
+        "sha": "066d774032bb08744adbadef7beded94e90a5899"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:3519ee5925518d7b021de60671ce9a63ef185c6d",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Forks for 2026-11 ASB",
+      "occurred_at": "2026-11-03T17:52:24Z",
+      "actor": "Nolen Johnson",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/3519ee5925518d7b021de60671ce9a63ef185c6d",
+      "metadata": {
+        "sha": "3519ee5925518d7b021de60671ce9a63ef185c6d"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:3aea124f6e3183af505c04ae97963d88a545c3e8",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -765,7 +804,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:88:2026-11-03T17:34:33Z",
+      "id": "michaelkage/campus-plug67:pull_request:35047472751",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1182,7 +1221,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:87:2026-11-03T15:51:08Z",
+      "id": "michaelkage/campus-plug67:pull_request:35037415064",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1625,7 +1664,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:86:2026-11-03T15:25:22Z",
+      "id": "michaelkage/campus-plug67:pull_request:35034768620",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2029,6 +2068,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:35033013582",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Connect and harden the Campus Wallet escrow journey",
+      "occurred_at": "2026-11-03T15:08:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/86",
+      "metadata": {
+        "number": 86,
+        "action": "Renamed"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:fc975ed00af3b1477b12a88a5f3f3ce34f19517d",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -2120,20 +2173,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:85:2026-11-03T12:17:23Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Reconcile legacy Campus Wallet transaction lifecycle metadata",
-      "occurred_at": "2026-11-03T12:17:23Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/85",
-      "metadata": {
-        "number": 85,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:74da636335ab8a8e5f3aefc269e1aec6ba4c46e5",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2147,7 +2186,21 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:84:2026-11-03T12:15:37Z",
+      "id": "michaelkage/campus-plug67:pull_request:35016482773",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile legacy Campus Wallet transaction lifecycle metadata",
+      "occurred_at": "2026-11-03T12:17:22Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/85",
+      "metadata": {
+        "number": 85,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:35016334038",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2174,7 +2227,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:83:2026-11-03T12:13:40Z",
+      "id": "michaelkage/campus-plug67:pull_request:35016168808",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2253,20 +2306,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:82:2026-11-03T12:10:35Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Fix Campus Wallet escrow release authorization",
-      "occurred_at": "2026-11-03T12:10:35Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/82",
-      "metadata": {
-        "number": 82,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:f36811fb4f7915e1637843ce240b5d2a1e8fb94b",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2277,6 +2316,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/f36811fb4f7915e1637843ce240b5d2a1e8fb94b",
       "metadata": {
         "sha": "f36811fb4f7915e1637843ce240b5d2a1e8fb94b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:35015910745",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix Campus Wallet escrow release authorization",
+      "occurred_at": "2026-11-03T12:10:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/82",
+      "metadata": {
+        "number": 82,
+        "action": "Merged"
       }
     },
     {
@@ -2410,17 +2463,30 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:81:2026-11-03T11:51:52Z",
+      "id": "michaelkage/OmniLauncher:pull_request:35014617725",
       "type": "pull_request",
+      "repository": "michaelkage/OmniLauncher",
+      "owner": "michaelkage",
+      "title": "Build Omni's declarative launcher engine and optional access layer",
+      "occurred_at": "2026-11-03T11:55:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniLauncher/pull/1",
+      "metadata": {
+        "number": 1,
+        "action": "Renamed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5fd07bf865a2f738f6db2996586b431b441b69e2",
+      "type": "commit",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "Protect private profile data behind owner-only access",
-      "occurred_at": "2026-11-03T11:51:52Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/81",
+      "title": "fix: remove stale username field from public profile UI",
+      "occurred_at": "2026-11-03T11:51:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5fd07bf865a2f738f6db2996586b431b441b69e2",
       "metadata": {
-        "number": 81,
-        "action": "Updated"
+        "sha": "5fd07bf865a2f738f6db2996586b431b441b69e2"
       }
     },
     {
@@ -2476,6 +2542,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:18d834d08ed2e8353c7379e8f0899dca14867fb4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs: record private profile access boundary and PostGIS status",
+      "occurred_at": "2026-11-03T11:48:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/18d834d08ed2e8353c7379e8f0899dca14867fb4",
+      "metadata": {
+        "sha": "18d834d08ed2e8353c7379e8f0899dca14867fb4"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:883482782562a6f58cf1ad53658efbc1053f357f",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -2499,6 +2578,149 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/d4c612230573ef4544b25e0645de968b5b61e7a2",
       "metadata": {
         "sha": "d4c612230573ef4544b25e0645de968b5b61e7a2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:defa04ef1814ebf663b1dba1c95351f22e81e9d6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test: correct profile projection regression assertions",
+      "occurred_at": "2026-11-03T11:48:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/defa04ef1814ebf663b1dba1c95351f22e81e9d6",
+      "metadata": {
+        "sha": "defa04ef1814ebf663b1dba1c95351f22e81e9d6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c35fb8386b7d8a18c1035c6b8ec83f38e01df8b5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test: enforce private profile and public projection boundary",
+      "occurred_at": "2026-11-03T11:48:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c35fb8386b7d8a18c1035c6b8ec83f38e01df8b5",
+      "metadata": {
+        "sha": "c35fb8386b7d8a18c1035c6b8ec83f38e01df8b5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:df6b89b28971430e42ba7248f1935eb41aff906d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types: repair schema separator and export public profile row",
+      "occurred_at": "2026-11-03T11:47:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/df6b89b28971430e42ba7248f1935eb41aff906d",
+      "metadata": {
+        "sha": "df6b89b28971430e42ba7248f1935eb41aff906d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c22b640dbb6503ff8f535edb258cdb9575a205d6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types: add safe public profile view",
+      "occurred_at": "2026-11-03T11:47:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c22b640dbb6503ff8f535edb258cdb9575a205d6",
+      "metadata": {
+        "sha": "c22b640dbb6503ff8f535edb258cdb9575a205d6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fa7faf7c0157d0e2f25cfd3ef840dce2b075e394",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: resolve passkey accounts server-side",
+      "occurred_at": "2026-11-03T11:47:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fa7faf7c0157d0e2f25cfd3ef840dce2b075e394",
+      "metadata": {
+        "sha": "fa7faf7c0157d0e2f25cfd3ef840dce2b075e394"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bf37102035b538b0787faf21c4c6d32a116cdbcb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: route public profile reads through safe projection",
+      "occurred_at": "2026-11-03T11:47:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bf37102035b538b0787faf21c4c6d32a116cdbcb",
+      "metadata": {
+        "sha": "bf37102035b538b0787faf21c4c6d32a116cdbcb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2f2d4502a4fed991441e2c4f57fb60b2ae5aee98",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: route public profile reads through safe projection",
+      "occurred_at": "2026-11-03T11:47:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2f2d4502a4fed991441e2c4f57fb60b2ae5aee98",
+      "metadata": {
+        "sha": "2f2d4502a4fed991441e2c4f57fb60b2ae5aee98"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2f6e3aa53c598513b02b35ed8d21dd3021757c95",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: route public profile reads through safe projection",
+      "occurred_at": "2026-11-03T11:47:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2f6e3aa53c598513b02b35ed8d21dd3021757c95",
+      "metadata": {
+        "sha": "2f6e3aa53c598513b02b35ed8d21dd3021757c95"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9af832ed112f6db82aab66f648085e6d1add4143",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: route public profile reads through safe projection",
+      "occurred_at": "2026-11-03T11:47:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9af832ed112f6db82aab66f648085e6d1add4143",
+      "metadata": {
+        "sha": "9af832ed112f6db82aab66f648085e6d1add4143"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fc909c17261b0156cef59c703f2582b40769fa40",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: route public profile reads through safe projection",
+      "occurred_at": "2026-11-03T11:47:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fc909c17261b0156cef59c703f2582b40769fa40",
+      "metadata": {
+        "sha": "fc909c17261b0156cef59c703f2582b40769fa40"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9de69b48c0693d3adcd1a3d15ab166c935f564fa",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: route public profile reads through safe projection",
+      "occurred_at": "2026-11-03T11:47:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9de69b48c0693d3adcd1a3d15ab166c935f564fa",
+      "metadata": {
+        "sha": "9de69b48c0693d3adcd1a3d15ab166c935f564fa"
       }
     },
     {
@@ -2528,7 +2750,20 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:80:2026-11-03T11:38:25Z",
+      "id": "michaelkage/campus-plug67:commit:7a46aee79dcaa800308b44b2dd9dee3c0789a811",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security: separate public and private profile access",
+      "occurred_at": "2026-11-03T11:45:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7a46aee79dcaa800308b44b2dd9dee3c0789a811",
+      "metadata": {
+        "sha": "7a46aee79dcaa800308b44b2dd9dee3c0789a811"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:35013171653",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -2919,31 +3154,472 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:79:2026-11-03T09:58:30Z",
+      "id": "michaelkage/campus-plug67:commit:5bdbbf850f30cb89159fa2a4843768420c8d190a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "perf(referrals): bound private referral projection",
+      "occurred_at": "2026-11-03T09:58:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5bdbbf850f30cb89159fa2a4843768420c8d190a",
+      "metadata": {
+        "sha": "5bdbbf850f30cb89159fa2a4843768420c8d190a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f67f5e467127e28a403133e5c8f9f08ace0bb928",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(security): enforce allowlisted private profile payload",
+      "occurred_at": "2026-11-03T09:56:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f67f5e467127e28a403133e5c8f9f08ace0bb928",
+      "metadata": {
+        "sha": "f67f5e467127e28a403133e5c8f9f08ace0bb928"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e044ee502e82030328bbaefd470e34030f2d7b3a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security(profile): use explicit allowlist for private profile RPC",
+      "occurred_at": "2026-11-03T09:56:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e044ee502e82030328bbaefd470e34030f2d7b3a",
+      "metadata": {
+        "sha": "e044ee502e82030328bbaefd470e34030f2d7b3a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1f06d9067234bd7f2c279d9e52b24dcf34a685c5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(chat): remove legacy username field from public profile display",
+      "occurred_at": "2026-11-03T09:54:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1f06d9067234bd7f2c279d9e52b24dcf34a685c5",
+      "metadata": {
+        "sha": "1f06d9067234bd7f2c279d9e52b24dcf34a685c5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c10dc36bf9a94e5ee8cdc4808933a40857d98c92",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(security): assert public profile projection excludes private fields",
+      "occurred_at": "2026-11-03T09:52:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c10dc36bf9a94e5ee8cdc4808933a40857d98c92",
+      "metadata": {
+        "sha": "c10dc36bf9a94e5ee8cdc4808933a40857d98c92"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:92b2cfbed6a6d0edd200e41631ad07f5ee4c019b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(chat): derive peer initials from public display name",
+      "occurred_at": "2026-11-03T09:52:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/92b2cfbed6a6d0edd200e41631ad07f5ee4c019b",
+      "metadata": {
+        "sha": "92b2cfbed6a6d0edd200e41631ad07f5ee4c019b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1d51152dc1006f01910e606e06309824b1dc8c50",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(domain): use private profile response type",
+      "occurred_at": "2026-11-03T09:52:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1d51152dc1006f01910e606e06309824b1dc8c50",
+      "metadata": {
+        "sha": "1d51152dc1006f01910e606e06309824b1dc8c50"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3cb2f965696183c0edcb9fddb0cfa65581abd8f4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(profile): export scoped profile response type",
+      "occurred_at": "2026-11-03T09:52:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3cb2f965696183c0edcb9fddb0cfa65581abd8f4",
+      "metadata": {
+        "sha": "3cb2f965696183c0edcb9fddb0cfa65581abd8f4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:91ef62d8c7ff088d425d5f7dcbcbf8a73c0bd5eb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(types): mark profile schema imports as type-only",
+      "occurred_at": "2026-11-03T09:51:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/91ef62d8c7ff088d425d5f7dcbcbf8a73c0bd5eb",
+      "metadata": {
+        "sha": "91ef62d8c7ff088d425d5f7dcbcbf8a73c0bd5eb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2e6b2a93aa2c2d867038a03bee0594326ba4904a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(chat): use public profile projection for peer metadata",
+      "occurred_at": "2026-11-03T09:51:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2e6b2a93aa2c2d867038a03bee0594326ba4904a",
+      "metadata": {
+        "sha": "2e6b2a93aa2c2d867038a03bee0594326ba4904a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:35004103577",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
       "title": "security: add safe profile data access paths",
-      "occurred_at": "2026-11-03T09:58:30Z",
+      "occurred_at": "2026-11-03T09:50:36Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/campus-plug67/pull/79",
       "metadata": {
         "number": 79,
-        "action": "Updated"
+        "action": "Renamed"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:78:2026-11-03T09:36:05Z",
-      "type": "pull_request",
+      "id": "michaelkage/campus-plug67:commit:9d18f62b9b98508ae287610ef1e5e8ccbb268ca5",
+      "type": "commit",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "Restore public profile verification with least-privilege RPC",
-      "occurred_at": "2026-11-03T09:36:05Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/78",
+      "title": "test(security): enforce staged profile API cutover",
+      "occurred_at": "2026-11-03T09:50:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9d18f62b9b98508ae287610ef1e5e8ccbb268ca5",
       "metadata": {
-        "number": 78,
-        "action": "Merged"
+        "sha": "9d18f62b9b98508ae287610ef1e5e8ccbb268ca5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:88e1c9ce5f14a3127a43f268cb6032573f767437",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(security): stage profile privilege cutover after frontend rollout",
+      "occurred_at": "2026-11-03T09:50:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/88e1c9ce5f14a3127a43f268cb6032573f767437",
+      "metadata": {
+        "sha": "88e1c9ce5f14a3127a43f268cb6032573f767437"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:680f022e017dd33431805057e4c57b5cf91d5a03",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(types): separate public profile table entry",
+      "occurred_at": "2026-11-03T09:49:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/680f022e017dd33431805057e4c57b5cf91d5a03",
+      "metadata": {
+        "sha": "680f022e017dd33431805057e4c57b5cf91d5a03"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0a501efad77de8e7273b0f2e020984bd8d9ed1d7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(security): avoid changing extension-owned trigger functions",
+      "occurred_at": "2026-11-03T09:48:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0a501efad77de8e7273b0f2e020984bd8d9ed1d7",
+      "metadata": {
+        "sha": "0a501efad77de8e7273b0f2e020984bd8d9ed1d7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:391053575f69bdb314c60d0f2e91d733a5084a8d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(security): tolerate SQL formatting in revoke assertion",
+      "occurred_at": "2026-11-03T09:47:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/391053575f69bdb314c60d0f2e91d733a5084a8d",
+      "metadata": {
+        "sha": "391053575f69bdb314c60d0f2e91d733a5084a8d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e701656a0828ea1076afc80d9378b3af160ee3b9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(security): prevent private profile data regressions",
+      "occurred_at": "2026-11-03T09:46:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e701656a0828ea1076afc80d9378b3af160ee3b9",
+      "metadata": {
+        "sha": "e701656a0828ea1076afc80d9378b3af160ee3b9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a4e54f9d428f8e04fdf4fa125ee3363583d0e23f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(auth): guard private profile identity hydration",
+      "occurred_at": "2026-11-03T09:45:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a4e54f9d428f8e04fdf4fa125ee3363583d0e23f",
+      "metadata": {
+        "sha": "a4e54f9d428f8e04fdf4fa125ee3363583d0e23f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d341645846c123e80da480ad57d71300cb5ca188",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "perf(profile): index public leaderboard projection",
+      "occurred_at": "2026-11-03T09:45:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d341645846c123e80da480ad57d71300cb5ca188",
+      "metadata": {
+        "sha": "d341645846c123e80da480ad57d71300cb5ca188"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fb2182778010fc71f06814a152d2988b89e7de25",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(passkeys): resolve email lookup with server-side admin client",
+      "occurred_at": "2026-11-03T09:44:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fb2182778010fc71f06814a152d2988b89e7de25",
+      "metadata": {
+        "sha": "fb2182778010fc71f06814a152d2988b89e7de25"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:32485fb9d57f3308cf8a98bd7b1cd05a959e16e5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(passkeys): resolve account email inside edge function",
+      "occurred_at": "2026-11-03T09:44:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/32485fb9d57f3308cf8a98bd7b1cd05a959e16e5",
+      "metadata": {
+        "sha": "32485fb9d57f3308cf8a98bd7b1cd05a959e16e5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1fe7249910d749a94715b1fceb5d05172184d6ee",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(referrals): use caller-scoped referral RPC",
+      "occurred_at": "2026-11-03T09:44:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1fe7249910d749a94715b1fceb5d05172184d6ee",
+      "metadata": {
+        "sha": "1fe7249910d749a94715b1fceb5d05172184d6ee"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:aa70144eef68042007460025d0122de2edad61fa",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(profile): keep internal fraud signals out of public trust UI",
+      "occurred_at": "2026-11-03T09:43:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/aa70144eef68042007460025d0122de2edad61fa",
+      "metadata": {
+        "sha": "aa70144eef68042007460025d0122de2edad61fa"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4d71540f85dc5b59fa6fe5f5ad7c327ce91a070a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(profile): keep account email private in public resume export",
+      "occurred_at": "2026-11-03T09:43:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4d71540f85dc5b59fa6fe5f5ad7c327ce91a070a",
+      "metadata": {
+        "sha": "4d71540f85dc5b59fa6fe5f5ad7c327ce91a070a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:35b3a17300e3459d984e4fc9a99139fa99d2913f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(profile): use safe public profile projection",
+      "occurred_at": "2026-11-03T09:43:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/35b3a17300e3459d984e4fc9a99139fa99d2913f",
+      "metadata": {
+        "sha": "35b3a17300e3459d984e4fc9a99139fa99d2913f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f0d5fe1406e711ca389cdd5166ee5ac71e18e5de",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(profile): use safe public profile projection",
+      "occurred_at": "2026-11-03T09:43:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f0d5fe1406e711ca389cdd5166ee5ac71e18e5de",
+      "metadata": {
+        "sha": "f0d5fe1406e711ca389cdd5166ee5ac71e18e5de"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:949fc2d35f599562b9fc524584feaa6e6ffed9d2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(profile): use safe public profile projection",
+      "occurred_at": "2026-11-03T09:43:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/949fc2d35f599562b9fc524584feaa6e6ffed9d2",
+      "metadata": {
+        "sha": "949fc2d35f599562b9fc524584feaa6e6ffed9d2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e5d58e0b0ea568f48116bf3ce5d8776caa652d5d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(profile): use public profile projection for public reads",
+      "occurred_at": "2026-11-03T09:43:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e5d58e0b0ea568f48116bf3ce5d8776caa652d5d",
+      "metadata": {
+        "sha": "e5d58e0b0ea568f48116bf3ce5d8776caa652d5d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e30ea9748b43d2a5c3b4ee44a35191d60bc67915",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(escrow): read buyer balance through scoped RPC",
+      "occurred_at": "2026-11-03T09:43:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e30ea9748b43d2a5c3b4ee44a35191d60bc67915",
+      "metadata": {
+        "sha": "e30ea9748b43d2a5c3b4ee44a35191d60bc67915"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9a31b3a2ca8608725f5a22ce7f05377f7b80e1be",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(wallet): read private balance through scoped RPC",
+      "occurred_at": "2026-11-03T09:42:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9a31b3a2ca8608725f5a22ce7f05377f7b80e1be",
+      "metadata": {
+        "sha": "9a31b3a2ca8608725f5a22ce7f05377f7b80e1be"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3c886326df8fde3db9293961e333fdc3beb65956",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(wallet): load own profile through scoped RPC",
+      "occurred_at": "2026-11-03T09:42:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3c886326df8fde3db9293961e333fdc3beb65956",
+      "metadata": {
+        "sha": "3c886326df8fde3db9293961e333fdc3beb65956"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ac138e4c5417ab43970149e95b81a3abf2f2c42e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(theme): read private preference through profile RPC",
+      "occurred_at": "2026-11-03T09:42:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ac138e4c5417ab43970149e95b81a3abf2f2c42e",
+      "metadata": {
+        "sha": "ac138e4c5417ab43970149e95b81a3abf2f2c42e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a9f90ba8c300262bf94a69752f02bae5122dc91f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(auth): load private profile through scoped RPC",
+      "occurred_at": "2026-11-03T09:42:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a9f90ba8c300262bf94a69752f02bae5122dc91f",
+      "metadata": {
+        "sha": "a9f90ba8c300262bf94a69752f02bae5122dc91f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:74444425c8ccbb25f6986f0859112463c4d1cd8b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(supabase): add private profile RPC contracts",
+      "occurred_at": "2026-11-03T09:41:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/74444425c8ccbb25f6986f0859112463c4d1cd8b",
+      "metadata": {
+        "sha": "74444425c8ccbb25f6986f0859112463c4d1cd8b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dae6f90642b9602140cee39f453bca3e8bf3b49e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "types(profile): add safe public and private profile projections",
+      "occurred_at": "2026-11-03T09:41:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dae6f90642b9602140cee39f453bca3e8bf3b49e",
+      "metadata": {
+        "sha": "dae6f90642b9602140cee39f453bca3e8bf3b49e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:83d58b24395051d80a90b7898b10e0ec6d321554",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(security): lock down profile data API",
+      "occurred_at": "2026-11-03T09:40:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/83d58b24395051d80a90b7898b10e0ec6d321554",
+      "metadata": {
+        "sha": "83d58b24395051d80a90b7898b10e0ec6d321554"
       }
     },
     {
@@ -2957,6 +3633,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/c287cf7c8be7b1ae884b529efd62609a705aae6e",
       "metadata": {
         "sha": "c287cf7c8be7b1ae884b529efd62609a705aae6e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:35002888831",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore public profile verification with least-privilege RPC",
+      "occurred_at": "2026-11-03T09:36:04Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/78",
+      "metadata": {
+        "number": 78,
+        "action": "Merged"
       }
     },
     {
@@ -3181,20 +3871,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:77:2026-11-03T09:12:29Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Pin group chat activity trigger search path",
-      "occurred_at": "2026-11-03T09:12:29Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/77",
-      "metadata": {
-        "number": 77,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:ea9a1e8d74af926803bb8404afefca66952ad63d",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -3205,6 +3881,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/ea9a1e8d74af926803bb8404afefca66952ad63d",
       "metadata": {
         "sha": "ea9a1e8d74af926803bb8404afefca66952ad63d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:35000957964",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Pin group chat activity trigger search path",
+      "occurred_at": "2026-11-03T09:12:28Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/77",
+      "metadata": {
+        "number": 77,
+        "action": "Merged"
       }
     },
     {
@@ -3494,19 +4184,6 @@
       }
     },
     {
-      "id": "michaelkage/OmniPocket:commit:0b66328199aa00573a3ab98585917a60242427aa",
-      "type": "commit",
-      "repository": "michaelkage/OmniPocket",
-      "owner": "michaelkage",
-      "title": "Test future-dated transaction summary boundaries",
-      "occurred_at": "2026-11-03T09:01:51Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/OmniPocket/commit/0b66328199aa00573a3ab98585917a60242427aa",
-      "metadata": {
-        "sha": "0b66328199aa00573a3ab98585917a60242427aa"
-      }
-    },
-    {
       "id": "michaelkage/Axiom:commit:377dd6b717cbe0653c07f80c096cf7f890d2f41f",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -3517,6 +4194,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/377dd6b717cbe0653c07f80c096cf7f890d2f41f",
       "metadata": {
         "sha": "377dd6b717cbe0653c07f80c096cf7f890d2f41f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:0b66328199aa00573a3ab98585917a60242427aa",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test future-dated transaction summary boundaries",
+      "occurred_at": "2026-11-03T09:01:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/0b66328199aa00573a3ab98585917a60242427aa",
+      "metadata": {
+        "sha": "0b66328199aa00573a3ab98585917a60242427aa"
       }
     },
     {
@@ -3533,7 +4223,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:76:2026-11-03T09:00:44Z",
+      "id": "michaelkage/campus-plug67:pull_request:35000021729",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -3560,20 +4250,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:75:2026-11-03T08:58:47Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(services): preserve accepted quote state across long histories",
-      "occurred_at": "2026-11-03T08:58:47Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/75",
-      "metadata": {
-        "number": 75,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:be28b1cd4cad7edc1219f5a4b1da811d6c0fab76",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -3584,6 +4260,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/be28b1cd4cad7edc1219f5a4b1da811d6c0fab76",
       "metadata": {
         "sha": "be28b1cd4cad7edc1219f5a4b1da811d6c0fab76"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34999874092",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(services): preserve accepted quote state across long histories",
+      "occurred_at": "2026-11-03T08:58:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/75",
+      "metadata": {
+        "number": 75,
+        "action": "Merged"
       }
     },
     {
@@ -3649,6 +4339,20 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/3103567849aa899f5bcf106060f03f858361932a",
       "metadata": {
         "sha": "3103567849aa899f5bcf106060f03f858361932a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34999392734",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject malformed Mono transaction amounts",
+      "occurred_at": "2026-11-03T08:52:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/28",
+      "metadata": {
+        "number": 28,
+        "action": "Merged"
       }
     },
     {
@@ -3899,6 +4603,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34998855324",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject unknown Mono transaction directions safely",
+      "occurred_at": "2026-11-03T08:45:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/27",
+      "metadata": {
+        "number": 27,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:df71279790ae77be678073ce05ee548a440b2758",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -4055,6 +4773,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34998372905",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Log failed Mono link session status writes",
+      "occurred_at": "2026-11-03T08:38:58Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/26",
+      "metadata": {
+        "number": 26,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:e39f8bf8391e97e9dbd28b4fa5373feab19e1d85",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -4081,7 +4813,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:74:2026-11-03T08:38:39Z",
+      "id": "michaelkage/campus-plug67:pull_request:34998349823",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -4264,6 +4996,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34998105932",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Handle connection lookup errors during Mono link recovery",
+      "occurred_at": "2026-11-03T08:35:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/25",
+      "metadata": {
+        "number": 25,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:b7d7be2db8eb5fa534414421e1dc35cd3e34dbc1",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -4303,6 +5049,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34997872873",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Mark Mono webhook events processed after handling",
+      "occurred_at": "2026-11-03T08:31:59Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/24",
+      "metadata": {
+        "number": 24,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:c83644f705918dc1717dc514a4c67bf6a5b4fb21",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -4313,6 +5073,20 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/c83644f705918dc1717dc514a4c67bf6a5b4fb21",
       "metadata": {
         "sha": "c83644f705918dc1717dc514a4c67bf6a5b4fb21"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34997712404",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Log Mono exchange sync event write failures",
+      "occurred_at": "2026-11-03T08:29:45Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/23",
+      "metadata": {
+        "number": 23,
+        "action": "Merged"
       }
     },
     {
@@ -4433,6 +5207,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34997525652",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject stale Mono webhook link references",
+      "occurred_at": "2026-11-03T08:27:10Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/22",
+      "metadata": {
+        "number": 22,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:6fc3d0c209f3483cb9d6b3e2ff3e5f9e88524ea9",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -4469,6 +5257,20 @@
       "url": "https://github.com/michaelkage/Axiom/commit/62a36e40335ccd734ee05315ece0274c6df57ccb",
       "metadata": {
         "sha": "62a36e40335ccd734ee05315ece0274c6df57ccb"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:pull_request:34997324585",
+      "type": "pull_request",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Preserve corrupted worker task history",
+      "occurred_at": "2026-11-03T08:24:23Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Axiom/pull/3",
+      "metadata": {
+        "number": 3,
+        "action": "Closed"
       }
     },
     {
@@ -4576,6 +5378,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34997194078",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Retry Mono webhooks when bank lookup fails",
+      "occurred_at": "2026-11-03T08:22:35Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/21",
+      "metadata": {
+        "number": 21,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:ce727cb48ec943c2b287ef245f80b59b4e12fc51",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -4586,6 +5402,20 @@
       "url": "https://github.com/michaelkage/OmniPocket/commit/ce727cb48ec943c2b287ef245f80b59b4e12fc51",
       "metadata": {
         "sha": "ce727cb48ec943c2b287ef245f80b59b4e12fc51"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34996090268",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent stale Mono link sessions from reactivating banks",
+      "occurred_at": "2026-11-03T08:07:09Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/20",
+      "metadata": {
+        "number": 20,
+        "action": "Merged"
       }
     },
     {
@@ -4638,6 +5468,20 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/63bbace7d8749240e29e6d98920f3313ec25473b",
       "metadata": {
         "sha": "63bbace7d8749240e29e6d98920f3313ec25473b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34995516240",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent delayed Mono webhooks from reactivating unlinked banks",
+      "occurred_at": "2026-11-03T07:58:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/19",
+      "metadata": {
+        "number": 19,
+        "action": "Merged"
       }
     },
     {
@@ -4846,19 +5690,6 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/c783e2669ea42a0d1f4b4d00be0830e56c6aa6a5",
       "metadata": {
         "sha": "c783e2669ea42a0d1f4b4d00be0830e56c6aa6a5"
-      }
-    },
-    {
-      "id": "michaelkage/ForgeOS:commit:066d774032bb08744adbadef7beded94e90a5899",
-      "type": "commit",
-      "repository": "michaelkage/ForgeOS",
-      "owner": "michaelkage",
-      "title": "manifest: Fork system/gsid for 2026-11 ASB",
-      "occurred_at": "2026-11-03T00:13:28Z",
-      "actor": "Michael Bestas",
-      "url": "https://github.com/michaelkage/ForgeOS/commit/066d774032bb08744adbadef7beded94e90a5899",
-      "metadata": {
-        "sha": "066d774032bb08744adbadef7beded94e90a5899"
       }
     }
   ],
