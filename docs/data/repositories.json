@@ -122651,8 +122651,47 @@
   },
   "michaelkage/Daily-Log": {
     "repository": "michaelkage/Daily-Log",
-    "total_events": 204,
+    "total_events": 207,
     "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:7f987765b7f6bb7b942a9792c280bea95b61dff9",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test: cover cross-snapshot event deduplication",
+        "occurred_at": "2026-12-24T19:17:10Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/7f987765b7f6bb7b942a9792c280bea95b61dff9",
+        "metadata": {
+          "sha": "7f987765b7f6bb7b942a9792c280bea95b61dff9"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:288de3ec4cafdd954777c4518957fd48dd82fdd3",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test: guard against duplicate merge lifecycle events",
+        "occurred_at": "2026-12-24T19:16:58Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/288de3ec4cafdd954777c4518957fd48dd82fdd3",
+        "metadata": {
+          "sha": "288de3ec4cafdd954777c4518957fd48dd82fdd3"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:0b7c46801bca9664ca48994a1000f2ed070fa263",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test: align activity fixtures with event collection",
+        "occurred_at": "2026-12-24T19:16:45Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/0b7c46801bca9664ca48994a1000f2ed070fa263",
+        "metadata": {
+          "sha": "0b7c46801bca9664ca48994a1000f2ed070fa263"
+        }
+      },
       {
         "id": "michaelkage/Daily-Log:commit:96a1886bd14e35d0fd1ddd244c8d49d1b9369fe9",
         "type": "commit",
