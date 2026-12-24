@@ -50,16 +50,19 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
     throw new Error("One or more activity endpoints returned an invalid response.");
   }
 
-  const recentCommits = commits.filter((item) =>
-    !isBotActor(item.author?.login ?? item.commit?.author?.name) &&
-    (inWindow(item.commit?.author?.date) || inWindow(item.commit?.committer?.date))
-  ).map((item) => ({
-    sha: String(item.sha ?? ""),
-    message: String(item.commit?.message ?? "").split("\n")[0].replaceAll("\r", ""),
-    author: item.commit?.author?.name ?? item.author?.login ?? "Unknown",
-    date: item.commit?.author?.date ?? item.commit?.committer?.date ?? "",
-    url: item.html_url ?? "https://github.com/" + fullName + "/commit/" + item.sha,
-  }));
+  const recentCommits = commits.flatMap((item) => {
+    // GitHub's commits endpoint filters by committer date. Use that same timestamp
+    // for window membership and display; author dates can be arbitrarily old/new.
+    const committedAt = item.commit?.committer?.date ?? item.commit?.author?.date ?? "";
+    if (isBotActor(item.author?.login ?? item.commit?.author?.name) || !inWindow(committedAt)) return [];
+    return [{
+      sha: String(item.sha ?? ""),
+      message: String(item.commit?.message ?? "").split("\n")[0].replaceAll("\r", ""),
+      author: item.commit?.author?.name ?? item.author?.login ?? "Unknown",
+      date: committedAt,
+      url: item.html_url ?? "https://github.com/" + fullName + "/commit/" + item.sha,
+    }];
+  });
 
   const recentPulls = pulls.filter((item) => !isBotActor(item.user?.login) && inWindow(item.updated_at)).map((item) => ({
     number: item.number,
