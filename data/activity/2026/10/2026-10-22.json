@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:35:28.649Z",
+  "generated_at": "2026-12-24T19:25:17.570Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-10-21T23:00:00.000Z",
     "until": "2026-10-22T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 197,
+  "total_events": 222,
   "events": [
     {
       "id": "michaelkage/VibeStore:commit:013b58265c4471514dc67b3ae25ed0c5cef80d87",
@@ -54,7 +54,7 @@
       "repository": "michaelkage/VibeStore",
       "owner": "michaelkage",
       "title": "Use embedded Cronet and the Android trust store (#3200) (#3172)",
-      "occurred_at": "2026-10-22T21:17:44Z",
+      "occurred_at": "2026-10-22T21:18:04Z",
       "actor": "ImranR",
       "url": "https://github.com/michaelkage/VibeStore/commit/80bc82f842e55cef4a34ea96f41750dda27e30da",
       "metadata": {
@@ -1414,12 +1414,12 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:3:2026-10-22T16:23:09Z",
+      "id": "michaelkage/campus-plug67:pull_request:33970702516",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
       "title": "Using AI tools",
-      "occurred_at": "2026-10-22T16:23:09Z",
+      "occurred_at": "2026-10-22T16:23:08Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/campus-plug67/pull/3",
       "metadata": {
@@ -1467,6 +1467,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33968964128",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Bump vite from 6.4.3 to 6.4.5 in the npm_and_yarn group across 1 directory",
+      "occurred_at": "2026-10-22T16:04:14Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/35",
+      "metadata": {
+        "number": 35,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:89f53309992cb867a9c6a2bf7d3ccdc396274f61",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1480,7 +1494,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:25:2026-10-22T15:56:25Z",
+      "id": "michaelkage/Life-Itself:pull_request:33968210222",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1572,6 +1586,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33967135648",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Skip secret-dependent smoke jobs for Dependabot PRs",
+      "occurred_at": "2026-10-22T15:45:02Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/41",
+      "metadata": {
+        "number": 41,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:236e6e05920aea3f05ec4730940e1a2d029e2fbb",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -1598,7 +1626,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:24:2026-10-22T15:36:55Z",
+      "id": "michaelkage/Life-Itself:pull_request:33966376521",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1625,7 +1653,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:23:2026-10-22T15:31:36Z",
+      "id": "michaelkage/Life-Itself:pull_request:33965864240",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1678,7 +1706,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:22:2026-10-22T15:15:45Z",
+      "id": "michaelkage/Life-Itself:pull_request:33964253635",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1835,7 +1863,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:21:2026-10-22T14:39:11Z",
+      "id": "michaelkage/Life-Itself:pull_request:33960777855",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1845,6 +1873,20 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/21",
       "metadata": {
         "number": 21,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33960222219",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Retry transient Supabase Edge Function deployment failures",
+      "occurred_at": "2026-10-22T14:33:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/40",
+      "metadata": {
+        "number": 40,
         "action": "Merged"
       }
     },
@@ -1862,7 +1904,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:20:2026-10-22T14:13:36Z",
+      "id": "michaelkage/Life-Itself:pull_request:33958428168",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1889,6 +1931,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33958423771",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Mark wallet escrow listings sold on release",
+      "occurred_at": "2026-10-22T14:13:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/39",
+      "metadata": {
+        "number": 39,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:cb36aeba912b4d5ad33e073111ce350524b54333",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -1902,7 +1958,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:19:2026-10-22T14:01:12Z",
+      "id": "michaelkage/Life-Itself:pull_request:33957250774",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1929,6 +1985,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33955789465",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Point wallet ledger regression at latest escrow migration",
+      "occurred_at": "2026-10-22T13:45:58Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/38",
+      "metadata": {
+        "number": 38,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:0845539b017a58e290cfe927993f889019882e7d",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -1939,6 +2009,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/0845539b017a58e290cfe927993f889019882e7d",
       "metadata": {
         "sha": "0845539b017a58e290cfe927993f889019882e7d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33954127733",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix wallet ledger regression whitespace assumptions",
+      "occurred_at": "2026-10-22T13:28:14Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "Merged"
       }
     },
     {
@@ -1955,7 +2039,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:18:2026-10-22T13:27:40Z",
+      "id": "michaelkage/Life-Itself:pull_request:33954074232",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -1982,6 +2066,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33953794457",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix ListingDetail toast syntax blocking CI",
+      "occurred_at": "2026-10-22T13:24:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:13e870b4da3faca176e4fd22c3a4a2eff97b138c",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -1995,12 +2093,12 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:17:2026-10-22T13:22:18Z",
+      "id": "michaelkage/Life-Itself:pull_request:33953566442",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
       "title": "Let aid stories improve trust and local reputation",
-      "occurred_at": "2026-10-22T13:22:18Z",
+      "occurred_at": "2026-10-22T13:22:17Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Life-Itself/pull/17",
       "metadata": {
@@ -2019,6 +2117,20 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/70c4bc8f9541ec87e9ac2dfff9bba2f337784d55",
       "metadata": {
         "sha": "70c4bc8f9541ec87e9ac2dfff9bba2f337784d55"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33953518845",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Run wallet and payment regression checks in CI",
+      "occurred_at": "2026-10-22T13:21:47Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/34",
+      "metadata": {
+        "number": 34,
+        "action": "Merged"
       }
     },
     {
@@ -2048,6 +2160,34 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33953418255",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Revoke obsolete client wallet funding RPC",
+      "occurred_at": "2026-10-22T13:20:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/33",
+      "metadata": {
+        "number": 33,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33953174341",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fail wallet ledger index migration with duplicate diagnostics",
+      "occurred_at": "2026-10-22T13:18:03Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/32",
+      "metadata": {
+        "number": 32,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:bc51678a4c8b0285418a45c458057750dbf69656",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2058,6 +2198,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/bc51678a4c8b0285418a45c458057750dbf69656",
       "metadata": {
         "sha": "bc51678a4c8b0285418a45c458057750dbf69656"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33952884812",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add read-only wallet ledger integrity audit",
+      "occurred_at": "2026-10-22T13:14:53Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Merged"
       }
     },
     {
@@ -2074,20 +2228,6 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:16:2026-10-22T13:14:44Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Life-Itself",
-      "owner": "michaelkage",
-      "title": "Persist social memories from successful aid",
-      "occurred_at": "2026-10-22T13:14:44Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Life-Itself/pull/16",
-      "metadata": {
-        "number": 16,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/Life-Itself:commit:7492b96efa813240d49da5f53145ebd7a78193ed",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -2098,6 +2238,20 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/7492b96efa813240d49da5f53145ebd7a78193ed",
       "metadata": {
         "sha": "7492b96efa813240d49da5f53145ebd7a78193ed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:33952869360",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist social memories from successful aid",
+      "occurred_at": "2026-10-22T13:14:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Merged"
       }
     },
     {
@@ -2127,6 +2281,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33952581074",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Enforce wallet ledger idempotency",
+      "occurred_at": "2026-10-22T13:11:28Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/30",
+      "metadata": {
+        "number": 30,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:b8a5da3e1d99c313c4d34bb5369d4bb6cb847493",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2137,6 +2305,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/b8a5da3e1d99c313c4d34bb5369d4bb6cb847493",
       "metadata": {
         "sha": "b8a5da3e1d99c313c4d34bb5369d4bb6cb847493"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33952390460",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Isolate wallet escrow settlement",
+      "occurred_at": "2026-10-22T13:09:19Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/29",
+      "metadata": {
+        "number": 29,
+        "action": "Merged"
       }
     },
     {
@@ -2166,6 +2348,34 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33951341999",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden marketplace payment reconciliation",
+      "occurred_at": "2026-10-22T12:58:02Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/28",
+      "metadata": {
+        "number": 28,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33950140348",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Track Paystack refunds independently",
+      "occurred_at": "2026-10-22T12:44:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/27",
+      "metadata": {
+        "number": 27,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:eb54d8c4f81f3f4b50a69a697d3adad86b8c38ff",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2192,7 +2402,21 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:15:2026-10-22T12:27:13Z",
+      "id": "michaelkage/campus-plug67:pull_request:33949964808",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden Paystack webhook signature and refunds",
+      "occurred_at": "2026-10-22T12:42:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/26",
+      "metadata": {
+        "number": 26,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:33948602102",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -2219,20 +2443,6 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:14:2026-10-22T12:16:35Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Life-Itself",
-      "owner": "michaelkage",
-      "title": "Use community reputation when allocating scarce housing",
-      "occurred_at": "2026-10-22T12:16:35Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Life-Itself/pull/14",
-      "metadata": {
-        "number": 14,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/Life-Itself:commit:ce37baece4556049fa037ecc2dcae535de4af369",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -2243,6 +2453,34 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/ce37baece4556049fa037ecc2dcae535de4af369",
       "metadata": {
         "sha": "ce37baece4556049fa037ecc2dcae535de4af369"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:33947684180",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use community reputation when allocating scarce housing",
+      "occurred_at": "2026-10-22T12:16:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33947398706",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Create wallet funding intents before checkout",
+      "occurred_at": "2026-10-22T12:13:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/25",
+      "metadata": {
+        "number": 25,
+        "action": "Merged"
       }
     },
     {
@@ -2259,7 +2497,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:13:2026-10-22T12:11:32Z",
+      "id": "michaelkage/Life-Itself:pull_request:33947264002",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -2286,6 +2524,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33947134859",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reject non-pending service wallet credits",
+      "occurred_at": "2026-10-22T12:09:57Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/24",
+      "metadata": {
+        "number": 24,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:4729ff22c8cd80a9afcf420d29e9a29017606336",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2296,6 +2548,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/4729ff22c8cd80a9afcf420d29e9a29017606336",
       "metadata": {
         "sha": "4729ff22c8cd80a9afcf420d29e9a29017606336"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33946973778",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Bind wallet credits to immutable verified funding intents",
+      "occurred_at": "2026-10-22T12:08:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/23",
+      "metadata": {
+        "number": 23,
+        "action": "Merged"
       }
     },
     {
@@ -2325,7 +2591,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:12:2026-10-22T12:07:07Z",
+      "id": "michaelkage/Life-Itself:pull_request:33946900491",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -2352,6 +2618,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33946273359",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Disable legacy client-callable wallet credit RPC",
+      "occurred_at": "2026-10-22T11:59:21Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/22",
+      "metadata": {
+        "number": 22,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/campus-plug67:commit:96ad4a9b9f2b7f1d47723e6254cc5a9edb1c7fe5",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -2365,7 +2645,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:11:2026-10-22T11:52:47Z",
+      "id": "michaelkage/Life-Itself:pull_request:33945757195",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -2379,7 +2659,7 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:10:2026-10-22T11:52:43Z",
+      "id": "michaelkage/Life-Itself:pull_request:33945752343",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
@@ -2390,6 +2670,20 @@
       "metadata": {
         "number": 10,
         "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33945365984",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reject credits for non-pending wallet funding intents",
+      "occurred_at": "2026-10-22T11:47:45Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/21",
+      "metadata": {
+        "number": 21,
+        "action": "Merged"
       }
     },
     {
@@ -2419,6 +2713,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33944912199",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict legacy wallet and SKU RPC execution",
+      "occurred_at": "2026-10-22T11:41:56Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/20",
+      "metadata": {
+        "number": 20,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:86434e776137022a9cc9fab273ffc820c36c8845",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -2429,6 +2737,20 @@
       "url": "https://github.com/michaelkage/Axiom/commit/86434e776137022a9cc9fab273ffc820c36c8845",
       "metadata": {
         "sha": "86434e776137022a9cc9fab273ffc820c36c8845"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:33944741839",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Run platform integrity regressions in CI",
+      "occurred_at": "2026-10-22T11:39:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/19",
+      "metadata": {
+        "number": 19,
+        "action": "Merged"
       }
     },
     {
@@ -2497,6 +2819,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:33944462779",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict public execution of marketplace escrow RPCs",
+      "occurred_at": "2026-10-22T11:36:02Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:55513c6cc77ccc5585d73031484b0adce8248705",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -2510,7 +2846,21 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:9:2026-10-22T11:33:28Z",
+      "id": "michaelkage/Life-Itself:pull_request:33944271861",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add reputation-driven social ripple and cooperation",
+      "occurred_at": "2026-10-22T11:33:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/10",
+      "metadata": {
+        "number": 10,
+        "action": "Base Ref Changed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:33944265527",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
