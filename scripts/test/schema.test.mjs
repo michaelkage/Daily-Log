@@ -48,6 +48,18 @@ test("retains distinct issue and pull request update events across days", () => 
   assert.equal(result.total_events, 4);
 });
 
+test("deduplicates the same GitHub issue event across overlapping snapshots", () => {
+  const base = { owner: "owner", window: { since: new Date(0), until: new Date(), timezone: "UTC" } };
+  const source = {
+    fullName: "owner/repo",
+    pulls: [{ eventId: "github-event-42", number: 42, title: "Merge feature", createdAt: "2026-12-17T10:00:00Z", actor: "maintainer", action: "Merged", url: "https://github.com/owner/repo/pull/42" }],
+  };
+  const result = normalizeActivity([source, source], base);
+  assert.equal(result.total_events, 1);
+  assert.equal(result.events[0].actor, "maintainer");
+  assert.equal(result.events[0].occurred_at, "2026-12-17T10:00:00Z");
+});
+
 test("preserves prior events only for repositories that failed a partial collection", () => {
   const snapshot = {
     schema_version: ACTIVITY_SCHEMA_VERSION,
