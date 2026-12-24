@@ -1,0 +1,2280 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:34:44.591Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-05T23:00:00.000Z",
+    "until": "2026-10-06T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 174,
+  "events": [
+    {
+      "id": "michaelkage/OmniRoute:commit:98593c24e7a66e1b4c8b14dec5e36536ccedaf2f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): resolve auto-combo candidate capabilities once in GET /api/combos/auto (#15353)",
+      "occurred_at": "2026-10-06T22:56:15Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/98593c24e7a66e1b4c8b14dec5e36536ccedaf2f",
+      "metadata": {
+        "sha": "98593c24e7a66e1b4c8b14dec5e36536ccedaf2f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c78d8fee56c1f4404378376c818f916e5a93c89f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(quality): record fixes-board file-size growth (#15696)",
+      "occurred_at": "2026-10-06T22:53:59Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c78d8fee56c1f4404378376c818f916e5a93c89f",
+      "metadata": {
+        "sha": "c78d8fee56c1f4404378376c818f916e5a93c89f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:14f5d452ab7d7e1c0edb0091168f4bd06b53fbac",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(cursor): live-discover cursor-api models and stop reporting unknown models as 429 (#15024)",
+      "occurred_at": "2026-10-06T22:52:21Z",
+      "actor": "mdc2122",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/14f5d452ab7d7e1c0edb0091168f4bd06b53fbac",
+      "metadata": {
+        "sha": "14f5d452ab7d7e1c0edb0091168f4bd06b53fbac"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:23b314ea9750c2331e646348541ab112a13fa28d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): append new models from GitHub catalog in enrichCodexModelsFromGithubCatalog (#15525) (#15578)",
+      "occurred_at": "2026-10-06T22:51:58Z",
+      "actor": "Ronaldo Davi",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/23b314ea9750c2331e646348541ab112a13fa28d",
+      "metadata": {
+        "sha": "23b314ea9750c2331e646348541ab112a13fa28d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d6d552e8b0417b10cebbea139e0b89fe03e4dd37",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(cursor): bridge native tool execs by schema shape, not just name lists (#15602)",
+      "occurred_at": "2026-10-06T22:51:34Z",
+      "actor": "Junior-HJ",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d6d552e8b0417b10cebbea139e0b89fe03e4dd37",
+      "metadata": {
+        "sha": "d6d552e8b0417b10cebbea139e0b89fe03e4dd37"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ac8113d50423f3b8783e1beec5e1ee0c6e076d3b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(executors): route GHE Copilot GPT-6 models to Responses (#15499)",
+      "occurred_at": "2026-10-06T22:51:12Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ac8113d50423f3b8783e1beec5e1ee0c6e076d3b",
+      "metadata": {
+        "sha": "ac8113d50423f3b8783e1beec5e1ee0c6e076d3b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:46891619280fd5548c75c46949ccc55c03ef17c7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): read OpenCode model limits from the catalog (#15406)",
+      "occurred_at": "2026-10-06T22:50:49Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/46891619280fd5548c75c46949ccc55c03ef17c7",
+      "metadata": {
+        "sha": "46891619280fd5548c75c46949ccc55c03ef17c7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:be3cbbd71bf2dc0614b04abd126cdca6d4e72577",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(combo): skip hedging when the request body is large (#15535)",
+      "occurred_at": "2026-10-06T22:50:26Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/be3cbbd71bf2dc0614b04abd126cdca6d4e72577",
+      "metadata": {
+        "sha": "be3cbbd71bf2dc0614b04abd126cdca6d4e72577"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5cb76225867589e03bc6ac2279aad5d0106c5444",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(quality): record wave 6 file-size growth and i18n hashes (#15694)",
+      "occurred_at": "2026-10-06T22:49:19Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5cb76225867589e03bc6ac2279aad5d0106c5444",
+      "metadata": {
+        "sha": "5cb76225867589e03bc6ac2279aad5d0106c5444"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d6aa44079bfee9089791ffbabc23067d23689f51",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(context): calibrate the chars/4 guard estimate with provider-reported prompt_tokens (#15054)",
+      "occurred_at": "2026-10-06T22:43:48Z",
+      "actor": "skygunner",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d6aa44079bfee9089791ffbabc23067d23689f51",
+      "metadata": {
+        "sha": "d6aa44079bfee9089791ffbabc23067d23689f51"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4ae8634e9f348376e89e1060ecf7217de8b137cb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): update the pinned Copilot CLI version (#15476)",
+      "occurred_at": "2026-10-06T22:43:22Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4ae8634e9f348376e89e1060ecf7217de8b137cb",
+      "metadata": {
+        "sha": "4ae8634e9f348376e89e1060ecf7217de8b137cb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:697ab20badd0816936b6866b2f63c5fb22a66fc8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): declare Claude target format for GHE Copilot models (#15478)",
+      "occurred_at": "2026-10-06T22:31:51Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/697ab20badd0816936b6866b2f63c5fb22a66fc8",
+      "metadata": {
+        "sha": "697ab20badd0816936b6866b2f63c5fb22a66fc8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3cd2d6fe2e2a9e5b8a6cdf528091bc5245c0c6b1",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(combo): keep declared priority order ahead of session stickiness (#15458)",
+      "occurred_at": "2026-10-06T22:27:21Z",
+      "actor": "skygunner",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3cd2d6fe2e2a9e5b8a6cdf528091bc5245c0c6b1",
+      "metadata": {
+        "sha": "3cd2d6fe2e2a9e5b8a6cdf528091bc5245c0c6b1"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2c910fdd93cce28cff01c990c3691e8758d79941",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(readme): list auto/subscription and auto/thrifty in the zero-config auto table (#15467)",
+      "occurred_at": "2026-10-06T22:27:04Z",
+      "actor": "Praveen K Palaniswamy",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2c910fdd93cce28cff01c990c3691e8758d79941",
+      "metadata": {
+        "sha": "2c910fdd93cce28cff01c990c3691e8758d79941"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e8a18fc7a36fe113c5ef8fea5b7ca79b212d96bd",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): keep a third-party agent's own User-Agent on OpenCode Go (#15453)",
+      "occurred_at": "2026-10-06T22:26:47Z",
+      "actor": "Praveen K Palaniswamy",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e8a18fc7a36fe113c5ef8fea5b7ca79b212d96bd",
+      "metadata": {
+        "sha": "e8a18fc7a36fe113c5ef8fea5b7ca79b212d96bd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:6fc43757f9671f9d3b64d284df4a949d9b07db95",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): stop restricted-key /v1/models leaking aggregator rows via namespaced root (#15452)",
+      "occurred_at": "2026-10-06T22:26:31Z",
+      "actor": "Praveen K Palaniswamy",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/6fc43757f9671f9d3b64d284df4a949d9b07db95",
+      "metadata": {
+        "sha": "6fc43757f9671f9d3b64d284df4a949d9b07db95"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:803ab45eb920b92df5717ec1cf93028dd4c1bfa4",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(compression): make worker-specifier and RTK TOML assertions cross-platform (#15572)",
+      "occurred_at": "2026-10-06T22:26:15Z",
+      "actor": "Junior-HJ",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/803ab45eb920b92df5717ec1cf93028dd4c1bfa4",
+      "metadata": {
+        "sha": "803ab45eb920b92df5717ec1cf93028dd4c1bfa4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ea48360aad1befb343a89edb1b50056dc2e60420",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): stabilize standalone compression worker resolution (#12797) (#15557)",
+      "occurred_at": "2026-10-06T22:25:59Z",
+      "actor": "Innokentiy Solntsev",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ea48360aad1befb343a89edb1b50056dc2e60420",
+      "metadata": {
+        "sha": "ea48360aad1befb343a89edb1b50056dc2e60420"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:09a1624fec351276a11e04103c21a57cb34b2d35",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): accept first-party Claude empty end_turn in combo quality gate (#15598)",
+      "occurred_at": "2026-10-06T22:25:42Z",
+      "actor": "Innokentiy Solntsev",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/09a1624fec351276a11e04103c21a57cb34b2d35",
+      "metadata": {
+        "sha": "09a1624fec351276a11e04103c21a57cb34b2d35"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3bb52590a50d0990cd5e7b3a5deaca3eb1411977",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): scope type-only context errors in combo streams (#15597)",
+      "occurred_at": "2026-10-06T22:25:25Z",
+      "actor": "Innokentiy Solntsev",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3bb52590a50d0990cd5e7b3a5deaca3eb1411977",
+      "metadata": {
+        "sha": "3bb52590a50d0990cd5e7b3a5deaca3eb1411977"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f12801da0f208eb272476ebd2af4c9fb841f47dc",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): standalone server owns SIGTERM so graceful-shutdown cleanup runs (#15331)",
+      "occurred_at": "2026-10-06T22:25:09Z",
+      "actor": "QuangBlue",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f12801da0f208eb272476ebd2af4c9fb841f47dc",
+      "metadata": {
+        "sha": "f12801da0f208eb272476ebd2af4c9fb841f47dc"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:bdaa86ce2af3583d8aa272d6f2a4047ca5dc413b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): keep Next's upgrade listener off the run-next server (#15332)",
+      "occurred_at": "2026-10-06T22:24:52Z",
+      "actor": "QuangBlue",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/bdaa86ce2af3583d8aa272d6f2a4047ca5dc413b",
+      "metadata": {
+        "sha": "bdaa86ce2af3583d8aa272d6f2a4047ca5dc413b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:204de62b8dd1396bb54f754a5f21309c8aae8f5f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(kiro): stop discovery from stamping a fake 200k context window (#15413)",
+      "occurred_at": "2026-10-06T22:24:35Z",
+      "actor": "QuangBlue",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/204de62b8dd1396bb54f754a5f21309c8aae8f5f",
+      "metadata": {
+        "sha": "204de62b8dd1396bb54f754a5f21309c8aae8f5f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:350cbac1affe999c46f9f175d2720e4e28229438",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: clarify npm 11 allow-scripts for global installs (#15541)",
+      "occurred_at": "2026-10-06T22:24:18Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/350cbac1affe999c46f9f175d2720e4e28229438",
+      "metadata": {
+        "sha": "350cbac1affe999c46f9f175d2720e4e28229438"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:74eb2135664a74efacc2531d916a92c476bec005",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): route Command Code Claude models to Messages (#15543)",
+      "occurred_at": "2026-10-06T22:24:01Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/74eb2135664a74efacc2531d916a92c476bec005",
+      "metadata": {
+        "sha": "74eb2135664a74efacc2531d916a92c476bec005"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f2b3dcd3bad97049101b638cae2d12f8fb125695",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): make streaming fetch-start cap configurable (#15542)",
+      "occurred_at": "2026-10-06T22:23:44Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f2b3dcd3bad97049101b638cae2d12f8fb125695",
+      "metadata": {
+        "sha": "f2b3dcd3bad97049101b638cae2d12f8fb125695"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4d470c741e1dd28257a5024c1555767cb3a1a26d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): route provider-model handlers through management auth (#15479)",
+      "occurred_at": "2026-10-06T22:23:27Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4d470c741e1dd28257a5024c1555767cb3a1a26d",
+      "metadata": {
+        "sha": "4d470c741e1dd28257a5024c1555767cb3a1a26d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ed0cc912c6929f160f826a30f1e109f7222d508d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(combo): include monthly quota in reset-aware scoring (#15480)",
+      "occurred_at": "2026-10-06T22:23:11Z",
+      "actor": "lorenzozane",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ed0cc912c6929f160f826a30f1e109f7222d508d",
+      "metadata": {
+        "sha": "ed0cc912c6929f160f826a30f1e109f7222d508d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:87b23505fceb8d98f27c044b26c9d3442e60cf98",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(quality): record wave 5 file-size and i18n hashes (#15692)",
+      "occurred_at": "2026-10-06T22:21:52Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/87b23505fceb8d98f27c044b26c9d3442e60cf98",
+      "metadata": {
+        "sha": "87b23505fceb8d98f27c044b26c9d3442e60cf98"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:17d1ccaabf560e5c4e268505b92163dbf68f36c7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): register quota batch after imports resolve (#15548)",
+      "occurred_at": "2026-10-06T22:20:07Z",
+      "actor": "shubuzuo",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/17d1ccaabf560e5c4e268505b92163dbf68f36c7",
+      "metadata": {
+        "sha": "17d1ccaabf560e5c4e268505b92163dbf68f36c7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:cda0f920ce7e34cfa9a2dbe2a3007e777bf58e13",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: prevent proxied stream crashes and normalize Groq reasoning (#15357)",
+      "occurred_at": "2026-10-06T22:19:09Z",
+      "actor": "kalpakprod",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/cda0f920ce7e34cfa9a2dbe2a3007e777bf58e13",
+      "metadata": {
+        "sha": "cda0f920ce7e34cfa9a2dbe2a3007e777bf58e13"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:b41c7c75bc25f6defe5d331ba26ffab742bbd9ef",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(antigravity): strip stream field from Google request envelope (#15582) (#15631)",
+      "occurred_at": "2026-10-06T22:18:52Z",
+      "actor": "Ronaldo Davi",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/b41c7c75bc25f6defe5d331ba26ffab742bbd9ef",
+      "metadata": {
+        "sha": "b41c7c75bc25f6defe5d331ba26ffab742bbd9ef"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f013fd99dd5bc80769ecb98734078d4cf9d968ed",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(qoder): make PAT validation and transient CLI failures robust (#15559)",
+      "occurred_at": "2026-10-06T22:18:35Z",
+      "actor": "Christian Mahardhika",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f013fd99dd5bc80769ecb98734078d4cf9d968ed",
+      "metadata": {
+        "sha": "f013fd99dd5bc80769ecb98734078d4cf9d968ed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:18ee7b7a4685397cf217161ee934055dc8f6cf76",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(providers): add Perplexity integration attribution header (#15573)",
+      "occurred_at": "2026-10-06T22:18:19Z",
+      "actor": "Saleh Alghusson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/18ee7b7a4685397cf217161ee934055dc8f6cf76",
+      "metadata": {
+        "sha": "18ee7b7a4685397cf217161ee934055dc8f6cf76"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:db3753ab536c04b3285b0d332842139c792f43be",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(cli): expose built-in auto combos to Claude Code discovery (#15301)",
+      "occurred_at": "2026-10-06T22:18:02Z",
+      "actor": "vihaan",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/db3753ab536c04b3285b0d332842139c792f43be",
+      "metadata": {
+        "sha": "db3753ab536c04b3285b0d332842139c792f43be"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:111140b98a2a7628d12da10e1fac56b2cdc8d0d6",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): live model discovery for xiaomi-mimo / xiaomi-mimo-token-plan (#15308)",
+      "occurred_at": "2026-10-06T22:17:45Z",
+      "actor": "Stanislav",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/111140b98a2a7628d12da10e1fac56b2cdc8d0d6",
+      "metadata": {
+        "sha": "111140b98a2a7628d12da10e1fac56b2cdc8d0d6"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:b13eaa2bcfb35fb05a3402a5288c65eab1f3b1d1",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(proxy): add an operator HTTP/2 opt-out (#15318)",
+      "occurred_at": "2026-10-06T22:17:28Z",
+      "actor": "Kizuno18",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/b13eaa2bcfb35fb05a3402a5288c65eab1f3b1d1",
+      "metadata": {
+        "sha": "b13eaa2bcfb35fb05a3402a5288c65eab1f3b1d1"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:cee37af666f5904063ad15d54dc5b075abdf2751",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): preserve Copilot discovered endpoint routing (#15337)",
+      "occurred_at": "2026-10-06T22:17:12Z",
+      "actor": "Lars Brandt",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/cee37af666f5904063ad15d54dc5b075abdf2751",
+      "metadata": {
+        "sha": "cee37af666f5904063ad15d54dc5b075abdf2751"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:841d1809dfc6e04f30b789c1c98e85f6efa7186b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): reject premature upstream EOF in Responses translation (#15310)",
+      "occurred_at": "2026-10-06T22:16:55Z",
+      "actor": "Felipe Fidelix",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/841d1809dfc6e04f30b789c1c98e85f6efa7186b",
+      "metadata": {
+        "sha": "841d1809dfc6e04f30b789c1c98e85f6efa7186b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f7bb503ed8e5c37cb74347baac884e1ee267d767",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(opencode): declare targetFormat openai-responses for opencode-go gpt-6-luna (#15333)",
+      "occurred_at": "2026-10-06T22:16:39Z",
+      "actor": "Mohammad Aimaan",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f7bb503ed8e5c37cb74347baac884e1ee267d767",
+      "metadata": {
+        "sha": "f7bb503ed8e5c37cb74347baac884e1ee267d767"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:07c66b86ee20a67625254179a8237e59305740f5",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): clamp MiMo V2.5/V2.6 reasoning effort on OpenCode (#15299)",
+      "occurred_at": "2026-10-06T22:16:22Z",
+      "actor": "Felipe Fidelix",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/07c66b86ee20a67625254179a8237e59305740f5",
+      "metadata": {
+        "sha": "07c66b86ee20a67625254179a8237e59305740f5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1bac7b5660805cb124388a34deb92bc6d87ea210",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): omit thinkingBudget 0 on Flash-Lite models (#15491) (#15492)",
+      "occurred_at": "2026-10-06T22:16:06Z",
+      "actor": "i/o agent",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1bac7b5660805cb124388a34deb92bc6d87ea210",
+      "metadata": {
+        "sha": "1bac7b5660805cb124388a34deb92bc6d87ea210"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:47407e1f97be8b8b4c974a1b561f7278f29359b8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(translator): resolve the Claude thinking output cap with the routed provider (#10139) (#15561)",
+      "occurred_at": "2026-10-06T22:15:49Z",
+      "actor": "Juriseagle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/47407e1f97be8b8b4c974a1b561f7278f29359b8",
+      "metadata": {
+        "sha": "47407e1f97be8b8b4c974a1b561f7278f29359b8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ae10076a46c7b2ca15396c122a418de2cb628ac8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(translator): disambiguate chronological Gemini tool IDs (#15319)",
+      "occurred_at": "2026-10-06T22:15:33Z",
+      "actor": "Kizuno18",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ae10076a46c7b2ca15396c122a418de2cb628ac8",
+      "metadata": {
+        "sha": "ae10076a46c7b2ca15396c122a418de2cb628ac8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1598919487a06a6c58c4dc6469986f92aa6c080c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(usage): keep Antigravity family weekly quota keys (#15359)",
+      "occurred_at": "2026-10-06T22:15:17Z",
+      "actor": "Edo Sulai",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1598919487a06a6c58c4dc6469986f92aa6c080c",
+      "metadata": {
+        "sha": "1598919487a06a6c58c4dc6469986f92aa6c080c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e773d967b1b53c348e3a553bdfaac392eff6ee3d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): keep tiered Claude 5.x ids literal on Antigravity (#15566)",
+      "occurred_at": "2026-10-06T22:15:00Z",
+      "actor": "Edo Sulai",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e773d967b1b53c348e3a553bdfaac392eff6ee3d",
+      "metadata": {
+        "sha": "e773d967b1b53c348e3a553bdfaac392eff6ee3d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3a9ea49e2cd7f8c46cf8e84044e40b7ebbf0eb0b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: honor Codex quota filter opt-out (#15574)",
+      "occurred_at": "2026-10-06T22:14:44Z",
+      "actor": "Kiaro-Sama",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3a9ea49e2cd7f8c46cf8e84044e40b7ebbf0eb0b",
+      "metadata": {
+        "sha": "3a9ea49e2cd7f8c46cf8e84044e40b7ebbf0eb0b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:03b3b9eba78646135a1e8931abd0c332afc0ec48",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auto-combo): a quota the fetcher could not read no longer scores as a full one (#15347) (#15358)",
+      "occurred_at": "2026-10-06T22:14:26Z",
+      "actor": "Shannon Lowder",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/03b3b9eba78646135a1e8931abd0c332afc0ec48",
+      "metadata": {
+        "sha": "03b3b9eba78646135a1e8931abd0c332afc0ec48"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f80cba2cde5bd4ec3ec57febd13f6a12e2ca0756",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(resilience): keep RELAY_TIMEOUT from killing the server via the crash guard (#15340)",
+      "occurred_at": "2026-10-06T22:14:09Z",
+      "actor": "R. Beltran",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f80cba2cde5bd4ec3ec57febd13f6a12e2ca0756",
+      "metadata": {
+        "sha": "f80cba2cde5bd4ec3ec57febd13f6a12e2ca0756"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:6fed1939ec028c1de958aa625390984167f95892",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): stop stream content stalls from cooling down the account (#15628)",
+      "occurred_at": "2026-10-06T22:13:53Z",
+      "actor": "Fouad Salkini",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/6fed1939ec028c1de958aa625390984167f95892",
+      "metadata": {
+        "sha": "6fed1939ec028c1de958aa625390984167f95892"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:525ad35341329fd0e74d57c714495d92b2fb1f53",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(test): drain the served body so stream-readiness leaves no async activity (Refs #15306) (#15428)",
+      "occurred_at": "2026-10-06T22:13:36Z",
+      "actor": "Benjamin Aronsson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/525ad35341329fd0e74d57c714495d92b2fb1f53",
+      "metadata": {
+        "sha": "525ad35341329fd0e74d57c714495d92b2fb1f53"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f080d7146ccb034a78b3837338c01d11725b7e90",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(memory): bound synchronous lexical query work (#15549)",
+      "occurred_at": "2026-10-06T22:13:18Z",
+      "actor": "Sean Ford",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f080d7146ccb034a78b3837338c01d11725b7e90",
+      "metadata": {
+        "sha": "f080d7146ccb034a78b3837338c01d11725b7e90"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:6a8ee6840141cb2d819e539aa5b43acd863e2e4a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(cli): spawn npm without DEP0190 on win32 (#15328)",
+      "occurred_at": "2026-10-06T22:12:59Z",
+      "actor": "yi111",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/6a8ee6840141cb2d819e539aa5b43acd863e2e4a",
+      "metadata": {
+        "sha": "6a8ee6840141cb2d819e539aa5b43acd863e2e4a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:8f0f85c94e31bf5c11bf1c7de6112f3aac8fa8aa",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(cli): prefer an existing ~/.omniroute over XDG_CONFIG_HOME in every data-dir resolver (#15450)",
+      "occurred_at": "2026-10-06T22:12:42Z",
+      "actor": "Grape Slush",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/8f0f85c94e31bf5c11bf1c7de6112f3aac8fa8aa",
+      "metadata": {
+        "sha": "8f0f85c94e31bf5c11bf1c7de6112f3aac8fa8aa"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:511ea7ef70145f9dde5978f1c47b19c2c2e3147b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(db): preserve explicit provider priorities on edit (#15485)",
+      "occurred_at": "2026-10-06T22:12:25Z",
+      "actor": "Piyush Mehta",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/511ea7ef70145f9dde5978f1c47b19c2c2e3147b",
+      "metadata": {
+        "sha": "511ea7ef70145f9dde5978f1c47b19c2c2e3147b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0e5425da59b3a2dbce39326c7006bbe1a6b1e6b0",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(usage): bound the pending-request map by retained bytes, not entry count alone (#15640)",
+      "occurred_at": "2026-10-06T22:12:09Z",
+      "actor": "Alvin T. Veroy",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0e5425da59b3a2dbce39326c7006bbe1a6b1e6b0",
+      "metadata": {
+        "sha": "0e5425da59b3a2dbce39326c7006bbe1a6b1e6b0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7534c774104e284e990ec55d83ff58dda96a1d99",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "perf(usage): cache slow analytics responses so the dashboard stops blocking the event loop (#15629)",
+      "occurred_at": "2026-10-06T22:11:51Z",
+      "actor": "Hildelbrando Lins",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7534c774104e284e990ec55d83ff58dda96a1d99",
+      "metadata": {
+        "sha": "7534c774104e284e990ec55d83ff58dda96a1d99"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:77bca6f878180006f3a679b53400d55a344fcd83",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): skip Trae upstream status on a 2xx with no body (#15686)",
+      "occurred_at": "2026-10-06T21:55:11Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/77bca6f878180006f3a679b53400d55a344fcd83",
+      "metadata": {
+        "sha": "77bca6f878180006f3a679b53400d55a344fcd83"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f715c86f41d8a81f0cf5ac22085cec68cbd01fba",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "perf(db): cover the provider health matrix ranking with an index (#15435)",
+      "occurred_at": "2026-10-06T21:46:32Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f715c86f41d8a81f0cf5ac22085cec68cbd01fba",
+      "metadata": {
+        "sha": "f715c86f41d8a81f0cf5ac22085cec68cbd01fba"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:db23ab3a965cae55bd49d5e1c8b6823158333560",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(i18n): record the wave-3 doc hashes (#15684)",
+      "occurred_at": "2026-10-06T21:41:33Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/db23ab3a965cae55bd49d5e1c8b6823158333560",
+      "metadata": {
+        "sha": "db23ab3a965cae55bd49d5e1c8b6823158333560"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5a82a1c048b32e5864061dcbe19e9dfd2bb74b37",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): drop the dead per-engine Preserve system prompt checkbox (#15605)",
+      "occurred_at": "2026-10-06T21:35:40Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5a82a1c048b32e5864061dcbe19e9dfd2bb74b37",
+      "metadata": {
+        "sha": "5a82a1c048b32e5864061dcbe19e9dfd2bb74b37"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:de762dc850b46b22082fb242f9f2aef2a9743505",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: describe check:file-size PR mode accurately (#15345)",
+      "occurred_at": "2026-10-06T21:35:23Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/de762dc850b46b22082fb242f9f2aef2a9743505",
+      "metadata": {
+        "sha": "de762dc850b46b22082fb242f9f2aef2a9743505"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d6b7f72854a4909cb4a0152743dc4978982ab146",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): correct the four guard-flag descriptions to the audited semantics (#15617)",
+      "occurred_at": "2026-10-06T21:35:10Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d6b7f72854a4909cb4a0152743dc4978982ab146",
+      "metadata": {
+        "sha": "d6b7f72854a4909cb4a0152743dc4978982ab146"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5fb51218a51d39ca2668ccadc081d600a10416bf",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(i18n): carry the corrected ENVIRONMENT.md segments into all locale mirrors (#15618)",
+      "occurred_at": "2026-10-06T21:34:57Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5fb51218a51d39ca2668ccadc081d600a10416bf",
+      "metadata": {
+        "sha": "5fb51218a51d39ca2668ccadc081d600a10416bf"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c905a2d3472e101ac0e31ee3fcaf7f76ec34fc57",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(compression): cover every Auto-Clarity style source in the pipeline tests (#15610)",
+      "occurred_at": "2026-10-06T21:34:26Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c905a2d3472e101ac0e31ee3fcaf7f76ec34fc57",
+      "metadata": {
+        "sha": "c905a2d3472e101ac0e31ee3fcaf7f76ec34fc57"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5a4b681b0f6c1d266e5e37404de48cde13e4422d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(compression): align guide claims with source (#15596)",
+      "occurred_at": "2026-10-06T21:33:51Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5a4b681b0f6c1d266e5e37404de48cde13e4422d",
+      "metadata": {
+        "sha": "5a4b681b0f6c1d266e5e37404de48cde13e4422d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:25ff0ea727c224c12834abd32af5808c77796aef",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): preview the injected output-style block (#15589)",
+      "occurred_at": "2026-10-06T21:33:31Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/25ff0ea727c224c12834abd32af5808c77796aef",
+      "metadata": {
+        "sha": "25ff0ea727c224c12834abd32af5808c77796aef"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:11f8c290a25f6394036a5ead31dbd6a561cc74f7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): one Auto-Clarity control on the caveman page, no stale saves (#15571)",
+      "occurred_at": "2026-10-06T21:32:01Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/11f8c290a25f6394036a5ead31dbd6a561cc74f7",
+      "metadata": {
+        "sha": "11f8c290a25f6394036a5ead31dbd6a561cc74f7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5e2968b8379b090cf54ab0e9982df5575edae90c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: stop flooring ccr retrievalRampFactor on read (#15603)",
+      "occurred_at": "2026-10-06T21:31:17Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5e2968b8379b090cf54ab0e9982df5575edae90c",
+      "metadata": {
+        "sha": "5e2968b8379b090cf54ab0e9982df5575edae90c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:39f788b1fea4449978461626c0207c78dd8e40b4",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): honor the sent engine config in engine previews (#15604)",
+      "occurred_at": "2026-10-06T21:30:10Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/39f788b1fea4449978461626c0207c78dd8e40b4",
+      "metadata": {
+        "sha": "39f788b1fea4449978461626c0207c78dd8e40b4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:6a7361a489d8154e750363526d1b88813c6fc2d4",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): treat an emptied engine number field as unset (#15612)",
+      "occurred_at": "2026-10-06T21:29:44Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/6a7361a489d8154e750363526d1b88813c6fc2d4",
+      "metadata": {
+        "sha": "6a7361a489d8154e750363526d1b88813c6fc2d4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e15340194a525107dbe41add7dfc11449100a53a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): show a retry when the omniglyph page's settings load fails (#15587)",
+      "occurred_at": "2026-10-06T21:29:30Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e15340194a525107dbe41add7dfc11449100a53a",
+      "metadata": {
+        "sha": "e15340194a525107dbe41add7dfc11449100a53a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7ddee9be02a442c69ec0d4d8326f7fd57141bc76",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): show exclusions and RTK save failures, queue RTK config saves (#15592)",
+      "occurred_at": "2026-10-06T21:29:00Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7ddee9be02a442c69ec0d4d8326f7fd57141bc76",
+      "metadata": {
+        "sha": "7ddee9be02a442c69ec0d4d8326f7fd57141bc76"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:80a6b738857de5c87a5764f530bec94c126b9357",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): make the hub safe for overlapping saves (#15593)",
+      "occurred_at": "2026-10-06T21:28:24Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/80a6b738857de5c87a5764f530bec94c126b9357",
+      "metadata": {
+        "sha": "80a6b738857de5c87a5764f530bec94c126b9357"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a9dbbb0eb52030d794aaee201016f2d77e9e909b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): surface failed settings loads on Hub, Combos and RTK (#15583)",
+      "occurred_at": "2026-10-06T21:27:32Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a9dbbb0eb52030d794aaee201016f2d77e9e909b",
+      "metadata": {
+        "sha": "a9dbbb0eb52030d794aaee201016f2d77e9e909b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:02f4358691aa454b3044baa54b2527c332344e8b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): roll panel saves back per field and resync after a thrown save (#15600)",
+      "occurred_at": "2026-10-06T21:25:07Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/02f4358691aa454b3044baa54b2527c332344e8b",
+      "metadata": {
+        "sha": "02f4358691aa454b3044baa54b2527c332344e8b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f43c4679e6fe473bda65d7864484966188238e1b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): show a retry when settings fail to load (#15346)",
+      "occurred_at": "2026-10-06T21:22:44Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f43c4679e6fe473bda65d7864484966188238e1b",
+      "metadata": {
+        "sha": "f43c4679e6fe473bda65d7864484966188238e1b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:8c1ccf5be89ea94854525305f1a9a307d5cf911a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(db): union dispatch-tagged registry models into authoritative live catalogs (#15599)",
+      "occurred_at": "2026-10-06T21:22:32Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/8c1ccf5be89ea94854525305f1a9a307d5cf911a",
+      "metadata": {
+        "sha": "8c1ccf5be89ea94854525305f1a9a307d5cf911a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:44efe61a6a7011207f80e2f30e17a0c11c16c8bb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): match legacy output text in hu, ja and zh (#15591)",
+      "occurred_at": "2026-10-06T21:22:20Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/44efe61a6a7011207f80e2f30e17a0c11c16c8bb",
+      "metadata": {
+        "sha": "44efe61a6a7011207f80e2f30e17a0c11c16c8bb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f07c521ebd07dfbf751cd0d2ce2ac81475053829",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(compression): make output-style checks able to fail (#15614)",
+      "occurred_at": "2026-10-06T21:22:08Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f07c521ebd07dfbf751cd0d2ce2ac81475053829",
+      "metadata": {
+        "sha": "f07c521ebd07dfbf751cd0d2ce2ac81475053829"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:9d6d1ad34b5426c74aa5ebccd0b5cac80cc6fb15",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): apply the lossy policy to the default-combo fallback (#15609)",
+      "occurred_at": "2026-10-06T21:21:56Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/9d6d1ad34b5426c74aa5ebccd0b5cac80cc6fb15",
+      "metadata": {
+        "sha": "9d6d1ad34b5426c74aa5ebccd0b5cac80cc6fb15"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e1e92309aa37fa226f4749721049eebd190e0e0e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(compression): merge engines writes by id instead of replacing the row (#15613)",
+      "occurred_at": "2026-10-06T21:21:43Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e1e92309aa37fa226f4749721049eebd190e0e0e",
+      "metadata": {
+        "sha": "e1e92309aa37fa226f4749721049eebd190e0e0e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:38a266046f8eaebd82149318165ec56f4af11ea6",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "refactor(db): drop unreachable aggressiveEnabled fallback in engines-map derivation (#15601)",
+      "occurred_at": "2026-10-06T21:21:32Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/38a266046f8eaebd82149318165ec56f4af11ea6",
+      "metadata": {
+        "sha": "38a266046f8eaebd82149318165ec56f4af11ea6"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ed9188f9cc43b2778e78172e31508e925da85a89",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(db): let current compression engine rows win over legacy keys (#15607)",
+      "occurred_at": "2026-10-06T21:21:19Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ed9188f9cc43b2778e78172e31508e925da85a89",
+      "metadata": {
+        "sha": "ed9188f9cc43b2778e78172e31508e925da85a89"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a46b30923a57413ad79fd268ebf2b588b445968c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(plugins): isolate plugin dir per test process (#15296)",
+      "occurred_at": "2026-10-06T21:21:06Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a46b30923a57413ad79fd268ebf2b588b445968c",
+      "metadata": {
+        "sha": "a46b30923a57413ad79fd268ebf2b588b445968c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ae5d1d6592b52efe88b5fd87a6ba083d5d6c5879",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(ci): give the file-size test gate its base LOC in PR mode (#15298)",
+      "occurred_at": "2026-10-06T21:20:52Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ae5d1d6592b52efe88b5fd87a6ba083d5d6c5879",
+      "metadata": {
+        "sha": "ae5d1d6592b52efe88b5fd87a6ba083d5d6c5879"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:b8c50e1a473654fafc5ada9eb27e90b5e9d6ce09",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(release): drain three v3.8.52 base-reds — cycles fast-gate, stale PR base sha, integration port race (#15590)",
+      "occurred_at": "2026-10-06T21:20:39Z",
+      "actor": "Lance Woodson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/b8c50e1a473654fafc5ada9eb27e90b5e9d6ce09",
+      "metadata": {
+        "sha": "b8c50e1a473654fafc5ada9eb27e90b5e9d6ce09"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4f4c983347b96a689038c96cd4578a59562f0da1",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(quality): freeze the wave-2 file-size growth (#15680)",
+      "occurred_at": "2026-10-06T20:42:01Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4f4c983347b96a689038c96cd4578a59562f0da1",
+      "metadata": {
+        "sha": "4f4c983347b96a689038c96cd4578a59562f0da1"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ef3b71c687784e017605892ae6fb7514834693d2",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(identity): refresh pinned CLI versions from their release feeds (#15642)",
+      "occurred_at": "2026-10-06T20:40:27Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ef3b71c687784e017605892ae6fb7514834693d2",
+      "metadata": {
+        "sha": "ef3b71c687784e017605892ae6fb7514834693d2"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5be6f03ebf4d61e76fcf05b3d45272ff2a31eddc",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(claude): add Claude Sonnet 5.5 and correct Sonnet 5 pricing (#15035)",
+      "occurred_at": "2026-10-06T20:40:15Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5be6f03ebf4d61e76fcf05b3d45272ff2a31eddc",
+      "metadata": {
+        "sha": "5be6f03ebf4d61e76fcf05b3d45272ff2a31eddc"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:15c95882ab83de7329607bf1bea4321b87329c11",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "search: make the search deadlines configurable (#15495)",
+      "occurred_at": "2026-10-06T20:40:02Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/15c95882ab83de7329607bf1bea4321b87329c11",
+      "metadata": {
+        "sha": "15c95882ab83de7329607bf1bea4321b87329c11"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:fdf397f16c5359bd6b77e8b7f16c706cbe2b7618",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "build: stamp the service worker after the public directory is recopied (#15553)",
+      "occurred_at": "2026-10-06T20:39:50Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/fdf397f16c5359bd6b77e8b7f16c706cbe2b7618",
+      "metadata": {
+        "sha": "fdf397f16c5359bd6b77e8b7f16c706cbe2b7618"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:83b653d614bc4a9a8fb0c85a50a5d8ed939a3a96",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(ci): register the cycles ratchet script in the gate manifest (#15356)",
+      "occurred_at": "2026-10-06T20:39:38Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/83b653d614bc4a9a8fb0c85a50a5d8ed939a3a96",
+      "metadata": {
+        "sha": "83b653d614bc4a9a8fb0c85a50a5d8ed939a3a96"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:83f1a98db22c682841efb05c5d2ab9cc513e8dd3",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): load the ChatGPT web validator only when it is tested (#15516)",
+      "occurred_at": "2026-10-06T20:39:27Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/83f1a98db22c682841efb05c5d2ab9cc513e8dd3",
+      "metadata": {
+        "sha": "83f1a98db22c682841efb05c5d2ab9cc513e8dd3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:58269a76bc50618f66229923396e51dd28a92b14",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(cli): scope the serve port guard to the bind address (#15472)",
+      "occurred_at": "2026-10-06T20:39:15Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/58269a76bc50618f66229923396e51dd28a92b14",
+      "metadata": {
+        "sha": "58269a76bc50618f66229923396e51dd28a92b14"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:06090d3ca2ba638bd77a6ba979a5c6116527077f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(cli): send --allow-no-credential to the server (#15416)",
+      "occurred_at": "2026-10-06T20:39:03Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/06090d3ca2ba638bd77a6ba979a5c6116527077f",
+      "metadata": {
+        "sha": "06090d3ca2ba638bd77a6ba979a5c6116527077f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:593c8513e393ee98c8b3373be8c60678b4c03c65",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(executors): lock the thinking budget against raising a caller max_tokens (#15418)",
+      "occurred_at": "2026-10-06T20:38:51Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/593c8513e393ee98c8b3373be8c60678b4c03c65",
+      "metadata": {
+        "sha": "593c8513e393ee98c8b3373be8c60678b4c03c65"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a45b81867d80b7c114c26c5ac8031c5d4d8cdaba",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): show a No Auth provider's real requirement on its banner (#15363)",
+      "occurred_at": "2026-10-06T20:38:39Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a45b81867d80b7c114c26c5ac8031c5d4d8cdaba",
+      "metadata": {
+        "sha": "a45b81867d80b7c114c26c5ac8031c5d4d8cdaba"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a5a056e7fae5db8bdc80e93d9094bd4b73a4c74d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): show the message inside a Cloudflare tunnel error object (#15365)",
+      "occurred_at": "2026-10-06T20:38:27Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a5a056e7fae5db8bdc80e93d9094bd4b73a4c74d",
+      "metadata": {
+        "sha": "a5a056e7fae5db8bdc80e93d9094bd4b73a4c74d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e8b1a98bd67c9f4fed1619f5b23e7379a7df47d7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(api): lock the filtered models response against a stale content-length (#15369)",
+      "occurred_at": "2026-10-06T20:38:15Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e8b1a98bd67c9f4fed1619f5b23e7379a7df47d7",
+      "metadata": {
+        "sha": "e8b1a98bd67c9f4fed1619f5b23e7379a7df47d7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:489428bcce70994825a05cc90c1740c5d9af393a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(mcp): read cost totals from the analytics summary (#15355)",
+      "occurred_at": "2026-10-06T20:38:02Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/489428bcce70994825a05cc90c1740c5d9af393a",
+      "metadata": {
+        "sha": "489428bcce70994825a05cc90c1740c5d9af393a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:33611116cbf422652f369705e6fe7bd3e8be2ef9",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(combo): type the custom-model row in the auto pool check (#15461)",
+      "occurred_at": "2026-10-06T20:37:50Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/33611116cbf422652f369705e6fe7bd3e8be2ef9",
+      "metadata": {
+        "sha": "33611116cbf422652f369705e6fe7bd3e8be2ef9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:866a361e3a37be3e9d4bdf211f2fdf3d0c065ee4",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(combo): lock a model after a local target timeout (#15494)",
+      "occurred_at": "2026-10-06T20:37:39Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/866a361e3a37be3e9d4bdf211f2fdf3d0c065ee4",
+      "metadata": {
+        "sha": "866a361e3a37be3e9d4bdf211f2fdf3d0c065ee4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:73582bd5bfd0334f3ba7301f5733a2d8216d6be3",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): pace Codex usage fetches that bypass the quota gate (#15408)",
+      "occurred_at": "2026-10-06T20:37:27Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/73582bd5bfd0334f3ba7301f5733a2d8216d6be3",
+      "metadata": {
+        "sha": "73582bd5bfd0334f3ba7301f5733a2d8216d6be3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0256b3d115f0abae515ae62abfaeb37ebbc1331d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): do not treat a Claude weekly warning as exhaustion (#15361)",
+      "occurred_at": "2026-10-06T20:37:15Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0256b3d115f0abae515ae62abfaeb37ebbc1331d",
+      "metadata": {
+        "sha": "0256b3d115f0abae515ae62abfaeb37ebbc1331d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ebf31201953ad807343d4150b79771e45f8a0c62",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(quota): register the tracker batch after its binding is ready (#15643)",
+      "occurred_at": "2026-10-06T20:37:03Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ebf31201953ad807343d4150b79771e45f8a0c62",
+      "metadata": {
+        "sha": "ebf31201953ad807343d4150b79771e45f8a0c62"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:bf1f9e8ae3af2c5ec98b1441ecd449d3f24271da",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(responses): stop marking native collaboration calls as plaintext (#15368)",
+      "occurred_at": "2026-10-06T20:36:51Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/bf1f9e8ae3af2c5ec98b1441ecd449d3f24271da",
+      "metadata": {
+        "sha": "bf1f9e8ae3af2c5ec98b1441ecd449d3f24271da"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:588ccb7189d4a004fa4297bc55cd5ab7b3a993c2",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): keep a clean empty Claude end_turn (#15505)",
+      "occurred_at": "2026-10-06T20:36:39Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/588ccb7189d4a004fa4297bc55cd5ab7b3a993c2",
+      "metadata": {
+        "sha": "588ccb7189d4a004fa4297bc55cd5ab7b3a993c2"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:408b4f2bd868497aedf95d0a486f2e0c9ff689db",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): drop a replayed responses event when the sequence is a string (#15510)",
+      "occurred_at": "2026-10-06T20:36:27Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/408b4f2bd868497aedf95d0a486f2e0c9ff689db",
+      "metadata": {
+        "sha": "408b4f2bd868497aedf95d0a486f2e0c9ff689db"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2b2e546ee449748a68b5464c064258cba2ea9199",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(backend): keep TLS fingerprinting when a request carries Next.js metadata (#15364)",
+      "occurred_at": "2026-10-06T20:36:15Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2b2e546ee449748a68b5464c064258cba2ea9199",
+      "metadata": {
+        "sha": "2b2e546ee449748a68b5464c064258cba2ea9199"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:acecd16a3dcd9030914e26ddc14b95f343699dae",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): revoke one access token by prefix and stop rewriting last use (#15407)",
+      "occurred_at": "2026-10-06T20:36:03Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/acecd16a3dcd9030914e26ddc14b95f343699dae",
+      "metadata": {
+        "sha": "acecd16a3dcd9030914e26ddc14b95f343699dae"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7daf2960171b216865e84d65374f41a6fad64e26",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): keep a provider wildcard inside the provider it names (#15415)",
+      "occurred_at": "2026-10-06T20:35:51Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7daf2960171b216865e84d65374f41a6fad64e26",
+      "metadata": {
+        "sha": "7daf2960171b216865e84d65374f41a6fad64e26"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e38160149edc9d27bc5c9f5e0216493ed433b048",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): let a cache-scoped key reach the cache routes (#15430)",
+      "occurred_at": "2026-10-06T20:35:38Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e38160149edc9d27bc5c9f5e0216493ed433b048",
+      "metadata": {
+        "sha": "e38160149edc9d27bc5c9f5e0216493ed433b048"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3efc28ea0c012e7e2ce8d33dc9ea752dc946e63a",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): never sign anyone in through OIDC without an allowlist (#15049)",
+      "occurred_at": "2026-10-06T20:35:26Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3efc28ea0c012e7e2ce8d33dc9ea752dc946e63a",
+      "metadata": {
+        "sha": "3efc28ea0c012e7e2ce8d33dc9ea752dc946e63a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:655ef619f3b943f4a889c2d722aea7169e93d8bd",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(quality): freeze gateways.ts growth from the freetheai domain move (#15679)",
+      "occurred_at": "2026-10-06T20:29:01Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/655ef619f3b943f4a889c2d722aea7169e93d8bd",
+      "metadata": {
+        "sha": "655ef619f3b943f4a889c2d722aea7169e93d8bd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e05f1bd78bacbaa3c5b99370f9b51b5bc6ec9634",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(transcription): sanitize the Kie createTask failure body (#15159 E-02) (#15379)",
+      "occurred_at": "2026-10-06T20:16:38Z",
+      "actor": "WebPerson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e05f1bd78bacbaa3c5b99370f9b51b5bc6ec9634",
+      "metadata": {
+        "sha": "e05f1bd78bacbaa3c5b99370f9b51b5bc6ec9634"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:566c203381f05c95ed82c2938b6a44b8f2e1ffb8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(speech): sanitize upstream audio/transcription error bodies (#15159) (#15388)",
+      "occurred_at": "2026-10-06T20:16:22Z",
+      "actor": "WebPerson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/566c203381f05c95ed82c2938b6a44b8f2e1ffb8",
+      "metadata": {
+        "sha": "566c203381f05c95ed82c2938b6a44b8f2e1ffb8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2f29eb23d26072153df40c85f8f334c9509436d5",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(ci): make check:error-helper trust the call, not the file (#15159 G-03) (#15376)",
+      "occurred_at": "2026-10-06T20:16:08Z",
+      "actor": "WebPerson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2f29eb23d26072153df40c85f8f334c9509436d5",
+      "metadata": {
+        "sha": "2f29eb23d26072153df40c85f8f334c9509436d5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0f944a3de90a8cf5f1812ee7ef340a8f488cd1fc",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): point freetheai at freetheai.org (#15385) (#15520)",
+      "occurred_at": "2026-10-06T20:15:55Z",
+      "actor": "WebPerson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0f944a3de90a8cf5f1812ee7ef340a8f488cd1fc",
+      "metadata": {
+        "sha": "0f944a3de90a8cf5f1812ee7ef340a8f488cd1fc"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:90f97f68a25ec3f9eeddf910e0b6d05e228fb398",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(mcp): one shared internal hop, read lazily (#15159 M-06) (#15468)",
+      "occurred_at": "2026-10-06T20:15:41Z",
+      "actor": "WebPerson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/90f97f68a25ec3f9eeddf910e0b6d05e228fb398",
+      "metadata": {
+        "sha": "90f97f68a25ec3f9eeddf910e0b6d05e228fb398"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d933c22719228d1f148fbfb4b66f040ef31886ab",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "test(auth): pin the invariant that makes the 8 provider-auth routes safe (#15159) (#15394)",
+      "occurred_at": "2026-10-06T20:15:27Z",
+      "actor": "WebPerson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d933c22719228d1f148fbfb4b66f040ef31886ab",
+      "metadata": {
+        "sha": "d933c22719228d1f148fbfb4b66f040ef31886ab"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a23b48cce0a00132abb1dd1e58a94edd15db3909",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): stop reporting import success when discovery was degraded (#15159 B-03) (#15384)",
+      "occurred_at": "2026-10-06T20:15:01Z",
+      "actor": "WebPerson",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a23b48cce0a00132abb1dd1e58a94edd15db3909",
+      "metadata": {
+        "sha": "a23b48cce0a00132abb1dd1e58a94edd15db3909"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2eee95e107b3c000830440e3da4487b4708f59ba",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(plugin): publish useful catalog entries by default, full list on request (#15484)",
+      "occurred_at": "2026-10-06T19:59:48Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2eee95e107b3c000830440e3da4487b4708f59ba",
+      "metadata": {
+        "sha": "2eee95e107b3c000830440e3da4487b4708f59ba"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:994324f54cbae9adc95c8c004c07b235003a407c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(i18n): translate several locales per request in sync-ui-keys (#15562)",
+      "occurred_at": "2026-10-06T18:11:48Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/994324f54cbae9adc95c8c004c07b235003a407c",
+      "metadata": {
+        "sha": "994324f54cbae9adc95c8c004c07b235003a407c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:73565a571aee8e9dc7331ae0a862985ed0950332",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(skills): regenerate omni-providers endpoints reference from openapi.yaml (#15652)",
+      "occurred_at": "2026-10-06T17:54:08Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/73565a571aee8e9dc7331ae0a862985ed0950332",
+      "metadata": {
+        "sha": "73565a571aee8e9dc7331ae0a862985ed0950332"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3d43b674dff701300711b3089512db67fa38ab66",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(opencode): only a refusal naming the model clears borrowed tools (#15475)",
+      "occurred_at": "2026-10-06T17:48:00Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3d43b674dff701300711b3089512db67fa38ab66",
+      "metadata": {
+        "sha": "3d43b674dff701300711b3089512db67fa38ab66"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:95555ed9a425225a638850e30e554d70064ccede",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(proxies): set aside region-refused members briefly (#15383)",
+      "occurred_at": "2026-10-06T17:41:36Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/95555ed9a425225a638850e30e554d70064ccede",
+      "metadata": {
+        "sha": "95555ed9a425225a638850e30e554d70064ccede"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:9e0a2f45181f757da688dceefe686f9346a9acb1",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(proxies): share the refusal store across duplicated server module copies (#15316)",
+      "occurred_at": "2026-10-06T17:30:01Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/9e0a2f45181f757da688dceefe686f9346a9acb1",
+      "metadata": {
+        "sha": "9e0a2f45181f757da688dceefe686f9346a9acb1"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5e232bc6c99f87cd91a95c41597f46858f492625",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): log wrapper admission rejections to the request journal (#15482)",
+      "occurred_at": "2026-10-06T17:24:01Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5e232bc6c99f87cd91a95c41597f46858f492625",
+      "metadata": {
+        "sha": "5e232bc6c99f87cd91a95c41597f46858f492625"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:71cc6360c5336f070b1cfccc502c3c3f0c88b90d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(providers): a 400 or 429 reading \"endpoint is unavailable\" now pauses only that model for 5 minutes (#15474)",
+      "occurred_at": "2026-10-06T17:18:05Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/71cc6360c5336f070b1cfccc502c3c3f0c88b90d",
+      "metadata": {
+        "sha": "71cc6360c5336f070b1cfccc502c3c3f0c88b90d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c88abe85f4c9bcdfa83ded75b591079ae6eea9aa",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(opencode): count silent streamed replies while the first-byte guard stays off (#15455)",
+      "occurred_at": "2026-10-06T17:11:16Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c88abe85f4c9bcdfa83ded75b591079ae6eea9aa",
+      "metadata": {
+        "sha": "c88abe85f4c9bcdfa83ded75b591079ae6eea9aa"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:8349538e2b98f5eb517cc65e88881c496b8b25cd",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(i18n): forward the optional reasoning control in the translation backend (#15462)",
+      "occurred_at": "2026-10-06T17:01:16Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/8349538e2b98f5eb517cc65e88881c496b8b25cd",
+      "metadata": {
+        "sha": "8349538e2b98f5eb517cc65e88881c496b8b25cd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1fe734f8cd4fe732f49415db4bd881c9410beef6",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(open-sse): replay title-shaped insufficient_quota refusals once (#15451)",
+      "occurred_at": "2026-10-06T17:01:04Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1fe734f8cd4fe732f49415db4bd881c9410beef6",
+      "metadata": {
+        "sha": "1fe734f8cd4fe732f49415db4bd881c9410beef6"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:563d5dfbd81d4e51bf9b255fa1561b38c28870ba",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): keep dead Codex refresh token from tripping provider breaker (#15449)",
+      "occurred_at": "2026-10-06T17:00:52Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/563d5dfbd81d4e51bf9b255fa1561b38c28870ba",
+      "metadata": {
+        "sha": "563d5dfbd81d4e51bf9b255fa1561b38c28870ba"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:759ab8482d1c7e87c392c896969e574f048a8c46",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(proxy-health): skip sweep probes already proven by recent production successes (#14805)",
+      "occurred_at": "2026-10-06T17:00:40Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/759ab8482d1c7e87c392c896969e574f048a8c46",
+      "metadata": {
+        "sha": "759ab8482d1c7e87c392c896969e574f048a8c46"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:da4ddc2d671d10b00d66fc2e4f4fae6af59bfc72",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "refactor(sse): split handleChatCore into four response-path leaves (#14725)",
+      "occurred_at": "2026-10-06T16:50:32Z",
+      "actor": "Bob.Hou",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/da4ddc2d671d10b00d66fc2e4f4fae6af59bfc72",
+      "metadata": {
+        "sha": "da4ddc2d671d10b00d66fc2e4f4fae6af59bfc72"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c079319e6d8e16a5e33fec0bba4303c463886b00",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): synthesize string response.id for /v1/responses frames (#15202) (#15213)",
+      "occurred_at": "2026-10-06T16:50:25Z",
+      "actor": "Yuri Gui",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c079319e6d8e16a5e33fec0bba4303c463886b00",
+      "metadata": {
+        "sha": "c079319e6d8e16a5e33fec0bba4303c463886b00"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2d6d630f3877e7e3cf9432aea0d55a4e31eecd66",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(i18n): refresh QUALITY_GATES and CONTRIBUTING mirrors across 66 locales (#15666)",
+      "occurred_at": "2026-10-06T16:38:34Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2d6d630f3877e7e3cf9432aea0d55a4e31eecd66",
+      "metadata": {
+        "sha": "2d6d630f3877e7e3cf9432aea0d55a4e31eecd66"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4609bed1c5e688c14a673044ec0821668272713b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): serve only catalogued free-access models on credits-exhausted OpenRouter connections (#15436)",
+      "occurred_at": "2026-10-06T16:02:56Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4609bed1c5e688c14a673044ec0821668272713b",
+      "metadata": {
+        "sha": "4609bed1c5e688c14a673044ec0821668272713b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d1bf460ba72bd410fa233484ff44971458b97312",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(plugin): stop requesting the retired virtual-entries route (#15392)",
+      "occurred_at": "2026-10-06T15:55:35Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d1bf460ba72bd410fa233484ff44971458b97312",
+      "metadata": {
+        "sha": "d1bf460ba72bd410fa233484ff44971458b97312"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:dcd564e801b0290a485bc2adaa5a835f947d012e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(dashboard): flag uniform provider 5xx regime and split upstream counts (#15386)",
+      "occurred_at": "2026-10-06T15:47:07Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/dcd564e801b0290a485bc2adaa5a835f947d012e",
+      "metadata": {
+        "sha": "dcd564e801b0290a485bc2adaa5a835f947d012e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:bb2ce35eecb6b4f119b67040fc4d34ac1a1b03aa",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): log chat and responses admission rejections to the request journal (#15390)",
+      "occurred_at": "2026-10-06T15:37:27Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/bb2ce35eecb6b4f119b67040fc4d34ac1a1b03aa",
+      "metadata": {
+        "sha": "bb2ce35eecb6b4f119b67040fc4d34ac1a1b03aa"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a1f3d32a9da1d879446657705eb72c4d66af2fa7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): pause only the refused model on the no-auth path (#15443)",
+      "occurred_at": "2026-10-06T15:31:08Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a1f3d32a9da1d879446657705eb72c4d66af2fa7",
+      "metadata": {
+        "sha": "a1f3d32a9da1d879446657705eb72c4d66af2fa7"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:55bc0d441608daefc3750abeb45d48160b464ad9",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(auth): answer a paused no-auth provider with a retryable cooldown (#15402)",
+      "occurred_at": "2026-10-06T15:22:29Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/55bc0d441608daefc3750abeb45d48160b464ad9",
+      "metadata": {
+        "sha": "55bc0d441608daefc3750abeb45d48160b464ad9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:a1af1df7b8612f8021684d4f79866faf0a0e483c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci: run the scheduled workflows only in the upstream repository (#15398)",
+      "occurred_at": "2026-10-06T15:22:16Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/a1af1df7b8612f8021684d4f79866faf0a0e483c",
+      "metadata": {
+        "sha": "a1af1df7b8612f8021684d4f79866faf0a0e483c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:b7a5260f75a4a795999707ce68665d8c957ddc77",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): name the egress on every opencode rotation log line (#15375)",
+      "occurred_at": "2026-10-06T15:22:03Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/b7a5260f75a4a795999707ce68665d8c957ddc77",
+      "metadata": {
+        "sha": "b7a5260f75a4a795999707ce68665d8c957ddc77"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0e1d1a4d775956bfb706ae246ec4663940f744f3",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(proxies): log refusal-store writes and expose transport evidence in pool visibility (#15374)",
+      "occurred_at": "2026-10-06T15:21:51Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0e1d1a4d775956bfb706ae246ec4663940f744f3",
+      "metadata": {
+        "sha": "0e1d1a4d775956bfb706ae246ec4663940f744f3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3156744904e64067e554aba6185dc0616311a46c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(dashboard): report headers-wait and client aborts outside transport failures (#15248)",
+      "occurred_at": "2026-10-06T15:21:31Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3156744904e64067e554aba6185dc0616311a46c",
+      "metadata": {
+        "sha": "3156744904e64067e554aba6185dc0616311a46c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:fb07b051dd4aac03a657112e77355b03fc958db4",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat(plugin): filter published catalog by provider with empty-result guard (#15239)",
+      "occurred_at": "2026-10-06T15:21:18Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/fb07b051dd4aac03a657112e77355b03fc958db4",
+      "metadata": {
+        "sha": "fb07b051dd4aac03a657112e77355b03fc958db4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:9cff4834138bc030c3d13ee2f10f46c8c070a029",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(db): add the missing columns when a migration hits \"duplicate column name\" (#15236)",
+      "occurred_at": "2026-10-06T15:21:06Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/9cff4834138bc030c3d13ee2f10f46c8c070a029",
+      "metadata": {
+        "sha": "9cff4834138bc030c3d13ee2f10f46c8c070a029"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1b98484d20eee3a736fd10b486f210f3e7f49fa5",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(routing): trace estimated pricing and latency fallbacks (#15224)",
+      "occurred_at": "2026-10-06T15:20:54Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1b98484d20eee3a736fd10b486f210f3e7f49fa5",
+      "metadata": {
+        "sha": "1b98484d20eee3a736fd10b486f210f3e7f49fa5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:787a67baa98608949fd06911668737188652dbc8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): log the auto-combo variants GET /api/combos/auto skips instead of failing silently (#15362)",
+      "occurred_at": "2026-10-06T14:54:35Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/787a67baa98608949fd06911668737188652dbc8",
+      "metadata": {
+        "sha": "787a67baa98608949fd06911668737188652dbc8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:8bb729eecaf27f2a20d0e85e5f55d45c39a56396",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(rate-limit): aggregate idle limiter eviction log to one line per pass (#15560)",
+      "occurred_at": "2026-10-06T14:54:23Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/8bb729eecaf27f2a20d0e85e5f55d45c39a56396",
+      "metadata": {
+        "sha": "8bb729eecaf27f2a20d0e85e5f55d45c39a56396"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4fc1402c5bb3010857528a2022f2669675f6331d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "perf(i18n): read synced locale keys by direct lookup (#15466)",
+      "occurred_at": "2026-10-06T14:54:09Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4fc1402c5bb3010857528a2022f2669675f6331d",
+      "metadata": {
+        "sha": "4fc1402c5bb3010857528a2022f2669675f6331d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c46ad66e217641fb6bacb50d98c73c5d73e1756c",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): record Cursor upstream status on proxy failures (#15463)",
+      "occurred_at": "2026-10-06T14:53:55Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c46ad66e217641fb6bacb50d98c73c5d73e1756c",
+      "metadata": {
+        "sha": "c46ad66e217641fb6bacb50d98c73c5d73e1756c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ca4cbc1177817235bee342fd64a2ddd2566d9970",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): record Trae upstream status on proxy failures (#15434)",
+      "occurred_at": "2026-10-06T14:53:42Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ca4cbc1177817235bee342fd64a2ddd2566d9970",
+      "metadata": {
+        "sha": "ca4cbc1177817235bee342fd64a2ddd2566d9970"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:19f7f9bfbe1f03aa062d92ab5367005dcd1df653",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): keep thinking-only streams alive past the content-stall budget (#15433)",
+      "occurred_at": "2026-10-06T14:53:29Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/19f7f9bfbe1f03aa062d92ab5367005dcd1df653",
+      "metadata": {
+        "sha": "19f7f9bfbe1f03aa062d92ab5367005dcd1df653"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:84af48abb80e8cb21e73fd317a930c5d2e79f001",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(combo): skip the redundant second LKGP write on matching combo key (#15432)",
+      "occurred_at": "2026-10-06T14:53:17Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/84af48abb80e8cb21e73fd317a930c5d2e79f001",
+      "metadata": {
+        "sha": "84af48abb80e8cb21e73fd317a930c5d2e79f001"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:e342c40e40f19c3c44c61f5b4c3ea0c891d11a61",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "perf(db): memoize synced vision verdicts behind catalog version (#15378)",
+      "occurred_at": "2026-10-06T14:53:04Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e342c40e40f19c3c44c61f5b4c3ea0c891d11a61",
+      "metadata": {
+        "sha": "e342c40e40f19c3c44c61f5b4c3ea0c891d11a61"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:9e97f04afe5a3473251d349dd1ae04c17429eedb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(shared): share request context stores across duplicated modules (#15395)",
+      "occurred_at": "2026-10-06T14:52:52Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/9e97f04afe5a3473251d349dd1ae04c17429eedb",
+      "metadata": {
+        "sha": "9e97f04afe5a3473251d349dd1ae04c17429eedb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:1063da666d2280a43259ce0b4a5cf7ec65c803fd",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(rankings): rank only providers from the documented free-model catalog (#15396)",
+      "occurred_at": "2026-10-06T14:52:39Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/1063da666d2280a43259ce0b4a5cf7ec65c803fd",
+      "metadata": {
+        "sha": "1063da666d2280a43259ce0b4a5cf7ec65c803fd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:95284f12f867795aded31a6b172935bbcfbf7844",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(i18n): stop an apostrophe from turning a placeholder into literal text (#15399)",
+      "occurred_at": "2026-10-06T14:52:26Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/95284f12f867795aded31a6b172935bbcfbf7844",
+      "metadata": {
+        "sha": "95284f12f867795aded31a6b172935bbcfbf7844"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:77dbff4288e3c5b5080f4c95f1a0f27b02944678",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(contributing): align the Co-Authored-By checklist line with Hard Rule #16 (#15389)",
+      "occurred_at": "2026-10-06T14:52:14Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/77dbff4288e3c5b5080f4c95f1a0f27b02944678",
+      "metadata": {
+        "sha": "77dbff4288e3c5b5080f4c95f1a0f27b02944678"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:107c56204ef6ad0dbb7a50a93a962484e5762923",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(routing): pin scoring diagram weights with parity test (#15225)",
+      "occurred_at": "2026-10-06T14:52:01Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/107c56204ef6ad0dbb7a50a93a962484e5762923",
+      "metadata": {
+        "sha": "107c56204ef6ad0dbb7a50a93a962484e5762923"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:9a6418671caa74b60d891f67616abae79fe04eed",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci(quality): report pricing freshness in the release-green sweep (#15003)",
+      "occurred_at": "2026-10-06T14:51:50Z",
+      "actor": "Dizzle",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/9a6418671caa74b60d891f67616abae79fe04eed",
+      "metadata": {
+        "sha": "9a6418671caa74b60d891f67616abae79fe04eed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:112313aa020cbbad3fb263b6f91383c0efceddf2",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(deps): next 16.3.6 (next/og RCE), axios 1.20, grpc-js 1.14.5, dompurify 3.4.16 and patched npm-bundled copies in the image (#15325)",
+      "occurred_at": "2026-10-06T14:33:39Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/112313aa020cbbad3fb263b6f91383c0efceddf2",
+      "metadata": {
+        "sha": "112313aa020cbbad3fb263b6f91383c0efceddf2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7b3bf988010026953b6f800c42255dd0dea58d75",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix: grant authenticated privileges on social tables and study_pools/profile_ratings",
+      "occurred_at": "2026-10-06T09:28:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7b3bf988010026953b6f800c42255dd0dea58d75",
+      "metadata": {
+        "sha": "7b3bf988010026953b6f800c42255dd0dea58d75"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a39801ff89ef73caff9683bcd98daaaffa625c68",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore: bump react-router-dom, supabase, vitest to clear critical vulns",
+      "occurred_at": "2026-10-06T08:56:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a39801ff89ef73caff9683bcd98daaaffa625c68",
+      "metadata": {
+        "sha": "a39801ff89ef73caff9683bcd98daaaffa625c68"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d5828d9b90ba59a791d2582d390b48c157e5887e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore: replace favicon assets with Campus Plug icon",
+      "occurred_at": "2026-10-06T08:22:14Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d5828d9b90ba59a791d2582d390b48c157e5887e",
+      "metadata": {
+        "sha": "d5828d9b90ba59a791d2582d390b48c157e5887e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:43c045a5a8b0b5af1df63cbb7e6035bda459f9e8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore: gitignore supabase/.temp",
+      "occurred_at": "2026-10-06T08:14:28Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/43c045a5a8b0b5af1df63cbb7e6035bda459f9e8",
+      "metadata": {
+        "sha": "43c045a5a8b0b5af1df63cbb7e6035bda459f9e8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:128c6e715f1d49174c1cca69455760cdfec235eb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add files via upload",
+      "occurred_at": "2026-10-06T08:00:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/128c6e715f1d49174c1cca69455760cdfec235eb",
+      "metadata": {
+        "sha": "128c6e715f1d49174c1cca69455760cdfec235eb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2dc4ab8617eade343f38d8f11f73d1d4bdfcc66d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat: show all listings, rank same-university first",
+      "occurred_at": "2026-10-06T07:46:21Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2dc4ab8617eade343f38d8f11f73d1d4bdfcc66d",
+      "metadata": {
+        "sha": "2dc4ab8617eade343f38d8f11f73d1d4bdfcc66d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4a1dffef89a16ca8202816abfdc3aba52ffb4812",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix: repair process-growth-events catch block",
+      "occurred_at": "2026-10-06T07:13:20Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4a1dffef89a16ca8202816abfdc3aba52ffb4812",
+      "metadata": {
+        "sha": "4a1dffef89a16ca8202816abfdc3aba52ffb4812"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d39baed8b2139d7679eaf2384c2754f9c467f7c7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix: harden edge functions, add university editor to Settings",
+      "occurred_at": "2026-10-06T07:10:06Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d39baed8b2139d7679eaf2384c2754f9c467f7c7",
+      "metadata": {
+        "sha": "d39baed8b2139d7679eaf2384c2754f9c467f7c7"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 2,
+    "failures": []
+  }
+}
