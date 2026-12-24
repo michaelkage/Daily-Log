@@ -1,0 +1,2852 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:06.342Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-13T23:00:00.000Z",
+    "until": "2026-10-14T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 218,
+  "events": [
+    {
+      "id": "michaelkage/OmniRoute:commit:e369ffc633131ef0b1ddbee9d2b40475e63c0808",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: repair guarded transport and release CI contracts (#16420)",
+      "occurred_at": "2026-10-14T22:47:10Z",
+      "actor": "Kiaro-Sama",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/e369ffc633131ef0b1ddbee9d2b40475e63c0808",
+      "metadata": {
+        "sha": "e369ffc633131ef0b1ddbee9d2b40475e63c0808"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:2c06e3c0cb68464379dfdc9a828a1e9868887aaf",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): stop manage-scoped keys from minting admin CLI tokens (#16489)",
+      "occurred_at": "2026-10-14T21:36:26Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/2c06e3c0cb68464379dfdc9a828a1e9868887aaf",
+      "metadata": {
+        "sha": "2c06e3c0cb68464379dfdc9a828a1e9868887aaf"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c57dc135a225a6391b5593d03a6de2c17ad798b1",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): unwrap ```json fences from non-streaming JSON-mode responses (#16284)",
+      "occurred_at": "2026-10-14T21:33:18Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c57dc135a225a6391b5593d03a6de2c17ad798b1",
+      "metadata": {
+        "sha": "c57dc135a225a6391b5593d03a6de2c17ad798b1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:593d93fc779480fcdba1cdda473a7acad030fc94",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Build Windows installer artifacts on product branch for validation",
+      "occurred_at": "2026-10-14T20:25:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/593d93fc779480fcdba1cdda473a7acad030fc94",
+      "metadata": {
+        "sha": "593d93fc779480fcdba1cdda473a7acad030fc94"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:08536406710559aafd3d74bfda5bc3e56b97ced0",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Protect ignored and untracked user files during task integration",
+      "occurred_at": "2026-10-14T20:23:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/08536406710559aafd3d74bfda5bc3e56b97ced0",
+      "metadata": {
+        "sha": "08536406710559aafd3d74bfda5bc3e56b97ced0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:dada68e6260c9e1c4ac582ca5e39fe0ec2b9e9fe",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Remove obsolete VS Code extension installer",
+      "occurred_at": "2026-10-14T20:23:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/dada68e6260c9e1c4ac582ca5e39fe0ec2b9e9fe",
+      "metadata": {
+        "sha": "dada68e6260c9e1c4ac582ca5e39fe0ec2b9e9fe"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:449e20b11a764f55c59f7e2fb0901224d6066c18",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Correct standalone build output path in development guide",
+      "occurred_at": "2026-10-14T20:23:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/449e20b11a764f55c59f7e2fb0901224d6066c18",
+      "metadata": {
+        "sha": "449e20b11a764f55c59f7e2fb0901224d6066c18"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2863f92b441b0336e5f51780496f64bdf538e9e6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Correct standalone build output path in documentation",
+      "occurred_at": "2026-10-14T20:23:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2863f92b441b0336e5f51780496f64bdf538e9e6",
+      "metadata": {
+        "sha": "2863f92b441b0336e5f51780496f64bdf538e9e6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:079cd3b21efa3426bd2151e2a77ac546ded05a7d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Verify standalone HTML at the Vite output path",
+      "occurred_at": "2026-10-14T20:23:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/079cd3b21efa3426bd2151e2a77ac546ded05a7d",
+      "metadata": {
+        "sha": "079cd3b21efa3426bd2151e2a77ac546ded05a7d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8f22a3af4feb0e73462e180627652bfeee8b84ca",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Load standalone HTML from Vite's actual nested output path",
+      "occurred_at": "2026-10-14T20:23:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8f22a3af4feb0e73462e180627652bfeee8b84ca",
+      "metadata": {
+        "sha": "8f22a3af4feb0e73462e180627652bfeee8b84ca"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a0381014e7c8ab4fb64f831168f95f12790f8568",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Ignore local desktop packaging outputs",
+      "occurred_at": "2026-10-14T20:22:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a0381014e7c8ab4fb64f831168f95f12790f8568",
+      "metadata": {
+        "sha": "a0381014e7c8ab4fb64f831168f95f12790f8568"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7b26033fe5c04f5c5ca28d4f2871d2ae517c7d11",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Document initial standalone runtime adapters and remaining validation gaps",
+      "occurred_at": "2026-10-14T20:21:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7b26033fe5c04f5c5ca28d4f2871d2ae517c7d11",
+      "metadata": {
+        "sha": "7b26033fe5c04f5c5ca28d4f2871d2ae517c7d11"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:cac7774beeb01d64d4da5b3e7290af826ccb4457",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Rename CI build step for standalone product",
+      "occurred_at": "2026-10-14T20:21:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/cac7774beeb01d64d4da5b3e7290af826ccb4457",
+      "metadata": {
+        "sha": "cac7774beeb01d64d4da5b3e7290af826ccb4457"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:54f0e3b598586f2559d5b31f169dbb48b77bc6ef",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Align product direction with standalone desktop architecture",
+      "occurred_at": "2026-10-14T20:21:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/54f0e3b598586f2559d5b31f169dbb48b77bc6ef",
+      "metadata": {
+        "sha": "54f0e3b598586f2559d5b31f169dbb48b77bc6ef"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3e29e89f7e3887e050fcef7b1660b01b0113754b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix GitHub Actions expression interpolation in desktop release workflow",
+      "occurred_at": "2026-10-14T20:21:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3e29e89f7e3887e050fcef7b1660b01b0113754b",
+      "metadata": {
+        "sha": "3e29e89f7e3887e050fcef7b1660b01b0113754b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:749e3b44d2e2c421a0b9fc831dfa7828e57332c3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Make root package a standalone app workspace, not an extension manifest",
+      "occurred_at": "2026-10-14T20:21:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/749e3b44d2e2c421a0b9fc831dfa7828e57332c3",
+      "metadata": {
+        "sha": "749e3b44d2e2c421a0b9fc831dfa7828e57332c3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:eb1ec9666f6e5e5619cf7c7bcc5b2c1e9023139b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Include secure preload bridge in packaged desktop app",
+      "occurred_at": "2026-10-14T20:20:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/eb1ec9666f6e5e5619cf7c7bcc5b2c1e9023139b",
+      "metadata": {
+        "sha": "eb1ec9666f6e5e5619cf7c7bcc5b2c1e9023139b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:455da9a58e733feefd295bb4ef4f75630d4a06d4",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Implement standalone task worktree review and safe integration",
+      "occurred_at": "2026-10-14T20:20:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/455da9a58e733feefd295bb4ef4f75630d4a06d4",
+      "metadata": {
+        "sha": "455da9a58e733feefd295bb4ef4f75630d4a06d4"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7dc247d7ffae5157dc57f9f78092f49c23cb7115",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Enable isolated task worktrees in the standalone desktop app",
+      "occurred_at": "2026-10-14T20:20:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7dc247d7ffae5157dc57f9f78092f49c23cb7115",
+      "metadata": {
+        "sha": "7dc247d7ffae5157dc57f9f78092f49c23cb7115"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8dccc65b67d4244136f5f7b8c9de34a19b38a501",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Expose desktop bridge separately from the VS Code host API",
+      "occurred_at": "2026-10-14T20:20:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8dccc65b67d4244136f5f7b8c9de34a19b38a501",
+      "metadata": {
+        "sha": "8dccc65b67d4244136f5f7b8c9de34a19b38a501"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e79af2f1b847ba3a82d9a89a25fa6830d668433c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add secure renderer-to-desktop message bridge",
+      "occurred_at": "2026-10-14T20:20:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e79af2f1b847ba3a82d9a89a25fa6830d668433c",
+      "metadata": {
+        "sha": "e79af2f1b847ba3a82d9a89a25fa6830d668433c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9875255633c4db1411ff6a00005d82191e0e7345",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add standalone desktop checks to CI",
+      "occurred_at": "2026-10-14T20:19:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9875255633c4db1411ff6a00005d82191e0e7345",
+      "metadata": {
+        "sha": "9875255633c4db1411ff6a00005d82191e0e7345"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fefd1aa867e4bdd28d06ae84f09f46c1773ffad3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Document standalone desktop development and packaging",
+      "occurred_at": "2026-10-14T20:19:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fefd1aa867e4bdd28d06ae84f09f46c1773ffad3",
+      "metadata": {
+        "sha": "fefd1aa867e4bdd28d06ae84f09f46c1773ffad3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:86660897fa596e1f0f968456d1d50e3a25e92aaf",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Reposition Axiom as a standalone desktop application",
+      "occurred_at": "2026-10-14T20:19:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/86660897fa596e1f0f968456d1d50e3a25e92aaf",
+      "metadata": {
+        "sha": "86660897fa596e1f0f968456d1d50e3a25e92aaf"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6ae86d1d0c13bc94d2f09f464228a1d42268692d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Package and publish standalone Axiom desktop installer",
+      "occurred_at": "2026-10-14T20:19:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6ae86d1d0c13bc94d2f09f464228a1d42268692d",
+      "metadata": {
+        "sha": "6ae86d1d0c13bc94d2f09f464228a1d42268692d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:64fa2167f8edb751cde2e1ed1194699a1b31e3f9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Launch standalone Axiom with bundled local runtime",
+      "occurred_at": "2026-10-14T20:19:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/64fa2167f8edb751cde2e1ed1194699a1b31e3f9",
+      "metadata": {
+        "sha": "64fa2167f8edb751cde2e1ed1194699a1b31e3f9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7aa761c78f90bee4289f864c44caacddcd17583c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add standalone Electron desktop packaging",
+      "occurred_at": "2026-10-14T20:19:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7aa761c78f90bee4289f864c44caacddcd17583c",
+      "metadata": {
+        "sha": "7aa761c78f90bee4289f864c44caacddcd17583c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ec86bb3a62d99824e8591fa5047c73abcee8bcad",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Include standalone desktop UI in production build",
+      "occurred_at": "2026-10-14T20:18:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ec86bb3a62d99824e8591fa5047c73abcee8bcad",
+      "metadata": {
+        "sha": "ec86bb3a62d99824e8591fa5047c73abcee8bcad"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4ef8e8604d3a724391c343ad84d7f0c58eff4917",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Configure standalone desktop runtime from app launch parameters",
+      "occurred_at": "2026-10-14T20:18:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4ef8e8604d3a724391c343ad84d7f0c58eff4917",
+      "metadata": {
+        "sha": "4ef8e8604d3a724391c343ad84d7f0c58eff4917"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:250bd1ed06ac0b6da4faea4e9770b8133787217a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Refresh local development guide for Axiom",
+      "occurred_at": "2026-10-14T20:15:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/250bd1ed06ac0b6da4faea4e9770b8133787217a",
+      "metadata": {
+        "sha": "250bd1ed06ac0b6da4faea4e9770b8133787217a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a6ba549d468c540cb45bf823961365a10205f514",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Normalize default installer asset path",
+      "occurred_at": "2026-10-14T20:15:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a6ba549d468c540cb45bf823961365a10205f514",
+      "metadata": {
+        "sha": "a6ba549d468c540cb45bf823961365a10205f514"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:80b8e701a25e5f9dc48695a7d74ded1e4126f216",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Validate release version and resolve Windows packaging paths",
+      "occurred_at": "2026-10-14T20:14:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/80b8e701a25e5f9dc48695a7d74ded1e4126f216",
+      "metadata": {
+        "sha": "80b8e701a25e5f9dc48695a7d74ded1e4126f216"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4bf39ce806f095a446a8186dacc58653f85a497a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Harden Windows release packaging paths",
+      "occurred_at": "2026-10-14T20:14:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4bf39ce806f095a446a8186dacc58653f85a497a",
+      "metadata": {
+        "sha": "4bf39ce806f095a446a8186dacc58653f85a497a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:20fdbfe8bbf9c8289bc8345779a7fa3efb95f424",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Use explicit VSIX path in installer",
+      "occurred_at": "2026-10-14T20:14:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/20fdbfe8bbf9c8289bc8345779a7fa3efb95f424",
+      "metadata": {
+        "sha": "20fdbfe8bbf9c8289bc8345779a7fa3efb95f424"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c4bb4674568314c9cef7b9e4b816d5ea1a1a26ab",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Make installer asset paths explicit and robust",
+      "occurred_at": "2026-10-14T20:14:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c4bb4674568314c9cef7b9e4b816d5ea1a1a26ab",
+      "metadata": {
+        "sha": "c4bb4674568314c9cef7b9e4b816d5ea1a1a26ab"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b4575fc7ceb6765bdcdc7143f55a4306643926a1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Use explicit Windows command interpreter in installer",
+      "occurred_at": "2026-10-14T20:14:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b4575fc7ceb6765bdcdc7143f55a4306643926a1",
+      "metadata": {
+        "sha": "b4575fc7ceb6765bdcdc7143f55a4306643926a1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:639ee0c093360bab9f2d1a15e66477abcc2c651c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Align extension metadata with Axiom branding and version",
+      "occurred_at": "2026-10-14T20:14:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/639ee0c093360bab9f2d1a15e66477abcc2c651c",
+      "metadata": {
+        "sha": "639ee0c093360bab9f2d1a15e66477abcc2c651c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c8843dd837557c2a80d2f01e4d0ded68bf9a84e9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Rewrite README for Axiom users and contributors",
+      "occurred_at": "2026-10-14T20:13:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c8843dd837557c2a80d2f01e4d0ded68bf9a84e9",
+      "metadata": {
+        "sha": "c8843dd837557c2a80d2f01e4d0ded68bf9a84e9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5b1ac1b7a0759fe60546cea5ccbbdc542e441585",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix Windows installer identifier and shortcut",
+      "occurred_at": "2026-10-14T20:13:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5b1ac1b7a0759fe60546cea5ccbbdc542e441585",
+      "metadata": {
+        "sha": "5b1ac1b7a0759fe60546cea5ccbbdc542e441585"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:93733314ec8602cb45e6f72eaebafcd05ed3c645",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix release workflow expression interpolation",
+      "occurred_at": "2026-10-14T20:13:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/93733314ec8602cb45e6f72eaebafcd05ed3c645",
+      "metadata": {
+        "sha": "93733314ec8602cb45e6f72eaebafcd05ed3c645"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2dd84063fa3421987d2cdaf7bb83e79b1f23a464",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add Windows VSIX installer source",
+      "occurred_at": "2026-10-14T20:12:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2dd84063fa3421987d2cdaf7bb83e79b1f23a464",
+      "metadata": {
+        "sha": "2dd84063fa3421987d2cdaf7bb83e79b1f23a464"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1bcd3d119b2a53320f23d3ba5da99ab286f851be",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add tagged Windows release packaging",
+      "occurred_at": "2026-10-14T20:12:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1bcd3d119b2a53320f23d3ba5da99ab286f851be",
+      "metadata": {
+        "sha": "1bcd3d119b2a53320f23d3ba5da99ab286f851be"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:56977f77c044bd1ab276a583bab4849ff7cc3a59",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: offer repair only for failed verification checks",
+      "occurred_at": "2026-10-14T20:06:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/56977f77c044bd1ab276a583bab4849ff7cc3a59",
+      "metadata": {
+        "sha": "56977f77c044bd1ab276a583bab4849ff7cc3a59"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b9cf275a46a6bb65434dd0e723110c4515ab8870",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: block task acceptance until criteria are reviewed",
+      "occurred_at": "2026-10-14T20:06:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b9cf275a46a6bb65434dd0e723110c4515ab8870",
+      "metadata": {
+        "sha": "b9cf275a46a6bb65434dd0e723110c4515ab8870"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1822751138b2257636517fe3713e231e79d55696",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: carry acceptance criteria into task review",
+      "occurred_at": "2026-10-14T20:06:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1822751138b2257636517fe3713e231e79d55696",
+      "metadata": {
+        "sha": "1822751138b2257636517fe3713e231e79d55696"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b91dd9acb71fe6e750341579c56e738a183e2a95",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: preserve case in targeted quality-gate test paths",
+      "occurred_at": "2026-10-14T20:05:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b91dd9acb71fe6e750341579c56e738a183e2a95",
+      "metadata": {
+        "sha": "b91dd9acb71fe6e750341579c56e738a183e2a95"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e7f726f0e536cd0944c3170a522d4c2f22694c77",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: invoke adaptive planner from task failure evidence",
+      "occurred_at": "2026-10-14T20:05:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e7f726f0e536cd0944c3170a522d4c2f22694c77",
+      "metadata": {
+        "sha": "e7f726f0e536cd0944c3170a522d4c2f22694c77"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:593d5995d96d565319dc4fa7605f8c3068826f99",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: allow adaptive planner to replan from failure evidence",
+      "occurred_at": "2026-10-14T20:04:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/593d5995d96d565319dc4fa7605f8c3068826f99",
+      "metadata": {
+        "sha": "593d5995d96d565319dc4fa7605f8c3068826f99"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5e87eeb89e3ec9897f60e795ece1b36a54944f7c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate worktree repository and install dependencies for checks",
+      "occurred_at": "2026-10-14T20:04:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5e87eeb89e3ec9897f60e795ece1b36a54944f7c",
+      "metadata": {
+        "sha": "5e87eeb89e3ec9897f60e795ece1b36a54944f7c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:401766a73ccd265300d0e11e03510be9e75e5bb8",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: target changed test files in quality gate",
+      "occurred_at": "2026-10-14T20:03:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/401766a73ccd265300d0e11e03510be9e75e5bb8",
+      "metadata": {
+        "sha": "401766a73ccd265300d0e11e03510be9e75e5bb8"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d532a7a8bc9640d9622cdda0fca6014adb51f550",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: align quality gate commands with repository CI",
+      "occurred_at": "2026-10-14T20:03:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d532a7a8bc9640d9622cdda0fca6014adb51f550",
+      "metadata": {
+        "sha": "d532a7a8bc9640d9622cdda0fca6014adb51f550"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:48bc8c3a912407ba270c572322afcec04905e52d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: show task dependencies and acceptance criteria in planner",
+      "occurred_at": "2026-10-14T20:03:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/48bc8c3a912407ba270c572322afcec04905e52d",
+      "metadata": {
+        "sha": "48bc8c3a912407ba270c572322afcec04905e52d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d5def38fa6a4f2efe99da0ec70809d2bf85fda7d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: pass task acceptance criteria to specialist agents",
+      "occurred_at": "2026-10-14T20:02:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d5def38fa6a4f2efe99da0ec70809d2bf85fda7d",
+      "metadata": {
+        "sha": "d5def38fa6a4f2efe99da0ec70809d2bf85fda7d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:64ec5845e5c603e1ea080e5377436d0dc66b46a2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add acceptance criteria to adaptive task plans",
+      "occurred_at": "2026-10-14T20:02:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/64ec5845e5c603e1ea080e5377436d0dc66b46a2",
+      "metadata": {
+        "sha": "64ec5845e5c603e1ea080e5377436d0dc66b46a2"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4cf20843256161e5610e90417519dca7152167d7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "style: improve task diff and quality gate review",
+      "occurred_at": "2026-10-14T20:02:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4cf20843256161e5610e90417519dca7152167d7",
+      "metadata": {
+        "sha": "4cf20843256161e5610e90417519dca7152167d7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:09817f037c9e899d29b6ad22a79d9ee8d41fee2c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: summarize build outcomes and replan failed tasks",
+      "occurred_at": "2026-10-14T20:02:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/09817f037c9e899d29b6ad22a79d9ee8d41fee2c",
+      "metadata": {
+        "sha": "09817f037c9e899d29b6ad22a79d9ee8d41fee2c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5d63590b502b9ef497c8b6b08c2498678d1b8fac",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: keep parallel task changes isolated until explicit review",
+      "occurred_at": "2026-10-14T20:02:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5d63590b502b9ef497c8b6b08c2498678d1b8fac",
+      "metadata": {
+        "sha": "5d63590b502b9ef497c8b6b08c2498678d1b8fac"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9a1a1634df72be8c6cf3e48da2d7223f40a998f9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: route bounded repair to the originating task agent",
+      "occurred_at": "2026-10-14T20:01:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9a1a1634df72be8c6cf3e48da2d7223f40a998f9",
+      "metadata": {
+        "sha": "9a1a1634df72be8c6cf3e48da2d7223f40a998f9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6403c3bfa24caf1d77f32b675b9ce1db5f0d61f1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add bounded failure-driven task repair",
+      "occurred_at": "2026-10-14T20:01:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6403c3bfa24caf1d77f32b675b9ce1db5f0d61f1",
+      "metadata": {
+        "sha": "6403c3bfa24caf1d77f32b675b9ce1db5f0d61f1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3350be9d66b62f454c4e388f73c1ababad756368",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: include untracked task files in diff review",
+      "occurred_at": "2026-10-14T20:01:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3350be9d66b62f454c4e388f73c1ababad756368",
+      "metadata": {
+        "sha": "3350be9d66b62f454c4e388f73c1ababad756368"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f5e401749f3233dbf26f2ccfac0af6045d3bd12e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add task quality gate and selective integration controls",
+      "occurred_at": "2026-10-14T20:00:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f5e401749f3233dbf26f2ccfac0af6045d3bd12e",
+      "metadata": {
+        "sha": "f5e401749f3233dbf26f2ccfac0af6045d3bd12e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a91962584dc0c796c99bea809924edc88c5d3920",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: integrate selected worktree files safely and run quality checks",
+      "occurred_at": "2026-10-14T20:00:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a91962584dc0c796c99bea809924edc88c5d3920",
+      "metadata": {
+        "sha": "a91962584dc0c796c99bea809924edc88c5d3920"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8d1a34aabc2fc8f6a2c2e03f56cb19ece9f70809",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: type keyed worktree review value correctly",
+      "occurred_at": "2026-10-14T19:58:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8d1a34aabc2fc8f6a2c2e03f56cb19ece9f70809",
+      "metadata": {
+        "sha": "8d1a34aabc2fc8f6a2c2e03f56cb19ece9f70809"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5b959d055acf24b61d4c2b9699241330317c686b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: connect per-task worktree diff review UI",
+      "occurred_at": "2026-10-14T19:57:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5b959d055acf24b61d4c2b9699241330317c686b",
+      "metadata": {
+        "sha": "5b959d055acf24b61d4c2b9699241330317c686b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:36e06004a35a93e042838158b3de261d17a46e69",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add worktree diff review component",
+      "occurred_at": "2026-10-14T19:57:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/36e06004a35a93e042838158b3de261d17a46e69",
+      "metadata": {
+        "sha": "36e06004a35a93e042838158b3de261d17a46e69"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fabd59e6d9495b577ec303ccaf00f95243ed6674",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: inspect actual isolated agent worktree diffs",
+      "occurred_at": "2026-10-14T19:57:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fabd59e6d9495b577ec303ccaf00f95243ed6674",
+      "metadata": {
+        "sha": "fabd59e6d9495b577ec303ccaf00f95243ed6674"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fafb86453804e1076311d0f0461c655d9928ab08",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add relevant project memory to agent context",
+      "occurred_at": "2026-10-14T19:55:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fafb86453804e1076311d0f0461c655d9928ab08",
+      "metadata": {
+        "sha": "fafb86453804e1076311d0f0461c655d9928ab08"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5bf55c49e25f4b03885924b76343b71ba29e91e0",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: reload project memory when workspace changes",
+      "occurred_at": "2026-10-14T19:55:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5bf55c49e25f4b03885924b76343b71ba29e91e0",
+      "metadata": {
+        "sha": "5bf55c49e25f4b03885924b76343b71ba29e91e0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a6f6cf136f8016b176c213beaa63e22b72394439",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: inject relevant project memory into build prompts",
+      "occurred_at": "2026-10-14T19:55:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a6f6cf136f8016b176c213beaa63e22b72394439",
+      "metadata": {
+        "sha": "a6f6cf136f8016b176c213beaa63e22b72394439"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9f3ed3bb6c31847fc59428ca885d9f205dcad263",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: distinguish agent completion from verified task completion",
+      "occurred_at": "2026-10-14T19:52:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9f3ed3bb6c31847fc59428ca885d9f205dcad263",
+      "metadata": {
+        "sha": "9f3ed3bb6c31847fc59428ca885d9f205dcad263"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:457beadc9fe972bfc31dac2b4f2ccf4bc2646df7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "style: add project intelligence panel",
+      "occurred_at": "2026-10-14T19:52:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/457beadc9fe972bfc31dac2b4f2ccf4bc2646df7",
+      "metadata": {
+        "sha": "457beadc9fe972bfc31dac2b4f2ccf4bc2646df7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:30d9eb944c1b8eb0f49bdc6a635e410d78660f09",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: connect project memory panel to workspace view",
+      "occurred_at": "2026-10-14T19:51:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/30d9eb944c1b8eb0f49bdc6a635e410d78660f09",
+      "metadata": {
+        "sha": "30d9eb944c1b8eb0f49bdc6a635e410d78660f09"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ddbcf53c6476bca580df64132ab19ab4371fbaa7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add workspace-scoped project memory panel",
+      "occurred_at": "2026-10-14T19:51:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ddbcf53c6476bca580df64132ab19ab4371fbaa7",
+      "metadata": {
+        "sha": "ddbcf53c6476bca580df64132ab19ab4371fbaa7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:07afb07e3d4bc4eac0a4e1b6e6c5c5d85226f22f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs: define Axiom product workflow integration contracts",
+      "occurred_at": "2026-10-14T19:49:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/07afb07e3d4bc4eac0a4e1b6e6c5c5d85226f22f",
+      "metadata": {
+        "sha": "07afb07e3d4bc4eac0a4e1b6e6c5c5d85226f22f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:70b03802209fdd5a2082d49a84c32a88f28453a9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover Axiom quality and product workflow primitives",
+      "occurred_at": "2026-10-14T19:48:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/70b03802209fdd5a2082d49a84c32a88f28453a9",
+      "metadata": {
+        "sha": "70b03802209fdd5a2082d49a84c32a88f28453a9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:cf47f41c8f908bf3f48a14c43d087961a16be60d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add quality gate and product workflow primitives",
+      "occurred_at": "2026-10-14T19:48:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/cf47f41c8f908bf3f48a14c43d087961a16be60d",
+      "metadata": {
+        "sha": "cf47f41c8f908bf3f48a14c43d087961a16be60d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ecff0104bfb8068ba31f6dfd471765f1d155c783",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: assert context compaction savings estimates",
+      "occurred_at": "2026-10-14T19:12:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ecff0104bfb8068ba31f6dfd471765f1d155c783",
+      "metadata": {
+        "sha": "ecff0104bfb8068ba31f6dfd471765f1d155c783"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4acfa7b89140da58f5e557e1648f0682b5530271",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: show estimated context reduction in task ledger",
+      "occurred_at": "2026-10-14T19:12:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4acfa7b89140da58f5e557e1648f0682b5530271",
+      "metadata": {
+        "sha": "4acfa7b89140da58f5e557e1648f0682b5530271"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b3ca78510f00fc0c4bac761436b48a91a35279ba",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: include context compaction estimates in task telemetry",
+      "occurred_at": "2026-10-14T19:12:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b3ca78510f00fc0c4bac761436b48a91a35279ba",
+      "metadata": {
+        "sha": "b3ca78510f00fc0c4bac761436b48a91a35279ba"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:99de0c37b092b03fdd6301345f0d875053194e25",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: report context packing savings estimates per agent task",
+      "occurred_at": "2026-10-14T19:11:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/99de0c37b092b03fdd6301345f0d875053194e25",
+      "metadata": {
+        "sha": "99de0c37b092b03fdd6301345f0d875053194e25"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a8466dcfe52014b22b69434e72b568d52e92f5df",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: quantify estimated context compaction savings",
+      "occurred_at": "2026-10-14T19:11:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a8466dcfe52014b22b69434e72b568d52e92f5df",
+      "metadata": {
+        "sha": "a8466dcfe52014b22b69434e72b568d52e92f5df"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:22793abc08844b9d188c81ae48a319f3efb88ccb",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: use installed workflow packs in plan combo picker",
+      "occurred_at": "2026-10-14T19:10:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/22793abc08844b9d188c81ae48a319f3efb88ccb",
+      "metadata": {
+        "sha": "22793abc08844b9d188c81ae48a319f3efb88ccb"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2340155088c97bed547f159a0627c3c97fbbba56",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: create worktree parent directory before git worktree add",
+      "occurred_at": "2026-10-14T19:09:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2340155088c97bed547f159a0627c3c97fbbba56",
+      "metadata": {
+        "sha": "2340155088c97bed547f159a0627c3c97fbbba56"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ad5b3f9410ec5bb1982472a5a6254e7ef06f8f59",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: verify enabled workflow packs extend combo picker",
+      "occurred_at": "2026-10-14T19:08:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ad5b3f9410ec5bb1982472a5a6254e7ef06f8f59",
+      "metadata": {
+        "sha": "ad5b3f9410ec5bb1982472a5a6254e7ef06f8f59"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:af7609333b9ecbaab7d414e7b53f2416971aba27",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "chore: remove unused combo catalog import",
+      "occurred_at": "2026-10-14T19:08:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/af7609333b9ecbaab7d414e7b53f2416971aba27",
+      "metadata": {
+        "sha": "af7609333b9ecbaab7d414e7b53f2416971aba27"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:25e1f50631e049be0d244e47de261bc473a61e8b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: activate installed workflow packs in combo picker",
+      "occurred_at": "2026-10-14T19:08:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/25e1f50631e049be0d244e47de261bc473a61e8b",
+      "metadata": {
+        "sha": "25e1f50631e049be0d244e47de261bc473a61e8b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:213dc8d4176d2061758f2187e3c16e86150e21d0",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: make enabled review pack add a reusable workflow combo",
+      "occurred_at": "2026-10-14T19:08:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/213dc8d4176d2061758f2187e3c16e86150e21d0",
+      "metadata": {
+        "sha": "213dc8d4176d2061758f2187e3c16e86150e21d0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e67c30f49382941ec8b3a6343cbd69a35953c0c9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs: clarify connected runtime, isolation, and live validation boundaries",
+      "occurred_at": "2026-10-14T19:07:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e67c30f49382941ec8b3a6343cbd69a35953c0c9",
+      "metadata": {
+        "sha": "e67c30f49382941ec8b3a6343cbd69a35953c0c9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6b4a2440f58268160cd59c350e887770a941a226",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: include isolated worktree path in specialist instructions",
+      "occurred_at": "2026-10-14T19:07:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6b4a2440f58268160cd59c350e887770a941a226",
+      "metadata": {
+        "sha": "6b4a2440f58268160cd59c350e887770a941a226"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4b1b99637efec1a3e12044c8a5d121005ba70055",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: show task summaries and isolated worktree locations",
+      "occurred_at": "2026-10-14T19:06:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4b1b99637efec1a3e12044c8a5d121005ba70055",
+      "metadata": {
+        "sha": "4b1b99637efec1a3e12044c8a5d121005ba70055"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c384cb64ceeccf84ea06f5e234dab7b9b2d15ef9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: expose isolated worktree paths in task outcomes",
+      "occurred_at": "2026-10-14T19:06:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c384cb64ceeccf84ea06f5e234dab7b9b2d15ef9",
+      "metadata": {
+        "sha": "c384cb64ceeccf84ea06f5e234dab7b9b2d15ef9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4574c5cafe2d313e8b1d7ca83619305c4d380350",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: guide explicit integration from isolated agent worktrees",
+      "occurred_at": "2026-10-14T19:06:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4574c5cafe2d313e8b1d7ca83619305c4d380350",
+      "metadata": {
+        "sha": "4574c5cafe2d313e8b1d7ca83619305c4d380350"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:af8d3731053068cf9f5318c1b52e670293d330bd",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: run child agents in isolated git worktrees",
+      "occurred_at": "2026-10-14T19:05:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/af8d3731053068cf9f5318c1b52e670293d330bd",
+      "metadata": {
+        "sha": "af8d3731053068cf9f5318c1b52e670293d330bd"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:217da2223f5c7499fdbdbc98fb505e50ce5a6fce",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: create isolated git worktrees for agent tasks",
+      "occurred_at": "2026-10-14T19:05:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/217da2223f5c7499fdbdbc98fb505e50ce5a6fce",
+      "metadata": {
+        "sha": "217da2223f5c7499fdbdbc98fb505e50ce5a6fce"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e6236e7da72323f4e1dc3a517f3e73a136aaaa76",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add host response schema for isolated agent worktrees",
+      "occurred_at": "2026-10-14T19:05:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e6236e7da72323f4e1dc3a517f3e73a136aaaa76",
+      "metadata": {
+        "sha": "e6236e7da72323f4e1dc3a517f3e73a136aaaa76"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f74274acdd966187b8cc415ba83f36f72e222250",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: capture child-agent summaries for dependent context and outcome review",
+      "occurred_at": "2026-10-14T19:04:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f74274acdd966187b8cc415ba83f36f72e222250",
+      "metadata": {
+        "sha": "f74274acdd966187b8cc415ba83f36f72e222250"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3644ac6416285e61e2ab1ba23c346b420e6ca15e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: pack recent parent-session history into specialist context",
+      "occurred_at": "2026-10-14T19:03:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3644ac6416285e61e2ab1ba23c346b420e6ca15e",
+      "metadata": {
+        "sha": "3644ac6416285e61e2ab1ba23c346b420e6ca15e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bcc1fb75e24a48364a15386060cda8a231a6c60c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: allow relevant conversation history in bounded context packing",
+      "occurred_at": "2026-10-14T19:03:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bcc1fb75e24a48364a15386060cda8a231a6c60c",
+      "metadata": {
+        "sha": "bcc1fb75e24a48364a15386060cda8a231a6c60c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ca5eee2a232e6b0edf5194f9ba3e759d4b2a1a58",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: include child session and agent details in task outcome events",
+      "occurred_at": "2026-10-14T19:03:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ca5eee2a232e6b0edf5194f9ba3e759d4b2a1a58",
+      "metadata": {
+        "sha": "ca5eee2a232e6b0edf5194f9ba3e759d4b2a1a58"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b0744772bc97702ae46ec028df519fda73ab3bc4",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover connected context, execution-aware combos, and catalog policy",
+      "occurred_at": "2026-10-14T19:02:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b0744772bc97702ae46ec028df519fda73ab3bc4",
+      "metadata": {
+        "sha": "b0744772bc97702ae46ec028df519fda73ab3bc4"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8ae141de018ce7a43b106184509e15d3e3144fe6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover execution lifecycle and dependency context",
+      "occurred_at": "2026-10-14T19:02:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8ae141de018ce7a43b106184509e15d3e3144fe6",
+      "metadata": {
+        "sha": "8ae141de018ce7a43b106184509e15d3e3144fe6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:843a977b388bb5c0f6d7fde6fccef04774a42b9f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: display live agent outcomes and task-aware next actions",
+      "occurred_at": "2026-10-14T19:01:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/843a977b388bb5c0f6d7fde6fccef04774a42b9f",
+      "metadata": {
+        "sha": "843a977b388bb5c0f6d7fde6fccef04774a42b9f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a6d7b27920d7e311cb7031a93712f229025e7300",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add permission-aware built-in extension catalog UI",
+      "occurred_at": "2026-10-14T19:01:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a6d7b27920d7e311cb7031a93712f229025e7300",
+      "metadata": {
+        "sha": "a6d7b27920d7e311cb7031a93712f229025e7300"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4ae750ee0df6baf766bb2f93a4260f00c6ea1e82",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: prioritize suggestions from observed task failures and progress",
+      "occurred_at": "2026-10-14T19:00:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4ae750ee0df6baf766bb2f93a4260f00c6ea1e82",
+      "metadata": {
+        "sha": "4ae750ee0df6baf766bb2f93a4260f00c6ea1e82"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6b699a4c2cd1fc05071911811d93fb7950ac575d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: record live parallel task outcomes and feed integration summary",
+      "occurred_at": "2026-10-14T19:00:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6b699a4c2cd1fc05071911811d93fb7950ac575d",
+      "metadata": {
+        "sha": "6b699a4c2cd1fc05071911811d93fb7950ac575d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:20d92f75e8075a132d2ecb436318795162f15e06",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: connect task outcomes to combos and proactive guidance",
+      "occurred_at": "2026-10-14T19:00:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/20d92f75e8075a132d2ecb436318795162f15e06",
+      "metadata": {
+        "sha": "20d92f75e8075a132d2ecb436318795162f15e06"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:175b1a96bf0f8e5d1faef5e1f5273a0b95c73e9b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: inject packed task context and emit agent outcomes",
+      "occurred_at": "2026-10-14T18:59:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/175b1a96bf0f8e5d1faef5e1f5273a0b95c73e9b",
+      "metadata": {
+        "sha": "175b1a96bf0f8e5d1faef5e1f5273a0b95c73e9b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d64794f46787e6812e74828e64169163d1cbb0cb",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: connect specialist context, execution-aware combos, and plugin catalog",
+      "occurred_at": "2026-10-14T18:59:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d64794f46787e6812e74828e64169163d1cbb0cb",
+      "metadata": {
+        "sha": "d64794f46787e6812e74828e64169163d1cbb0cb"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:465fa1734194e85850b2fe314aa90cb4ec16f30e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: track task outcomes and pass completed context between batches",
+      "occurred_at": "2026-10-14T18:58:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/465fa1734194e85850b2fe314aa90cb4ec16f30e",
+      "metadata": {
+        "sha": "465fa1734194e85850b2fe314aa90cb4ec16f30e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8c16ae8ee993e4123726c7445905d5263b1942bc",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: type task graph lookup map explicitly",
+      "occurred_at": "2026-10-14T18:53:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8c16ae8ee993e4123726c7445905d5263b1942bc",
+      "metadata": {
+        "sha": "8c16ae8ee993e4123726c7445905d5263b1942bc"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5fdfe235071cd86b650e0f54bb9aeffb35d97fd9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: verify task dependency validation",
+      "occurred_at": "2026-10-14T18:53:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5fdfe235071cd86b650e0f54bb9aeffb35d97fd9",
+      "metadata": {
+        "sha": "5fdfe235071cd86b650e0f54bb9aeffb35d97fd9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3e5155f1741ff2a068e60d669e354753963fed8a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: prefer specialist routing when matching agents exist",
+      "occurred_at": "2026-10-14T18:52:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3e5155f1741ff2a068e60d669e354753963fed8a",
+      "metadata": {
+        "sha": "3e5155f1741ff2a068e60d669e354753963fed8a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:543d82fb37d7816d87c57362f2fb6d1d3c6b2638",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: route parallel tasks toward matching specialist agents",
+      "occurred_at": "2026-10-14T18:52:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/543d82fb37d7816d87c57362f2fb6d1d3c6b2638",
+      "metadata": {
+        "sha": "543d82fb37d7816d87c57362f2fb6d1d3c6b2638"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4733868672789da07b6279ad5204a22c30880640",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: return validated orchestration task graph",
+      "occurred_at": "2026-10-14T18:52:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4733868672789da07b6279ad5204a22c30880640",
+      "metadata": {
+        "sha": "4733868672789da07b6279ad5204a22c30880640"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4d1d98a5fff1f857cd058cb0b50282c0f27abc2b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: validate orchestration task dependencies",
+      "occurred_at": "2026-10-14T18:52:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4d1d98a5fff1f857cd058cb0b50282c0f27abc2b",
+      "metadata": {
+        "sha": "4d1d98a5fff1f857cd058cb0b50282c0f27abc2b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:dd55b8b887ed854696041fe96f6ea93c5907793d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs: describe Axiom intelligence layer and safety boundaries",
+      "occurred_at": "2026-10-14T18:51:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/dd55b8b887ed854696041fe96f6ea93c5907793d",
+      "metadata": {
+        "sha": "dd55b8b887ed854696041fe96f6ea93c5907793d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3c99e40984d5992d9aaa27873255aff1fcb7ffea",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: make reusable combos available from welcome screen",
+      "occurred_at": "2026-10-14T18:51:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3c99e40984d5992d9aaa27873255aff1fcb7ffea",
+      "metadata": {
+        "sha": "3c99e40984d5992d9aaa27873255aff1fcb7ffea"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a9fb57c3169c7b11ed031cc4f9f9d0efe0058604",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: surface workflow combos and proactive next steps",
+      "occurred_at": "2026-10-14T18:50:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a9fb57c3169c7b11ed031cc4f9f9d0efe0058604",
+      "metadata": {
+        "sha": "a9fb57c3169c7b11ed031cc4f9f9d0efe0058604"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:44a0642ef67f22daa0abf1d4b3b0605f2ee6a3a3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover Axiom intelligence layer foundations",
+      "occurred_at": "2026-10-14T18:50:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/44a0642ef67f22daa0abf1d4b3b0605f2ee6a3a3",
+      "metadata": {
+        "sha": "44a0642ef67f22daa0abf1d4b3b0605f2ee6a3a3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3114fc2882f6600aa0318703f5e695229d78dc13",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add Axiom intelligence layer foundations",
+      "occurred_at": "2026-10-14T18:50:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3114fc2882f6600aa0318703f5e695229d78dc13",
+      "metadata": {
+        "sha": "3114fc2882f6600aa0318703f5e695229d78dc13"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:22eed51bcf68997a9da826e8974a8d7a25b17917",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: show recovery guidance for OmniRoute planning errors",
+      "occurred_at": "2026-10-14T17:28:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/22eed51bcf68997a9da826e8974a8d7a25b17917",
+      "metadata": {
+        "sha": "22eed51bcf68997a9da826e8974a8d7a25b17917"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:93dc7c5f0381cf1c66cf826a0f04fd70fc7a3d92",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: serialize tasks without declared target files",
+      "occurred_at": "2026-10-14T17:27:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/93dc7c5f0381cf1c66cf826a0f04fd70fc7a3d92",
+      "metadata": {
+        "sha": "93dc7c5f0381cf1c66cf826a0f04fd70fc7a3d92"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7501e1d8e9ac4e94a760c0950e14efc38acb5228",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: serialize parallel tasks without declared target files",
+      "occurred_at": "2026-10-14T17:27:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7501e1d8e9ac4e94a760c0950e14efc38acb5228",
+      "metadata": {
+        "sha": "7501e1d8e9ac4e94a760c0950e14efc38acb5228"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9d06fe94163e42f629757f2e4efcc4505837df91",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: preserve selected agent preference for parallel tasks",
+      "occurred_at": "2026-10-14T17:26:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9d06fe94163e42f629757f2e4efcc4505837df91",
+      "metadata": {
+        "sha": "9d06fe94163e42f629757f2e4efcc4505837df91"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8c68be591a0fc6a07dea60847285ec6d38449f08",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: fall back to default agent when agent discovery is unavailable",
+      "occurred_at": "2026-10-14T17:26:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8c68be591a0fc6a07dea60847285ec6d38449f08",
+      "metadata": {
+        "sha": "8c68be591a0fc6a07dea60847285ec6d38449f08"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3dafaeb21eb39874228e300842cb543ce9c142b9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate agent assignments against configured OpenCode agents",
+      "occurred_at": "2026-10-14T17:26:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3dafaeb21eb39874228e300842cb543ce9c142b9",
+      "metadata": {
+        "sha": "3dafaeb21eb39874228e300842cb543ce9c142b9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f1adbc1a7675217efb6d1e40257137c291803174",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: reject empty or unsafe OmniRoute task plans",
+      "occurred_at": "2026-10-14T17:26:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f1adbc1a7675217efb6d1e40257137c291803174",
+      "metadata": {
+        "sha": "f1adbc1a7675217efb6d1e40257137c291803174"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fe762e9636a5dca9ea41351978404b411adbc4c5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate parallel task paths before spawning agents",
+      "occurred_at": "2026-10-14T17:26:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fe762e9636a5dca9ea41351978404b411adbc4c5",
+      "metadata": {
+        "sha": "fe762e9636a5dca9ea41351978404b411adbc4c5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4601beb5f67ebcb8e67ca24ddb2be9cdcf5c1a8d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs: document OmniRoute and parallel agent runtime integration",
+      "occurred_at": "2026-10-14T17:25:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4601beb5f67ebcb8e67ca24ddb2be9cdcf5c1a8d",
+      "metadata": {
+        "sha": "4601beb5f67ebcb8e67ca24ddb2be9cdcf5c1a8d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3895d99096986cbe471718ba5fa946e22643c18e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: avoid duplicate skipped verification entries",
+      "occurred_at": "2026-10-14T17:24:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3895d99096986cbe471718ba5fa946e22643c18e",
+      "metadata": {
+        "sha": "3895d99096986cbe471718ba5fa946e22643c18e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:89233f49521685d3038154918afe2e5a36ee33ac",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "style: show OmniRoute task plan and execution controls",
+      "occurred_at": "2026-10-14T17:24:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/89233f49521685d3038154918afe2e5a36ee33ac",
+      "metadata": {
+        "sha": "89233f49521685d3038154918afe2e5a36ee33ac"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b165ac46860b15ad2628249bfbe85465e1ce225f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs: add accessibility statement and reporting guidance",
+      "occurred_at": "2026-10-14T17:23:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b165ac46860b15ad2628249bfbe85465e1ce225f",
+      "metadata": {
+        "sha": "b165ac46860b15ad2628249bfbe85465e1ce225f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:32cd87b7c341edd540a2fe8a33a210510be14370",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: normalize local OmniRoute gateway URL",
+      "occurred_at": "2026-10-14T17:23:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/32cd87b7c341edd540a2fe8a33a210510be14370",
+      "metadata": {
+        "sha": "32cd87b7c341edd540a2fe8a33a210510be14370"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a285180dec9484312b77f77b49e88c146a26db67",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs: add contribution guidelines",
+      "occurred_at": "2026-10-14T17:23:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a285180dec9484312b77f77b49e88c146a26db67",
+      "metadata": {
+        "sha": "a285180dec9484312b77f77b49e88c146a26db67"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2b468498938770b86c0e4e5a81d5b2a574055bfe",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs: add community code of conduct",
+      "occurred_at": "2026-10-14T17:23:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2b468498938770b86c0e4e5a81d5b2a574055bfe",
+      "metadata": {
+        "sha": "2b468498938770b86c0e4e5a81d5b2a574055bfe"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:be67e47fcb9a2bdb9f78a10997bb034e1a6222e7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: correct OmniRoute URL and task prompt formatting",
+      "occurred_at": "2026-10-14T17:23:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/be67e47fcb9a2bdb9f78a10997bb034e1a6222e7",
+      "metadata": {
+        "sha": "be67e47fcb9a2bdb9f78a10997bb034e1a6222e7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:befd0d44a4d15e58724d01527a3053df72a75ed7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover OmniRoute planning and parallel task execution",
+      "occurred_at": "2026-10-14T17:22:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/befd0d44a4d15e58724d01527a3053df72a75ed7",
+      "metadata": {
+        "sha": "befd0d44a4d15e58724d01527a3053df72a75ed7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:74ae613007f2bc9130cb154d7746fc4e2937ff36",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: expose OmniRoute task planning and parallel agent execution",
+      "occurred_at": "2026-10-14T17:22:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/74ae613007f2bc9130cb154d7746fc4e2937ff36",
+      "metadata": {
+        "sha": "74ae613007f2bc9130cb154d7746fc4e2937ff36"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:def20a03aae873c17b01ff2065cd6b887cf734db",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: connect OmniRoute planning to child-session task execution",
+      "occurred_at": "2026-10-14T17:21:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/def20a03aae873c17b01ff2065cd6b887cf734db",
+      "metadata": {
+        "sha": "def20a03aae873c17b01ff2065cd6b887cf734db"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bd40f66b1bd5083ed7c86ec4e0ce50d845aa8b72",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add OmniRoute task planning and dependency-safe task execution",
+      "occurred_at": "2026-10-14T17:20:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bd40f66b1bd5083ed7c86ec4e0ce50d845aa8b72",
+      "metadata": {
+        "sha": "bd40f66b1bd5083ed7c86ec4e0ce50d845aa8b72"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:36949d72b101f886deba89ecf7c5e81444d99ae3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: surface recovery for session startup and prompt failures",
+      "occurred_at": "2026-10-14T17:19:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/36949d72b101f886deba89ecf7c5e81444d99ae3",
+      "metadata": {
+        "sha": "36949d72b101f886deba89ecf7c5e81444d99ae3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0e749c7fabf94fd2f3b6ef664da4f6d621786239",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: require command exit metadata for verified outcomes",
+      "occurred_at": "2026-10-14T17:19:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0e749c7fabf94fd2f3b6ef664da4f6d621786239",
+      "metadata": {
+        "sha": "0e749c7fabf94fd2f3b6ef664da4f6d621786239"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d3e13fefa3063593fc0bb128e0bb40562bcd215d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: require observed exit status for verification passes",
+      "occurred_at": "2026-10-14T17:18:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d3e13fefa3063593fc0bb128e0bb40562bcd215d",
+      "metadata": {
+        "sha": "d3e13fefa3063593fc0bb128e0bb40562bcd215d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6807a3aeb1be1805e0d9165b40e7ca5f8945da52",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: assert contextual unified diff output",
+      "occurred_at": "2026-10-14T17:10:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6807a3aeb1be1805e0d9165b40e7ca5f8945da52",
+      "metadata": {
+        "sha": "6807a3aeb1be1805e0d9165b40e7ca5f8945da52"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:65c4da66780c7fee5abe1cc1f361587ee5f7b22f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: assert contextual unified diff output",
+      "occurred_at": "2026-10-14T17:10:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/65c4da66780c7fee5abe1cc1f361587ee5f7b22f",
+      "metadata": {
+        "sha": "65c4da66780c7fee5abe1cc1f361587ee5f7b22f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3d42a4d20624a29454a6a288f023b68efa7c39c5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: render contextual unified diffs for changed files",
+      "occurred_at": "2026-10-14T17:10:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3d42a4d20624a29454a6a288f023b68efa7c39c5",
+      "metadata": {
+        "sha": "3d42a4d20624a29454a6a288f023b68efa7c39c5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c6b4c6951d2aae85ca394b7540b0af8d99fe492e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: type the Vitest mock fetch fixture callback",
+      "occurred_at": "2026-10-14T17:08:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c6b4c6951d2aae85ca394b7540b0af8d99fe492e",
+      "metadata": {
+        "sha": "c6b4c6951d2aae85ca394b7540b0af8d99fe492e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:78e8123bfef3211560dcb6695715c8c242115c69",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: include web platform types required by Vite declarations",
+      "occurred_at": "2026-10-14T17:08:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/78e8123bfef3211560dcb6695715c8c242115c69",
+      "metadata": {
+        "sha": "78e8123bfef3211560dcb6695715c8c242115c69"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6fff23ec3447052056c43a4b9fc72a58b16e64c4",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: return message metadata from SDK message parts response",
+      "occurred_at": "2026-10-14T17:07:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6fff23ec3447052056c43a4b9fc72a58b16e64c4",
+      "metadata": {
+        "sha": "6fff23ec3447052056c43a4b9fc72a58b16e64c4"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b7206303af0bcbb6386f4d05829335c632d4f0e7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: lock direct hast type dependency",
+      "occurred_at": "2026-10-14T17:06:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b7206303af0bcbb6386f4d05829335c632d4f0e7",
+      "metadata": {
+        "sha": "b7206303af0bcbb6386f4d05829335c632d4f0e7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9c808af62101a99c71323f8c0e2aead744556685",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: declare hast types used by markdown renderer",
+      "occurred_at": "2026-10-14T17:06:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9c808af62101a99c71323f8c0e2aead744556685",
+      "metadata": {
+        "sha": "9c808af62101a99c71323f8c0e2aead744556685"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a5039a1f141eef5d7e5f174268da0bae4df04e1a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: support UI kit mock message parts without changing runtime schema",
+      "occurred_at": "2026-10-14T17:06:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a5039a1f141eef5d7e5f174268da0bae4df04e1a",
+      "metadata": {
+        "sha": "a5039a1f141eef5d7e5f174268da0bae4df04e1a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:afc8fccf6ea7818d7394a77553428782fd0dd1ad",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: align UIKit fixtures with shared message and permission types",
+      "occurred_at": "2026-10-14T17:06:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/afc8fccf6ea7818d7394a77553428782fd0dd1ad",
+      "metadata": {
+        "sha": "afc8fccf6ea7818d7394a77553428782fd0dd1ad"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:54a3c8cc53d6aaa941c3e64a236ce7787fcfa110",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: retain workflow result object status access",
+      "occurred_at": "2026-10-14T17:05:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/54a3c8cc53d6aaa941c3e64a236ce7787fcfa110",
+      "metadata": {
+        "sha": "54a3c8cc53d6aaa941c3e64a236ce7787fcfa110"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:186ed937dd89aae94099569bf7d94630184da4e7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: correct workflow status accessor and attachment narrowing",
+      "occurred_at": "2026-10-14T17:05:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/186ed937dd89aae94099569bf7d94630184da4e7",
+      "metadata": {
+        "sha": "186ed937dd89aae94099569bf7d94630184da4e7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:42d29d9ae14bb10f1fe4b776fab53ec9d160b710",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "ci: use packageManager-pinned pnpm version",
+      "occurred_at": "2026-10-14T17:03:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/42d29d9ae14bb10f1fe4b776fab53ec9d160b710",
+      "metadata": {
+        "sha": "42d29d9ae14bb10f1fe4b776fab53ec9d160b710"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:99cdf8ce9c0bfb61d53fef566ba499bd4a3b582c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "ci: include TypeScript checks in validation",
+      "occurred_at": "2026-10-14T17:03:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/99cdf8ce9c0bfb61d53fef566ba499bd4a3b582c",
+      "metadata": {
+        "sha": "99cdf8ce9c0bfb61d53fef566ba499bd4a3b582c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:537307402c4940599fa8efe129f3596ffc7ba1f6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "ci: add build and unit test workflow",
+      "occurred_at": "2026-10-14T17:03:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/537307402c4940599fa8efe129f3596ffc7ba1f6",
+      "metadata": {
+        "sha": "537307402c4940599fa8efe129f3596ffc7ba1f6"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:3519ee5925518d7b021de60671ce9a63ef185c6d",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Forks for 2026-11 ASB",
+      "occurred_at": "2026-10-14T16:42:35Z",
+      "actor": "Nolen Johnson",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/3519ee5925518d7b021de60671ce9a63ef185c6d",
+      "metadata": {
+        "sha": "3519ee5925518d7b021de60671ce9a63ef185c6d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d685641bab581e6f1bba98e0041b7ae8aa963077",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Use ES2020-compatible array indexing in tests",
+      "occurred_at": "2026-10-14T16:39:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d685641bab581e6f1bba98e0041b7ae8aa963077",
+      "metadata": {
+        "sha": "d685641bab581e6f1bba98e0041b7ae8aa963077"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:db1f18b56fdde21fd7e085e4e7d0e5a3de4368af",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Keep runtime tests compatible with ES2020 target",
+      "occurred_at": "2026-10-14T16:38:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/db1f18b56fdde21fd7e085e4e7d0e5a3de4368af",
+      "metadata": {
+        "sha": "db1f18b56fdde21fd7e085e4e7d0e5a3de4368af"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0fc5aeb41253bfdd417ac52a8439da7e4f99ded8",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Use compatible Vitest call-count matcher",
+      "occurred_at": "2026-10-14T16:38:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0fc5aeb41253bfdd417ac52a8439da7e4f99ded8",
+      "metadata": {
+        "sha": "0fc5aeb41253bfdd417ac52a8439da7e4f99ded8"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:542fb76c0d0cedb74b147bed9d36aff5c717882c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Document workflow, recovery, and extensibility foundations",
+      "occurred_at": "2026-10-14T16:37:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/542fb76c0d0cedb74b147bed9d36aff5c717882c",
+      "metadata": {
+        "sha": "542fb76c0d0cedb74b147bed9d36aff5c717882c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2e152ffffa6c6f9dcd4046afec322a1979ec0909",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Preserve failed state when tool errors arrive over events",
+      "occurred_at": "2026-10-14T16:37:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2e152ffffa6c6f9dcd4046afec322a1979ec0909",
+      "metadata": {
+        "sha": "2e152ffffa6c6f9dcd4046afec322a1979ec0909"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fa46da57b98f38f90e3a2198978e03e51203e9d6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Initialize run state before derived verification UI",
+      "occurred_at": "2026-10-14T16:37:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fa46da57b98f38f90e3a2198978e03e51203e9d6",
+      "metadata": {
+        "sha": "fa46da57b98f38f90e3a2198978e03e51203e9d6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b661b95bb415f75a0bbc1af50070498924ffd2b1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Classify aborted gateway requests as timeouts",
+      "occurred_at": "2026-10-14T16:36:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b661b95bb415f75a0bbc1af50070498924ffd2b1",
+      "metadata": {
+        "sha": "b661b95bb415f75a0bbc1af50070498924ffd2b1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d4eec7ff453803b703d17169fdf17a8e0845cf5e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Show skipped test and build checks after a run",
+      "occurred_at": "2026-10-14T16:36:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d4eec7ff453803b703d17169fdf17a8e0845cf5e",
+      "metadata": {
+        "sha": "d4eec7ff453803b703d17169fdf17a8e0845cf5e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:df8f70afc6990a25d423f2149529949bcb1c5aa0",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add bounded safe retries to OmniRoute requests",
+      "occurred_at": "2026-10-14T16:36:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/df8f70afc6990a25d423f2149529949bcb1c5aa0",
+      "metadata": {
+        "sha": "df8f70afc6990a25d423f2149529949bcb1c5aa0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1e2ace57e606a03327175765470857b6e65e1363",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test Axiom plugin lifecycle registry",
+      "occurred_at": "2026-10-14T16:36:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1e2ace57e606a03327175765470857b6e65e1363",
+      "metadata": {
+        "sha": "1e2ace57e606a03327175765470857b6e65e1363"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2040e9d5d48488bb4c86d0ae08ce60afc5e626ec",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add lifecycle-managed Axiom plugin registry",
+      "occurred_at": "2026-10-14T16:36:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2040e9d5d48488bb4c86d0ae08ce60afc5e626ec",
+      "metadata": {
+        "sha": "2040e9d5d48488bb4c86d0ae08ce60afc5e626ec"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4953f785229a0c38470ea0f00be7184307614961",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Style change topics, verification, and recovery panels",
+      "occurred_at": "2026-10-14T16:35:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4953f785229a0c38470ea0f00be7184307614961",
+      "metadata": {
+        "sha": "4953f785229a0c38470ea0f00be7184307614961"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:caac44a1b6da260ed140524b0636fe3c889951ea",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Wire change topics, verification results, and recovery guidance",
+      "occurred_at": "2026-10-14T16:35:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/caac44a1b6da260ed140524b0636fe3c889951ea",
+      "metadata": {
+        "sha": "caac44a1b6da260ed140524b0636fe3c889951ea"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0e98e23ac4d195f70dbdb038e07a93b54facb195",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test task scheduling and OmniRoute telemetry helpers",
+      "occurred_at": "2026-10-14T16:34:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0e98e23ac4d195f70dbdb038e07a93b54facb195",
+      "metadata": {
+        "sha": "0e98e23ac4d195f70dbdb038e07a93b54facb195"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d9f4358148fb385ea48919b434c8c7b85bd31923",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Offer contextual recovery guidance for runtime errors",
+      "occurred_at": "2026-10-14T16:34:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d9f4358148fb385ea48919b434c8c7b85bd31923",
+      "metadata": {
+        "sha": "d9f4358148fb385ea48919b434c8c7b85bd31923"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6e8b36c6a6de5e025f03d5ae3152a5c330ab6e89",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Show observed verification results and explicit skipped checks",
+      "occurred_at": "2026-10-14T16:34:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6e8b36c6a6de5e025f03d5ae3152a5c330ab6e89",
+      "metadata": {
+        "sha": "6e8b36c6a6de5e025f03d5ae3152a5c330ab6e89"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1121bec6362c67b68741d393996dc8ac1d4f676a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Display change topics with affected files and expandable diffs",
+      "occurred_at": "2026-10-14T16:34:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1121bec6362c67b68741d393996dc8ac1d4f676a",
+      "metadata": {
+        "sha": "1121bec6362c67b68741d393996dc8ac1d4f676a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ab1abecf261594deda56ce40089e4055c40728e7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(translator): pair id-less tool results and keep orphan Responses tool outputs (#16539)",
+      "occurred_at": "2026-10-14T16:34:32Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ab1abecf261594deda56ce40089e4055c40728e7",
+      "metadata": {
+        "sha": "ab1abecf261594deda56ce40089e4055c40728e7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:39737a73fdb44b53df07921932211ee18e9559fb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Remove unused programme list imports",
+      "occurred_at": "2026-10-14T16:34:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/39737a73fdb44b53df07921932211ee18e9559fb",
+      "metadata": {
+        "sha": "39737a73fdb44b53df07921932211ee18e9559fb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:6a36e69718f366d6335a3f7404901483778353a7",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): scope cached thought signatures by model family (#16294)",
+      "occurred_at": "2026-10-14T16:34:17Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/6a36e69718f366d6335a3f7404901483778353a7",
+      "metadata": {
+        "sha": "6a36e69718f366d6335a3f7404901483778353a7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2133f12d3e3f72696c328124af66d09b1f27405a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Remove unused programme list imports",
+      "occurred_at": "2026-10-14T16:34:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2133f12d3e3f72696c328124af66d09b1f27405a",
+      "metadata": {
+        "sha": "2133f12d3e3f72696c328124af66d09b1f27405a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:51e4ef14fb37f96e4505302ff5bd52cae05c6d53",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(translator): coerce non-object tool-schema shapes for Gemini and Codex (#16537)",
+      "occurred_at": "2026-10-14T16:34:02Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/51e4ef14fb37f96e4505302ff5bd52cae05c6d53",
+      "metadata": {
+        "sha": "51e4ef14fb37f96e4505302ff5bd52cae05c6d53"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bce8d12101f2b4a5383ac67abd508c3cf529bb0e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Keep bulletin edits within the publisher's campus and role",
+      "occurred_at": "2026-10-14T16:33:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bce8d12101f2b4a5383ac67abd508c3cf529bb0e",
+      "metadata": {
+        "sha": "bce8d12101f2b4a5383ac67abd508c3cf529bb0e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:65477b4a3de6808433acb23955c787b9c20d7879",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test recovery advice for common runtime errors",
+      "occurred_at": "2026-10-14T16:33:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/65477b4a3de6808433acb23955c787b9c20d7879",
+      "metadata": {
+        "sha": "65477b4a3de6808433acb23955c787b9c20d7879"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e44653918e7141e0c641a226a968cd5680ce9047",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test observed verification result classification",
+      "occurred_at": "2026-10-14T16:33:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e44653918e7141e0c641a226a968cd5680ce9047",
+      "metadata": {
+        "sha": "e44653918e7141e0c641a226a968cd5680ce9047"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b7f90685ca7772f1e0dbfbff9591bd696a4e4a67",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test readable change grouping and diff generation",
+      "occurred_at": "2026-10-14T16:33:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b7f90685ca7772f1e0dbfbff9591bd696a4e4a67",
+      "metadata": {
+        "sha": "b7f90685ca7772f1e0dbfbff9591bd696a4e4a67"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4fee5568d1219d54bddbae63eed5d66997f919f1",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(sse): keep generated-image deltas in OpenAI-format streams (#16540)",
+      "occurred_at": "2026-10-14T16:33:47Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4fee5568d1219d54bddbae63eed5d66997f919f1",
+      "metadata": {
+        "sha": "4fee5568d1219d54bddbae63eed5d66997f919f1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:586d8cb58be31077083b78cf7485dca2e73cdcc6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add OmniRoute, orchestration, and plugin contracts",
+      "occurred_at": "2026-10-14T16:33:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/586d8cb58be31077083b78cf7485dca2e73cdcc6",
+      "metadata": {
+        "sha": "586d8cb58be31077083b78cf7485dca2e73cdcc6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2d28366ceabb52421278f0be6045dc5e00a61331",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Classify recoverable runtime and tool failures",
+      "occurred_at": "2026-10-14T16:33:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2d28366ceabb52421278f0be6045dc5e00a61331",
+      "metadata": {
+        "sha": "2d28366ceabb52421278f0be6045dc5e00a61331"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:da3832ad8822fa3ae79abc70fc7c408ca85e82f7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Track verification only from observed tool results",
+      "occurred_at": "2026-10-14T16:33:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/da3832ad8822fa3ae79abc70fc7c408ca85e82f7",
+      "metadata": {
+        "sha": "da3832ad8822fa3ae79abc70fc7c408ca85e82f7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a3999de0250841cf27994f39af5ae66d577cff50",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add human-readable file change grouping",
+      "occurred_at": "2026-10-14T16:33:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a3999de0250841cf27994f39af5ae66d577cff50",
+      "metadata": {
+        "sha": "a3999de0250841cf27994f39af5ae66d577cff50"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4b27d38bc94230a2728977dcc003a799a9224169",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(opencode): route the Grok family to the Responses endpoint on Go and Zen (#16541)",
+      "occurred_at": "2026-10-14T16:33:32Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4b27d38bc94230a2728977dcc003a799a9224169",
+      "metadata": {
+        "sha": "4b27d38bc94230a2728977dcc003a799a9224169"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:8de058c9664f03036030a8128f2f2834904c0d0f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(api): report a provider with no connected account as provider_not_configured (#16542)",
+      "occurred_at": "2026-10-14T16:33:16Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/8de058c9664f03036030a8128f2f2834904c0d0f",
+      "metadata": {
+        "sha": "8de058c9664f03036030a8128f2f2834904c0d0f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:02fbc29ee583a9e0fab3fd304504e74ffb44849d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(claude): drop the Claude Code diagnostics telemetry field Anthropic rejects (#16543)",
+      "occurred_at": "2026-10-14T16:33:01Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/02fbc29ee583a9e0fab3fd304504e74ffb44849d",
+      "metadata": {
+        "sha": "02fbc29ee583a9e0fab3fd304504e74ffb44849d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f3f54e1cb6ebbb2392b2356dbe7c40396c0e0518",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Type the wallet RPC conflict response message",
+      "occurred_at": "2026-10-14T16:32:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f3f54e1cb6ebbb2392b2356dbe7c40396c0e0518",
+      "metadata": {
+        "sha": "f3f54e1cb6ebbb2392b2356dbe7c40396c0e0518"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:cc995f832b9a4d61a060fbfd758ffaee139389c1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Guard bulletin query when university profile is missing",
+      "occurred_at": "2026-10-14T16:31:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/cc995f832b9a4d61a060fbfd758ffaee139389c1",
+      "metadata": {
+        "sha": "cc995f832b9a4d61a060fbfd758ffaee139389c1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d03b4979c8d20371a07d5446ff5919709db2d92e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Validate skill bookings against the provider's available days",
+      "occurred_at": "2026-10-14T16:31:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d03b4979c8d20371a07d5446ff5919709db2d92e",
+      "metadata": {
+        "sha": "d03b4979c8d20371a07d5446ff5919709db2d92e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7963cbf5224582b1fdd2c8b793404161da1b9c98",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve legacy courses while filtering profile choices by department",
+      "occurred_at": "2026-10-14T16:31:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7963cbf5224582b1fdd2c8b793404161da1b9c98",
+      "metadata": {
+        "sha": "7963cbf5224582b1fdd2c8b793404161da1b9c98"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f7758d92577f91163c5214f407c6cb9433463772",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Show helpful message for duplicate wallet escrow attempts",
+      "occurred_at": "2026-10-14T16:31:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f7758d92577f91163c5214f407c6cb9433463772",
+      "metadata": {
+        "sha": "f7758d92577f91163c5214f407c6cb9433463772"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:19d50fadab421ed2a9ae2d7470223c083cfc1767",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Handle existing active purchases before starting Paystack",
+      "occurred_at": "2026-10-14T16:31:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/19d50fadab421ed2a9ae2d7470223c083cfc1767",
+      "metadata": {
+        "sha": "19d50fadab421ed2a9ae2d7470223c083cfc1767"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:23e90a9c53be231e79dc0e9b30738e26d1382e0e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add News Bulletin to campus navigation",
+      "occurred_at": "2026-10-14T16:31:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/23e90a9c53be231e79dc0e9b30738e26d1382e0e",
+      "metadata": {
+        "sha": "23e90a9c53be231e79dc0e9b30738e26d1382e0e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0a9361e10a7a16a5f3faef02d392fe5658519b81",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Register the campus news bulletin route",
+      "occurred_at": "2026-10-14T16:31:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0a9361e10a7a16a5f3faef02d392fe5658519b81",
+      "metadata": {
+        "sha": "0a9361e10a7a16a5f3faef02d392fe5658519b81"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c39a3423dee5c6b03f725158bff85c383f7f1452",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add campus news bulletin page",
+      "occurred_at": "2026-10-14T16:30:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c39a3423dee5c6b03f725158bff85c383f7f1452",
+      "metadata": {
+        "sha": "c39a3423dee5c6b03f725158bff85c383f7f1452"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fdb32ecd49d61575e0dd1ace88d4adb9ae071682",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Scope study groups to the student's department",
+      "occurred_at": "2026-10-14T16:30:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fdb32ecd49d61575e0dd1ace88d4adb9ae071682",
+      "metadata": {
+        "sha": "fdb32ecd49d61575e0dd1ace88d4adb9ae071682"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:203a358453d1a8999903446eec01289a2039cbbb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Filter course options by selected department",
+      "occurred_at": "2026-10-14T16:30:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/203a358453d1a8999903446eec01289a2039cbbb",
+      "metadata": {
+        "sha": "203a358453d1a8999903446eec01289a2039cbbb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9a92df03ac367402fccf41a34411374517d70f02",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Filter course options by selected department",
+      "occurred_at": "2026-10-14T16:29:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9a92df03ac367402fccf41a34411374517d70f02",
+      "metadata": {
+        "sha": "9a92df03ac367402fccf41a34411374517d70f02"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a1c5f1dd81104198c76a9e8300b852d245ef394b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Separate faculties/departments from eligible programmes",
+      "occurred_at": "2026-10-14T16:29:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a1c5f1dd81104198c76a9e8300b852d245ef394b",
+      "metadata": {
+        "sha": "a1c5f1dd81104198c76a9e8300b852d245ef394b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:325c54783f5d1b81ebbbd3cb1143e736415242a4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add skill editing, deletion, price ranges and availability days",
+      "occurred_at": "2026-10-14T16:29:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/325c54783f5d1b81ebbbd3cb1143e736415242a4",
+      "metadata": {
+        "sha": "325c54783f5d1b81ebbbd3cb1143e736415242a4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5425ddac39cf238d2d14f5a8817f35de5479d260",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add skills scheduling, department groups, bulletin, and purchase conflict guards",
+      "occurred_at": "2026-10-14T16:29:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5425ddac39cf238d2d14f5a8817f35de5479d260",
+      "metadata": {
+        "sha": "5425ddac39cf238d2d14f5a8817f35de5479d260"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:594f7e0e8874316e2b29f6ad3d0fba3f28eb336c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Style plan-driven execution status",
+      "occurred_at": "2026-10-14T16:27:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/594f7e0e8874316e2b29f6ad3d0fba3f28eb336c",
+      "metadata": {
+        "sha": "594f7e0e8874316e2b29f6ad3d0fba3f28eb336c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6ef1cb2ca82b1623b789c81cbb2f34988b11af2b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add visible status for plan-driven runs",
+      "occurred_at": "2026-10-14T16:27:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6ef1cb2ca82b1623b789c81cbb2f34988b11af2b",
+      "metadata": {
+        "sha": "6ef1cb2ca82b1623b789c81cbb2f34988b11af2b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:efea1806d760dc2024ac442b5c98e98097eeffd8",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(release): drain v3.8.52 base-reds — ConnectionRow type, drifted skills mirrors (#16496)",
+      "occurred_at": "2026-10-14T16:08:43Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/efea1806d760dc2024ac442b5c98e98097eeffd8",
+      "metadata": {
+        "sha": "efea1806d760dc2024ac442b5c98e98097eeffd8"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:2358d5acf6632521ddb39cc28d1d7ef92a497479",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Fork external/selinux",
+      "occurred_at": "2026-10-14T15:23:50Z",
+      "actor": "Michael Bestas",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/2358d5acf6632521ddb39cc28d1d7ef92a497479",
+      "metadata": {
+        "sha": "2358d5acf6632521ddb39cc28d1d7ef92a497479"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:bb782a741e12a1359d818bfe42ff4e2ce3591350",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Reduce APKMirror request volume with batched API checks and scoped scraping (bikram-agarwal/ObtainX#339)",
+      "occurred_at": "2026-10-14T02:32:27Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/bb782a741e12a1359d818bfe42ff4e2ce3591350",
+      "metadata": {
+        "sha": "bb782a741e12a1359d818bfe42ff4e2ce3591350"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:f84961168ff9df84928f947bfc916fe2fecdcfc8",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Merge 'lineage-24.0' into 17.0",
+      "occurred_at": "2026-10-14T02:19:49Z",
+      "actor": "Pranav Vashi",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/f84961168ff9df84928f947bfc916fe2fecdcfc8",
+      "metadata": {
+        "sha": "f84961168ff9df84928f947bfc916fe2fecdcfc8"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:9151c5de4641ab21fce675b67d158ad8735c8298",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update packages",
+      "occurred_at": "2026-10-14T01:39:59Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/9151c5de4641ab21fce675b67d158ad8735c8298",
+      "metadata": {
+        "sha": "9151c5de4641ab21fce675b67d158ad8735c8298"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:3737a393ee2a40fcfffdd31fac57e77b72dbbbc0",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update Flutter to 3.47.7",
+      "occurred_at": "2026-10-14T01:24:57Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/3737a393ee2a40fcfffdd31fac57e77b72dbbbc0",
+      "metadata": {
+        "sha": "3737a393ee2a40fcfffdd31fac57e77b72dbbbc0"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:c95deb9d042c529891b93ea87c298d86e7a62605",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add an agent skill for dependency updates",
+      "occurred_at": "2026-10-14T00:57:29Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/c95deb9d042c529891b93ea87c298d86e7a62605",
+      "metadata": {
+        "sha": "c95deb9d042c529891b93ea87c298d86e7a62605"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:35beb89421a7362e089a1fd652bea770bed8b836",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add an agent guide and an issue triage skill",
+      "occurred_at": "2026-10-14T00:29:17Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/35beb89421a7362e089a1fd652bea770bed8b836",
+      "metadata": {
+        "sha": "35beb89421a7362e089a1fd652bea770bed8b836"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 5,
+    "failures": []
+  }
+}
