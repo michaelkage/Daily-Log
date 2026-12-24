@@ -188,13 +188,30 @@ test("classifies emerging, sustained, dormant and returning projects from comple
   assert.equal(trend("owner/sustained").current_window_events, 4);
 });
 
-test("project lifecycle requires five complete weeks and ignores partial periods", () => {
+test("project lifecycle uses five calendar weeks, including the current partial week", () => {
   const weeks = Array.from({ length: 4 }, () => ({ complete: true }));
   weeks.push({ complete: false });
   const result = buildProjectLifecycle([], weeks);
-  assert.equal(result.available, false);
-  assert.equal(result.periods_available, 4);
+  assert.equal(result.available, true);
+  assert.equal(result.comparison.weeks, 5);
   assert.throws(() => buildProjectLifecycle(null, []), /must be arrays/);
+});
+
+test("lifecycle reports current-week activity and the exact latest activity date", () => {
+  const events = [
+    { repository: "owner/campus", type: "commit", occurred_at: "2026-11-24T12:00:00Z" },
+    { repository: "owner/campus", type: "commit", occurred_at: "2026-12-01T12:00:00Z" },
+    { repository: "owner/campus", type: "commit", occurred_at: "2026-12-08T12:00:00Z" },
+    { repository: "owner/campus", type: "commit", occurred_at: "2026-12-15T12:00:00Z" },
+    { repository: "owner/campus", type: "pull_request", occurred_at: "2026-12-24T12:00:00Z" },
+  ];
+  const result = buildHistoricalTrends(events, "UTC", { from: "2026-11-23", to: "2026-12-24" });
+  const campus = result.project_lifecycle.groups.sustained.find(item => item.repository === "owner/campus");
+  assert.ok(campus);
+  assert.equal(campus.latest_week_events, 1);
+  assert.equal(campus.active_weeks_recent, 5);
+  assert.equal(campus.last_active_date, "2026-12-24");
+  assert.equal(campus.window.end, "2026-12-24");
 });
 
 test("portfolio focus reports project breadth, new activity and concentration shifts", () => {
