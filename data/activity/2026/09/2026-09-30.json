@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:34:27.224Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-09-29T23:00:00.000Z",
+    "until": "2026-09-30T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 15,
+  "events": [
+    {
+      "id": "michaelkage/ForgeOS:commit:2a50ca061bffe4e73918ae2e0b99b7a05f647154",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Track Canvas",
+      "occurred_at": "2026-09-30T18:24:02Z",
+      "actor": "LuK1337",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/2a50ca061bffe4e73918ae2e0b99b7a05f647154",
+      "metadata": {
+        "sha": "2a50ca061bffe4e73918ae2e0b99b7a05f647154"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:dbe703a0000b303cd7b1cf5879cb8740e5bfce71",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(deps): bump transitive undici, brace-expansion and fast-uri to their patched releases (#15210)",
+      "occurred_at": "2026-09-30T14:35:10Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/dbe703a0000b303cd7b1cf5879cb8740e5bfce71",
+      "metadata": {
+        "sha": "dbe703a0000b303cd7b1cf5879cb8740e5bfce71"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5c8b72171a2cb20efc35ba972d1e93918206d6fa",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Configure Paystack test public key for Pages build",
+      "occurred_at": "2026-09-30T14:24:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5c8b72171a2cb20efc35ba972d1e93918206d6fa",
+      "metadata": {
+        "sha": "5c8b72171a2cb20efc35ba972d1e93918206d6fa"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:536527b6066b464618a37e3ca34f46aa7266a736",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(docs): sync v3.8.52 version in readme and llm mirrors (#15113)",
+      "occurred_at": "2026-09-30T14:04:40Z",
+      "actor": "Dor Amir",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/536527b6066b464618a37e3ca34f46aa7266a736",
+      "metadata": {
+        "sha": "536527b6066b464618a37e3ca34f46aa7266a736"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e50bdb2b7e24d5fe4062ae6e4fbbb12567a83e46",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden Paystack refund claim race and dispute admin authorization",
+      "occurred_at": "2026-09-30T13:33:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e50bdb2b7e24d5fe4062ae6e4fbbb12567a83e46",
+      "metadata": {
+        "sha": "e50bdb2b7e24d5fe4062ae6e4fbbb12567a83e46"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ab9d74802bc2a6abbb4c5e7aa51a09f9108a0f0c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Atomically claim Paystack refunds before external call",
+      "occurred_at": "2026-09-30T13:32:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ab9d74802bc2a6abbb4c5e7aa51a09f9108a0f0c",
+      "metadata": {
+        "sha": "ab9d74802bc2a6abbb4c5e7aa51a09f9108a0f0c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ff2be43d295301185b3f3ce5f6279228eb9fe20f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden dispute refund against concurrent Paystack claims",
+      "occurred_at": "2026-09-30T13:32:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ff2be43d295301185b3f3ce5f6279228eb9fe20f",
+      "metadata": {
+        "sha": "ff2be43d295301185b3f3ce5f6279228eb9fe20f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:0b62441dbcc3f86a1844a77558733b806537e688",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(release): ledger the v3.8.51 -> v3.8.52 CHANGELOG sync-back",
+      "occurred_at": "2026-09-30T06:39:59Z",
+      "actor": "diegosouzapw",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/0b62441dbcc3f86a1844a77558733b806537e688",
+      "metadata": {
+        "sha": "0b62441dbcc3f86a1844a77558733b806537e688"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d9fcf09932b9d183da5bf2f949af9e3d1e1c4c1f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs(changelog): carry the final [3.8.51] section into release/v3.8.52",
+      "occurred_at": "2026-09-30T06:37:32Z",
+      "actor": "diegosouzapw",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d9fcf09932b9d183da5bf2f949af9e3d1e1c4c1f",
+      "metadata": {
+        "sha": "d9fcf09932b9d183da5bf2f949af9e3d1e1c4c1f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d3a20f592789f87f4a8b6a1123aa0ee4de7cf792",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(release): sync-back step 2 — record main (Release v3.8.51 squash) in release/v3.8.52 ancestry",
+      "occurred_at": "2026-09-30T06:34:41Z",
+      "actor": "diegosouzapw",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d3a20f592789f87f4a8b6a1123aa0ee4de7cf792",
+      "metadata": {
+        "sha": "d3a20f592789f87f4a8b6a1123aa0ee4de7cf792"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:4ab6313d84a9f595edbc48e37b30c240648f96fb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore(release): sync-back step 1 — merge release/v3.8.51 into release/v3.8.52",
+      "occurred_at": "2026-09-30T06:31:41Z",
+      "actor": "diegosouzapw",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/4ab6313d84a9f595edbc48e37b30c240648f96fb",
+      "metadata": {
+        "sha": "4ab6313d84a9f595edbc48e37b30c240648f96fb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:79edf940892f0c1f4b297a4aad1faf8ad649148d",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(release): let an Electron dispatch build the ref it is dispatched on again (#15165)",
+      "occurred_at": "2026-09-30T03:53:30Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/79edf940892f0c1f4b297a4aad1faf8ad649148d",
+      "metadata": {
+        "sha": "79edf940892f0c1f4b297a4aad1faf8ad649148d"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:fc5e2bccd4f70fecf5aab94dfb8136c74ab5a21b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(release): let an Electron dispatch build the ref it is dispatched on again (#15165)",
+      "occurred_at": "2026-09-30T03:53:30Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/fc5e2bccd4f70fecf5aab94dfb8136c74ab5a21b",
+      "metadata": {
+        "sha": "fc5e2bccd4f70fecf5aab94dfb8136c74ab5a21b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:cc187baefb819eab659668283ba079b371b2df8f",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(electron): resync electron/package-lock.json with its package.json (#15157)",
+      "occurred_at": "2026-09-30T02:15:38Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/cc187baefb819eab659668283ba079b371b2df8f",
+      "metadata": {
+        "sha": "cc187baefb819eab659668283ba079b371b2df8f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:21f1573d7882aa4a20661d5f0f614480334434e3",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix(electron): resync electron/package-lock.json with its package.json (#15157)",
+      "occurred_at": "2026-09-30T02:15:38Z",
+      "actor": "Diego Rodrigues de Sa e Souza",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/21f1573d7882aa4a20661d5f0f614480334434e3",
+      "metadata": {
+        "sha": "21f1573d7882aa4a20661d5f0f614480334434e3"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 3,
+    "failures": []
+  }
+}
