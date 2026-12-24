@@ -83,6 +83,12 @@ test("collects every page from activity endpoints when pagination is available",
     ];
     if (path.includes("/pulls?")) return [];
     if (path.includes("/issues/events")) return [];
+  api.paginateRecent = async (path, cutoff) => {
+    calls.push(path);
+    assert.equal(cutoff, since.toISOString());
+    assert.ok(path.endsWith("/issues/events"));
+    return [];
+  };
     if (path.endsWith("/releases")) return [];
     throw new Error("Unexpected paginated path: " + path);
   };
