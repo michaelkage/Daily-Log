@@ -47,7 +47,8 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
   }
 
   const recentCommits = commits.filter((item) =>
-    inWindow(item.commit?.author?.date) || inWindow(item.commit?.committer?.date)
+    !isBotActor(item.author?.login ?? item.commit?.author?.name) &&
+    (inWindow(item.commit?.author?.date) || inWindow(item.commit?.committer?.date))
   ).map((item) => ({
     sha: String(item.sha ?? ""),
     message: String(item.commit?.message ?? "").split("\n")[0].replaceAll("\r", ""),
@@ -56,7 +57,7 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
     url: item.html_url ?? "https://github.com/" + fullName + "/commit/" + item.sha,
   }));
 
-  const recentPulls = pulls.filter((item) => inWindow(item.updated_at)).map((item) => ({
+  const recentPulls = pulls.filter((item) => !isBotActor(item.user?.login) && inWindow(item.updated_at)).map((item) => ({
     number: item.number,
     title: item.title,
     action: item.merged_at && inWindow(item.merged_at) ? "Merged" : item.state === "closed" ? "Closed" : "Updated",
@@ -64,7 +65,7 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
     updatedAt: item.updated_at,
   }));
 
-  const recentIssues = issues.filter((item) => !item.pull_request && inWindow(item.updated_at)).map((item) => ({
+  const recentIssues = issues.filter((item) => !item.pull_request && !isBotActor(item.user?.login) && inWindow(item.updated_at)).map((item) => ({
     number: item.number,
     title: item.title,
     action: inWindow(item.closed_at) ? "Closed" : inWindow(item.created_at) ? "Opened" : item.state === "closed" ? "Closed/updated" : "Updated",
@@ -72,7 +73,7 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
     updatedAt: item.updated_at,
   }));
 
-  const recentReleases = releases.filter((item) => inWindow(item.published_at)).map((item) => ({
+  const recentReleases = releases.filter((item) => !isBotActor(item.author?.login) && inWindow(item.published_at)).map((item) => ({
     title: item.name || item.tag_name,
     url: item.html_url,
   }));
