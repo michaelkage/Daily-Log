@@ -87,7 +87,7 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
       eventId: String(event.id ?? ""),
       number: issue.number,
       title: issue.title,
-      action: action.replaceAll("_", " ").replace(/\\b\\w/g, (letter) => letter.toUpperCase()),
+      action: action.replaceAll("_", " ").replace(/\b\w/g, (letter) => letter.toUpperCase()),
       actor,
       url: issue.html_url,
       createdAt: event.created_at,
