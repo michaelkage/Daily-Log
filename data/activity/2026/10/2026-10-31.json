@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:35:51.447Z",
+  "generated_at": "2026-12-24T19:25:40.792Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-10-30T23:00:00.000Z",
@@ -75,6 +75,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34791396702",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent deleted bank transactions from reappearing",
+      "occurred_at": "2026-10-31T18:33:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/11",
+      "metadata": {
+        "number": 11,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:5fa0a1199c6752af184b1d2598f8630749a987db",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -124,19 +138,6 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/9ed764b0ad7987f384ba1e197ea24ca8f6c5126d",
       "metadata": {
         "sha": "9ed764b0ad7987f384ba1e197ea24ca8f6c5126d"
-      }
-    },
-    {
-      "id": "michaelkage/ForgeOS:commit:e4b71068f6ee045ff30e4865a8d82f4047eb78ea",
-      "type": "commit",
-      "repository": "michaelkage/ForgeOS",
-      "owner": "michaelkage",
-      "title": "manifest: Fork hardware/broadcom/wlan",
-      "occurred_at": "2026-10-31T18:25:17Z",
-      "actor": "Nolen Johnson",
-      "url": "https://github.com/michaelkage/ForgeOS/commit/e4b71068f6ee045ff30e4865a8d82f4047eb78ea",
-      "metadata": {
-        "sha": "e4b71068f6ee045ff30e4865a8d82f4047eb78ea"
       }
     },
     {
@@ -348,7 +349,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:70:2026-10-31T18:19:16Z",
+      "id": "michaelkage/campus-plug67:pull_request:34790381769",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -570,20 +571,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:69:2026-10-31T17:09:09Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "style: refine gigs, booking and insight surfaces",
-      "occurred_at": "2026-10-31T17:09:09Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/69",
-      "metadata": {
-        "number": 69,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:af0c485352116dda4f97a296db215e73edebd474",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -597,7 +584,21 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:68:2026-10-31T17:09:04Z",
+      "id": "michaelkage/campus-plug67:pull_request:34785493118",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: refine gigs, booking and insight surfaces",
+      "occurred_at": "2026-10-31T17:09:08Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/69",
+      "metadata": {
+        "number": 69,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34785488099",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -624,7 +625,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:67:2026-10-31T17:09:00Z",
+      "id": "michaelkage/campus-plug67:pull_request:34785483536",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -651,7 +652,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:66:2026-10-31T17:08:55Z",
+      "id": "michaelkage/campus-plug67:pull_request:34785478225",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1354,7 +1355,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:65:2026-10-31T16:33:40Z",
+      "id": "michaelkage/campus-plug67:pull_request:34783507050",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1381,7 +1382,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:64:2026-10-31T16:33:36Z",
+      "id": "michaelkage/campus-plug67:pull_request:34783503644",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1462,7 +1463,7 @@
   ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 6,
+    "repositories_with_activity": 5,
     "failures": []
   }
 }
