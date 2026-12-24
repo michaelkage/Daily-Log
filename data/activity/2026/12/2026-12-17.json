@@ -1,44 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:37:59.513Z",
+  "generated_at": "2026-12-24T19:27:39.051Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-16T23:00:00.000Z",
     "until": "2026-12-17T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 81,
+  "total_events": 79,
   "events": [
     {
-      "id": "michaelkage/Axiom:pull_request:33:2026-12-17T18:08:11Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Axiom",
-      "owner": "michaelkage",
-      "title": "Add durable cloud execution dispatch, recovery and model budget enforcement",
-      "occurred_at": "2026-12-17T18:08:11Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Axiom/pull/33",
-      "metadata": {
-        "number": 33,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Axiom:pull_request:34:2026-12-17T17:24:07Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Axiom",
-      "owner": "michaelkage",
-      "title": "feat(cloud): establish durable execution ledger foundation",
-      "occurred_at": "2026-12-17T17:24:07Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Axiom/pull/34",
-      "metadata": {
-        "number": 34,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:140:2026-12-17T17:20:44Z",
+      "id": "michaelkage/campus-plug67:pull_request:39748361925",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -52,7 +24,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:23:2026-12-17T17:06:09Z",
+      "id": "michaelkage/NETWATCH:pull_request:39746614806",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -131,7 +103,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:139:2026-12-17T16:30:01Z",
+      "id": "michaelkage/campus-plug67:pull_request:39742375849",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -158,7 +130,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:22:2026-12-17T16:07:50Z",
+      "id": "michaelkage/NETWATCH:pull_request:39739596852",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -185,7 +157,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:21:2026-12-17T13:37:14Z",
+      "id": "michaelkage/NETWATCH:pull_request:39722079696",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -199,7 +171,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:20:2026-12-17T12:15:52Z",
+      "id": "michaelkage/NETWATCH:pull_request:39713472947",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -226,7 +198,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:137:2026-12-17T12:11:18Z",
+      "id": "michaelkage/campus-plug67:pull_request:39713002237",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -253,7 +225,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:19:2026-12-17T12:06:29Z",
+      "id": "michaelkage/NETWATCH:pull_request:39712505308",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -267,35 +239,35 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:35:2026-12-17T12:02:34Z",
+      "id": "michaelkage/Axiom:pull_request:39706701888",
       "type": "pull_request",
-      "repository": "michaelkage/Life-Itself",
+      "repository": "michaelkage/Axiom",
       "owner": "michaelkage",
-      "title": "Scope investigations and criminal files to individual incidents",
-      "occurred_at": "2026-12-17T12:02:34Z",
+      "title": "Add durable cloud execution dispatch, recovery and model budget enforcement",
+      "occurred_at": "2026-12-17T11:08:45Z",
       "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Life-Itself/pull/35",
+      "url": "https://github.com/michaelkage/Axiom/pull/33",
       "metadata": {
-        "number": 35,
-        "action": "Updated"
+        "number": 33,
+        "action": "Renamed"
       }
     },
     {
-      "id": "michaelkage/OmniRoute:pull_request:15:2026-12-17T10:28:29Z",
+      "id": "michaelkage/Axiom:pull_request:39702411372",
       "type": "pull_request",
-      "repository": "michaelkage/OmniRoute",
+      "repository": "michaelkage/Axiom",
       "owner": "michaelkage",
-      "title": "feat(rust): introduce modular local inference and gateway workspace",
-      "occurred_at": "2026-12-17T10:28:29Z",
+      "title": "Add durable cloud execution dispatch, recovery and model budget enforcement",
+      "occurred_at": "2026-12-17T10:26:26Z",
       "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniRoute/pull/15",
+      "url": "https://github.com/michaelkage/Axiom/pull/33",
       "metadata": {
-        "number": 15,
-        "action": "Updated"
+        "number": 33,
+        "action": "Renamed"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:136:2026-12-17T10:24:04Z",
+      "id": "michaelkage/campus-plug67:pull_request:39702166763",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -322,7 +294,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:18:2026-12-17T10:15:10Z",
+      "id": "michaelkage/NETWATCH:pull_request:39701278696",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -336,7 +308,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:135:2026-12-17T09:53:20Z",
+      "id": "michaelkage/campus-plug67:pull_request:39698990367",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -350,21 +322,7 @@
       }
     },
     {
-      "id": "michaelkage/OmniRoute:pull_request:12:2026-12-17T09:51:06Z",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniRoute",
-      "owner": "michaelkage",
-      "title": "fix(migration): isolate Neon bucket CORS provisioning",
-      "occurred_at": "2026-12-17T09:51:06Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniRoute/pull/12",
-      "metadata": {
-        "number": 12,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:17:2026-12-17T09:49:44Z",
+      "id": "michaelkage/NETWATCH:pull_request:39698624614",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -391,17 +349,17 @@
       }
     },
     {
-      "id": "michaelkage/Axiom:pull_request:32:2026-12-17T09:41:23Z",
+      "id": "michaelkage/Axiom:pull_request:39697610573",
       "type": "pull_request",
       "repository": "michaelkage/Axiom",
       "owner": "michaelkage",
       "title": "Integrate the Rust execution kernel with the Electron desktop host",
-      "occurred_at": "2026-12-17T09:41:23Z",
+      "occurred_at": "2026-12-17T09:39:58Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Axiom/pull/32",
       "metadata": {
         "number": 32,
-        "action": "Updated"
+        "action": "Renamed"
       }
     },
     {
@@ -418,7 +376,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:16:2026-12-17T09:27:43Z",
+      "id": "michaelkage/NETWATCH:pull_request:39696393764",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -432,7 +390,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:15:2026-12-17T09:18:05Z",
+      "id": "michaelkage/NETWATCH:pull_request:39695445818",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -459,7 +417,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:13:2026-12-17T09:13:23Z",
+      "id": "michaelkage/NETWATCH:pull_request:39694977624",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -486,7 +444,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:14:2026-12-17T08:58:47Z",
+      "id": "michaelkage/NETWATCH:pull_request:39693506326",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -539,7 +497,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:12:2026-12-17T08:36:36Z",
+      "id": "michaelkage/NETWATCH:pull_request:39691371547",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -774,6 +732,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:41833314d06f72d0f40d16eb0ba6996cc9b7bb07",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover cancelled post-release refund retry routing",
+      "occurred_at": "2026-12-17T08:17:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/41833314d06f72d0f40d16eb0ba6996cc9b7bb07",
+      "metadata": {
+        "sha": "41833314d06f72d0f40d16eb0ba6996cc9b7bb07"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3fd43d8c5e532d2dfb1bd4a4776d99351ac8ffd1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): route cancelled post-release refund retries through finalizer",
+      "occurred_at": "2026-12-17T08:17:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3fd43d8c5e532d2dfb1bd4a4776d99351ac8ffd1",
+      "metadata": {
+        "sha": "3fd43d8c5e532d2dfb1bd4a4776d99351ac8ffd1"
+      }
+    },
+    {
       "id": "michaelkage/Daily-Log:commit:a0a12790c54a0d2acc6d7505ae5b3f60aa793ae2",
       "type": "commit",
       "repository": "michaelkage/Daily-Log",
@@ -930,7 +914,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:11:2026-12-17T08:04:13Z",
+      "id": "michaelkage/NETWATCH:pull_request:39688316736",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -957,21 +941,7 @@
       }
     },
     {
-      "id": "michaelkage/Axiom:pull_request:31:2026-12-17T08:02:51Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Axiom",
-      "owner": "michaelkage",
-      "title": "Build deterministic Rust execution runtime foundation",
-      "occurred_at": "2026-12-17T08:02:51Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Axiom/pull/31",
-      "metadata": {
-        "number": 31,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/NETWATCH:pull_request:9:2026-12-17T07:51:56Z",
+      "id": "michaelkage/NETWATCH:pull_request:39687172172",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -1011,7 +981,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:10:2026-12-17T07:51:39Z",
+      "id": "michaelkage/NETWATCH:pull_request:39687149391",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -1025,12 +995,12 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:134:2026-12-17T07:47:21Z",
+      "id": "michaelkage/campus-plug67:pull_request:39686784196",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
       "title": "fix(finance): route cancelled post-release refund retries safely",
-      "occurred_at": "2026-12-17T07:47:21Z",
+      "occurred_at": "2026-12-17T07:47:22Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/campus-plug67/pull/134",
       "metadata": {
@@ -1039,7 +1009,7 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:8:2026-12-17T07:32:26Z",
+      "id": "michaelkage/NETWATCH:pull_request:39685533746",
       "type": "pull_request",
       "repository": "michaelkage/NETWATCH",
       "owner": "michaelkage",
@@ -1066,20 +1036,6 @@
       }
     },
     {
-      "id": "michaelkage/NETWATCH:pull_request:7:2026-12-17T07:27:43Z",
-      "type": "pull_request",
-      "repository": "michaelkage/NETWATCH",
-      "owner": "michaelkage",
-      "title": "feat(ui): improve chart readability and metric units",
-      "occurred_at": "2026-12-17T07:27:43Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/NETWATCH/pull/7",
-      "metadata": {
-        "number": 7,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/NETWATCH:commit:3ff02b14c7a945c9a22c91151492483850f0b962",
       "type": "commit",
       "repository": "michaelkage/NETWATCH",
@@ -1091,11 +1047,25 @@
       "metadata": {
         "sha": "3ff02b14c7a945c9a22c91151492483850f0b962"
       }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:39685156661",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "feat(ui): improve chart readability and metric units",
+      "occurred_at": "2026-12-17T07:27:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/7",
+      "metadata": {
+        "number": 7,
+        "action": "Merged"
+      }
     }
   ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 6,
+    "repositories_with_activity": 4,
     "failures": []
   }
 }
