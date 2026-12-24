@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:35:39.210Z",
+  "generated_at": "2026-12-24T19:25:27.752Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-10-25T23:00:00.000Z",
     "until": "2026-10-26T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 83,
+  "total_events": 87,
   "events": [
     {
       "id": "michaelkage/Axiom:commit:b2654b8c292972ff6d0246d23bf7953404452629",
@@ -153,7 +153,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:46:2026-10-26T15:08:07Z",
+      "id": "michaelkage/campus-plug67:pull_request:34273108151",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -466,6 +466,20 @@
       }
     },
     {
+      "id": "michaelkage/OmniPocket:pull_request:34270557537",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard Mono sync against malformed transaction responses",
+      "occurred_at": "2026-10-26T14:44:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/pull/9",
+      "metadata": {
+        "number": 9,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/OmniPocket:commit:ecfd397993eb5ea4813ac4caf03caa2cc4f550ec",
       "type": "commit",
       "repository": "michaelkage/OmniPocket",
@@ -505,6 +519,20 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:pull_request:34267539449",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Bump the npm_and_yarn group across 1 directory with 3 updates",
+      "occurred_at": "2026-10-26T14:15:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/42",
+      "metadata": {
+        "number": 42,
+        "action": "Merged"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:be4876a0ff4d55fec726260208f237c34d9b768f",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -531,7 +559,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:45:2026-10-26T13:59:34Z",
+      "id": "michaelkage/campus-plug67:pull_request:34265948816",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -610,20 +638,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:44:2026-10-26T13:37:25Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Handle structured wallet purchase conflicts in the UI",
-      "occurred_at": "2026-10-26T13:37:25Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/44",
-      "metadata": {
-        "number": 44,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:26d36a2799b2b5eaab9ca08ef20be2e5abe6fbd2",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -634,6 +648,20 @@
       "url": "https://github.com/michaelkage/campus-plug67/commit/26d36a2799b2b5eaab9ca08ef20be2e5abe6fbd2",
       "metadata": {
         "sha": "26d36a2799b2b5eaab9ca08ef20be2e5abe6fbd2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34263802578",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Handle structured wallet purchase conflicts in the UI",
+      "occurred_at": "2026-10-26T13:37:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/44",
+      "metadata": {
+        "number": 44,
+        "action": "Merged"
       }
     },
     {
@@ -728,20 +756,6 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:43:2026-10-26T10:17:59Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Fix Campus Wallet 409 active-purchase conflicts",
-      "occurred_at": "2026-10-26T10:17:59Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/43",
-      "metadata": {
-        "number": 43,
-        "action": "Merged"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:commit:a9a737e28de5dae7c7149634df240317a05d35eb",
       "type": "commit",
       "repository": "michaelkage/campus-plug67",
@@ -755,7 +769,21 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:26:2026-10-26T10:04:48Z",
+      "id": "michaelkage/campus-plug67:pull_request:34247260963",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix Campus Wallet 409 active-purchase conflicts",
+      "occurred_at": "2026-10-26T10:17:58Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/43",
+      "metadata": {
+        "number": 43,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34246116446",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -765,11 +793,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/26",
       "metadata": {
         "number": 26,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:25:2026-10-26T10:04:47Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246115483",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -779,11 +807,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/25",
       "metadata": {
         "number": 25,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:24:2026-10-26T10:04:46Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246113938",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -793,11 +821,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/24",
       "metadata": {
         "number": 24,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:23:2026-10-26T10:04:45Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246112610",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -807,11 +835,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/23",
       "metadata": {
         "number": 23,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:22:2026-10-26T10:04:44Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246111392",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -821,11 +849,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/22",
       "metadata": {
         "number": 22,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:21:2026-10-26T10:04:43Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246109612",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -835,11 +863,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/21",
       "metadata": {
         "number": 21,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:20:2026-10-26T10:04:42Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246108457",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -849,11 +877,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/20",
       "metadata": {
         "number": 20,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:19:2026-10-26T10:04:41Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246107301",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -863,11 +891,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/19",
       "metadata": {
         "number": 19,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:18:2026-10-26T10:04:41Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246106594",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -877,11 +905,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/18",
       "metadata": {
         "number": 18,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:27:2026-10-26T10:04:39Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246102969",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -891,11 +919,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/27",
       "metadata": {
         "number": 27,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:28:2026-10-26T10:04:38Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246101653",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -905,11 +933,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/28",
       "metadata": {
         "number": 28,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:29:2026-10-26T10:04:37Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246100048",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -919,11 +947,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/29",
       "metadata": {
         "number": 29,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:30:2026-10-26T10:04:35Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246097658",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -933,11 +961,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/30",
       "metadata": {
         "number": 30,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:31:2026-10-26T10:04:34Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246096431",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -947,25 +975,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/31",
       "metadata": {
         "number": 31,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:33:2026-10-26T10:04:33Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Revoke obsolete client wallet funding RPC",
-      "occurred_at": "2026-10-26T10:04:33Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/33",
-      "metadata": {
-        "number": 33,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:32:2026-10-26T10:04:33Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246095049",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -975,11 +989,25 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/32",
       "metadata": {
         "number": 32,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:34:2026-10-26T10:04:32Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246094575",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Revoke obsolete client wallet funding RPC",
+      "occurred_at": "2026-10-26T10:04:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/33",
+      "metadata": {
+        "number": 33,
+        "action": "Head Ref Deleted"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34246092821",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -989,11 +1017,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/34",
       "metadata": {
         "number": 34,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:36:2026-10-26T10:04:31Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246091521",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1003,11 +1031,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/36",
       "metadata": {
         "number": 36,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:37:2026-10-26T10:04:30Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246089662",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1017,11 +1045,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/37",
       "metadata": {
         "number": 37,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:38:2026-10-26T10:04:06Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246056436",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1031,11 +1059,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/38",
       "metadata": {
         "number": 38,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:39:2026-10-26T10:04:03Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246050913",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1045,11 +1073,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/39",
       "metadata": {
         "number": 39,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:40:2026-10-26T10:04:02Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246049572",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1059,11 +1087,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/40",
       "metadata": {
         "number": 40,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:41:2026-10-26T10:04:01Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246048359",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1073,11 +1101,11 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/41",
       "metadata": {
         "number": 41,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:14:2026-10-26T10:03:59Z",
+      "id": "michaelkage/campus-plug67:pull_request:34246045442",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -1087,7 +1115,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/14",
       "metadata": {
         "number": 14,
-        "action": "Merged"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -1104,23 +1132,51 @@
       }
     },
     {
-      "id": "michaelkage/autonomous-media-network:pull_request:1:2026-10-26T09:48:05Z",
+      "id": "michaelkage/campus-plug67:pull_request:34245932106",
       "type": "pull_request",
-      "repository": "michaelkage/autonomous-media-network",
+      "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
-      "title": "Harden media pipeline reliability",
-      "occurred_at": "2026-10-26T09:48:05Z",
+      "title": "Add skill controls, department-scoped study groups, campus bulletin, and purchase conflict handling",
+      "occurred_at": "2026-10-26T10:02:39Z",
       "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/autonomous-media-network/pull/1",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/14",
       "metadata": {
-        "number": 1,
-        "action": "Updated"
+        "number": 14,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34245922498",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add skill controls, department-scoped study groups, campus bulletin, and purchase conflict handling",
+      "occurred_at": "2026-10-26T10:02:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Ready For Review"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:34245915672",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add skill controls, department-scoped study groups, campus bulletin, and purchase conflict handling",
+      "occurred_at": "2026-10-26T10:02:27Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Reopened"
       }
     }
   ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 5,
+    "repositories_with_activity": 4,
     "failures": []
   }
 }
