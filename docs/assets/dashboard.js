@@ -9,13 +9,13 @@ const date=value=>{
  return Number.isNaN(parsed.valueOf())?"Date unavailable":new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(parsed);
 };
 const typeName=type=>({commit:"Commit",pull_request:"Pull request",issue:"Issue",release:"Release"}[type]||"Activity");
-const repoName=value=>String(value||"").split("/").pop()||"Unknown project";
+const repoName=value=>String(value||"").split("/").pop()||"Unknown project";\nconst actorLabel=event=>event.actor?" · by @"+event.actor:"";
 function renderRecent(events){
  const root=$("recent-activity");
  const featured=events.filter(event=>String(event.repository||"").toLowerCase()!=="michaelkage/daily-log");
  const recent=(featured.length?featured:events).slice(0,6);
  if(!recent.length){root.innerHTML='<li class="empty">No recent activity was found in this snapshot.</li>';return}
- root.innerHTML=recent.map(event=>'<li><time datetime="'+esc(event.occurred_at)+'">'+esc(date(event.occurred_at))+'</time><div class="activity-main"><a href="'+esc(event.url||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled activity")+'</a><span class="activity-meta">'+esc(repoName(event.repository))+' · '+esc(typeName(event.type))+'</span></div><span class="event-kind">'+esc(typeName(event.type))+'</span></li>').join("");
+ root.innerHTML=recent.map(event=>'<li><time datetime="'+esc(event.occurred_at)+'">'+esc(date(event.occurred_at))+'</time><div class="activity-main"><a href="'+esc(event.url||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled activity")+'</a><span class="activity-meta">'+esc(repoName(event.repository))+' · '+esc(typeName(event.type))+esc(actorLabel(event))+'</span></div><span class="event-kind">'+esc(typeName(event.type))+'</span></li>').join("");
 }
 function renderProjects(repositories){
  const root=$("project-highlights");
@@ -36,7 +36,7 @@ function renderTimeline(){
  });
  const shown=filtered.slice(0,state.limit),root=$("activity-timeline");
  if(!shown.length)root.innerHTML='<li class="empty">Nothing matches those filters. Try a different search.</li>';
- else root.innerHTML=shown.map(event=>'<li><time datetime="'+esc(event.occurred_at)+'">'+esc(date(event.occurred_at))+'</time><div class="event-title"><a href="'+esc(event.url||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled activity")+'</a><span class="event-meta">'+esc(typeName(event.type))+' · '+esc(event.repository||"Unknown project")+'</span></div></li>').join("");
+ else root.innerHTML=shown.map(event=>'<li><time datetime="'+esc(event.occurred_at)+'">'+esc(date(event.occurred_at))+'</time><div class="event-title"><a href="'+esc(event.url||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled activity")+'</a><span class="event-meta">'+esc(typeName(event.type))+' · '+esc(event.repository||"Unknown project")+esc(actorLabel(event))+'</span></div></li>').join("");
  $("timeline-count").textContent="Showing "+shown.length+" of "+filtered.length+" matching events";
  $("load-more").hidden=shown.length>=filtered.length;
 }
