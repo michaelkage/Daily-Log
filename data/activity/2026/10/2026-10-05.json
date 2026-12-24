@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:34:41.795Z",
+  "generated_at": "2026-12-24T19:24:32.083Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-10-04T23:00:00.000Z",
@@ -704,7 +704,7 @@
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
       "title": "Simulation core: decay, gossip, desperation",
-      "occurred_at": "2026-10-05T10:19:37Z",
+      "occurred_at": "2026-10-05T10:20:15Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Life-Itself/commit/d3c98fe6fd7df8525846612e1c28e7d661399029",
       "metadata": {
