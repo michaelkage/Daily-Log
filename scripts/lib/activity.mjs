@@ -39,10 +39,11 @@ export async function collectRepositoryActivity(api, fullName, since, until) {
   const inWindow = (value) => Boolean(value && value >= sinceIso && value <= untilIso);
 
   const paginate = typeof api.paginate === "function" ? api.paginate : async (path) => api(path);
+  const paginateRecent = typeof api.paginateRecent === "function" ? api.paginateRecent : paginate;
   const [repository, commits, issueEvents, releases] = await Promise.all([
     api(base),
     paginate(base + "/commits?" + new URLSearchParams({ since: sinceIso, until: untilIso })),
-    paginate(base + "/issues/events"),
+    paginateRecent(base + "/issues/events", sinceIso),
     paginate(base + "/releases"),
   ]);
   if (!Array.isArray(commits) || !Array.isArray(issueEvents) || !Array.isArray(releases)) {
