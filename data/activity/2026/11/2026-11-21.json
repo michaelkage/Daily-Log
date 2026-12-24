@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:36:47.838Z",
+  "generated_at": "2026-12-24T19:26:31.659Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-11-20T23:00:00.000Z",
     "until": "2026-11-21T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 334,
+  "total_events": 487,
   "events": [
     {
       "id": "michaelkage/DimdianChatbot:commit:7c0d434cc2436ba084052823ad3e6adb958e110e",
@@ -413,6 +413,97 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:404ae6dcbb17cc9f54e718f12924c0a42cb460a2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate legacy Paystack journal reconciliation",
+      "occurred_at": "2026-11-21T20:13:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/404ae6dcbb17cc9f54e718f12924c0a42cb460a2",
+      "metadata": {
+        "sha": "404ae6dcbb17cc9f54e718f12924c0a42cb460a2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e13aa1a6f3971596ff0bec1ed609c3d83d5831ae",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate legacy Paystack journal reconciliation",
+      "occurred_at": "2026-11-21T20:13:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e13aa1a6f3971596ff0bec1ed609c3d83d5831ae",
+      "metadata": {
+        "sha": "e13aa1a6f3971596ff0bec1ed609c3d83d5831ae"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:47af4e147b152f8e06ae5788f7bd04334fda4e5c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate legacy Paystack journal reconciliation",
+      "occurred_at": "2026-11-21T20:13:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/47af4e147b152f8e06ae5788f7bd04334fda4e5c",
+      "metadata": {
+        "sha": "47af4e147b152f8e06ae5788f7bd04334fda4e5c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dfdf38b308a8f6e0fc514a51c4a6f88df659e8dc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate legacy Paystack journal reconciliation",
+      "occurred_at": "2026-11-21T20:13:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dfdf38b308a8f6e0fc514a51c4a6f88df659e8dc",
+      "metadata": {
+        "sha": "dfdf38b308a8f6e0fc514a51c4a6f88df659e8dc"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7c6976d587c1f52b42a0028f5d6771a9c14217e8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert legacy Paystack marker reconciliation",
+      "occurred_at": "2026-11-21T20:13:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7c6976d587c1f52b42a0028f5d6771a9c14217e8",
+      "metadata": {
+        "sha": "7c6976d587c1f52b42a0028f5d6771a9c14217e8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:55630e6b95265c7b7ea5c1e89a7f0b8297a18a1d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): prevent duplicate legacy Paystack release postings",
+      "occurred_at": "2026-11-21T20:13:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/55630e6b95265c7b7ea5c1e89a7f0b8297a18a1d",
+      "metadata": {
+        "sha": "55630e6b95265c7b7ea5c1e89a7f0b8297a18a1d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a173a35dcb88a728234767b5e15b17695e51855f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "audit(finance): separate legacy marker and unknown reason checks",
+      "occurred_at": "2026-11-21T20:12:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a173a35dcb88a728234767b5e15b17695e51855f",
+      "metadata": {
+        "sha": "a173a35dcb88a728234767b5e15b17695e51855f"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:e87fe0d496e62c7cece7ba87370db1a4df832103",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -449,6 +540,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/ea3881d814d1450c8b25ea20d614dd304823f346",
       "metadata": {
         "sha": "ea3881d814d1450c8b25ea20d614dd304823f346"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:977fc0583bad866a0ddb732807ac270ff878f711",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "audit(finance): reconcile legacy Paystack ledger markers",
+      "occurred_at": "2026-11-21T20:12:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/977fc0583bad866a0ddb732807ac270ff878f711",
+      "metadata": {
+        "sha": "977fc0583bad866a0ddb732807ac270ff878f711"
       }
     },
     {
@@ -621,6 +725,58 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:e2b7bee7be99fc51ab40a3ac0f7af60e56904814",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate stable transaction journal idempotency",
+      "occurred_at": "2026-11-21T20:09:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e2b7bee7be99fc51ab40a3ac0f7af60e56904814",
+      "metadata": {
+        "sha": "e2b7bee7be99fc51ab40a3ac0f7af60e56904814"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:99b46350eca42d3d1bc2987cfbc616400a231bbe",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate stable transaction journal idempotency",
+      "occurred_at": "2026-11-21T20:09:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/99b46350eca42d3d1bc2987cfbc616400a231bbe",
+      "metadata": {
+        "sha": "99b46350eca42d3d1bc2987cfbc616400a231bbe"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:44fb4bfa8448fafd3220e570ccdccedf473c90b1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate stable transaction journal idempotency",
+      "occurred_at": "2026-11-21T20:09:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/44fb4bfa8448fafd3220e570ccdccedf473c90b1",
+      "metadata": {
+        "sha": "44fb4bfa8448fafd3220e570ccdccedf473c90b1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:caa438d48f3a6515b9e1b34b75a0140f43f37a59",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): guard stable transaction journal metadata",
+      "occurred_at": "2026-11-21T20:09:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/caa438d48f3a6515b9e1b34b75a0140f43f37a59",
+      "metadata": {
+        "sha": "caa438d48f3a6515b9e1b34b75a0140f43f37a59"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:b2f41e78f92c866f9c09071d7ca61b1cfb97ea40",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -631,6 +787,32 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/b2f41e78f92c866f9c09071d7ca61b1cfb97ea40",
       "metadata": {
         "sha": "b2f41e78f92c866f9c09071d7ca61b1cfb97ea40"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:170c6cd3fd56d522171c05b2b8e8334e654f84aa",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): authorize server-managed release fixture",
+      "occurred_at": "2026-11-21T20:09:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/170c6cd3fd56d522171c05b2b8e8334e654f84aa",
+      "metadata": {
+        "sha": "170c6cd3fd56d522171c05b2b8e8334e654f84aa"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a3430177a97d6e86d05b7052e1a064f0050d3a6a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): keep transaction journal idempotency payload stable",
+      "occurred_at": "2026-11-21T20:08:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a3430177a97d6e86d05b7052e1a064f0050d3a6a",
+      "metadata": {
+        "sha": "a3430177a97d6e86d05b7052e1a064f0050d3a6a"
       }
     },
     {
@@ -842,6 +1024,58 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:518d3ecab030d358b599e0d478c5f9be99610bd6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate gear rental journal accounting",
+      "occurred_at": "2026-11-21T20:04:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/518d3ecab030d358b599e0d478c5f9be99610bd6",
+      "metadata": {
+        "sha": "518d3ecab030d358b599e0d478c5f9be99610bd6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:41f6ff1dc7f9335ed05c385a5bb4b506890060f0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate gear rental journal accounting",
+      "occurred_at": "2026-11-21T20:04:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/41f6ff1dc7f9335ed05c385a5bb4b506890060f0",
+      "metadata": {
+        "sha": "41f6ff1dc7f9335ed05c385a5bb4b506890060f0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f885d6ba1511c94ef98d42fe069b3796a73ba11f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate gear rental journal accounting",
+      "occurred_at": "2026-11-21T20:04:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f885d6ba1511c94ef98d42fe069b3796a73ba11f",
+      "metadata": {
+        "sha": "f885d6ba1511c94ef98d42fe069b3796a73ba11f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9258a92519907eab09a0651b87e6164248f1f5c1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate gear rental journal accounting",
+      "occurred_at": "2026-11-21T20:04:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9258a92519907eab09a0651b87e6164248f1f5c1",
+      "metadata": {
+        "sha": "9258a92519907eab09a0651b87e6164248f1f5c1"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:bd71ab71b2a942cb3ea3e753683127d01779a762",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -852,6 +1086,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/bd71ab71b2a942cb3ea3e753683127d01779a762",
       "metadata": {
         "sha": "bd71ab71b2a942cb3ea3e753683127d01779a762"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fe8e4afe092aa041a17efd287403379969037222",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): model escrowed gear rental fixtures",
+      "occurred_at": "2026-11-21T20:04:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fe8e4afe092aa041a17efd287403379969037222",
+      "metadata": {
+        "sha": "fe8e4afe092aa041a17efd287403379969037222"
       }
     },
     {
@@ -959,6 +1206,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:ec6b91d325c07a71f9ce924bd0d0105299abb10f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert gear rental journal coverage",
+      "occurred_at": "2026-11-21T20:03:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ec6b91d325c07a71f9ce924bd0d0105299abb10f",
+      "metadata": {
+        "sha": "ec6b91d325c07a71f9ce924bd0d0105299abb10f"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:e8248a78f2ce6259416f2e7a4e6f259364f4b996",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -985,6 +1245,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:d0b3e4f4c305d0e8d84f68bac9f0b5c4c4491d2f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs(finance): document gear rental accounting",
+      "occurred_at": "2026-11-21T20:03:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d0b3e4f4c305d0e8d84f68bac9f0b5c4c4491d2f",
+      "metadata": {
+        "sha": "d0b3e4f4c305d0e8d84f68bac9f0b5c4c4491d2f"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:cdd6640d74c759a879623d4d07012159d382c971",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -995,6 +1268,32 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/cdd6640d74c759a879623d4d07012159d382c971",
       "metadata": {
         "sha": "cdd6640d74c759a879623d4d07012159d382c971"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5edeeb4cdee810b5490eaae168a8b23cfec5e913",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "audit(finance): recognize gear rental wallet reasons",
+      "occurred_at": "2026-11-21T20:03:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5edeeb4cdee810b5490eaae168a8b23cfec5e913",
+      "metadata": {
+        "sha": "5edeeb4cdee810b5490eaae168a8b23cfec5e913"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:49e2b9f9717ebfa4f256ef337a4383eb556e5089",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover gear rental escrow accounting",
+      "occurred_at": "2026-11-21T20:03:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/49e2b9f9717ebfa4f256ef337a4383eb556e5089",
+      "metadata": {
+        "sha": "49e2b9f9717ebfa4f256ef337a4383eb556e5089"
       }
     },
     {
@@ -1086,6 +1385,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/6f081de798de49199c122ca024cd8144ef6e4980",
       "metadata": {
         "sha": "6f081de798de49199c122ca024cd8144ef6e4980"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ecef82c238d138b5960495972dec7d261459dfdc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): account for gear rental wallet escrow events",
+      "occurred_at": "2026-11-21T20:02:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ecef82c238d138b5960495972dec7d261459dfdc",
+      "metadata": {
+        "sha": "ecef82c238d138b5960495972dec7d261459dfdc"
       }
     },
     {
@@ -1193,6 +1505,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:1729ee9bfe9b5e8d50ec98b4090bff6bd43e598e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate chart-of-accounts normal sides",
+      "occurred_at": "2026-11-21T20:00:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1729ee9bfe9b5e8d50ec98b4090bff6bd43e598e",
+      "metadata": {
+        "sha": "1729ee9bfe9b5e8d50ec98b4090bff6bd43e598e"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:051fcb01877b9ddf35271ce482cb6ef284f84580",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1219,6 +1544,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:2ad14ba5fcabc5d47e07f8f6fb2f3937a38de3e0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate chart-of-accounts normal sides",
+      "occurred_at": "2026-11-21T20:00:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2ad14ba5fcabc5d47e07f8f6fb2f3937a38de3e0",
+      "metadata": {
+        "sha": "2ad14ba5fcabc5d47e07f8f6fb2f3937a38de3e0"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:763935455b27699a030bf0fb209d45e262f50eb7",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1232,6 +1570,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:c5a8fd3d202d66f4d49ba21ca2f9fa74ab1c24cf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): guard chart-of-accounts normal sides",
+      "occurred_at": "2026-11-21T20:00:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c5a8fd3d202d66f4d49ba21ca2f9fa74ab1c24cf",
+      "metadata": {
+        "sha": "c5a8fd3d202d66f4d49ba21ca2f9fa74ab1c24cf"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:331a2874e94246502fb10517613e03098d219ae5",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1242,6 +1593,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/331a2874e94246502fb10517613e03098d219ae5",
       "metadata": {
         "sha": "331a2874e94246502fb10517613e03098d219ae5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5f9b7506dbb40ddd89bf20ca0e13d86b0f9a41c6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): enforce chart-of-accounts normal balances",
+      "occurred_at": "2026-11-21T19:59:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5f9b7506dbb40ddd89bf20ca0e13d86b0f9a41c6",
+      "metadata": {
+        "sha": "5f9b7506dbb40ddd89bf20ca0e13d86b0f9a41c6"
       }
     },
     {
@@ -1297,6 +1661,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:644bfcec3c40fbf22c95c7ee29863b8a3e6286dc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): check refund eligibility in SQL test file",
+      "occurred_at": "2026-11-21T19:58:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/644bfcec3c40fbf22c95c7ee29863b8a3e6286dc",
+      "metadata": {
+        "sha": "644bfcec3c40fbf22c95c7ee29863b8a3e6286dc"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:e5617b32c1a887e675e527b9ca0878645d4a1ba9",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1323,6 +1700,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:e8d688b6cc9e9ac74238f70a7ef9f14852c7c631",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate final journal reconciliation audit",
+      "occurred_at": "2026-11-21T19:58:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e8d688b6cc9e9ac74238f70a7ef9f14852c7c631",
+      "metadata": {
+        "sha": "e8d688b6cc9e9ac74238f70a7ef9f14852c7c631"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:251016f12c98e9fa3a9cfb711b64468326b546c8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate final journal reconciliation audit",
+      "occurred_at": "2026-11-21T19:58:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/251016f12c98e9fa3a9cfb711b64468326b546c8",
+      "metadata": {
+        "sha": "251016f12c98e9fa3a9cfb711b64468326b546c8"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:adf17b8b7b96e42d7ed86834753c15e7e1e8bf72",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1336,6 +1739,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:64ad63641bd298b5a56102ce210d3d210fde4164",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert payout and unmapped reason audits",
+      "occurred_at": "2026-11-21T19:58:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/64ad63641bd298b5a56102ce210d3d210fde4164",
+      "metadata": {
+        "sha": "64ad63641bd298b5a56102ce210d3d210fde4164"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:3c9191e2f06c4310c5284eeb36741b67b902da44",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1346,6 +1762,32 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/3c9191e2f06c4310c5284eeb36741b67b902da44",
       "metadata": {
         "sha": "3c9191e2f06c4310c5284eeb36741b67b902da44"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:25ee55f570f77ecb78e2eb7e9f7d3cee976efb0e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "audit(finance): include unmapped wallet reasons without metadata",
+      "occurred_at": "2026-11-21T19:58:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/25ee55f570f77ecb78e2eb7e9f7d3cee976efb0e",
+      "metadata": {
+        "sha": "25ee55f570f77ecb78e2eb7e9f7d3cee976efb0e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bfc4048d0b1566c2959f440f8173a855581b897b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "audit(finance): report payout and unmapped wallet journal gaps",
+      "occurred_at": "2026-11-21T19:58:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bfc4048d0b1566c2959f440f8173a855581b897b",
+      "metadata": {
+        "sha": "bfc4048d0b1566c2959f440f8173a855581b897b"
       }
     },
     {
@@ -1388,6 +1830,45 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:fa6291c28d4c8cc850f147e26099bc6f312cb51c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): sync final ledger integration validation files",
+      "occurred_at": "2026-11-21T19:56:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fa6291c28d4c8cc850f147e26099bc6f312cb51c",
+      "metadata": {
+        "sha": "fa6291c28d4c8cc850f147e26099bc6f312cb51c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4a4548be1d49e871ce7f628f333443af1f5f55a7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): sync final ledger integration validation files",
+      "occurred_at": "2026-11-21T19:56:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4a4548be1d49e871ce7f628f333443af1f5f55a7",
+      "metadata": {
+        "sha": "4a4548be1d49e871ce7f628f333443af1f5f55a7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:177e3df24fb993a8d40d83d61f47a4f720963453",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): sync final ledger integration validation files",
+      "occurred_at": "2026-11-21T19:56:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/177e3df24fb993a8d40d83d61f47a4f720963453",
+      "metadata": {
+        "sha": "177e3df24fb993a8d40d83d61f47a4f720963453"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:47837895966f7e60e7eeea997c411144eefb6f52",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1398,6 +1879,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/47837895966f7e60e7eeea997c411144eefb6f52",
       "metadata": {
         "sha": "47837895966f7e60e7eeea997c411144eefb6f52"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d6bae9b7e8d8e0d2e91e6199cb95ed9726329f8a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): sync final ledger integration validation files",
+      "occurred_at": "2026-11-21T19:56:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d6bae9b7e8d8e0d2e91e6199cb95ed9726329f8a",
+      "metadata": {
+        "sha": "d6bae9b7e8d8e0d2e91e6199cb95ed9726329f8a"
       }
     },
     {
@@ -1427,6 +1921,45 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:46bbf200dcb64f25c10272a7ce4a33d399ef8c45",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): sync final ledger integration validation files",
+      "occurred_at": "2026-11-21T19:56:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/46bbf200dcb64f25c10272a7ce4a33d399ef8c45",
+      "metadata": {
+        "sha": "46bbf200dcb64f25c10272a7ce4a33d399ef8c45"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8d5f3f622175248c8fbe2f574ce5770a8ea4e21a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert post-release refund eligibility",
+      "occurred_at": "2026-11-21T19:56:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8d5f3f622175248c8fbe2f574ce5770a8ea4e21a",
+      "metadata": {
+        "sha": "8d5f3f622175248c8fbe2f574ce5770a8ea4e21a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:383433f98de898630bb083d8d1ee1249de5a1d33",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover post-release refunds and payout guard",
+      "occurred_at": "2026-11-21T19:55:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/383433f98de898630bb083d8d1ee1249de5a1d33",
+      "metadata": {
+        "sha": "383433f98de898630bb083d8d1ee1249de5a1d33"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:2314c6a7e2b8f152cc4be51ecbe4dd39dceb7de9",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1437,6 +1970,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/2314c6a7e2b8f152cc4be51ecbe4dd39dceb7de9",
       "metadata": {
         "sha": "2314c6a7e2b8f152cc4be51ecbe4dd39dceb7de9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:845924d7cb08e1db85d10ba20eebeae92176582e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): allow refunds after escrow release",
+      "occurred_at": "2026-11-21T19:55:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/845924d7cb08e1db85d10ba20eebeae92176582e",
+      "metadata": {
+        "sha": "845924d7cb08e1db85d10ba20eebeae92176582e"
       }
     },
     {
@@ -1466,6 +2012,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:10a582886f58a35e0ee9dcb1fbac8cc12f3861d5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate clean journal migration source",
+      "occurred_at": "2026-11-21T19:54:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/10a582886f58a35e0ee9dcb1fbac8cc12f3861d5",
+      "metadata": {
+        "sha": "10a582886f58a35e0ee9dcb1fbac8cc12f3861d5"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:102460cedd08a8af17843fa17430dcf989d894a2",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1476,6 +2035,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/102460cedd08a8af17843fa17430dcf989d894a2",
       "metadata": {
         "sha": "102460cedd08a8af17843fa17430dcf989d894a2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:17019cdfd2df28475b9af74d2eec34608e39b45a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): remove duplicated journal migration fragments",
+      "occurred_at": "2026-11-21T19:54:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/17019cdfd2df28475b9af74d2eec34608e39b45a",
+      "metadata": {
+        "sha": "17019cdfd2df28475b9af74d2eec34608e39b45a"
       }
     },
     {
@@ -1518,6 +2090,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:ebc2241e0e8a2e1ba7ca19e598a6c8a3697e4096",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs(finance): clarify legacy ledger read permissions",
+      "occurred_at": "2026-11-21T19:52:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ebc2241e0e8a2e1ba7ca19e598a6c8a3697e4096",
+      "metadata": {
+        "sha": "ebc2241e0e8a2e1ba7ca19e598a6c8a3697e4096"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:898d54b14ea0bf6fe24021ca71edd08d1bfd4f9f",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1528,6 +2113,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/898d54b14ea0bf6fe24021ca71edd08d1bfd4f9f",
       "metadata": {
         "sha": "898d54b14ea0bf6fe24021ca71edd08d1bfd4f9f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e6ec9956cf2a0c587df20bca030041ccc007fca5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate final ledger permissions and wallet mappings",
+      "occurred_at": "2026-11-21T19:52:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e6ec9956cf2a0c587df20bca030041ccc007fca5",
+      "metadata": {
+        "sha": "e6ec9956cf2a0c587df20bca030041ccc007fca5"
       }
     },
     {
@@ -1544,6 +2142,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:0e16c7bc6535b0ab19bf3092bd3850425ca9ebb6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate final ledger permissions and wallet mappings",
+      "occurred_at": "2026-11-21T19:52:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0e16c7bc6535b0ab19bf3092bd3850425ca9ebb6",
+      "metadata": {
+        "sha": "0e16c7bc6535b0ab19bf3092bd3850425ca9ebb6"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:a79fc42cd565f0985f191e3ea2e62895802f78ae",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1554,6 +2165,32 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/a79fc42cd565f0985f191e3ea2e62895802f78ae",
       "metadata": {
         "sha": "a79fc42cd565f0985f191e3ea2e62895802f78ae"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3b20da858edc758822072b0532bc7ce42816d41a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate final ledger permissions and wallet mappings",
+      "occurred_at": "2026-11-21T19:52:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3b20da858edc758822072b0532bc7ce42816d41a",
+      "metadata": {
+        "sha": "3b20da858edc758822072b0532bc7ce42816d41a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:53145f2e3540e0f7e79bb5346ce3b051e616b6a1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert service role cannot insert ledger rows",
+      "occurred_at": "2026-11-21T19:52:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/53145f2e3540e0f7e79bb5346ce3b051e616b6a1",
+      "metadata": {
+        "sha": "53145f2e3540e0f7e79bb5346ce3b051e616b6a1"
       }
     },
     {
@@ -1583,6 +2220,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:8464661fe2f5383827da38eb89bc1f69a39ab8f8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): guard legacy ledger table privileges",
+      "occurred_at": "2026-11-21T19:52:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8464661fe2f5383827da38eb89bc1f69a39ab8f8",
+      "metadata": {
+        "sha": "8464661fe2f5383827da38eb89bc1f69a39ab8f8"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:987464b075395c650bf3d78da75cb0b48073f346",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1606,6 +2256,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/25cc3ffd10ee1d3028de76fa4a4ae87cdb985154",
       "metadata": {
         "sha": "25cc3ffd10ee1d3028de76fa4a4ae87cdb985154"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f84f0c37456ce83135971e8832f4cedead506bf3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): verify legacy ledger insert is restricted",
+      "occurred_at": "2026-11-21T19:52:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f84f0c37456ce83135971e8832f4cedead506bf3",
+      "metadata": {
+        "sha": "f84f0c37456ce83135971e8832f4cedead506bf3"
       }
     },
     {
@@ -1635,6 +2298,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:607531fe19f5e430dc34dc382ca04905d27e215c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate restricted legacy ledger writes",
+      "occurred_at": "2026-11-21T19:52:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/607531fe19f5e430dc34dc382ca04905d27e215c",
+      "metadata": {
+        "sha": "607531fe19f5e430dc34dc382ca04905d27e215c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c140d685bb431625ae06cce5d2e77ec34a4ced15",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security(finance): restrict direct legacy ledger writes",
+      "occurred_at": "2026-11-21T19:51:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c140d685bb431625ae06cce5d2e77ec34a4ced15",
+      "metadata": {
+        "sha": "c140d685bb431625ae06cce5d2e77ec34a4ced15"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:b7863c7b34acd28aa9107449ee9c56ce58d03098",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1661,6 +2350,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:1c6eeb6b1915348ec96754a293cc9cf980fcd75d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate internal journal permissions",
+      "occurred_at": "2026-11-21T19:51:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1c6eeb6b1915348ec96754a293cc9cf980fcd75d",
+      "metadata": {
+        "sha": "1c6eeb6b1915348ec96754a293cc9cf980fcd75d"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:b5cb986527802c5512ac2c87beac717269b6ec99",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1671,6 +2373,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/b5cb986527802c5512ac2c87beac717269b6ec99",
       "metadata": {
         "sha": "b5cb986527802c5512ac2c87beac717269b6ec99"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:305678660286c74173e64b81a01a7db84b8bbae3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate internal journal permissions",
+      "occurred_at": "2026-11-21T19:51:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/305678660286c74173e64b81a01a7db84b8bbae3",
+      "metadata": {
+        "sha": "305678660286c74173e64b81a01a7db84b8bbae3"
       }
     },
     {
@@ -1700,6 +2415,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:687e8d461cec7fc17261a2a3da27cc8c4587ef40",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert internal journal function permissions",
+      "occurred_at": "2026-11-21T19:51:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/687e8d461cec7fc17261a2a3da27cc8c4587ef40",
+      "metadata": {
+        "sha": "687e8d461cec7fc17261a2a3da27cc8c4587ef40"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8138ddc6dd86ec8619af4c1e18d4479155091c8f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): verify journal posting functions are internal",
+      "occurred_at": "2026-11-21T19:51:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8138ddc6dd86ec8619af4c1e18d4479155091c8f",
+      "metadata": {
+        "sha": "8138ddc6dd86ec8619af4c1e18d4479155091c8f"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:de77f1ac18c7590e09da82b022974b6cad550dee",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -1710,6 +2451,58 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/de77f1ac18c7590e09da82b022974b6cad550dee",
       "metadata": {
         "sha": "de77f1ac18c7590e09da82b022974b6cad550dee"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:eb6d53f89668302bcbcbf1cc24576438a460cdc5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate internal wallet ledger bridge",
+      "occurred_at": "2026-11-21T19:50:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/eb6d53f89668302bcbcbf1cc24576438a460cdc5",
+      "metadata": {
+        "sha": "eb6d53f89668302bcbcbf1cc24576438a460cdc5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f3077ce05f7181e3fa8cf482c67a848347cb238c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate internal wallet ledger bridge",
+      "occurred_at": "2026-11-21T19:50:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f3077ce05f7181e3fa8cf482c67a848347cb238c",
+      "metadata": {
+        "sha": "f3077ce05f7181e3fa8cf482c67a848347cb238c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:814b3fa2208cd64938a48802665a263e2a128e0d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): enforce trigger-only ledger writer access",
+      "occurred_at": "2026-11-21T19:50:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/814b3fa2208cd64938a48802665a263e2a128e0d",
+      "metadata": {
+        "sha": "814b3fa2208cd64938a48802665a263e2a128e0d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:af3659abcef6da43585f34bc76738310ecaef80c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security(finance): keep compatibility ledger writer trigger-only",
+      "occurred_at": "2026-11-21T19:50:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/af3659abcef6da43585f34bc76738310ecaef80c",
+      "metadata": {
+        "sha": "af3659abcef6da43585f34bc76738310ecaef80c"
       }
     },
     {
@@ -1765,6 +2558,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:0ad9df35d01d22aee0f494d5b2d71d76698b60e6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate refund and payout ordering cases",
+      "occurred_at": "2026-11-21T19:49:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0ad9df35d01d22aee0f494d5b2d71d76698b60e6",
+      "metadata": {
+        "sha": "0ad9df35d01d22aee0f494d5b2d71d76698b60e6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:00c38766ea0c237c7de4b6314c2b1eb67bbc57b3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate refund and payout ordering cases",
+      "occurred_at": "2026-11-21T19:49:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/00c38766ea0c237c7de4b6314c2b1eb67bbc57b3",
+      "metadata": {
+        "sha": "00c38766ea0c237c7de4b6314c2b1eb67bbc57b3"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:73ee6718f41354f1bb7df018731481a99ec7ce72",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1775,6 +2594,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/73ee6718f41354f1bb7df018731481a99ec7ce72",
       "metadata": {
         "sha": "73ee6718f41354f1bb7df018731481a99ec7ce72"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5d10536c850a019d20ea78847eaa6ce7e1786f64",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate refund and payout ordering cases",
+      "occurred_at": "2026-11-21T19:49:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5d10536c850a019d20ea78847eaa6ce7e1786f64",
+      "metadata": {
+        "sha": "5d10536c850a019d20ea78847eaa6ce7e1786f64"
       }
     },
     {
@@ -1791,6 +2623,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:a3f3194043ed94184d939ab81288596485134446",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert refund-before-payout accounting coverage",
+      "occurred_at": "2026-11-21T19:49:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a3f3194043ed94184d939ab81288596485134446",
+      "metadata": {
+        "sha": "a3f3194043ed94184d939ab81288596485134446"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:080a98d4aa76f32ee518d7b6267656ee3541ec4b",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1804,6 +2649,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:fce59386877245fd64c266cef0803466aaf458b3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover refund-before-payout race accounting",
+      "occurred_at": "2026-11-21T19:49:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fce59386877245fd64c266cef0803466aaf458b3",
+      "metadata": {
+        "sha": "fce59386877245fd64c266cef0803466aaf458b3"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:f692c00bacd910c12b0f849f239e89248b7a8741",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1814,6 +2672,32 @@
       "url": "https://github.com/michaelkage/Axiom/commit/f692c00bacd910c12b0f849f239e89248b7a8741",
       "metadata": {
         "sha": "f692c00bacd910c12b0f849f239e89248b7a8741"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dd305b642c39c1bbbaa9137352ad5e56df4d2ed9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate payout-first refund backfill ordering",
+      "occurred_at": "2026-11-21T19:49:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dd305b642c39c1bbbaa9137352ad5e56df4d2ed9",
+      "metadata": {
+        "sha": "dd305b642c39c1bbbaa9137352ad5e56df4d2ed9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:76865aaa36edd1ec546fa5a027b9ad7e10c84c6e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): backfill payout outcomes before refund entries",
+      "occurred_at": "2026-11-21T19:48:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/76865aaa36edd1ec546fa5a027b9ad7e10c84c6e",
+      "metadata": {
+        "sha": "76865aaa36edd1ec546fa5a027b9ad7e10c84c6e"
       }
     },
     {
@@ -1856,6 +2740,123 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:df0b0223fd45123595d7f652592961cc45f4969a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): remove obsolete refund posting branch",
+      "occurred_at": "2026-11-21T19:48:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/df0b0223fd45123595d7f652592961cc45f4969a",
+      "metadata": {
+        "sha": "df0b0223fd45123595d7f652592961cc45f4969a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:16bf2438d933de223f0f92913fdab1c80a60a6df",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): order payout and refund journal recovery correctly",
+      "occurred_at": "2026-11-21T19:47:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/16bf2438d933de223f0f92913fdab1c80a60a6df",
+      "metadata": {
+        "sha": "16bf2438d933de223f0f92913fdab1c80a60a6df"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4b6fe1d1f5e305e4859c4e0c227017875608a9fc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate wallet escrow journal behavior",
+      "occurred_at": "2026-11-21T19:46:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4b6fe1d1f5e305e4859c4e0c227017875608a9fc",
+      "metadata": {
+        "sha": "4b6fe1d1f5e305e4859c4e0c227017875608a9fc"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:14c4d70c851b0d7f8b70ae7601c2859a7a6dc0df",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate wallet escrow journal behavior",
+      "occurred_at": "2026-11-21T19:46:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/14c4d70c851b0d7f8b70ae7601c2859a7a6dc0df",
+      "metadata": {
+        "sha": "14c4d70c851b0d7f8b70ae7601c2859a7a6dc0df"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e0f2bbc7bf93bb633dc1e84fe56d2a7c1eb299a9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate wallet escrow journal behavior",
+      "occurred_at": "2026-11-21T19:46:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e0f2bbc7bf93bb633dc1e84fe56d2a7c1eb299a9",
+      "metadata": {
+        "sha": "e0f2bbc7bf93bb633dc1e84fe56d2a7c1eb299a9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9c598300f0ba939bfce72721b569e38971108c1b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert wallet escrow journal coverage",
+      "occurred_at": "2026-11-21T19:46:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9c598300f0ba939bfce72721b569e38971108c1b",
+      "metadata": {
+        "sha": "9c598300f0ba939bfce72721b569e38971108c1b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:54850be656252cfff029a0efde2b28fe5d5a2b35",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover wallet escrow accounting events",
+      "occurred_at": "2026-11-21T19:45:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/54850be656252cfff029a0efde2b28fe5d5a2b35",
+      "metadata": {
+        "sha": "54850be656252cfff029a0efde2b28fe5d5a2b35"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:59573897c2577185a49cd90f4b0d9e3030ee273c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate wallet escrow journal references",
+      "occurred_at": "2026-11-21T19:45:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/59573897c2577185a49cd90f4b0d9e3030ee273c",
+      "metadata": {
+        "sha": "59573897c2577185a49cd90f4b0d9e3030ee273c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3d20ba10bfc8a0b5f24f4c0230d232ae5226ef20",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): validate wallet escrow journal references",
+      "occurred_at": "2026-11-21T19:45:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3d20ba10bfc8a0b5f24f4c0230d232ae5226ef20",
+      "metadata": {
+        "sha": "3d20ba10bfc8a0b5f24f4c0230d232ae5226ef20"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:6a6975095726045921c26535d2a378b6416b48bb",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1866,6 +2867,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/6a6975095726045921c26535d2a378b6416b48bb",
       "metadata": {
         "sha": "6a6975095726045921c26535d2a378b6416b48bb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ea4de3fe66195e7cc59212b3ad8fb59cc8a99d15",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs(finance): document double-entry ledger architecture",
+      "occurred_at": "2026-11-21T19:44:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ea4de3fe66195e7cc59212b3ad8fb59cc8a99d15",
+      "metadata": {
+        "sha": "ea4de3fe66195e7cc59212b3ad8fb59cc8a99d15"
       }
     },
     {
@@ -1908,6 +2922,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:acaa45d92556cf38fcea7bc67c33d727725c6406",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate idempotent transaction journal triggers",
+      "occurred_at": "2026-11-21T19:44:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/acaa45d92556cf38fcea7bc67c33d727725c6406",
+      "metadata": {
+        "sha": "acaa45d92556cf38fcea7bc67c33d727725c6406"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:9c0a3c10a56bd8f5417e925ff1c76c07c346d1c9",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1918,6 +2945,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/9c0a3c10a56bd8f5417e925ff1c76c07c346d1c9",
       "metadata": {
         "sha": "9c0a3c10a56bd8f5417e925ff1c76c07c346d1c9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:05c8fd7db67ab7def783347d3449df5527764ab5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): make transaction journal sync fully idempotent",
+      "occurred_at": "2026-11-21T19:43:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/05c8fd7db67ab7def783347d3449df5527764ab5",
+      "metadata": {
+        "sha": "05c8fd7db67ab7def783347d3449df5527764ab5"
       }
     },
     {
@@ -1944,6 +2984,734 @@
       "url": "https://github.com/michaelkage/Axiom/commit/0e1d3c26c047d25cd4ae54a758cabbe7e8e5b7a3",
       "metadata": {
         "sha": "0e1d3c26c047d25cd4ae54a758cabbe7e8e5b7a3"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b132779470a8abdeb067ea56446b4d6d247f4c69",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate final journal transaction triggers",
+      "occurred_at": "2026-11-21T19:43:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b132779470a8abdeb067ea56446b4d6d247f4c69",
+      "metadata": {
+        "sha": "b132779470a8abdeb067ea56446b4d6d247f4c69"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fd120eadb93504e6b703eb9d6ec5b38daa88a837",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): align payout trigger regression with split triggers",
+      "occurred_at": "2026-11-21T19:43:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fd120eadb93504e6b703eb9d6ec5b38daa88a837",
+      "metadata": {
+        "sha": "fd120eadb93504e6b703eb9d6ec5b38daa88a837"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ef1eb701143b0c69df52163e37ab21202822c890",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): avoid OLD record access on payout inserts",
+      "occurred_at": "2026-11-21T19:43:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ef1eb701143b0c69df52163e37ab21202822c890",
+      "metadata": {
+        "sha": "ef1eb701143b0c69df52163e37ab21202822c890"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:907653bba1c87a3db54f9810bf0b0386706fa4b0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): separate payout insert and update triggers",
+      "occurred_at": "2026-11-21T19:42:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/907653bba1c87a3db54f9810bf0b0386706fa4b0",
+      "metadata": {
+        "sha": "907653bba1c87a3db54f9810bf0b0386706fa4b0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8921ad869c8815ab34fe79fe7fe0df8500c7ba86",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): separate transaction insert and update journal triggers",
+      "occurred_at": "2026-11-21T19:42:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8921ad869c8815ab34fe79fe7fe0df8500c7ba86",
+      "metadata": {
+        "sha": "8921ad869c8815ab34fe79fe7fe0df8500c7ba86"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7a900d8ca6936fb2b7be7b195cafa5a0746aed9f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): include journal regression in full validation",
+      "occurred_at": "2026-11-21T19:40:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7a900d8ca6936fb2b7be7b195cafa5a0746aed9f",
+      "metadata": {
+        "sha": "7a900d8ca6936fb2b7be7b195cafa5a0746aed9f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a448d02877138ef69b02425c92d34cbae7609a9c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate double-entry journal migration stack",
+      "occurred_at": "2026-11-21T19:40:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a448d02877138ef69b02425c92d34cbae7609a9c",
+      "metadata": {
+        "sha": "a448d02877138ef69b02425c92d34cbae7609a9c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8ca2ab9e50bb883a5c58e06a24eece58339cf953",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate double-entry journal migration stack",
+      "occurred_at": "2026-11-21T19:40:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8ca2ab9e50bb883a5c58e06a24eece58339cf953",
+      "metadata": {
+        "sha": "8ca2ab9e50bb883a5c58e06a24eece58339cf953"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:52d4fc0874b55562699a96f6715354581d2e53cc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate double-entry journal migration stack",
+      "occurred_at": "2026-11-21T19:40:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/52d4fc0874b55562699a96f6715354581d2e53cc",
+      "metadata": {
+        "sha": "52d4fc0874b55562699a96f6715354581d2e53cc"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8f2507ebac5198a873c760a51963a2461958b8d3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate double-entry journal migration stack",
+      "occurred_at": "2026-11-21T19:40:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8f2507ebac5198a873c760a51963a2461958b8d3",
+      "metadata": {
+        "sha": "8f2507ebac5198a873c760a51963a2461958b8d3"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6778bab158e7c6aa7ed4b1d76a2dc20e107e9170",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate double-entry journal migration stack",
+      "occurred_at": "2026-11-21T19:40:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6778bab158e7c6aa7ed4b1d76a2dc20e107e9170",
+      "metadata": {
+        "sha": "6778bab158e7c6aa7ed4b1d76a2dc20e107e9170"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0a9130aaae504ea5b1186a95fccd2f277f4e92cd",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate double-entry journal migration stack",
+      "occurred_at": "2026-11-21T19:40:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0a9130aaae504ea5b1186a95fccd2f277f4e92cd",
+      "metadata": {
+        "sha": "0a9130aaae504ea5b1186a95fccd2f277f4e92cd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9897da1e9e05ff03d7e0d589b8ea89c3a7b263c4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): validate double-entry journal migration stack",
+      "occurred_at": "2026-11-21T19:40:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9897da1e9e05ff03d7e0d589b8ea89c3a7b263c4",
+      "metadata": {
+        "sha": "9897da1e9e05ff03d7e0d589b8ea89c3a7b263c4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e26ef2aba57b783c080d0ffd537cddde35e78d7b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "revert(escrow): keep client state compatibility migration in milestone 4 branch",
+      "occurred_at": "2026-11-21T19:38:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e26ef2aba57b783c080d0ffd537cddde35e78d7b",
+      "metadata": {
+        "sha": "e26ef2aba57b783c080d0ffd537cddde35e78d7b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c19c637a6492899184ccedc0034a6a150b5f1415",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(escrow): replace earlier status compatibility migration timestamp",
+      "occurred_at": "2026-11-21T19:38:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c19c637a6492899184ccedc0034a6a150b5f1415",
+      "metadata": {
+        "sha": "c19c637a6492899184ccedc0034a6a150b5f1415"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2e8049d0f437a5427076d0b4f73b10529ceddc99",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(escrow): order legacy status compatibility after payout guards",
+      "occurred_at": "2026-11-21T19:38:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2e8049d0f437a5427076d0b4f73b10529ceddc99",
+      "metadata": {
+        "sha": "2e8049d0f437a5427076d0b4f73b10529ceddc99"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d8fa9eac920ff7d40a02240c0e9e45e47e85a9c1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): include legacy completed terminal state",
+      "occurred_at": "2026-11-21T19:38:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d8fa9eac920ff7d40a02240c0e9e45e47e85a9c1",
+      "metadata": {
+        "sha": "d8fa9eac920ff7d40a02240c0e9e45e47e85a9c1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a89a3da10cbf4a765d0584d3c3c39d08d46fa6bf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): align database with legacy completed state",
+      "occurred_at": "2026-11-21T19:38:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a89a3da10cbf4a765d0584d3c3c39d08d46fa6bf",
+      "metadata": {
+        "sha": "a89a3da10cbf4a765d0584d3c3c39d08d46fa6bf"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d14c293247ac7561b6bbfda5c2e55c022d057c4c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): align database with legacy completed state",
+      "occurred_at": "2026-11-21T19:38:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d14c293247ac7561b6bbfda5c2e55c022d057c4c",
+      "metadata": {
+        "sha": "d14c293247ac7561b6bbfda5c2e55c022d057c4c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:990f8bc18cbeb8cfc3820fe1b129561360ec725f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): guard persisted refund retry references",
+      "occurred_at": "2026-11-21T19:37:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/990f8bc18cbeb8cfc3820fe1b129561360ec725f",
+      "metadata": {
+        "sha": "990f8bc18cbeb8cfc3820fe1b129561360ec725f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5873dbdb0c3f83c984d67e892b975202765b3e7f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): use verified released payout fixture",
+      "occurred_at": "2026-11-21T19:37:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5873dbdb0c3f83c984d67e892b975202765b3e7f",
+      "metadata": {
+        "sha": "5873dbdb0c3f83c984d67e892b975202765b3e7f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c6e236aa118adf9317e0268decb67f229b465575",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover refund claims during in-flight payouts",
+      "occurred_at": "2026-11-21T19:36:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c6e236aa118adf9317e0268decb67f229b465575",
+      "metadata": {
+        "sha": "c6e236aa118adf9317e0268decb67f229b465575"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1968747e7fe5b68bab5ca7f1ae9d8455f6726e51",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): preserve idempotent refund retries during payout review",
+      "occurred_at": "2026-11-21T19:36:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1968747e7fe5b68bab5ca7f1ae9d8455f6726e51",
+      "metadata": {
+        "sha": "1968747e7fe5b68bab5ca7f1ae9d8455f6726e51"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2208a181707439560356b3d52d08351682cfb6d7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): preserve refund request idempotency with payout guard",
+      "occurred_at": "2026-11-21T19:36:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2208a181707439560356b3d52d08351682cfb6d7",
+      "metadata": {
+        "sha": "2208a181707439560356b3d52d08351682cfb6d7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e0073d89a04838d59bb1d13e9f9f99314d272792",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert account balance view coverage",
+      "occurred_at": "2026-11-21T19:35:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e0073d89a04838d59bb1d13e9f9f99314d272792",
+      "metadata": {
+        "sha": "e0073d89a04838d59bb1d13e9f9f99314d272792"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e80c8a702bd7eea29db7bc9ccf9fbe6e29e71152",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): verify per-account balances",
+      "occurred_at": "2026-11-21T19:35:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e80c8a702bd7eea29db7bc9ccf9fbe6e29e71152",
+      "metadata": {
+        "sha": "e80c8a702bd7eea29db7bc9ccf9fbe6e29e71152"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:35d6d9a2f5f111b13c37395a78c46992d5f737e1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): expose internal per-account balances view",
+      "occurred_at": "2026-11-21T19:35:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/35d6d9a2f5f111b13c37395a78c46992d5f737e1",
+      "metadata": {
+        "sha": "35d6d9a2f5f111b13c37395a78c46992d5f737e1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:52f49f7ec80a303502b4e975c2a306f9dc7271ad",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): follow wallet bridge migration ordering",
+      "occurred_at": "2026-11-21T19:34:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/52f49f7ec80a303502b4e975c2a306f9dc7271ad",
+      "metadata": {
+        "sha": "52f49f7ec80a303502b4e975c2a306f9dc7271ad"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:27fa5a1b2daf36c7db894e623abc2ac3394fe0f8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(finance): replace earlier wallet bridge migration timestamp",
+      "occurred_at": "2026-11-21T19:34:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/27fa5a1b2daf36c7db894e623abc2ac3394fe0f8",
+      "metadata": {
+        "sha": "27fa5a1b2daf36c7db894e623abc2ac3394fe0f8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:001d0e7fd5e6371346392b219772089edbd68b63",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(finance): order wallet ledger bridge after payout guards",
+      "occurred_at": "2026-11-21T19:34:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/001d0e7fd5e6371346392b219772089edbd68b63",
+      "metadata": {
+        "sha": "001d0e7fd5e6371346392b219772089edbd68b63"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5ef6915e4a6081cf4333fae950578693ef7f284b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): fix SQL dollar-quoted pgTAP statements",
+      "occurred_at": "2026-11-21T19:34:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5ef6915e4a6081cf4333fae950578693ef7f284b",
+      "metadata": {
+        "sha": "5ef6915e4a6081cf4333fae950578693ef7f284b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9ee540d7b8f0dd3ef3d03fde7af9571a6c32cf9d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): enforce internal payout journal posting",
+      "occurred_at": "2026-11-21T19:33:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9ee540d7b8f0dd3ef3d03fde7af9571a6c32cf9d",
+      "metadata": {
+        "sha": "9ee540d7b8f0dd3ef3d03fde7af9571a6c32cf9d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8fcb9518d1884b677934b323376f906a03f43ba4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "security(finance): keep payout journal posting internal",
+      "occurred_at": "2026-11-21T19:33:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8fcb9518d1884b677934b323376f906a03f43ba4",
+      "metadata": {
+        "sha": "8fcb9518d1884b677934b323376f906a03f43ba4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4cfff4169a4625ce7defd65f5703236767d98e3f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): restore complete journal line validation",
+      "occurred_at": "2026-11-21T19:32:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4cfff4169a4625ce7defd65f5703236767d98e3f",
+      "metadata": {
+        "sha": "4cfff4169a4625ce7defd65f5703236767d98e3f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5b6c6c63b1a7b0eeebf0042e2e0a7564af13066f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): qualify journal JSON line records",
+      "occurred_at": "2026-11-21T19:32:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5b6c6c63b1a7b0eeebf0042e2e0a7564af13066f",
+      "metadata": {
+        "sha": "5b6c6c63b1a7b0eeebf0042e2e0a7564af13066f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8b789c30d3b875dcfe9c29e4f5aff1c56bbf9d75",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): isolate journal idempotency payload mismatch",
+      "occurred_at": "2026-11-21T19:31:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8b789c30d3b875dcfe9c29e4f5aff1c56bbf9d75",
+      "metadata": {
+        "sha": "8b789c30d3b875dcfe9c29e4f5aff1c56bbf9d75"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:eb1f3a79607962290a6056c7683df074f567afdd",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert database journal coverage exists",
+      "occurred_at": "2026-11-21T19:31:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/eb1f3a79607962290a6056c7683df074f567afdd",
+      "metadata": {
+        "sha": "eb1f3a79607962290a6056c7683df074f567afdd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7f59c0c22b2a4c73710b8fdc506037002e0c3d63",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): harden journal SQL behavior assertions",
+      "occurred_at": "2026-11-21T19:31:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7f59c0c22b2a4c73710b8fdc506037002e0c3d63",
+      "metadata": {
+        "sha": "7f59c0c22b2a4c73710b8fdc506037002e0c3d63"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e2eb3ccf1bd2c7698834f4574e92af83e08c772f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): add double-entry journal database coverage",
+      "occurred_at": "2026-11-21T19:31:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e2eb3ccf1bd2c7698834f4574e92af83e08c772f",
+      "metadata": {
+        "sha": "e2eb3ccf1bd2c7698834f4574e92af83e08c772f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:48e53c0985464f8a2681db9ab3d10be1d459c42d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): follow final journal migration version",
+      "occurred_at": "2026-11-21T19:29:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/48e53c0985464f8a2681db9ab3d10be1d459c42d",
+      "metadata": {
+        "sha": "48e53c0985464f8a2681db9ab3d10be1d459c42d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:225f5fa1c325375f3f88c2d3a3d0df1e9b9efe54",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(finance): replace earlier journal migration timestamp",
+      "occurred_at": "2026-11-21T19:28:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/225f5fa1c325375f3f88c2d3a3d0df1e9b9efe54",
+      "metadata": {
+        "sha": "225f5fa1c325375f3f88c2d3a3d0df1e9b9efe54"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f5b3a5e9a096c6f38daddf17c2683dd1beb12a9d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(finance): order journal migration after payout dependencies",
+      "occurred_at": "2026-11-21T19:28:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f5b3a5e9a096c6f38daddf17c2683dd1beb12a9d",
+      "metadata": {
+        "sha": "f5b3a5e9a096c6f38daddf17c2683dd1beb12a9d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d177fa79f490b4659fd4f97da071456be569ca26",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): align journal audit assertions with SQL",
+      "occurred_at": "2026-11-21T19:28:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d177fa79f490b4659fd4f97da071456be569ca26",
+      "metadata": {
+        "sha": "d177fa79f490b4659fd4f97da071456be569ca26"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ce111c37a8f918f843b6f880ef8808b8e27823fe",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): include refund payout serialization regression",
+      "occurred_at": "2026-11-21T19:27:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ce111c37a8f918f843b6f880ef8808b8e27823fe",
+      "metadata": {
+        "sha": "ce111c37a8f918f843b6f880ef8808b8e27823fe"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e04ad9902bdd3d21b1cbef39b304c9bd5e4bf361",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): guard refund and payout serialization",
+      "occurred_at": "2026-11-21T19:27:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e04ad9902bdd3d21b1cbef39b304c9bd5e4bf361",
+      "metadata": {
+        "sha": "e04ad9902bdd3d21b1cbef39b304c9bd5e4bf361"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:844da8945582daa22279c9a49652890bb0a6186f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): serialize refunds against in-flight payouts",
+      "occurred_at": "2026-11-21T19:27:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/844da8945582daa22279c9a49652890bb0a6186f",
+      "metadata": {
+        "sha": "844da8945582daa22279c9a49652890bb0a6186f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:36ba8503ff8ab66b0d5fbf8976b4ab5d11524555",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): account for payout outcomes after refunds",
+      "occurred_at": "2026-11-21T19:27:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/36ba8503ff8ab66b0d5fbf8976b4ab5d11524555",
+      "metadata": {
+        "sha": "36ba8503ff8ab66b0d5fbf8976b4ab5d11524555"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d00ee7ec12e53f22d9895b02c5106dbe8be1c04f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): include payout journal trigger regression",
+      "occurred_at": "2026-11-21T19:26:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d00ee7ec12e53f22d9895b02c5106dbe8be1c04f",
+      "metadata": {
+        "sha": "d00ee7ec12e53f22d9895b02c5106dbe8be1c04f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:89bb6f5965f90c053e915da42a5a3d2b21e299b8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): guard payout journal trigger",
+      "occurred_at": "2026-11-21T19:26:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/89bb6f5965f90c053e915da42a5a3d2b21e299b8",
+      "metadata": {
+        "sha": "89bb6f5965f90c053e915da42a5a3d2b21e299b8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a474a2123686e5f205dd3fec9d236ff59749778d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): wire seller payout outcomes to journal",
+      "occurred_at": "2026-11-21T19:26:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a474a2123686e5f205dd3fec9d236ff59749778d",
+      "metadata": {
+        "sha": "a474a2123686e5f205dd3fec9d236ff59749778d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:151238aed4b78b2bca61fe93deab92ca2760d36d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): include double-entry journal regression",
+      "occurred_at": "2026-11-21T19:25:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/151238aed4b78b2bca61fe93deab92ca2760d36d",
+      "metadata": {
+        "sha": "151238aed4b78b2bca61fe93deab92ca2760d36d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:624fccb952ca85070f14e91bd462055644f80ffa",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): add journal reconciliation audit",
+      "occurred_at": "2026-11-21T19:25:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/624fccb952ca85070f14e91bd462055644f80ffa",
+      "metadata": {
+        "sha": "624fccb952ca85070f14e91bd462055644f80ffa"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4a25e2df12a83cb3544489b6d4e04bb6634066f8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): guard double-entry journal invariants",
+      "occurred_at": "2026-11-21T19:25:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4a25e2df12a83cb3544489b6d4e04bb6634066f8",
+      "metadata": {
+        "sha": "4a25e2df12a83cb3544489b6d4e04bb6634066f8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:87bea82accc26d548f72c82729df4071dbb805bf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): harden chart of accounts and trial balance",
+      "occurred_at": "2026-11-21T19:25:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/87bea82accc26d548f72c82729df4071dbb805bf",
+      "metadata": {
+        "sha": "87bea82accc26d548f72c82729df4071dbb805bf"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a596a474bf537252dcae9f1632da5f63db318ac4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): make payout journal backfill deterministic",
+      "occurred_at": "2026-11-21T19:25:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a596a474bf537252dcae9f1632da5f63db318ac4",
+      "metadata": {
+        "sha": "a596a474bf537252dcae9f1632da5f63db318ac4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9a2286308ca294a1423298c0cd40fd01c072b569",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): add balanced double-entry journal",
+      "occurred_at": "2026-11-21T19:24:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9a2286308ca294a1423298c0cd40fd01c072b569",
+      "metadata": {
+        "sha": "9a2286308ca294a1423298c0cd40fd01c072b569"
       }
     },
     {
@@ -2142,6 +3910,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:af568b7d9df0b01ad574a06030727dc651f63ac3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): include financial journal regression",
+      "occurred_at": "2026-11-21T19:04:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/af568b7d9df0b01ad574a06030727dc651f63ac3",
+      "metadata": {
+        "sha": "af568b7d9df0b01ad574a06030727dc651f63ac3"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:7deb5723c0d0a5ab28afdf1c8a753470572e56c6",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -2152,6 +3933,45 @@
       "url": "https://github.com/michaelkage/Axiom/commit/7deb5723c0d0a5ab28afdf1c8a753470572e56c6",
       "metadata": {
         "sha": "7deb5723c0d0a5ab28afdf1c8a753470572e56c6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:43ad6b2111f97482017dd8d813c0a8a2d932e34c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): mirror wallet movements into financial journal",
+      "occurred_at": "2026-11-21T19:04:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/43ad6b2111f97482017dd8d813c0a8a2d932e34c",
+      "metadata": {
+        "sha": "43ad6b2111f97482017dd8d813c0a8a2d932e34c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e85f7756167ff194f51c8170bc9a95914db66de2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): mirror wallet movements into financial journal",
+      "occurred_at": "2026-11-21T19:04:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e85f7756167ff194f51c8170bc9a95914db66de2",
+      "metadata": {
+        "sha": "e85f7756167ff194f51c8170bc9a95914db66de2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b738bf9b3ac75ac99dd75d4d02f601b9e96baeed",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(finance): mirror wallet movements into financial journal",
+      "occurred_at": "2026-11-21T19:04:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b738bf9b3ac75ac99dd75d4d02f601b9e96baeed",
+      "metadata": {
+        "sha": "b738bf9b3ac75ac99dd75d4d02f601b9e96baeed"
       }
     },
     {
@@ -2766,17 +4586,110 @@
       }
     },
     {
-      "id": "michaelkage/OmniRoute:pull_request:1:2026-11-21T18:49:15Z",
+      "id": "michaelkage/OmniRoute:pull_request:36878150917",
       "type": "pull_request",
       "repository": "michaelkage/OmniRoute",
       "owner": "michaelkage",
       "title": "feat(persistence): port Neon snapshot durability to upstream v3.8.55",
-      "occurred_at": "2026-11-21T18:49:15Z",
+      "occurred_at": "2026-11-21T18:49:14Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/OmniRoute/pull/1",
       "metadata": {
         "number": 1,
         "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36877986214",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): add role-aware transaction command policy",
+      "occurred_at": "2026-11-21T18:46:01Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/106",
+      "metadata": {
+        "number": 106,
+        "action": "Base Ref Changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:36877984450",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(data): centralize application query runtime",
+      "occurred_at": "2026-11-21T18:45:59Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/105",
+      "metadata": {
+        "number": 105,
+        "action": "Base Ref Changed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9cb152b863ea66467a4595eba03a02c28ea26405",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(data): preserve wallet ledger cache key compatibility",
+      "occurred_at": "2026-11-21T18:45:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9cb152b863ea66467a4595eba03a02c28ea26405",
+      "metadata": {
+        "sha": "9cb152b863ea66467a4595eba03a02c28ea26405"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c04776dc3e3f666626dee16ac78bd083d3c70199",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): cover legacy completed payout semantics",
+      "occurred_at": "2026-11-21T18:44:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c04776dc3e3f666626dee16ac78bd083d3c70199",
+      "metadata": {
+        "sha": "c04776dc3e3f666626dee16ac78bd083d3c70199"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8487285c0abe7be128550ac6d72c9931f183f836",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): cover legacy terminal and actor identity guards",
+      "occurred_at": "2026-11-21T18:44:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8487285c0abe7be128550ac6d72c9931f183f836",
+      "metadata": {
+        "sha": "8487285c0abe7be128550ac6d72c9931f183f836"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4e6283b87128f37b9ca1e7665bc1c2feb87d570a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): align legacy terminal states and actor policy",
+      "occurred_at": "2026-11-21T18:44:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4e6283b87128f37b9ca1e7665bc1c2feb87d570a",
+      "metadata": {
+        "sha": "4e6283b87128f37b9ca1e7665bc1c2feb87d570a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0f67bbc2ecb348be8b54b71a33f9cd79bfcb554c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(escrow): add role-aware transaction command policy",
+      "occurred_at": "2026-11-21T18:43:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0f67bbc2ecb348be8b54b71a33f9cd79bfcb554c",
+      "metadata": {
+        "sha": "0f67bbc2ecb348be8b54b71a33f9cd79bfcb554c"
       }
     },
     {
@@ -2790,6 +4703,32 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/bc6ef3b83744a11f61062b02d1bcc22eb248562e",
       "metadata": {
         "sha": "bc6ef3b83744a11f61062b02d1bcc22eb248562e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:72c3e181286c02ce71fae334d526d43432df2460",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(data): preserve existing query key cache contracts",
+      "occurred_at": "2026-11-21T18:41:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/72c3e181286c02ce71fae334d526d43432df2460",
+      "metadata": {
+        "sha": "72c3e181286c02ce71fae334d526d43432df2460"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b7cf7a4f2b8ab406928ed345dbfe40dbff65645c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(data): centralize query client and domain cache keys",
+      "occurred_at": "2026-11-21T18:41:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b7cf7a4f2b8ab406928ed345dbfe40dbff65645c",
+      "metadata": {
+        "sha": "b7cf7a4f2b8ab406928ed345dbfe40dbff65645c"
       }
     },
     {
@@ -2845,6 +4784,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:2772b104507b197bbea31e2f375772704b5788ac",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(domain): expose shared contracts through legacy type entrypoint",
+      "occurred_at": "2026-11-21T18:40:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2772b104507b197bbea31e2f375772704b5788ac",
+      "metadata": {
+        "sha": "2772b104507b197bbea31e2f375772704b5788ac"
+      }
+    },
+    {
       "id": "michaelkage/DimdianChatbot:commit:bf10c2cc4585cdc7e07035b0a53a1289fda355be",
       "type": "commit",
       "repository": "michaelkage/DimdianChatbot",
@@ -2894,6 +4846,19 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/b43490235a5c3ebe73e5748c03b67e6d95b8bf37",
       "metadata": {
         "sha": "b43490235a5c3ebe73e5748c03b67e6d95b8bf37"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d9e4dce89540432b5d9914bffdb00abd512d5057",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(domain): add shared Campus Plug domain contracts",
+      "occurred_at": "2026-11-21T18:40:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d9e4dce89540432b5d9914bffdb00abd512d5057",
+      "metadata": {
+        "sha": "d9e4dce89540432b5d9914bffdb00abd512d5057"
       }
     },
     {
@@ -3297,6 +5262,20 @@
       "url": "https://github.com/michaelkage/Axiom/commit/a88eeb9e2f0c82507592dc98343d50c6d5fcb7d0",
       "metadata": {
         "sha": "a88eeb9e2f0c82507592dc98343d50c6d5fcb7d0"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:pull_request:36876486609",
+      "type": "pull_request",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Production hardening and portable ChatBridge API foundation",
+      "occurred_at": "2026-11-21T18:14:52Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/pull/5",
+      "metadata": {
+        "number": 5,
+        "action": "Renamed"
       }
     },
     {
@@ -3742,6 +5721,19 @@
       }
     },
     {
+      "id": "michaelkage/VibeStore:commit:96243956bfcb72d512a5d140292391230f80c697",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Open an app's page from Settings > App info > App details",
+      "occurred_at": "2026-11-21T18:02:55Z",
+      "actor": "Aaro",
+      "url": "https://github.com/michaelkage/VibeStore/commit/96243956bfcb72d512a5d140292391230f80c697",
+      "metadata": {
+        "sha": "96243956bfcb72d512a5d140292391230f80c697"
+      }
+    },
+    {
       "id": "michaelkage/VibeStore:commit:0b04139099d77d634c238d3f907f639a87da2fc2",
       "type": "commit",
       "repository": "michaelkage/VibeStore",
@@ -3765,19 +5757,6 @@
       "url": "https://github.com/michaelkage/Axiom/commit/5f3371be0c0c9031fcb9d08720946d8df6340568",
       "metadata": {
         "sha": "5f3371be0c0c9031fcb9d08720946d8df6340568"
-      }
-    },
-    {
-      "id": "michaelkage/VibeStore:commit:96243956bfcb72d512a5d140292391230f80c697",
-      "type": "commit",
-      "repository": "michaelkage/VibeStore",
-      "owner": "michaelkage",
-      "title": "Open an app's page from Settings > App info > App details",
-      "occurred_at": "2026-11-21T17:51:58Z",
-      "actor": "Aaro",
-      "url": "https://github.com/michaelkage/VibeStore/commit/96243956bfcb72d512a5d140292391230f80c697",
-      "metadata": {
-        "sha": "96243956bfcb72d512a5d140292391230f80c697"
       }
     },
     {
@@ -4012,6 +5991,20 @@
       "url": "https://github.com/michaelkage/DimdianChatbot/commit/b965856fb5010f180bf2e1e93f94cdf6af06e21e",
       "metadata": {
         "sha": "b965856fb5010f180bf2e1e93f94cdf6af06e21e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:pull_request:36873325085",
+      "type": "pull_request",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Build Axiom 20-milestone platform foundation",
+      "occurred_at": "2026-11-21T17:14:04Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Axiom/pull/27",
+      "metadata": {
+        "number": 27,
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -4355,7 +6348,7 @@
   ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 6,
+    "repositories_with_activity": 7,
     "failures": []
   }
 }
