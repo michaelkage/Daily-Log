@@ -27,6 +27,10 @@ export async function discoverRepositories(api, currentRepository, configuredRep
   return repositories;
 }
 
+function isBotActor(value) {
+  return String(value ?? "").trim().toLowerCase().endsWith("[bot]");
+}
+
 export async function collectRepositoryActivity(api, fullName, since, until) {
   const [owner, name] = fullName.split("/");
   const base = "/repos/" + owner + "/" + name;
