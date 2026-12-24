@@ -60,7 +60,7 @@
   const momentumProfiles=lifecycle.profiles||[];
   const renderMomentum=(id,items)=>{
    const root=$(id);
-   if(!lifecycle.available){root.innerHTML='<p class="empty">Five complete weeks are needed before project momentum can be compared.</p>';return}
+   if(!lifecycle.available){root.innerHTML='<p class="empty">Five weeks of activity, including the current week, are needed before project momentum can be compared.</p>';return}
    if(!items.length){root.innerHTML='<p class="empty">No repositories currently meet this classification.</p>';return}
    root.innerHTML=items.slice(0,6).map(item=>'<div class="lifecycle-item"><a href="./repository.html?repo='+encodeURIComponent(item.repository)+'">'+esc(item.repository)+'</a><div class="meta">'+esc((item.change>0?"+":"")+item.change+' events · '+(item.change_percent===null?"no prior baseline":(item.change_percent>0?"+":"")+item.change_percent+"%")+' · '+item.current_window_events+' in current window vs '+item.previous_window_events+' prior')+'</div></div>').join("");
   };
