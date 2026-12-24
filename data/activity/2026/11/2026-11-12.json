@@ -1,28 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:36:21.919Z",
+  "generated_at": "2026-12-24T19:26:08.959Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-11-11T23:00:00.000Z",
     "until": "2026-11-12T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 493,
+  "total_events": 612,
   "events": [
-    {
-      "id": "michaelkage/autonomous-media-network:pull_request:2:2026-11-12T17:40:02Z",
-      "type": "pull_request",
-      "repository": "michaelkage/autonomous-media-network",
-      "owner": "michaelkage",
-      "title": "feat: expand AMN into a routed multi-platform media hub",
-      "occurred_at": "2026-11-12T17:40:02Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
-      "metadata": {
-        "number": 2,
-        "action": "Updated"
-      }
-    },
     {
       "id": "michaelkage/autonomous-media-network:commit:a04681c872ebc1fb3a86983b8812101316413543",
       "type": "commit",
@@ -112,6 +98,32 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/266f0486250fea282257981d08e6450d2246716a",
       "metadata": {
         "sha": "266f0486250fea282257981d08e6450d2246716a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e0bf2a6ece57636054788a37e98a3f4173692b57",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "ci(payments): restrict reconciliation workflow to main",
+      "occurred_at": "2026-11-12T17:38:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e0bf2a6ece57636054788a37e98a3f4173692b57",
+      "metadata": {
+        "sha": "e0bf2a6ece57636054788a37e98a3f4173692b57"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0453ed87a2d4ceff1891b931bb7d607926d136ea",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "docs(payments): add seller payout operations runbook",
+      "occurred_at": "2026-11-12T17:38:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0453ed87a2d4ceff1891b931bb7d607926d136ea",
+      "metadata": {
+        "sha": "0453ed87a2d4ceff1891b931bb7d607926d136ea"
       }
     },
     {
@@ -216,6 +228,71 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/5884c7ccbeed42695441674e70f62aa551b5fccf",
       "metadata": {
         "sha": "5884c7ccbeed42695441674e70f62aa551b5fccf"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e9bfca53eae63175aad11c7004ca71f6d8fe5ddc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Keep payout attention regression isolated",
+      "occurred_at": "2026-11-12T16:15:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e9bfca53eae63175aad11c7004ca71f6d8fe5ddc",
+      "metadata": {
+        "sha": "e9bfca53eae63175aad11c7004ca71f6d8fe5ddc"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7145d4d4e3394404b2bdaf80bedf79d535d0b39c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Cover received and success after payout attention",
+      "occurred_at": "2026-11-12T16:15:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7145d4d4e3394404b2bdaf80bedf79d535d0b39c",
+      "metadata": {
+        "sha": "7145d4d4e3394404b2bdaf80bedf79d535d0b39c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:df0bd2eb99bcb08997d479cedd71d4a09b721ee1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Guard payout manual-attention state regression",
+      "occurred_at": "2026-11-12T16:15:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/df0bd2eb99bcb08997d479cedd71d4a09b721ee1",
+      "metadata": {
+        "sha": "df0bd2eb99bcb08997d479cedd71d4a09b721ee1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:225c135bef0a1d57dc0ab3681994d488f351e8ee",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Test manual-attention payout state preservation",
+      "occurred_at": "2026-11-12T16:15:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/225c135bef0a1d57dc0ab3681994d488f351e8ee",
+      "metadata": {
+        "sha": "225c135bef0a1d57dc0ab3681994d488f351e8ee"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8ca56024305f9dbd4c77da817a4de400f6adac5f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Prevent payout attention state downgrades",
+      "occurred_at": "2026-11-12T16:15:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8ca56024305f9dbd4c77da817a4de400f6adac5f",
+      "metadata": {
+        "sha": "8ca56024305f9dbd4c77da817a4de400f6adac5f"
       }
     },
     {
@@ -427,6 +504,20 @@
       }
     },
     {
+      "id": "michaelkage/Daily-Log:pull_request:35928646924",
+      "type": "pull_request",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(activity): skip cleanly when no repositories are configured",
+      "occurred_at": "2026-11-12T15:23:33Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Daily-Log/pull/5",
+      "metadata": {
+        "number": 5,
+        "action": "Ready For Review"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:6e99fe50a2b2764ac2e0bfbade35d3ded93a21da",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -492,17 +583,82 @@
       }
     },
     {
-      "id": "michaelkage/Vanguard:pull_request:2:2026-11-12T15:12:21Z",
+      "id": "michaelkage/campus-plug67:commit:5af9a1760dd601b588d012c28d58ee06886a992d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Align payout regression with least-privilege grants",
+      "occurred_at": "2026-11-12T15:13:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5af9a1760dd601b588d012c28d58ee06886a992d",
+      "metadata": {
+        "sha": "5af9a1760dd601b588d012c28d58ee06886a992d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:19e2a1fae93a4db6b792a050900184c756ecac84",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Assert payout ledger cannot be truncated",
+      "occurred_at": "2026-11-12T15:12:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/19e2a1fae93a4db6b792a050900184c756ecac84",
+      "metadata": {
+        "sha": "19e2a1fae93a4db6b792a050900184c756ecac84"
+      }
+    },
+    {
+      "id": "michaelkage/Vanguard:pull_request:35927417704",
       "type": "pull_request",
       "repository": "michaelkage/Vanguard",
       "owner": "michaelkage",
       "title": "feat(protocol): add durable Android peer replay protection",
-      "occurred_at": "2026-11-12T15:12:21Z",
+      "occurred_at": "2026-11-12T15:12:13Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Vanguard/pull/2",
       "metadata": {
         "number": 2,
-        "action": "Updated"
+        "action": "Ready For Review"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:205d2282207663f489c24abb2ae33fc13ae12890",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict payout ledger service-role privileges",
+      "occurred_at": "2026-11-12T15:12:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/205d2282207663f489c24abb2ae33fc13ae12890",
+      "metadata": {
+        "sha": "205d2282207663f489c24abb2ae33fc13ae12890"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ec96aff388d064787b4d611063fc5611c8deaa67",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Test immutable beneficiary binding across payout retries",
+      "occurred_at": "2026-11-12T15:11:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ec96aff388d064787b4d611063fc5611c8deaa67",
+      "metadata": {
+        "sha": "ec96aff388d064787b4d611063fc5611c8deaa67"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9835a756d48a3e04fa4338a9b51944e10192ca1f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Test immutable beneficiary binding across payout retries",
+      "occurred_at": "2026-11-12T15:09:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9835a756d48a3e04fa4338a9b51944e10192ca1f",
+      "metadata": {
+        "sha": "9835a756d48a3e04fa4338a9b51944e10192ca1f"
       }
     },
     {
@@ -922,6 +1078,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:b2c3e2c77a7db2b6a09d2be966af04bd5ba2b7c8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Cover payout recipient response mismatch",
+      "occurred_at": "2026-11-12T14:49:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b2c3e2c77a7db2b6a09d2be966af04bd5ba2b7c8",
+      "metadata": {
+        "sha": "b2c3e2c77a7db2b6a09d2be966af04bd5ba2b7c8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:69a68b485b35015d83a0492f0f1a4b0e0a1e1b6b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reject Paystack payout recipient mismatches",
+      "occurred_at": "2026-11-12T14:49:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/69a68b485b35015d83a0492f0f1a4b0e0a1e1b6b",
+      "metadata": {
+        "sha": "69a68b485b35015d83a0492f0f1a4b0e0a1e1b6b"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:446400467ecee5e240a5dbc007dedbafad50a42f",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -987,6 +1169,71 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:993b79f7708e55cbff1006de01463d1c12f19da1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "privacy(payouts): avoid logging provider account details",
+      "occurred_at": "2026-11-12T13:24:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/993b79f7708e55cbff1006de01463d1c12f19da1",
+      "metadata": {
+        "sha": "993b79f7708e55cbff1006de01463d1c12f19da1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:234922240e9b497a0141199941ad295e578641f7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover reconciliation after manual attention",
+      "occurred_at": "2026-11-12T13:23:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/234922240e9b497a0141199941ad295e578641f7",
+      "metadata": {
+        "sha": "234922240e9b497a0141199941ad295e578641f7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3c17926d94fc11f4f82b5a3560b84ddc37d341e2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): reconcile manual attention after provider approval",
+      "occurred_at": "2026-11-12T13:23:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3c17926d94fc11f4f82b5a3560b84ddc37d341e2",
+      "metadata": {
+        "sha": "3c17926d94fc11f4f82b5a3560b84ddc37d341e2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a16d4041c26cf907a82cd05fbde411bd28f11a0d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): bind manual recovery fixture to active attempt",
+      "occurred_at": "2026-11-12T13:21:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a16d4041c26cf907a82cd05fbde411bd28f11a0d",
+      "metadata": {
+        "sha": "a16d4041c26cf907a82cd05fbde411bd28f11a0d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b4e1a681404e465c350ab50d9b1d2c22dee7e716",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "safety(payouts): bind manual recovery to current transaction attempt",
+      "occurred_at": "2026-11-12T13:21:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b4e1a681404e465c350ab50d9b1d2c22dee7e716",
+      "metadata": {
+        "sha": "b4e1a681404e465c350ab50d9b1d2c22dee7e716"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:87b0d412fa8a02987dbdd58b86e5493b9bca1c29",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -997,6 +1244,45 @@
       "url": "https://github.com/michaelkage/Axiom/commit/87b0d412fa8a02987dbdd58b86e5493b9bca1c29",
       "metadata": {
         "sha": "87b0d412fa8a02987dbdd58b86e5493b9bca1c29"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5a6ba8f3a998023204ffa4c69edbac549e28229a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): validate bank metadata before recipient creation",
+      "occurred_at": "2026-11-12T13:21:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5a6ba8f3a998023204ffa4c69edbac549e28229a",
+      "metadata": {
+        "sha": "5a6ba8f3a998023204ffa4c69edbac549e28229a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:95e8a81f213a8b70d183d57ca4cd5ecfa074882b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): assert recipient response is data-minimized",
+      "occurred_at": "2026-11-12T13:21:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/95e8a81f213a8b70d183d57ca4cd5ecfa074882b",
+      "metadata": {
+        "sha": "95e8a81f213a8b70d183d57ca4cd5ecfa074882b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2443169abcc786d504ae593fc8a1ca9af97bb2a7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "privacy(payouts): expose only masked recipient metadata",
+      "occurred_at": "2026-11-12T13:21:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2443169abcc786d504ae593fc8a1ca9af97bb2a7",
+      "metadata": {
+        "sha": "2443169abcc786d504ae593fc8a1ca9af97bb2a7"
       }
     },
     {
@@ -1026,6 +1312,71 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:91a4d56457941b7db7d9fd67172cf50d98012c09",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "privacy(payouts): sanitize seller-facing manual review status",
+      "occurred_at": "2026-11-12T13:20:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/91a4d56457941b7db7d9fd67172cf50d98012c09",
+      "metadata": {
+        "sha": "91a4d56457941b7db7d9fd67172cf50d98012c09"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f7f58afca2de21cd6bb8a574b729c6aba45aa598",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "privacy(payouts): keep internal support notes out of seller status",
+      "occurred_at": "2026-11-12T13:19:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f7f58afca2de21cd6bb8a574b729c6aba45aa598",
+      "metadata": {
+        "sha": "f7f58afca2de21cd6bb8a574b729c6aba45aa598"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:65ac39964de0d0075f554612a9110ad969c7a66f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "ux(payouts): surface manual payout reason in Safe Swap",
+      "occurred_at": "2026-11-12T13:19:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/65ac39964de0d0075f554612a9110ad969c7a66f",
+      "metadata": {
+        "sha": "65ac39964de0d0075f554612a9110ad969c7a66f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7b1ed82ff0ba478e0f215cf8521514ff60c9e1ea",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): correct manual recovery pgTAP quoting",
+      "occurred_at": "2026-11-12T13:19:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7b1ed82ff0ba478e0f215cf8521514ff60c9e1ea",
+      "metadata": {
+        "sha": "7b1ed82ff0ba478e0f215cf8521514ff60c9e1ea"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:848e8cf1eab5b8f08872554a07e98333ec082962",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): prevent manual retry of identified transfers",
+      "occurred_at": "2026-11-12T13:18:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/848e8cf1eab5b8f08872554a07e98333ec082962",
+      "metadata": {
+        "sha": "848e8cf1eab5b8f08872554a07e98333ec082962"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:fc403e3d6c8487350f1154e8b87d1c276e897cee",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1036,6 +1387,32 @@
       "url": "https://github.com/michaelkage/Axiom/commit/fc403e3d6c8487350f1154e8b87d1c276e897cee",
       "metadata": {
         "sha": "fc403e3d6c8487350f1154e8b87d1c276e897cee"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7a306cc464a17aeac35c4f66db24bcfaa900af5c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): persist provider identity discovered during manual review",
+      "occurred_at": "2026-11-12T13:18:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7a306cc464a17aeac35c4f66db24bcfaa900af5c",
+      "metadata": {
+        "sha": "7a306cc464a17aeac35c4f66db24bcfaa900af5c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b3e9d54c6e6562fa4753fc6acbd84974c2d9d162",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover safe manual recovery and retry",
+      "occurred_at": "2026-11-12T13:18:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b3e9d54c6e6562fa4753fc6acbd84974c2d9d162",
+      "metadata": {
+        "sha": "b3e9d54c6e6562fa4753fc6acbd84974c2d9d162"
       }
     },
     {
@@ -1065,6 +1442,71 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:af6c30ebf08517288e3a74a4cc3a31afd026b54c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover audited manual recovery boundary",
+      "occurred_at": "2026-11-12T13:18:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/af6c30ebf08517288e3a74a4cc3a31afd026b54c",
+      "metadata": {
+        "sha": "af6c30ebf08517288e3a74a4cc3a31afd026b54c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4f0cc46db7ae9b93a521331031f77cfc56f67406",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): distinguish retryable from exhausted manual recovery",
+      "occurred_at": "2026-11-12T13:18:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4f0cc46db7ae9b93a521331031f77cfc56f67406",
+      "metadata": {
+        "sha": "4f0cc46db7ae9b93a521331031f77cfc56f67406"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b10b10e5b01b7b7f84e3b2d74965974e5952c84e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): require no-transfer attestation only after provider 404",
+      "occurred_at": "2026-11-12T13:17:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b10b10e5b01b7b7f84e3b2d74965974e5952c84e",
+      "metadata": {
+        "sha": "b10b10e5b01b7b7f84e3b2d74965974e5952c84e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4e000c8f5380bd070c3089de1f80a86159e85695",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): add audited support recovery for ambiguous payouts",
+      "occurred_at": "2026-11-12T13:17:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4e000c8f5380bd070c3089de1f80a86159e85695",
+      "metadata": {
+        "sha": "4e000c8f5380bd070c3089de1f80a86159e85695"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e9c5ab0e70f75d6d58f2df03a8a100acc318522f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): add audited manual recovery for uncreated transfers",
+      "occurred_at": "2026-11-12T13:17:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e9c5ab0e70f75d6d58f2df03a8a100acc318522f",
+      "metadata": {
+        "sha": "e9c5ab0e70f75d6d58f2df03a8a100acc318522f"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:f196a3097283cbad5342a246b0190d3145e49de9",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1075,6 +1517,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/f196a3097283cbad5342a246b0190d3145e49de9",
       "metadata": {
         "sha": "f196a3097283cbad5342a246b0190d3145e49de9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:32feda2a8b45cb023f510954e88de1fad42e9516",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): quarantine unknown provider transfer states",
+      "occurred_at": "2026-11-12T13:16:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/32feda2a8b45cb023f510954e88de1fad42e9516",
+      "metadata": {
+        "sha": "32feda2a8b45cb023f510954e88de1fad42e9516"
       }
     },
     {
@@ -1130,6 +1585,58 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:d273b4b706bc861debb222f266884bd55d1d223a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): correct pgTAP update statement quoting",
+      "occurred_at": "2026-11-12T13:15:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d273b4b706bc861debb222f266884bd55d1d223a",
+      "metadata": {
+        "sha": "d273b4b706bc861debb222f266884bd55d1d223a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:513c4ff38f048cc31b102c320ef14da14c2d5100",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): assert bounded and fair retry scheduling",
+      "occurred_at": "2026-11-12T13:14:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/513c4ff38f048cc31b102c320ef14da14c2d5100",
+      "metadata": {
+        "sha": "513c4ff38f048cc31b102c320ef14da14c2d5100"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:01ddd0cda068141f8639a2a47f70a901d2d71253",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): prevent reconciliation error starvation",
+      "occurred_at": "2026-11-12T13:14:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/01ddd0cda068141f8639a2a47f70a901d2d71253",
+      "metadata": {
+        "sha": "01ddd0cda068141f8639a2a47f70a901d2d71253"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8783c48e76fb289b612e3eb6d9e5a3682177d025",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): rotate provider reconciliation across pending transfers",
+      "occurred_at": "2026-11-12T13:14:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8783c48e76fb289b612e3eb6d9e5a3682177d025",
+      "metadata": {
+        "sha": "8783c48e76fb289b612e3eb6d9e5a3682177d025"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:bc51e8199e54aca2b61ad080482e3bae40dadcde",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1140,6 +1647,45 @@
       "url": "https://github.com/michaelkage/Axiom/commit/bc51e8199e54aca2b61ad080482e3bae40dadcde",
       "metadata": {
         "sha": "bc51e8199e54aca2b61ad080482e3bae40dadcde"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ce1f9c81a1ea6c8b230e3641c15296e0a8dffbe6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): recover in-flight transfers against bound recipient",
+      "occurred_at": "2026-11-12T13:13:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ce1f9c81a1ea6c8b230e3641c15296e0a8dffbe6",
+      "metadata": {
+        "sha": "ce1f9c81a1ea6c8b230e3641c15296e0a8dffbe6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:883bd68c18a9df0d5f3c30b5f444b4c7057341cf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): select only due transfer claims",
+      "occurred_at": "2026-11-12T13:13:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/883bd68c18a9df0d5f3c30b5f444b4c7057341cf",
+      "metadata": {
+        "sha": "883bd68c18a9df0d5f3c30b5f444b4c7057341cf"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a7bfdd380290c7b99f4327644c5915d1206da11b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): qualify claim query output parameter columns",
+      "occurred_at": "2026-11-12T13:12:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a7bfdd380290c7b99f4327644c5915d1206da11b",
+      "metadata": {
+        "sha": "a7bfdd380290c7b99f4327644c5915d1206da11b"
       }
     },
     {
@@ -1195,6 +1741,136 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:b40c5adf9bf79329aedd6f0f1b1d00d10c97bcce",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): scope immutable state assertion to trigger",
+      "occurred_at": "2026-11-12T13:12:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b40c5adf9bf79329aedd6f0f1b1d00d10c97bcce",
+      "metadata": {
+        "sha": "b40c5adf9bf79329aedd6f0f1b1d00d10c97bcce"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2b71e816cefdb6b681332d9fd04220d374f7ebe7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): assert immutable payout audit controls",
+      "occurred_at": "2026-11-12T13:12:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2b71e816cefdb6b681332d9fd04220d374f7ebe7",
+      "metadata": {
+        "sha": "2b71e816cefdb6b681332d9fd04220d374f7ebe7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a5b3546c5bde6f1085cc346e69866493e9ab7c04",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): enforce immutable recipient and transfer history",
+      "occurred_at": "2026-11-12T13:11:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a5b3546c5bde6f1085cc346e69866493e9ab7c04",
+      "metadata": {
+        "sha": "a5b3546c5bde6f1085cc346e69866493e9ab7c04"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c2f8d5aaa01a687d7d0c7310d72a9353e06e0cd5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "hardening(payouts): freeze recipient and transfer identities",
+      "occurred_at": "2026-11-12T13:11:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c2f8d5aaa01a687d7d0c7310d72a9353e06e0cd5",
+      "metadata": {
+        "sha": "c2f8d5aaa01a687d7d0c7310d72a9353e06e0cd5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c6f34c4e19928e6530630bdf104966ebb4393096",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): normalize earnings assertion types",
+      "occurred_at": "2026-11-12T13:11:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c6f34c4e19928e6530630bdf104966ebb4393096",
+      "metadata": {
+        "sha": "c6f34c4e19928e6530630bdf104966ebb4393096"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:78e0843088dac3662da9a5d5d293db120de18bdf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): distinguish stored code from public response",
+      "occurred_at": "2026-11-12T13:10:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/78e0843088dac3662da9a5d5d293db120de18bdf",
+      "metadata": {
+        "sha": "78e0843088dac3662da9a5d5d293db120de18bdf"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2abe4e249d269d9e512bec1c5a808a49cd5a787d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): match conservative null-dispute guard",
+      "occurred_at": "2026-11-12T13:10:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2abe4e249d269d9e512bec1c5a808a49cd5a787d",
+      "metadata": {
+        "sha": "2abe4e249d269d9e512bec1c5a808a49cd5a787d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6f079117e1fb8475c8876375584f7af1d8624277",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "chore(payouts): remove unused edge helper import",
+      "occurred_at": "2026-11-12T13:10:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6f079117e1fb8475c8876375584f7af1d8624277",
+      "metadata": {
+        "sha": "6f079117e1fb8475c8876375584f7af1d8624277"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:630ca80936631d6cf34c15ef8a7efc705a49f9e2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): enforce main-only scheduler",
+      "occurred_at": "2026-11-12T13:09:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/630ca80936631d6cf34c15ef8a7efc705a49f9e2",
+      "metadata": {
+        "sha": "630ca80936631d6cf34c15ef8a7efc705a49f9e2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fc3aaa90ad9bb6c0af6f75b61160ea92260da4e3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "safety(payouts): restrict scheduled transfers to main branch",
+      "occurred_at": "2026-11-12T13:09:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fc3aaa90ad9bb6c0af6f75b61160ea92260da4e3",
+      "metadata": {
+        "sha": "fc3aaa90ad9bb6c0af6f75b61160ea92260da4e3"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:e18eb8d0020fb66fc8b2b835da38d9577fc5ae11",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1208,6 +1884,305 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:09030826cd901d89b5441f36172907652339ef1e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): use deployed edge service key",
+      "occurred_at": "2026-11-12T13:09:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/09030826cd901d89b5441f36172907652339ef1e",
+      "metadata": {
+        "sha": "09030826cd901d89b5441f36172907652339ef1e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:793829eddfc740d50483eccf86fe5d63d542d15d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): create disputed listing before transaction",
+      "occurred_at": "2026-11-12T13:09:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/793829eddfc740d50483eccf86fe5d63d542d15d",
+      "metadata": {
+        "sha": "793829eddfc740d50483eccf86fe5d63d542d15d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f8b04fa366530deb1b0f592f36359e06d3dd6a1d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): assert active disputes block transfers",
+      "occurred_at": "2026-11-12T13:08:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f8b04fa366530deb1b0f592f36359e06d3dd6a1d",
+      "metadata": {
+        "sha": "f8b04fa366530deb1b0f592f36359e06d3dd6a1d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:88419f97bdbcaa2666aae5ece28f669e1e8eca40",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "safety(payouts): block settlement for unknown dispute state",
+      "occurred_at": "2026-11-12T13:08:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/88419f97bdbcaa2666aae5ece28f669e1e8eca40",
+      "metadata": {
+        "sha": "88419f97bdbcaa2666aae5ece28f669e1e8eca40"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:cd6546cd57cffa24c56071246e56e5924de00924",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover onboarding gate and payout UI states",
+      "occurred_at": "2026-11-12T13:08:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/cd6546cd57cffa24c56071246e56e5924de00924",
+      "metadata": {
+        "sha": "cd6546cd57cffa24c56071246e56e5924de00924"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bf2472308fdc2c5b784147057c1ef521ef8f5e2e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): surface settings load errors",
+      "occurred_at": "2026-11-12T13:08:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bf2472308fdc2c5b784147057c1ef521ef8f5e2e",
+      "metadata": {
+        "sha": "bf2472308fdc2c5b784147057c1ef521ef8f5e2e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:87c7c3e49b4ef6795bbdc3423b07a86c6c7b6714",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): correct bank account input validation",
+      "occurred_at": "2026-11-12T13:08:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/87c7c3e49b4ef6795bbdc3423b07a86c6c7b6714",
+      "metadata": {
+        "sha": "87c7c3e49b4ef6795bbdc3423b07a86c6c7b6714"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3f0ad37efa56ef436a084c1f2079ea71138029db",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "ux(payouts): gate bank onboarding and explain payout readiness",
+      "occurred_at": "2026-11-12T13:07:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3f0ad37efa56ef436a084c1f2079ea71138029db",
+      "metadata": {
+        "sha": "3f0ad37efa56ef436a084c1f2079ea71138029db"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f680e40ee8cb1dee44cc63b48198dfc1d5b2c546",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "safety(payouts): gate bank onboarding independently",
+      "occurred_at": "2026-11-12T13:07:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f680e40ee8cb1dee44cc63b48198dfc1d5b2c546",
+      "metadata": {
+        "sha": "f680e40ee8cb1dee44cc63b48198dfc1d5b2c546"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f8ab3aee67c6d121d7415c5b66e2efb54a7d33c9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): assert bounded ambiguous submission recovery",
+      "occurred_at": "2026-11-12T13:07:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f8ab3aee67c6d121d7415c5b66e2efb54a7d33c9",
+      "metadata": {
+        "sha": "f8ab3aee67c6d121d7415c5b66e2efb54a7d33c9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:16fe538adb790c7fdfe2f8607c5fba9b04f3b859",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "safety(payouts): quarantine exhausted ambiguous submissions",
+      "occurred_at": "2026-11-12T13:07:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/16fe538adb790c7fdfe2f8607c5fba9b04f3b859",
+      "metadata": {
+        "sha": "16fe538adb790c7fdfe2f8607c5fba9b04f3b859"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6956c010ded427dbe3c5c229b2472b3cf225f868",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover payout notifications and terminal states",
+      "occurred_at": "2026-11-12T13:06:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6956c010ded427dbe3c5c229b2472b3cf225f868",
+      "metadata": {
+        "sha": "6956c010ded427dbe3c5c229b2472b3cf225f868"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:11675e5c1236c3f4695b5eb0f8ca37dbf2c0dca2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): assert accurate provider success wording",
+      "occurred_at": "2026-11-12T13:06:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/11675e5c1236c3f4695b5eb0f8ca37dbf2c0dca2",
+      "metadata": {
+        "sha": "11675e5c1236c3f4695b5eb0f8ca37dbf2c0dca2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a4a9f0acbd9c2c9f4d7a0b3ad0077aebf384ff7f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "ux(payouts): avoid implying instant bank posting",
+      "occurred_at": "2026-11-12T13:06:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a4a9f0acbd9c2c9f4d7a0b3ad0077aebf384ff7f",
+      "metadata": {
+        "sha": "a4a9f0acbd9c2c9f4d7a0b3ad0077aebf384ff7f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:05a995304d2b086cf40f13494c0a7a91d637fc4f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "hardening(payouts): deduplicate manual-review notifications",
+      "occurred_at": "2026-11-12T13:06:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/05a995304d2b086cf40f13494c0a7a91d637fc4f",
+      "metadata": {
+        "sha": "05a995304d2b086cf40f13494c0a7a91d637fc4f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:967ba5e3b1f3c05da7797033d71bf33635e95600",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): notify sellers on payout outcomes",
+      "occurred_at": "2026-11-12T13:06:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/967ba5e3b1f3c05da7797033d71bf33635e95600",
+      "metadata": {
+        "sha": "967ba5e3b1f3c05da7797033d71bf33635e95600"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c7205ea50c72b7defce890c663aae2c7fa25c870",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "safety(payouts): route provider validation errors to manual review",
+      "occurred_at": "2026-11-12T13:06:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c7205ea50c72b7defce890c663aae2c7fa25c870",
+      "metadata": {
+        "sha": "c7205ea50c72b7defce890c663aae2c7fa25c870"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ce5d6adb5ffff33b173cd77f5c57170d5ba92fdd",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover OTP manual approval boundary",
+      "occurred_at": "2026-11-12T13:05:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ce5d6adb5ffff33b173cd77f5c57170d5ba92fdd",
+      "metadata": {
+        "sha": "ce5d6adb5ffff33b173cd77f5c57170d5ba92fdd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1b937a8930d6fed3f77544b890647c4d6752309e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover seller payout status presentation",
+      "occurred_at": "2026-11-12T13:05:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1b937a8930d6fed3f77544b890647c4d6752309e",
+      "metadata": {
+        "sha": "1b937a8930d6fed3f77544b890647c4d6752309e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:582ee615884cbc4b5285f6699bb3773efcc8cda7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "ux(payouts): distinguish manual payout approval from processing",
+      "occurred_at": "2026-11-12T13:05:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/582ee615884cbc4b5285f6699bb3773efcc8cda7",
+      "metadata": {
+        "sha": "582ee615884cbc4b5285f6699bb3773efcc8cda7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c956bdeee39168c2eb5585e60eb60bd8397d3d38",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): expose manual approval state distinctly",
+      "occurred_at": "2026-11-12T13:05:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c956bdeee39168c2eb5585e60eb60bd8397d3d38",
+      "metadata": {
+        "sha": "c956bdeee39168c2eb5585e60eb60bd8397d3d38"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3155aecf51b76c782244fa388c05c606f5009ef9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "ux(payouts): explain recipient changes do not redirect transfers",
+      "occurred_at": "2026-11-12T13:04:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3155aecf51b76c782244fa388c05c606f5009ef9",
+      "metadata": {
+        "sha": "3155aecf51b76c782244fa388c05c606f5009ef9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a690dbb1b61db1cd775d5ff6f03959431f674ce9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): enforce transfer feature gate and terminal guards",
+      "occurred_at": "2026-11-12T13:04:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a690dbb1b61db1cd775d5ff6f03959431f674ce9",
+      "metadata": {
+        "sha": "a690dbb1b61db1cd775d5ff6f03959431f674ce9"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:339fd960b849e95a815b6baf2c92238ac605ef14",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1218,6 +2193,45 @@
       "url": "https://github.com/michaelkage/Axiom/commit/339fd960b849e95a815b6baf2c92238ac605ef14",
       "metadata": {
         "sha": "339fd960b849e95a815b6baf2c92238ac605ef14"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1637b5b89fce2d2128036b913fde58e2aed310f7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): reject stale success after reversal",
+      "occurred_at": "2026-11-12T13:04:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1637b5b89fce2d2128036b913fde58e2aed310f7",
+      "metadata": {
+        "sha": "1637b5b89fce2d2128036b913fde58e2aed310f7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ef271c67f26084d6cc06abb31aea34e7916f0638",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "hardening(payouts): constrain provider ids and metadata",
+      "occurred_at": "2026-11-12T13:04:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ef271c67f26084d6cc06abb31aea34e7916f0638",
+      "metadata": {
+        "sha": "ef271c67f26084d6cc06abb31aea34e7916f0638"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9527d44e51bd0410e3f6d4ffadf19a7814005189",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): prevent terminal transfer status regression",
+      "occurred_at": "2026-11-12T13:04:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9527d44e51bd0410e3f6d4ffadf19a7814005189",
+      "metadata": {
+        "sha": "9527d44e51bd0410e3f6d4ffadf19a7814005189"
       }
     },
     {
@@ -1247,6 +2261,45 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:657801daf99b39552e286ff78507f10a6a7557b9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "safety(payouts): require explicit transfer execution feature flag",
+      "occurred_at": "2026-11-12T13:04:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/657801daf99b39552e286ff78507f10a6a7557b9",
+      "metadata": {
+        "sha": "657801daf99b39552e286ff78507f10a6a7557b9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1fc3488f216d1b83710e8da66023496463f8dae2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "perf(payouts): bound transfer reconciliation batch size",
+      "occurred_at": "2026-11-12T13:03:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1fc3488f216d1b83710e8da66023496463f8dae2",
+      "metadata": {
+        "sha": "1fc3488f216d1b83710e8da66023496463f8dae2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1a80f5e07c82e41c1eb734a76b047651d7a1ef59",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): set service role JWT claims for RPC tests",
+      "occurred_at": "2026-11-12T13:03:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1a80f5e07c82e41c1eb734a76b047651d7a1ef59",
+      "metadata": {
+        "sha": "1a80f5e07c82e41c1eb734a76b047651d7a1ef59"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:792c08a058275029c1deaccf8bc108f453cf2af9",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1273,6 +2326,45 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:782a631577fe036320a2f9c152e07a6bb36485ed",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): assert settings UI and isolated scheduler",
+      "occurred_at": "2026-11-12T13:02:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/782a631577fe036320a2f9c152e07a6bb36485ed",
+      "metadata": {
+        "sha": "782a631577fe036320a2f9c152e07a6bb36485ed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5d988063ff1226a3c507c9dc16c86b94aa2fa47e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): schedule bounded seller transfer reconciliation",
+      "occurred_at": "2026-11-12T13:02:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5d988063ff1226a3c507c9dc16c86b94aa2fa47e",
+      "metadata": {
+        "sha": "5d988063ff1226a3c507c9dc16c86b94aa2fa47e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5f2623d9d3d6a180c0ce47205b9ae48639ec09d9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "refactor(payouts): isolate transfer scheduling from refunds",
+      "occurred_at": "2026-11-12T13:02:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5f2623d9d3d6a180c0ce47205b9ae48639ec09d9",
+      "metadata": {
+        "sha": "5f2623d9d3d6a180c0ce47205b9ae48639ec09d9"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:0ffdf80abd0fdd4a680c42bbffc91e6a8a370851",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1283,6 +2375,32 @@
       "url": "https://github.com/michaelkage/Axiom/commit/0ffdf80abd0fdd4a680c42bbffc91e6a8a370851",
       "metadata": {
         "sha": "0ffdf80abd0fdd4a680c42bbffc91e6a8a370851"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9f2ab27f19815d0c2b377f246b8b185275db4c3a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): expose verified seller payout settings",
+      "occurred_at": "2026-11-12T13:02:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9f2ab27f19815d0c2b377f246b8b185275db4c3a",
+      "metadata": {
+        "sha": "9f2ab27f19815d0c2b377f246b8b185275db4c3a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f2c0cbafb6cb6536aed0203e41290bf76fdb90dc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): add seller bank account settings UI",
+      "occurred_at": "2026-11-12T13:02:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f2c0cbafb6cb6536aed0203e41290bf76fdb90dc",
+      "metadata": {
+        "sha": "f2c0cbafb6cb6536aed0203e41290bf76fdb90dc"
       }
     },
     {
@@ -1325,6 +2443,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:9f5fa705c28bf84cedf00e8cc4bb66528470812b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): add database coverage for transfer lifecycle",
+      "occurred_at": "2026-11-12T13:01:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9f5fa705c28bf84cedf00e8cc4bb66528470812b",
+      "metadata": {
+        "sha": "9f5fa705c28bf84cedf00e8cc4bb66528470812b"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:af1151950fd76eae073e17283b2a35d76d661091",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1335,6 +2466,32 @@
       "url": "https://github.com/michaelkage/Axiom/commit/af1151950fd76eae073e17283b2a35d76d661091",
       "metadata": {
         "sha": "af1151950fd76eae073e17283b2a35d76d661091"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6595000c69a1e4fa05cc1ac17c2d0a7da42dcb44",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): run payout lifecycle checks in CI",
+      "occurred_at": "2026-11-12T13:01:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6595000c69a1e4fa05cc1ac17c2d0a7da42dcb44",
+      "metadata": {
+        "sha": "6595000c69a1e4fa05cc1ac17c2d0a7da42dcb44"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c5814514f7b6ab0caba608e9f8c65f36243a887b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(payouts): cover recipient and transfer lifecycle invariants",
+      "occurred_at": "2026-11-12T13:01:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c5814514f7b6ab0caba608e9f8c65f36243a887b",
+      "metadata": {
+        "sha": "c5814514f7b6ab0caba608e9f8c65f36243a887b"
       }
     },
     {
@@ -1377,6 +2534,45 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:8aac416f3519c00909f252678cd642bedf313e47",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): bind retries to original transfer recipient",
+      "occurred_at": "2026-11-12T13:00:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8aac416f3519c00909f252678cd642bedf313e47",
+      "metadata": {
+        "sha": "8aac416f3519c00909f252678cd642bedf313e47"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c8bcd6fba4c15635ddbeea5cf336be25d933fd8a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): schedule seller transfer submission and reconciliation",
+      "occurred_at": "2026-11-12T13:00:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c8bcd6fba4c15635ddbeea5cf336be25d933fd8a",
+      "metadata": {
+        "sha": "c8bcd6fba4c15635ddbeea5cf336be25d933fd8a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:db8a922df87666ca1a95cb766ed014e842048da2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): verify and record Paystack transfer webhooks",
+      "occurred_at": "2026-11-12T13:00:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/db8a922df87666ca1a95cb766ed014e842048da2",
+      "metadata": {
+        "sha": "db8a922df87666ca1a95cb766ed014e842048da2"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:9ccbfec2cecff2ad4d694e61f9b9956f1c602d8c",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1387,6 +2583,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/9ccbfec2cecff2ad4d694e61f9b9956f1c602d8c",
       "metadata": {
         "sha": "9ccbfec2cecff2ad4d694e61f9b9956f1c602d8c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b68aa0baeb73a13c473eda25ffbadb3098485625",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): reconcile Paystack transfer status by reference",
+      "occurred_at": "2026-11-12T13:00:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b68aa0baeb73a13c473eda25ffbadb3098485625",
+      "metadata": {
+        "sha": "b68aa0baeb73a13c473eda25ffbadb3098485625"
       }
     },
     {
@@ -1403,6 +2612,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:7d8013dad7aedd3b6d772ac0275e7ed76b0ec0c9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): quarantine provider transfer mismatches",
+      "occurred_at": "2026-11-12T13:00:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7d8013dad7aedd3b6d772ac0275e7ed76b0ec0c9",
+      "metadata": {
+        "sha": "7d8013dad7aedd3b6d772ac0275e7ed76b0ec0c9"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:73985eeaead5f227c115d0675833281617da2e14",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1413,6 +2635,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/73985eeaead5f227c115d0675833281617da2e14",
       "metadata": {
         "sha": "73985eeaead5f227c115d0675833281617da2e14"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:20446b507653da940caeb40aed0f47b9c534bccf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): derive bank metadata from Paystack",
+      "occurred_at": "2026-11-12T12:59:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/20446b507653da940caeb40aed0f47b9c534bccf",
+      "metadata": {
+        "sha": "20446b507653da940caeb40aed0f47b9c534bccf"
       }
     },
     {
@@ -1429,6 +2664,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:56bcd5d30a178f8ff9d71a780705ea237f76655d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): persist provider mismatches for manual review",
+      "occurred_at": "2026-11-12T12:59:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/56bcd5d30a178f8ff9d71a780705ea237f76655d",
+      "metadata": {
+        "sha": "56bcd5d30a178f8ff9d71a780705ea237f76655d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6b2a86da1d126e49acbe6e1cc378498b3b15c137",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): submit idempotent Paystack seller transfers",
+      "occurred_at": "2026-11-12T12:59:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6b2a86da1d126e49acbe6e1cc378498b3b15c137",
+      "metadata": {
+        "sha": "6b2a86da1d126e49acbe6e1cc378498b3b15c137"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:6f48059069e92200c13409b3dcd35bcd488b4724",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1439,6 +2700,32 @@
       "url": "https://github.com/michaelkage/Axiom/commit/6f48059069e92200c13409b3dcd35bcd488b4724",
       "metadata": {
         "sha": "6f48059069e92200c13409b3dcd35bcd488b4724"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fd3df54938786abb4792ff95720a396263f9af4d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(payouts): recover expired transfer submission leases",
+      "occurred_at": "2026-11-12T12:59:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fd3df54938786abb4792ff95720a396263f9af4d",
+      "metadata": {
+        "sha": "fd3df54938786abb4792ff95720a396263f9af4d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e7db9a042f82579aa6a490115b92a3c744be33a0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): verify and securely save seller bank recipients",
+      "occurred_at": "2026-11-12T12:59:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e7db9a042f82579aa6a490115b92a3c744be33a0",
+      "metadata": {
+        "sha": "e7db9a042f82579aa6a490115b92a3c744be33a0"
       }
     },
     {
@@ -1517,6 +2804,19 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/8987e3c568e320d2edbd1c31a580229505d5c32d",
       "metadata": {
         "sha": "8987e3c568e320d2edbd1c31a580229505d5c32d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:97eabea94dbee384cc5ea4aa429c52eed1a0d962",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(payouts): add verified recipients and idempotent transfer ledger",
+      "occurred_at": "2026-11-12T12:58:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/97eabea94dbee384cc5ea4aa429c52eed1a0d962",
+      "metadata": {
+        "sha": "97eabea94dbee384cc5ea4aa429c52eed1a0d962"
       }
     },
     {
@@ -1611,7 +2911,7 @@
       }
     },
     {
-      "id": "michaelkage/Vanguard:pull_request:1:2026-11-12T12:56:06Z",
+      "id": "michaelkage/Vanguard:pull_request:35913677435",
       "type": "pull_request",
       "repository": "michaelkage/Vanguard",
       "owner": "michaelkage",
@@ -1755,6 +3055,19 @@
       }
     },
     {
+      "id": "michaelkage/ForgeOS:commit:6db0ec0cd9f351aed1e63cfaf8f1786f366cd166",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Track resources_devicesettings",
+      "occurred_at": "2026-11-12T12:46:30Z",
+      "actor": "ShevT",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/6db0ec0cd9f351aed1e63cfaf8f1786f366cd166",
+      "metadata": {
+        "sha": "6db0ec0cd9f351aed1e63cfaf8f1786f366cd166"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:d95448da54d37f254a5a837dfd6f3d337c207db6",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -1843,19 +3156,6 @@
       "url": "https://github.com/michaelkage/Axiom/commit/b01556c2151716a4cfa47b17eaeada69cb00db63",
       "metadata": {
         "sha": "b01556c2151716a4cfa47b17eaeada69cb00db63"
-      }
-    },
-    {
-      "id": "michaelkage/ForgeOS:commit:6db0ec0cd9f351aed1e63cfaf8f1786f366cd166",
-      "type": "commit",
-      "repository": "michaelkage/ForgeOS",
-      "owner": "michaelkage",
-      "title": "manifest: Track resources_devicesettings",
-      "occurred_at": "2026-11-12T12:44:04Z",
-      "actor": "ShevT",
-      "url": "https://github.com/michaelkage/ForgeOS/commit/6db0ec0cd9f351aed1e63cfaf8f1786f366cd166",
-      "metadata": {
-        "sha": "6db0ec0cd9f351aed1e63cfaf8f1786f366cd166"
       }
     },
     {
@@ -3471,6 +4771,71 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:6ed986c40af63b23e44f3eee547893878d019f65",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): cover confirmed seller earnings transition",
+      "occurred_at": "2026-11-12T11:13:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6ed986c40af63b23e44f3eee547893878d019f65",
+      "metadata": {
+        "sha": "6ed986c40af63b23e44f3eee547893878d019f65"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e382622cfe9669dbf46da190ca3eb1b8dcc1114f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): credit earnings only after confirmed transfer",
+      "occurred_at": "2026-11-12T11:12:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e382622cfe9669dbf46da190ca3eb1b8dcc1114f",
+      "metadata": {
+        "sha": "e382622cfe9669dbf46da190ca3eb1b8dcc1114f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f16a11f5539a78bdf0e549f4d4a2b0326be1df22",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): target private payout stats helper",
+      "occurred_at": "2026-11-12T11:12:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f16a11f5539a78bdf0e549f4d4a2b0326be1df22",
+      "metadata": {
+        "sha": "f16a11f5539a78bdf0e549f4d4a2b0326be1df22"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3a899da810c13f667ba5f2a5e99e019de828d975",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(finance): assert payout-aware seller earnings",
+      "occurred_at": "2026-11-12T11:12:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3a899da810c13f667ba5f2a5e99e019de828d975",
+      "metadata": {
+        "sha": "3a899da810c13f667ba5f2a5e99e019de828d975"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:04264ffefb5a3a9776d0626f1fb53668764ca145",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(finance): separate escrow resolution from seller earnings",
+      "occurred_at": "2026-11-12T11:12:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/04264ffefb5a3a9776d0626f1fb53668764ca145",
+      "metadata": {
+        "sha": "04264ffefb5a3a9776d0626f1fb53668764ca145"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:ca8280dbd062a94390905504c5907efe5818380e",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -3653,21 +5018,7 @@
       }
     },
     {
-      "id": "michaelkage/unilag-watcher:pull_request:1:2026-11-12T11:04:49Z",
-      "type": "pull_request",
-      "repository": "michaelkage/unilag-watcher",
-      "owner": "michaelkage",
-      "title": "Add targeted priority deep-polling for older UNILAG posts",
-      "occurred_at": "2026-11-12T11:04:49Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/unilag-watcher/pull/1",
-      "metadata": {
-        "number": 1,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Axiom:pull_request:25:2026-11-12T11:04:42Z",
+      "id": "michaelkage/Axiom:pull_request:35903544796",
       "type": "pull_request",
       "repository": "michaelkage/Axiom",
       "owner": "michaelkage",
@@ -3772,6 +5123,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:f6b96f22a13431438f651cc3537b386fc68a9a4d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Align refund scheduler regression timeout",
+      "occurred_at": "2026-11-12T10:54:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f6b96f22a13431438f651cc3537b386fc68a9a4d",
+      "metadata": {
+        "sha": "f6b96f22a13431438f651cc3537b386fc68a9a4d"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:dc80fc2408279308617fdcea61f59df28c2571a2",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -3782,6 +5146,32 @@
       "url": "https://github.com/michaelkage/Axiom/commit/dc80fc2408279308617fdcea61f59df28c2571a2",
       "metadata": {
         "sha": "dc80fc2408279308617fdcea61f59df28c2571a2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e90a2f0b18be6c301a0b1a3e441e48c35231871c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Bound scheduled refund reconciliation runtime",
+      "occurred_at": "2026-11-12T10:54:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e90a2f0b18be6c301a0b1a3e441e48c35231871c",
+      "metadata": {
+        "sha": "e90a2f0b18be6c301a0b1a3e441e48c35231871c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dec146c75115c5bda47eb48c6fa12d503ada96d0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Schedule idempotent Paystack refund reconciliation",
+      "occurred_at": "2026-11-12T10:53:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dec146c75115c5bda47eb48c6fa12d503ada96d0",
+      "metadata": {
+        "sha": "dec146c75115c5bda47eb48c6fa12d503ada96d0"
       }
     },
     {
@@ -3837,7 +5227,7 @@
       }
     },
     {
-      "id": "michaelkage/Axiom:pull_request:24:2026-11-12T10:52:55Z",
+      "id": "michaelkage/Axiom:pull_request:35902521459",
       "type": "pull_request",
       "repository": "michaelkage/Axiom",
       "owner": "michaelkage",
@@ -5242,6 +6632,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:227989977592e1846ec49d361dec6b5cff87210f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(refunds): clarify reconciliation worker auth assertion",
+      "occurred_at": "2026-11-12T10:13:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/227989977592e1846ec49d361dec6b5cff87210f",
+      "metadata": {
+        "sha": "227989977592e1846ec49d361dec6b5cff87210f"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:8ee5d85afa467233f00bef8248d4b8928d8a6e66",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -5291,6 +6694,58 @@
       "url": "https://github.com/michaelkage/Axiom/commit/c5bb8abe43ed40bceec4cd8a2ac9cb6895dc5f4e",
       "metadata": {
         "sha": "c5bb8abe43ed40bceec4cd8a2ac9cb6895dc5f4e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ec4004ccf6f081b8de92aa330bafe7487f89f11e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(refunds): assert reconciler uses persisted request reference",
+      "occurred_at": "2026-11-12T10:13:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ec4004ccf6f081b8de92aa330bafe7487f89f11e",
+      "metadata": {
+        "sha": "ec4004ccf6f081b8de92aa330bafe7487f89f11e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6830564ea35118a5cdcc0754d0780665289c3b6a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(refunds): cover scheduled reconciliation worker safety",
+      "occurred_at": "2026-11-12T10:13:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6830564ea35118a5cdcc0754d0780665289c3b6a",
+      "metadata": {
+        "sha": "6830564ea35118a5cdcc0754d0780665289c3b6a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:80e7c72a25a5425a45fe037404a91f12c449051d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(refunds): add safe Paystack refund reconciliation worker",
+      "occurred_at": "2026-11-12T10:12:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/80e7c72a25a5425a45fe037404a91f12c449051d",
+      "metadata": {
+        "sha": "80e7c72a25a5425a45fe037404a91f12c449051d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1e486115bbce527ec5216a959b2ae685a38476c9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(escrow): align refund retry regression with reconciliation states",
+      "occurred_at": "2026-11-12T10:12:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1e486115bbce527ec5216a959b2ae685a38476c9",
+      "metadata": {
+        "sha": "1e486115bbce527ec5216a959b2ae685a38476c9"
       }
     },
     {
@@ -6022,6 +7477,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:1479cbaafa8b3b640b540cde292195939c890386",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(refunds): assert atomic refund state recording",
+      "occurred_at": "2026-11-12T09:49:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1479cbaafa8b3b640b540cde292195939c890386",
+      "metadata": {
+        "sha": "1479cbaafa8b3b640b540cde292195939c890386"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:859d852931b73d4d37e500078665483237dc3f9e",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -6061,6 +7529,32 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:7b6a141da4405d911d02e172ff9f6a41084b0035",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "test(refunds): cover cancelled refund reconciliation guard",
+      "occurred_at": "2026-11-12T09:49:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7b6a141da4405d911d02e172ff9f6a41084b0035",
+      "metadata": {
+        "sha": "7b6a141da4405d911d02e172ff9f6a41084b0035"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b7938f19e40a7f62aa1aa45b2de671bd4fe372db",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(refunds): reconcile cancelled in-flight refunds safely",
+      "occurred_at": "2026-11-12T09:49:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b7938f19e40a7f62aa1aa45b2de671bd4fe372db",
+      "metadata": {
+        "sha": "b7938f19e40a7f62aa1aa45b2de671bd4fe372db"
+      }
+    },
+    {
       "id": "michaelkage/Axiom:commit:6873e1f985453f0cd46281ec171bdf5aba7730d8",
       "type": "commit",
       "repository": "michaelkage/Axiom",
@@ -6084,6 +7578,19 @@
       "url": "https://github.com/michaelkage/Axiom/commit/7e122035745aab1e660b5940e6bf8fc27b6265f0",
       "metadata": {
         "sha": "7e122035745aab1e660b5940e6bf8fc27b6265f0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:59b3723fad3bdad9f1899174e57b6f2e0e5e9e4c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(refunds): allow reconciliation after escrow cancellation",
+      "occurred_at": "2026-11-12T09:48:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/59b3723fad3bdad9f1899174e57b6f2e0e5e9e4c",
+      "metadata": {
+        "sha": "59b3723fad3bdad9f1899174e57b6f2e0e5e9e4c"
       }
     },
     {
@@ -6334,6 +7841,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:c8e348b5eb312e66d67247d249d607bea448202b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Keep refund rejection transitions inside atomic recorder",
+      "occurred_at": "2026-11-12T09:42:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c8e348b5eb312e66d67247d249d607bea448202b",
+      "metadata": {
+        "sha": "c8e348b5eb312e66d67247d249d607bea448202b"
+      }
+    },
+    {
       "id": "michaelkage/Life-Itself:commit:c5b25f049a48afb3f8fa11c4beed53917dfc74c1",
       "type": "commit",
       "repository": "michaelkage/Life-Itself",
@@ -6344,6 +7864,19 @@
       "url": "https://github.com/michaelkage/Life-Itself/commit/c5b25f049a48afb3f8fa11c4beed53917dfc74c1",
       "metadata": {
         "sha": "c5b25f049a48afb3f8fa11c4beed53917dfc74c1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:33e6cdb20108f460d451888bdd11d962f1688b73",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use refund idempotency in dispute settlement",
+      "occurred_at": "2026-11-12T09:41:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/33e6cdb20108f460d451888bdd11d962f1688b73",
+      "metadata": {
+        "sha": "33e6cdb20108f460d451888bdd11d962f1688b73"
       }
     },
     {
@@ -6399,6 +7932,19 @@
       }
     },
     {
+      "id": "michaelkage/campus-plug67:commit:ecaaf0a26eebe514e90108ab82776d86987f9915",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add idempotent Paystack refund recovery",
+      "occurred_at": "2026-11-12T09:40:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ecaaf0a26eebe514e90108ab82776d86987f9915",
+      "metadata": {
+        "sha": "ecaaf0a26eebe514e90108ab82776d86987f9915"
+      }
+    },
+    {
       "id": "michaelkage/The-Vault:commit:8b3595f1d26d6519777532e5c4dd68508f89e2a4",
       "type": "commit",
       "repository": "michaelkage/The-Vault",
@@ -6412,7 +7958,7 @@
       }
     },
     {
-      "id": "michaelkage/The-Vault:pull_request:2:2026-11-12T09:27:51Z",
+      "id": "michaelkage/The-Vault:pull_request:35895050433",
       "type": "pull_request",
       "repository": "michaelkage/The-Vault",
       "owner": "michaelkage",
@@ -6428,7 +7974,7 @@
   ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 7,
+    "repositories_with_activity": 9,
     "failures": []
   }
 }
