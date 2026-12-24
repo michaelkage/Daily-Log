@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:17:29.371Z",
+  "generated_at": "2026-12-24T19:18:47.837Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10077,
-    "commit": 9662,
+    "total": 10084,
+    "commit": 9669,
     "pull_request": 413,
     "issue": 0,
     "release": 2
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 207
+      "count": 214
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -102,6 +102,97 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:0a7fb3217fd4c95cb04561e4c14d4a04bc373f39",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: count all attributed issue and PR actions in summaries",
+      "occurred_at": "2026-12-24T19:18:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/0a7fb3217fd4c95cb04561e4c14d4a04bc373f39",
+      "metadata": {
+        "sha": "0a7fb3217fd4c95cb04561e4c14d4a04bc373f39"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:be5fdeb9ca5950979e32b401a8c707c83380c15c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: verify cutoff-aware issue event pagination",
+      "occurred_at": "2026-12-24T19:18:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/be5fdeb9ca5950979e32b401a8c707c83380c15c",
+      "metadata": {
+        "sha": "be5fdeb9ca5950979e32b401a8c707c83380c15c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:eafbf6d0d2bbc622f1b8d87f5f40b9422eb5c9ab",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: bound historical issue-event pagination",
+      "occurred_at": "2026-12-24T19:17:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/eafbf6d0d2bbc622f1b8d87f5f40b9422eb5c9ab",
+      "metadata": {
+        "sha": "eafbf6d0d2bbc622f1b8d87f5f40b9422eb5c9ab"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ffdc861d005567f04dccb7858e29a3cf0eb79dad",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: wire bounded issue-event pagination",
+      "occurred_at": "2026-12-24T19:17:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ffdc861d005567f04dccb7858e29a3cf0eb79dad",
+      "metadata": {
+        "sha": "ffdc861d005567f04dccb7858e29a3cf0eb79dad"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5712067d71e6a37df539f7f0638ce9fc0b41f010",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: bound issue-event collection to requested window",
+      "occurred_at": "2026-12-24T19:17:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5712067d71e6a37df539f7f0638ce9fc0b41f010",
+      "metadata": {
+        "sha": "5712067d71e6a37df539f7f0638ce9fc0b41f010"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:be01f3f2b90ae8c93198a5bb6cc88189443ab02e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: stop issue-event pagination at collection cutoff",
+      "occurred_at": "2026-12-24T19:17:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/be01f3f2b90ae8c93198a5bb6cc88189443ab02e",
+      "metadata": {
+        "sha": "be01f3f2b90ae8c93198a5bb6cc88189443ab02e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:9f547b494c342de7ad1f5eb51b3f8f7f79f23ed5",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs: explain event attribution and deduplication",
+      "occurred_at": "2026-12-24T19:17:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/9f547b494c342de7ad1f5eb51b3f8f7f79f23ed5",
+      "metadata": {
+        "sha": "9f547b494c342de7ad1f5eb51b3f8f7f79f23ed5"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:7f987765b7f6bb7b942a9792c280bea95b61dff9",
       "type": "commit",
@@ -674,20 +765,6 @@
       }
     },
     {
-      "id": "michaelkage/Life-Itself:pull_request:40604246555",
-      "type": "pull_request",
-      "repository": "michaelkage/Life-Itself",
-      "owner": "michaelkage",
-      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
-      "occurred_at": "2026-12-24T17:11:55Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
-      "metadata": {
-        "number": 37,
-        "action": "renamed"
-      }
-    },
-    {
       "id": "michaelkage/campus-plug67:pull_request:40604247304",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
@@ -699,6 +776,20 @@
       "metadata": {
         "number": 124,
         "action": "base ref changed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:40604246555",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
+      "occurred_at": "2026-12-24T17:11:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "renamed"
       }
     },
     {
@@ -6616,106 +6707,12 @@
       "metadata": {
         "sha": "820fd15628b8cd566ad29ede5512f80c17ecc079"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:ef0e5848b6b3c1e4acb1e26291b738e2a132d061",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Build UNILAG departmental student platform (#145)",
-      "occurred_at": "2026-12-23T12:48:21Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/ef0e5848b6b3c1e4acb1e26291b738e2a132d061",
-      "metadata": {
-        "sha": "ef0e5848b6b3c1e4acb1e26291b738e2a132d061"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:145:2026-12-23T12:48:21Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Build UNILAG departmental student platform",
-      "occurred_at": "2026-12-23T12:48:21Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/145",
-      "metadata": {
-        "number": 145,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:cb8bb8f7d1b583d242196aa82db3546f083e32dc",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "test(collector): align release fixtures with paginated endpoint",
-      "occurred_at": "2026-12-22T12:01:00Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/cb8bb8f7d1b583d242196aa82db3546f083e32dc",
-      "metadata": {
-        "sha": "cb8bb8f7d1b583d242196aa82db3546f083e32dc"
-      }
-    },
-    {
-      "id": "michaelkage/OmniRoute:pull_request:19:2026-12-22T12:00:55Z",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniRoute",
-      "owner": "michaelkage",
-      "title": "feat(rust): add Safetensors transformer runtime and streamed worker",
-      "occurred_at": "2026-12-22T12:00:55Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniRoute/pull/19",
-      "metadata": {
-        "number": 19,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:6c3b69343edae09f10edb59f8cef56a08dfc6b83",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "test(collector): cover multi-page activity collection",
-      "occurred_at": "2026-12-22T12:00:35Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/6c3b69343edae09f10edb59f8cef56a08dfc6b83",
-      "metadata": {
-        "sha": "6c3b69343edae09f10edb59f8cef56a08dfc6b83"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:6d9c81842c2eb0d9e2709c3a991a88b7962b27bd",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(collector): paginate all GitHub activity endpoints",
-      "occurred_at": "2026-12-22T12:00:33Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/6d9c81842c2eb0d9e2709c3a991a88b7962b27bd",
-      "metadata": {
-        "sha": "6d9c81842c2eb0d9e2709c3a991a88b7962b27bd"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:5:2026-12-22T11:56:35Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "fix(activity): skip cleanly when no repositories are configured",
-      "occurred_at": "2026-12-22T11:56:35Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/5",
-      "metadata": {
-        "number": 5,
-        "action": "Closed"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:17:20.486Z",
+    "latest_snapshot_at": "2026-12-24T19:18:38.898Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
