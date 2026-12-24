@@ -1,0 +1,967 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:34:41.795Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-04T23:00:00.000Z",
+    "until": "2026-10-05T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 73,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:0d368d88d62a1b24c0938cc3012574833cb6bcea",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add Bengali (bn) localization",
+      "occurred_at": "2026-10-05T20:50:22Z",
+      "actor": "siddiquetanvir",
+      "url": "https://github.com/michaelkage/VibeStore/commit/0d368d88d62a1b24c0938cc3012574833cb6bcea",
+      "metadata": {
+        "sha": "0d368d88d62a1b24c0938cc3012574833cb6bcea"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:15a5bd96b9238f5515892f44d05097ad073b8e50",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix: repair corrupted migration SQL (literal \\n, missing semicolons)",
+      "occurred_at": "2026-10-05T17:54:17Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/15a5bd96b9238f5515892f44d05097ad073b8e50",
+      "metadata": {
+        "sha": "15a5bd96b9238f5515892f44d05097ad073b8e50"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:6c42be5059c236b5c36e8ee922dd6c02adfb84ad",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: harden responsive Material UI layouts",
+      "occurred_at": "2026-10-05T16:06:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/6c42be5059c236b5c36e8ee922dd6c02adfb84ad",
+      "metadata": {
+        "sha": "6c42be5059c236b5c36e8ee922dd6c02adfb84ad"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8ba1171395dcec70fef327a8a782ce40c8adbd37",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix: MonitorCog crash on Settings + grant authenticated SELECT on allowed_domains/study_pools/profile_ratings",
+      "occurred_at": "2026-10-05T15:43:34Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8ba1171395dcec70fef327a8a782ce40c8adbd37",
+      "metadata": {
+        "sha": "8ba1171395dcec70fef327a8a782ce40c8adbd37"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:38fa2a325b3d0c28b73564d526e9ef82308bd8f4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: correct Material font preconnect",
+      "occurred_at": "2026-10-05T14:36:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/38fa2a325b3d0c28b73564d526e9ef82308bd8f4",
+      "metadata": {
+        "sha": "38fa2a325b3d0c28b73564d526e9ef82308bd8f4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:1530aa5a129ca5127cc3c5136076f8e270f2e2d3",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: restore Material UI shell and missing dialogs",
+      "occurred_at": "2026-10-05T14:33:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/1530aa5a129ca5127cc3c5136076f8e270f2e2d3",
+      "metadata": {
+        "sha": "1530aa5a129ca5127cc3c5136076f8e270f2e2d3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:c6a12f2732ce138d4d1958b55d4ce280fc4cd40f",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: repair Material 3 shape token usage",
+      "occurred_at": "2026-10-05T14:33:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/c6a12f2732ce138d4d1958b55d4ce280fc4cd40f",
+      "metadata": {
+        "sha": "c6a12f2732ce138d4d1958b55d4ce280fc4cd40f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:308f33fbe93161e1f9ad9be5e14f243a53ed6c1c",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: repair Material 3 theme initialization",
+      "occurred_at": "2026-10-05T14:33:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/308f33fbe93161e1f9ad9be5e14f243a53ed6c1c",
+      "metadata": {
+        "sha": "308f33fbe93161e1f9ad9be5e14f243a53ed6c1c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:20111f528832ae41038932da5b472858fd0c6102",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: add missing accounts-ui.js script tag in footer",
+      "occurred_at": "2026-10-05T14:12:19Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/20111f528832ae41038932da5b472858fd0c6102",
+      "metadata": {
+        "sha": "20111f528832ae41038932da5b472858fd0c6102"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:15dd94c62890c669bfb321f8bc79387c563c5027",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat: Material 3 design system migration with HCT token generation",
+      "occurred_at": "2026-10-05T14:07:14Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/15dd94c62890c669bfb321f8bc79387c563c5027",
+      "metadata": {
+        "sha": "15dd94c62890c669bfb321f8bc79387c563c5027"
+      }
+    },
+    {
+      "id": "michaelkage/autonomous-media-network:commit:a407a75631f0dc91c0f94bb467cf0089000b1f5e",
+      "type": "commit",
+      "repository": "michaelkage/autonomous-media-network",
+      "owner": "michaelkage",
+      "title": "docs: clarify AMN_WATERMARK_TEXT requirement in README table",
+      "occurred_at": "2026-10-05T14:05:12Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/autonomous-media-network/commit/a407a75631f0dc91c0f94bb467cf0089000b1f5e",
+      "metadata": {
+        "sha": "a407a75631f0dc91c0f94bb467cf0089000b1f5e"
+      }
+    },
+    {
+      "id": "michaelkage/autonomous-media-network:commit:e0c8103b3f803cb1534ff3db40af5afc211ea979",
+      "type": "commit",
+      "repository": "michaelkage/autonomous-media-network",
+      "owner": "michaelkage",
+      "title": "Make commit step robust: handle stale directories and empty gitignored dirs",
+      "occurred_at": "2026-10-05T14:02:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/autonomous-media-network/commit/e0c8103b3f803cb1534ff3db40af5afc211ea979",
+      "metadata": {
+        "sha": "e0c8103b3f803cb1534ff3db40af5afc211ea979"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e8fdcc814a7178bd73919bbfcee71e333fb1abf6",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: add import map for @material/* modules",
+      "occurred_at": "2026-10-05T13:40:51Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e8fdcc814a7178bd73919bbfcee71e333fb1abf6",
+      "metadata": {
+        "sha": "e8fdcc814a7178bd73919bbfcee71e333fb1abf6"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:646852c0dedb324596fb825df1364c8717d212b6",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: finalize Material You migration",
+      "occurred_at": "2026-10-05T13:26:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/646852c0dedb324596fb825df1364c8717d212b6",
+      "metadata": {
+        "sha": "646852c0dedb324596fb825df1364c8717d212b6"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:0df36c67c1db45a58c8b8e84b0c7e45130ef21ad",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "refactor: extract accounts-ui.js (8 functions), update test for accounts module",
+      "occurred_at": "2026-10-05T13:23:03Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/0df36c67c1db45a58c8b8e84b0c7e45130ef21ad",
+      "metadata": {
+        "sha": "0df36c67c1db45a58c8b8e84b0c7e45130ef21ad"
+      }
+    },
+    {
+      "id": "michaelkage/autonomous-media-network:commit:6f9ee1da377e6442df7e556b355854d04056d305",
+      "type": "commit",
+      "repository": "michaelkage/autonomous-media-network",
+      "owner": "michaelkage",
+      "title": "Fix CI failure: only git-add directories that exist",
+      "occurred_at": "2026-10-05T13:15:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/autonomous-media-network/commit/6f9ee1da377e6442df7e556b355854d04056d305",
+      "metadata": {
+        "sha": "6f9ee1da377e6442df7e556b355854d04056d305"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:3632a5c508a1b00183e0d13b55e0f82dcf03379f",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: migrate to Material You design system",
+      "occurred_at": "2026-10-05T13:09:23Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/3632a5c508a1b00183e0d13b55e0f82dcf03379f",
+      "metadata": {
+        "sha": "3632a5c508a1b00183e0d13b55e0f82dcf03379f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:4ae3a7dbd652e2f491fd44fc75f492b62d95b3a5",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "refactor: add missing script tags, fix bank-pipeline test for accounts-ui.js",
+      "occurred_at": "2026-10-05T13:03:47Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/4ae3a7dbd652e2f491fd44fc75f492b62d95b3a5",
+      "metadata": {
+        "sha": "4ae3a7dbd652e2f491fd44fc75f492b62d95b3a5"
+      }
+    },
+    {
+      "id": "michaelkage/autonomous-media-network:commit:d08a18b005cbf82938ba7de281b829e3ba3eab61",
+      "type": "commit",
+      "repository": "michaelkage/autonomous-media-network",
+      "owner": "michaelkage",
+      "title": "Remove unusable Pexels fetcher, wire publish to CI, document secrets",
+      "occurred_at": "2026-10-05T12:24:19Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/autonomous-media-network/commit/d08a18b005cbf82938ba7de281b829e3ba3eab61",
+      "metadata": {
+        "sha": "d08a18b005cbf82938ba7de281b829e3ba3eab61"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:06b7cdfa073e8b08a868055510c175cec9c1f97a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Close reputation and network gaps (bugs 15-18)",
+      "occurred_at": "2026-10-05T11:56:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/06b7cdfa073e8b08a868055510c175cec9c1f97a",
+      "metadata": {
+        "sha": "06b7cdfa073e8b08a868055510c175cec9c1f97a"
+      }
+    },
+    {
+      "id": "michaelkage/autonomous-media-network:commit:5403c1fb7eb6d0dcfb59014e81e99edbe38f50b2",
+      "type": "commit",
+      "repository": "michaelkage/autonomous-media-network",
+      "owner": "michaelkage",
+      "title": "Make the engagement gate real and add fetchers, dedup, publishing",
+      "occurred_at": "2026-10-05T11:50:42Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/autonomous-media-network/commit/5403c1fb7eb6d0dcfb59014e81e99edbe38f50b2",
+      "metadata": {
+        "sha": "5403c1fb7eb6d0dcfb59014e81e99edbe38f50b2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:819dcb2195e7c0cf2ba265e008c021d15ceb6548",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Retire the cyan/purple accent aliases",
+      "occurred_at": "2026-10-05T11:43:52Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/819dcb2195e7c0cf2ba265e008c021d15ceb6548",
+      "metadata": {
+        "sha": "819dcb2195e7c0cf2ba265e008c021d15ceb6548"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:4a12f3d3cf8bf622ceafde34829b83ebc8f0fa79",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "fix: update Groq fallback model",
+      "occurred_at": "2026-10-05T11:40:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/4a12f3d3cf8bf622ceafde34829b83ebc8f0fa79",
+      "metadata": {
+        "sha": "4a12f3d3cf8bf622ceafde34829b83ebc8f0fa79"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:7d6957e702e58521948e37bd35dcb2e7732bb94f",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "ci: avoid requiring linked Netlify project",
+      "occurred_at": "2026-10-05T11:19:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/7d6957e702e58521948e37bd35dcb2e7732bb94f",
+      "metadata": {
+        "sha": "7d6957e702e58521948e37bd35dcb2e7732bb94f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b9e37f5fece3e1e1326fd17491e6a917f0b3264d",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "refactor: extract goals UI; keep globals, update load order, cache, tests",
+      "occurred_at": "2026-10-05T11:09:25Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b9e37f5fece3e1e1326fd17491e6a917f0b3264d",
+      "metadata": {
+        "sha": "b9e37f5fece3e1e1326fd17491e6a917f0b3264d"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:f2ee5b6f7ee8072bbc0e9365399faf7b2eb5e6c4",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "ci: use Node 22 for current Netlify toolchain",
+      "occurred_at": "2026-10-05T11:08:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/f2ee5b6f7ee8072bbc0e9365399faf7b2eb5e6c4",
+      "metadata": {
+        "sha": "f2ee5b6f7ee8072bbc0e9365399faf7b2eb5e6c4"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:9fb46bbe3b05eac20ef559fe7a180891701f8abd",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "fix: use TypeScript-compatible local imports",
+      "occurred_at": "2026-10-05T11:08:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/9fb46bbe3b05eac20ef559fe7a180891701f8abd",
+      "metadata": {
+        "sha": "9fb46bbe3b05eac20ef559fe7a180891701f8abd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:061b9abfdcba2d202b28b4a612a1c721a1a7c759",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Retire the plug-* accent scale in favour of Material roles",
+      "occurred_at": "2026-10-05T11:08:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/061b9abfdcba2d202b28b4a612a1c721a1a7c759",
+      "metadata": {
+        "sha": "061b9abfdcba2d202b28b4a612a1c721a1a7c759"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:29b2ed67c11ca0ef449dd84029ffce1e02a9f38b",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "fix: use TypeScript-compatible local imports",
+      "occurred_at": "2026-10-05T11:08:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/29b2ed67c11ca0ef449dd84029ffce1e02a9f38b",
+      "metadata": {
+        "sha": "29b2ed67c11ca0ef449dd84029ffce1e02a9f38b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e627592744121ec78b733d820d7e20f6db8c8610",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Complete the simulation core: districts, trauma, justice, fixers",
+      "occurred_at": "2026-10-05T11:07:03Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e627592744121ec78b733d820d7e20f6db8c8610",
+      "metadata": {
+        "sha": "e627592744121ec78b733d820d7e20f6db8c8610"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:4a4c40d1c54eb3d32c729c4f8dda628dd87be2df",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "ci: remove lockfile-dependent npm cache",
+      "occurred_at": "2026-10-05T10:59:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/4a4c40d1c54eb3d32c729c4f8dda628dd87be2df",
+      "metadata": {
+        "sha": "4a4c40d1c54eb3d32c729c4f8dda628dd87be2df"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:98ff9fb5a0247950d9857a982c4c647854a1ceb8",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "docs: document routing and deployment configuration",
+      "occurred_at": "2026-10-05T10:59:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/98ff9fb5a0247950d9857a982c4c647854a1ceb8",
+      "metadata": {
+        "sha": "98ff9fb5a0247950d9857a982c4c647854a1ceb8"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:340486436f68f5fde3c4002d79ffe3458803747e",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "ci: add typecheck and Netlify build",
+      "occurred_at": "2026-10-05T10:58:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/340486436f68f5fde3c4002d79ffe3458803747e",
+      "metadata": {
+        "sha": "340486436f68f5fde3c4002d79ffe3458803747e"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:5616644257c204f6dba8e4cc863db2f8ab635055",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: add minimal gateway landing page",
+      "occurred_at": "2026-10-05T10:58:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/5616644257c204f6dba8e4cc863db2f8ab635055",
+      "metadata": {
+        "sha": "5616644257c204f6dba8e4cc863db2f8ab635055"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:2600d5ba7617873f88770e2d3c3648d22d186939",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: add health, model discovery and CORS",
+      "occurred_at": "2026-10-05T10:58:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/2600d5ba7617873f88770e2d3c3648d22d186939",
+      "metadata": {
+        "sha": "2600d5ba7617873f88770e2d3c3648d22d186939"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:277c77175e3a234d7834c68cb382bdb233a7bb99",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: add model routing validation and upstream timeouts",
+      "occurred_at": "2026-10-05T10:58:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/277c77175e3a234d7834c68cb382bdb233a7bb99",
+      "metadata": {
+        "sha": "277c77175e3a234d7834c68cb382bdb233a7bb99"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:9ea24ab78a0a2f628a11134e5584e5c48197e453",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: align environment template with providers",
+      "occurred_at": "2026-10-05T10:58:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/9ea24ab78a0a2f628a11134e5584e5c48197e453",
+      "metadata": {
+        "sha": "9ea24ab78a0a2f628a11134e5584e5c48197e453"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:80747601cd8ad1f248e56948aad51416988f26ea",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "refactor: extract transfer helpers; keep globals, update load order, cache, tests",
+      "occurred_at": "2026-10-05T10:55:54Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/80747601cd8ad1f248e56948aad51416988f26ea",
+      "metadata": {
+        "sha": "80747601cd8ad1f248e56948aad51416988f26ea"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:ee3f55e940aecb02369a7d49547722d2256614d0",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "refactor: extract quick entry UI to quick-entry-ui.js; keep globals, update load order, cache, tests",
+      "occurred_at": "2026-10-05T10:48:26Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/ee3f55e940aecb02369a7d49547722d2256614d0",
+      "metadata": {
+        "sha": "ee3f55e940aecb02369a7d49547722d2256614d0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f6020f746ccffa6764529e9bb9bd095c96e56e67",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Replace legacy obsidian gray scale with Material surface roles",
+      "occurred_at": "2026-10-05T10:25:25Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f6020f746ccffa6764529e9bb9bd095c96e56e67",
+      "metadata": {
+        "sha": "f6020f746ccffa6764529e9bb9bd095c96e56e67"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:fa305b37a42fdf0c5716b1701891d7f529cbb4ad",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: route auto models to provider-specific models",
+      "occurred_at": "2026-10-05T10:22:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/fa305b37a42fdf0c5716b1701891d7f529cbb4ad",
+      "metadata": {
+        "sha": "fa305b37a42fdf0c5716b1701891d7f529cbb4ad"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:9a56427b235c9c448472d65be21cad29ed6a85e7",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: add Gemini and provider model configuration",
+      "occurred_at": "2026-10-05T10:22:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/9a56427b235c9c448472d65be21cad29ed6a85e7",
+      "metadata": {
+        "sha": "9a56427b235c9c448472d65be21cad29ed6a85e7"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:103b20ce411d0b500e4133d7b0e9d7494202feb9",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "docs: define AI Gateway architecture and roadmap",
+      "occurred_at": "2026-10-05T10:21:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/103b20ce411d0b500e4133d7b0e9d7494202feb9",
+      "metadata": {
+        "sha": "103b20ce411d0b500e4133d7b0e9d7494202feb9"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:6a94e01f225be4b97386eec996d89a8a4e8834ad",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: ignore local and secret files",
+      "occurred_at": "2026-10-05T10:21:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/6a94e01f225be4b97386eec996d89a8a4e8834ad",
+      "metadata": {
+        "sha": "6a94e01f225be4b97386eec996d89a8a4e8834ad"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:b448a641d49813b998019e098dfd43466c97ad45",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: add OpenAI-compatible gateway endpoint",
+      "occurred_at": "2026-10-05T10:21:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/b448a641d49813b998019e098dfd43466c97ad45",
+      "metadata": {
+        "sha": "b448a641d49813b998019e098dfd43466c97ad45"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:a70877ec7ad4e1fea8888352d87f24870c50d916",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: add provider fallback router",
+      "occurred_at": "2026-10-05T10:21:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/a70877ec7ad4e1fea8888352d87f24870c50d916",
+      "metadata": {
+        "sha": "a70877ec7ad4e1fea8888352d87f24870c50d916"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:c8efbf62ccb0d51ad0064172768755f442c38be5",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: add provider configuration layer",
+      "occurred_at": "2026-10-05T10:21:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/c8efbf62ccb0d51ad0064172768755f442c38be5",
+      "metadata": {
+        "sha": "c8efbf62ccb0d51ad0064172768755f442c38be5"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:6124e598d4b1fb69fa3b7fd493e462b43fe860ba",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "feat: add gateway authentication",
+      "occurred_at": "2026-10-05T10:20:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/6124e598d4b1fb69fa3b7fd493e462b43fe860ba",
+      "metadata": {
+        "sha": "6124e598d4b1fb69fa3b7fd493e462b43fe860ba"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:6ef435f535e1823f3f7570cc0e363971db07fca8",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: add Netlify runtime types",
+      "occurred_at": "2026-10-05T10:20:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/6ef435f535e1823f3f7570cc0e363971db07fca8",
+      "metadata": {
+        "sha": "6ef435f535e1823f3f7570cc0e363971db07fca8"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:9e1aacbc05a66387bd6c4ba61dde973b7ce50488",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: document gateway environment variables",
+      "occurred_at": "2026-10-05T10:20:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/9e1aacbc05a66387bd6c4ba61dde973b7ce50488",
+      "metadata": {
+        "sha": "9e1aacbc05a66387bd6c4ba61dde973b7ce50488"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:1de1a68e536f665bb3aec69f8cddee7819694aa4",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: configure Netlify edge function",
+      "occurred_at": "2026-10-05T10:20:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/1de1a68e536f665bb3aec69f8cddee7819694aa4",
+      "metadata": {
+        "sha": "1de1a68e536f665bb3aec69f8cddee7819694aa4"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:21d515348c15c7833def51225fdf8a685a772779",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: add TypeScript configuration",
+      "occurred_at": "2026-10-05T10:20:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/21d515348c15c7833def51225fdf8a685a772779",
+      "metadata": {
+        "sha": "21d515348c15c7833def51225fdf8a685a772779"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:f1709ffb48478a958b3bb1de7d9142e92dadf425",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "chore: bootstrap edge gateway project",
+      "occurred_at": "2026-10-05T10:20:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/f1709ffb48478a958b3bb1de7d9142e92dadf425",
+      "metadata": {
+        "sha": "f1709ffb48478a958b3bb1de7d9142e92dadf425"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d3c98fe6fd7df8525846612e1c28e7d661399029",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Simulation core: decay, gossip, desperation",
+      "occurred_at": "2026-10-05T10:19:37Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d3c98fe6fd7df8525846612e1c28e7d661399029",
+      "metadata": {
+        "sha": "d3c98fe6fd7df8525846612e1c28e7d661399029"
+      }
+    },
+    {
+      "id": "michaelkage/Ai-Gateway:commit:b3e203d66107c0da2b156c68a163685791d3354c",
+      "type": "commit",
+      "repository": "michaelkage/Ai-Gateway",
+      "owner": "michaelkage",
+      "title": "Initial commit",
+      "occurred_at": "2026-10-05T10:17:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Ai-Gateway/commit/b3e203d66107c0da2b156c68a163685791d3354c",
+      "metadata": {
+        "sha": "b3e203d66107c0da2b156c68a163685791d3354c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:3909a7deb4fa0959e80844e1a2950954961da741",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: make Neon ops runnable and resolve deployed app",
+      "occurred_at": "2026-10-05T09:08:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/3909a7deb4fa0959e80844e1a2950954961da741",
+      "metadata": {
+        "sha": "3909a7deb4fa0959e80844e1a2950954961da741"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:aef2b791204032b5e3f3025857559c8ff9888f85",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: scope Neon runtime env to VPS deploy step",
+      "occurred_at": "2026-10-05T08:39:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/aef2b791204032b5e3f3025857559c8ff9888f85",
+      "metadata": {
+        "sha": "aef2b791204032b5e3f3025857559c8ff9888f85"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:bc31708bfa61952c31cbddd7082e7fcd4c5cad99",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "deploy: inject Neon persistence into VPS runtime",
+      "occurred_at": "2026-10-05T08:39:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/bc31708bfa61952c31cbddd7082e7fcd4c5cad99",
+      "metadata": {
+        "sha": "bc31708bfa61952c31cbddd7082e7fcd4c5cad99"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:99961373f8f83222ddc00d52b2a4bc0b95bd7155",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: correct Neon workflow expressions",
+      "occurred_at": "2026-10-05T08:38:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/99961373f8f83222ddc00d52b2a4bc0b95bd7155",
+      "metadata": {
+        "sha": "99961373f8f83222ddc00d52b2a4bc0b95bd7155"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:7d0d3906ce6f3feb692d74e20688cc34e7a9c8d5",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci: add manual Neon persistence operations",
+      "occurred_at": "2026-10-05T08:38:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/7d0d3906ce6f3feb692d74e20688cc34e7a9c8d5",
+      "metadata": {
+        "sha": "7d0d3906ce6f3feb692d74e20688cc34e7a9c8d5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:6e62f8756c8cd4b01f77010e2d8b8505922f3a58",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: keep Neon credentials out of psql arguments",
+      "occurred_at": "2026-10-05T08:28:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/6e62f8756c8cd4b01f77010e2d8b8505922f3a58",
+      "metadata": {
+        "sha": "6e62f8756c8cd4b01f77010e2d8b8505922f3a58"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:89d0b0a27b70bbba5d10390bbdf4df133b61e1eb",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "chore: remove unused Neon helper import",
+      "occurred_at": "2026-10-05T08:28:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/89d0b0a27b70bbba5d10390bbdf4df133b61e1eb",
+      "metadata": {
+        "sha": "89d0b0a27b70bbba5d10390bbdf4df133b61e1eb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:47036dbbfaca648633d368fe66c5f0ee3d211306",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: simplify Neon restore result handling",
+      "occurred_at": "2026-10-05T08:27:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/47036dbbfaca648633d368fe66c5f0ee3d211306",
+      "metadata": {
+        "sha": "47036dbbfaca648633d368fe66c5f0ee3d211306"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:5381aa602828fc8d0c418c5503601c456c6a1bac",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: document Neon persistence environment variables",
+      "occurred_at": "2026-10-05T08:27:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/5381aa602828fc8d0c418c5503601c456c6a1bac",
+      "metadata": {
+        "sha": "5381aa602828fc8d0c418c5503601c456c6a1bac"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d9efbf93a1c405f9d9dbc8af28d91182647ef2df",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: add operations frontmatter to Neon guide",
+      "occurred_at": "2026-10-05T08:27:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d9efbf93a1c405f9d9dbc8af28d91182647ef2df",
+      "metadata": {
+        "sha": "d9efbf93a1c405f9d9dbc8af28d91182647ef2df"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:f64f0388931cf6811b3156b14e30af945c0bc574",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: document Neon durability deployment model",
+      "occurred_at": "2026-10-05T08:27:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/f64f0388931cf6811b3156b14e30af945c0bc574",
+      "metadata": {
+        "sha": "f64f0388931cf6811b3156b14e30af945c0bc574"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:96e52780d89cd22e429dca26e50db57fada20b1b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat: add Neon persistence maintenance commands",
+      "occurred_at": "2026-10-05T08:26:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/96e52780d89cd22e429dca26e50db57fada20b1b",
+      "metadata": {
+        "sha": "96e52780d89cd22e429dca26e50db57fada20b1b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:c7724ba9fa5ce48296a1d271f7ff16b29ac69011",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "docs: document Neon persistence environment contract",
+      "occurred_at": "2026-10-05T08:26:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/c7724ba9fa5ce48296a1d271f7ff16b29ac69011",
+      "metadata": {
+        "sha": "c7724ba9fa5ce48296a1d271f7ff16b29ac69011"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d169bf94a9095883b66b679da9a76725ffc38c86",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat: include SQLite and Postgres clients for Neon durability",
+      "occurred_at": "2026-10-05T08:26:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d169bf94a9095883b66b679da9a76725ffc38c86",
+      "metadata": {
+        "sha": "d169bf94a9095883b66b679da9a76725ffc38c86"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:d40c3b52846ade1cbd7f85ed8ce725225819d060",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat: restore and persist SQLite state through Neon",
+      "occurred_at": "2026-10-05T08:26:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/d40c3b52846ade1cbd7f85ed8ce725225819d060",
+      "metadata": {
+        "sha": "d40c3b52846ade1cbd7f85ed8ce725225819d060"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:50357f1e1729bc35045d7bf03818077b6f79b74b",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat: add Neon SQLite durability layer",
+      "occurred_at": "2026-10-05T08:26:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/50357f1e1729bc35045d7bf03818077b6f79b74b",
+      "metadata": {
+        "sha": "50357f1e1729bc35045d7bf03818077b6f79b74b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:61b02464b624e8b7e64a127aef1405458f9b25f3",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "feat: add Neon SQLite durability layer",
+      "occurred_at": "2026-10-05T08:26:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/61b02464b624e8b7e64a127aef1405458f9b25f3",
+      "metadata": {
+        "sha": "61b02464b624e8b7e64a127aef1405458f9b25f3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:ebc494f9a9961d4a644dd171abda82b6576895c6",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "fix: update Docker cache mount service IDs",
+      "occurred_at": "2026-10-05T08:03:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/ebc494f9a9961d4a644dd171abda82b6576895c6",
+      "metadata": {
+        "sha": "ebc494f9a9961d4a644dd171abda82b6576895c6"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 7,
+    "failures": []
+  }
+}
