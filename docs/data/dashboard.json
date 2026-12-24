@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:16:24.238Z",
+  "generated_at": "2026-12-24T19:16:54.598Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10071,
-    "commit": 9656,
+    "total": 10074,
+    "commit": 9659,
     "pull_request": 413,
     "issue": 0,
     "release": 2
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 201
+      "count": 204
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -102,6 +102,45 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:96a1886bd14e35d0fd1ddd244c8d49d1b9369fe9",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: backfill exact GitHub issue event dates",
+      "occurred_at": "2026-12-24T19:16:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/96a1886bd14e35d0fd1ddd244c8d49d1b9369fe9",
+      "metadata": {
+        "sha": "96a1886bd14e35d0fd1ddd244c8d49d1b9369fe9"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:43852f72a6c05986dac83418dce048123900510a",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: remove obsolete pull list fixtures",
+      "occurred_at": "2026-12-24T19:16:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/43852f72a6c05986dac83418dce048123900510a",
+      "metadata": {
+        "sha": "43852f72a6c05986dac83418dce048123900510a"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:6f0a583533dedb374b5df2ae2cf17ce72a012146",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: cover stable GitHub event identity",
+      "occurred_at": "2026-12-24T19:16:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6f0a583533dedb374b5df2ae2cf17ce72a012146",
+      "metadata": {
+        "sha": "6f0a583533dedb374b5df2ae2cf17ce72a012146"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:2ccc0557e436795293663426b46ba20ad6d7cb07",
       "type": "commit",
@@ -6674,54 +6713,12 @@
         "number": 4,
         "action": "Merged"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:3:2026-12-22T11:56:27Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Add interactive product manual and GitHub Pages deployment",
-      "occurred_at": "2026-12-22T11:56:27Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/3",
-      "metadata": {
-        "number": 3,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:2:2026-12-22T11:56:25Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Fix daily log capture and activity reporting",
-      "occurred_at": "2026-12-22T11:56:25Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/2",
-      "metadata": {
-        "number": 2,
-        "action": "Merged"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:pull_request:1:2026-12-22T11:56:23Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Automate daily engineering logs and weekly reviews",
-      "occurred_at": "2026-12-22T11:56:23Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Daily-Log/pull/1",
-      "metadata": {
-        "number": 1,
-        "action": "Merged"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:16:16.463Z",
+    "latest_snapshot_at": "2026-12-24T19:16:45.852Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
