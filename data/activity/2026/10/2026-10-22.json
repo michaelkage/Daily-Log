@@ -1,0 +1,2597 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:28.649Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-21T23:00:00.000Z",
+    "until": "2026-10-22T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 197,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:013b58265c4471514dc67b3ae25ed0c5cef80d87",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Polish certificate pinning layout (#3200) (#3172)",
+      "occurred_at": "2026-10-22T22:58:56Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/013b58265c4471514dc67b3ae25ed0c5cef80d87",
+      "metadata": {
+        "sha": "013b58265c4471514dc67b3ae25ed0c5cef80d87"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:57f5de908aa7d20d945f7a80d19430cc2336db29",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Redesign certificate pinning UI (#3200) (#3172)",
+      "occurred_at": "2026-10-22T22:44:11Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/57f5de908aa7d20d945f7a80d19430cc2336db29",
+      "metadata": {
+        "sha": "57f5de908aa7d20d945f7a80d19430cc2336db29"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:3fc108a46e09b66397dcefc6ee70fd6e75907edc",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Let users manage custom certificate pins (#3200) (#3172)",
+      "occurred_at": "2026-10-22T22:13:13Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/3fc108a46e09b66397dcefc6ee70fd6e75907edc",
+      "metadata": {
+        "sha": "3fc108a46e09b66397dcefc6ee70fd6e75907edc"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:80bc82f842e55cef4a34ea96f41750dda27e30da",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Use embedded Cronet and the Android trust store (#3200) (#3172)",
+      "occurred_at": "2026-10-22T21:17:44Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/80bc82f842e55cef4a34ea96f41750dda27e30da",
+      "metadata": {
+        "sha": "80bc82f842e55cef4a34ea96f41750dda27e30da"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8077005269a27b2afd78db5baf94f51798e27e18",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: enforce cumulative Turbo attempt budget across replans",
+      "occurred_at": "2026-10-22T21:02:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8077005269a27b2afd78db5baf94f51798e27e18",
+      "metadata": {
+        "sha": "8077005269a27b2afd78db5baf94f51798e27e18"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:97ab93ce9e09e7ea8e783eb0b96176ef53564401",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: validate Turbo replacement plans before dispatch",
+      "occurred_at": "2026-10-22T21:00:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/97ab93ce9e09e7ea8e783eb0b96176ef53564401",
+      "metadata": {
+        "sha": "97ab93ce9e09e7ea8e783eb0b96176ef53564401"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dcc0cd01dab7564b6cb6eafff8ed6ba34fb29095",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore marketplace conflict UI and cache invalidation guards",
+      "occurred_at": "2026-10-22T20:59:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dcc0cd01dab7564b6cb6eafff8ed6ba34fb29095",
+      "metadata": {
+        "sha": "dcc0cd01dab7564b6cb6eafff8ed6ba34fb29095"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5a7fe44fb5bdfbd78b5eb11372459f9b80843ba7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: preserve readable Turbo diagnostic line breaks",
+      "occurred_at": "2026-10-22T20:58:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5a7fe44fb5bdfbd78b5eb11372459f9b80843ba7",
+      "metadata": {
+        "sha": "5a7fe44fb5bdfbd78b5eb11372459f9b80843ba7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7c101952c4ab9a857522799782ab95990ebe5732",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: format Turbo replanning diagnostics",
+      "occurred_at": "2026-10-22T20:56:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7c101952c4ab9a857522799782ab95990ebe5732",
+      "metadata": {
+        "sha": "7c101952c4ab9a857522799782ab95990ebe5732"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:36e32cc5e74e80c65070a57171ba13bb4f21059a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: include blocked dependents in Turbo replans",
+      "occurred_at": "2026-10-22T20:56:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/36e32cc5e74e80c65070a57171ba13bb4f21059a",
+      "metadata": {
+        "sha": "36e32cc5e74e80c65070a57171ba13bb4f21059a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a68c3f6a35a823e87c2f31085be295d8c260fd43",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: replan failed Turbo work from worker diagnostics",
+      "occurred_at": "2026-10-22T20:56:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a68c3f6a35a823e87c2f31085be295d8c260fd43",
+      "metadata": {
+        "sha": "a68c3f6a35a823e87c2f31085be295d8c260fd43"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b37a2f5210927134ffffbd6dcc17281f7fc8dec8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Make marketplace conflict handling explicit for regression guard",
+      "occurred_at": "2026-10-22T20:49:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b37a2f5210927134ffffbd6dcc17281f7fc8dec8",
+      "metadata": {
+        "sha": "b37a2f5210927134ffffbd6dcc17281f7fc8dec8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4d9de2b7ace783e816476fd753fea55e0490a9c6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix department SQL quoting and group RPC typing",
+      "occurred_at": "2026-10-22T20:48:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4d9de2b7ace783e816476fd753fea55e0490a9c6",
+      "metadata": {
+        "sha": "4d9de2b7ace783e816476fd753fea55e0490a9c6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f2b46955a9a7899eea4f3ac82455f3586cab63c0",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover malformed Turbo task definitions",
+      "occurred_at": "2026-10-22T20:45:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f2b46955a9a7899eea4f3ac82455f3586cab63c0",
+      "metadata": {
+        "sha": "f2b46955a9a7899eea4f3ac82455f3586cab63c0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bb510449b7a7ee26b9297302efa2baa8b97d6fe9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: reject malformed Turbo task identities and attempts",
+      "occurred_at": "2026-10-22T20:45:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bb510449b7a7ee26b9297302efa2baa8b97d6fe9",
+      "metadata": {
+        "sha": "bb510449b7a7ee26b9297302efa2baa8b97d6fe9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:35689c5f603525d4842b0128a283ca9fa01245b3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: verify blocked tasks resume after dependency recovery",
+      "occurred_at": "2026-10-22T20:41:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/35689c5f603525d4842b0128a283ca9fa01245b3",
+      "metadata": {
+        "sha": "35689c5f603525d4842b0128a283ca9fa01245b3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6a9d9d1e90ca07bd7c1a825417f39aff456fe03e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: make recovered blocked dependencies runnable",
+      "occurred_at": "2026-10-22T20:41:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6a9d9d1e90ca07bd7c1a825417f39aff456fe03e",
+      "metadata": {
+        "sha": "6a9d9d1e90ca07bd7c1a825417f39aff456fe03e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1d4ec4365dcdb8e378fdba5f15fbca10a7da7ccd",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover dependency dispatch after retry recovery",
+      "occurred_at": "2026-10-22T20:41:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1d4ec4365dcdb8e378fdba5f15fbca10a7da7ccd",
+      "metadata": {
+        "sha": "1d4ec4365dcdb8e378fdba5f15fbca10a7da7ccd"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:49136fcfc53dcd00d46b14214a3553cacdf5d6ca",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: resume dependency-ready Turbo tasks after retries",
+      "occurred_at": "2026-10-22T20:38:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/49136fcfc53dcd00d46b14214a3553cacdf5d6ca",
+      "metadata": {
+        "sha": "49136fcfc53dcd00d46b14214a3553cacdf5d6ca"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d1e70bccf802fd815dbee48a6d573dc04fad2627",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Merge latest main and preserve feature work with wallet safeguards",
+      "occurred_at": "2026-10-22T20:38:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d1e70bccf802fd815dbee48a6d573dc04fad2627",
+      "metadata": {
+        "sha": "d1e70bccf802fd815dbee48a6d573dc04fad2627"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bc655ab4dfdcd21e39cf92e5721fb5f41623557d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: drive bounded worker retries through Turbo supervisor",
+      "occurred_at": "2026-10-22T20:33:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bc655ab4dfdcd21e39cf92e5721fb5f41623557d",
+      "metadata": {
+        "sha": "bc655ab4dfdcd21e39cf92e5721fb5f41623557d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dc73f5217188a60ece8679199f9e78b1ca0ab2e8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore repository guidance: CONTRIBUTING.md",
+      "occurred_at": "2026-10-22T20:31:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dc73f5217188a60ece8679199f9e78b1ca0ab2e8",
+      "metadata": {
+        "sha": "dc73f5217188a60ece8679199f9e78b1ca0ab2e8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fab6a33f3af18f78dac45459f7991a206f4410c1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore repository guidance: CODE_OF_CONDUCT.md",
+      "occurred_at": "2026-10-22T20:31:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fab6a33f3af18f78dac45459f7991a206f4410c1",
+      "metadata": {
+        "sha": "fab6a33f3af18f78dac45459f7991a206f4410c1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:35d4d5ca53dc8d4dee15fdcf0ec764e229df3a1a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore repository guidance: ACCESSIBILITY.md",
+      "occurred_at": "2026-10-22T20:31:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/35d4d5ca53dc8d4dee15fdcf0ec764e229df3a1a",
+      "metadata": {
+        "sha": "35d4d5ca53dc8d4dee15fdcf0ec764e229df3a1a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6bd4c8ba716bbb93692ae5ed8f4e7d139f7cfc12",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: remove legacy runtime wording from Axiom UI",
+      "occurred_at": "2026-10-22T20:31:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6bd4c8ba716bbb93692ae5ed8f4e7d139f7cfc12",
+      "metadata": {
+        "sha": "6bd4c8ba716bbb93692ae5ed8f4e7d139f7cfc12"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8cf310515927d3cea0ffd5f4211fcd9c8a6934e7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore main wallet safeguard: wallet-ledger-integrity-readonly.sql",
+      "occurred_at": "2026-10-22T20:30:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8cf310515927d3cea0ffd5f4211fcd9c8a6934e7",
+      "metadata": {
+        "sha": "8cf310515927d3cea0ffd5f4211fcd9c8a6934e7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d1cc056ec6a3e3a92c6266240a8db1f617b8550c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore main wallet safeguard: index.ts",
+      "occurred_at": "2026-10-22T20:30:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d1cc056ec6a3e3a92c6266240a8db1f617b8550c",
+      "metadata": {
+        "sha": "d1cc056ec6a3e3a92c6266240a8db1f617b8550c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2ef19ae12ad7054766bd891da71350e0ad5c6b3a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: wait when turbo worker capacity is saturated",
+      "occurred_at": "2026-10-22T20:27:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2ef19ae12ad7054766bd891da71350e0ad5c6b3a",
+      "metadata": {
+        "sha": "2ef19ae12ad7054766bd891da71350e0ad5c6b3a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4b1589c9990a4ce8f9695228e4273e4292c88728",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: defer turbo replanning when worker slots are occupied",
+      "occurred_at": "2026-10-22T20:27:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4b1589c9990a4ce8f9695228e4273e4292c88728",
+      "metadata": {
+        "sha": "4b1589c9990a4ce8f9695228e4273e4292c88728"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:42f8171e23dbf88d36a9f59bac7cab828c38a1ea",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022151000_guard_wallet_escrow_resolution.sql",
+      "occurred_at": "2026-10-22T20:26:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/42f8171e23dbf88d36a9f59bac7cab828c38a1ea",
+      "metadata": {
+        "sha": "42f8171e23dbf88d36a9f59bac7cab828c38a1ea"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:acbe68c1d8425998c54ec772783ac41fc10ac515",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022180000_mark_wallet_listing_sold_on_release.sql",
+      "occurred_at": "2026-10-22T20:25:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/acbe68c1d8425998c54ec772783ac41fc10ac515",
+      "metadata": {
+        "sha": "acbe68c1d8425998c54ec772783ac41fc10ac515"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2ddbd107b59007222b2a0584683179a1e14acfd9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022170000_revoke_legacy_wallet_funding_rpc.sql",
+      "occurred_at": "2026-10-22T20:25:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2ddbd107b59007222b2a0584683179a1e14acfd9",
+      "metadata": {
+        "sha": "2ddbd107b59007222b2a0584683179a1e14acfd9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:547ea6f0cc35363a154e672f0c09823813cb3c31",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022160000_wallet_ledger_idempotency.sql",
+      "occurred_at": "2026-10-22T20:25:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/547ea6f0cc35363a154e672f0c09823813cb3c31",
+      "metadata": {
+        "sha": "547ea6f0cc35363a154e672f0c09823813cb3c31"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3868306c1f609dc31bb962be496d22d3efd7a6c6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022150000_isolate_wallet_escrow_settlement.sql",
+      "occurred_at": "2026-10-22T20:25:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3868306c1f609dc31bb962be496d22d3efd7a6c6",
+      "metadata": {
+        "sha": "3868306c1f609dc31bb962be496d22d3efd7a6c6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c51657093454275d32d16ebd5bf32632f2e9f46d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022143000_guard_service_wallet_credit_status.sql",
+      "occurred_at": "2026-10-22T20:24:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c51657093454275d32d16ebd5bf32632f2e9f46d",
+      "metadata": {
+        "sha": "c51657093454275d32d16ebd5bf32632f2e9f46d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:90547c25de60e1511b4a544899f7ac6908a20fd0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022140000_disable_legacy_wallet_funding_rpc.sql",
+      "occurred_at": "2026-10-22T20:24:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/90547c25de60e1511b4a544899f7ac6908a20fd0",
+      "metadata": {
+        "sha": "90547c25de60e1511b4a544899f7ac6908a20fd0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:788488afe09a1c2865be61bdbfeb969a19cb8bdb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022135000_harden_marketplace_payment_settlement.sql",
+      "occurred_at": "2026-10-22T20:24:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/788488afe09a1c2865be61bdbfeb969a19cb8bdb",
+      "metadata": {
+        "sha": "788488afe09a1c2865be61bdbfeb969a19cb8bdb"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:786b8b10afbb88b64cfe3d58453921f4c2f24bb9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022133000_reject_nonpending_wallet_funding_intents.sql",
+      "occurred_at": "2026-10-22T20:24:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/786b8b10afbb88b64cfe3d58453921f4c2f24bb9",
+      "metadata": {
+        "sha": "786b8b10afbb88b64cfe3d58453921f4c2f24bb9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:116ffc3a7c2078661bae5b5c73b997fb2eb11180",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022130000_track_paystack_refunds_individually.sql",
+      "occurred_at": "2026-10-22T20:24:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/116ffc3a7c2078661bae5b5c73b997fb2eb11180",
+      "metadata": {
+        "sha": "116ffc3a7c2078661bae5b5c73b997fb2eb11180"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0e37afb76cedb073b89544b81388c2149f066571",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022124500_restrict_legacy_wallet_sku_rpc_execution.sql",
+      "occurred_at": "2026-10-22T20:24:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0e37afb76cedb073b89544b81388c2149f066571",
+      "metadata": {
+        "sha": "0e37afb76cedb073b89544b81388c2149f066571"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0b32ab706671ae24d80840371ad94824f8903fa5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: prevent turbo replanning during active workers",
+      "occurred_at": "2026-10-22T20:24:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0b32ab706671ae24d80840371ad94824f8903fa5",
+      "metadata": {
+        "sha": "0b32ab706671ae24d80840371ad94824f8903fa5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:840acc837d11a482c5f6daa467dd34908f1780a8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261022120000_restrict_marketplace_escrow_rpc_execution.sql",
+      "occurred_at": "2026-10-22T20:23:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/840acc837d11a482c5f6daa467dd34908f1780a8",
+      "metadata": {
+        "sha": "840acc837d11a482c5f6daa467dd34908f1780a8"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:02d1b7f4f6dc17f2a23c4a3b335cdc8cbce91f2c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: wait for active workers before turbo replanning",
+      "occurred_at": "2026-10-22T20:23:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/02d1b7f4f6dc17f2a23c4a3b335cdc8cbce91f2c",
+      "metadata": {
+        "sha": "02d1b7f4f6dc17f2a23c4a3b335cdc8cbce91f2c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:53913b43a9fd0570c3eca81e7ff96a9d32b60443",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261021143000_harden_cross_provider_listing_purchases.sql",
+      "occurred_at": "2026-10-22T20:23:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/53913b43a9fd0570c3eca81e7ff96a9d32b60443",
+      "metadata": {
+        "sha": "53913b43a9fd0570c3eca81e7ff96a9d32b60443"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9eecbd1f69f038806475697f74973c8adc96f2ab",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reconcile main migration: 20261021130000_fix_wallet_micro_escrow_conflicts.sql",
+      "occurred_at": "2026-10-22T20:23:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9eecbd1f69f038806475697f74973c8adc96f2ab",
+      "metadata": {
+        "sha": "9eecbd1f69f038806475697f74973c8adc96f2ab"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:645a71da53b851ed140e26ae05e47909f96bb273",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: use supported logger for Turbo retries",
+      "occurred_at": "2026-10-22T20:20:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/645a71da53b851ed140e26ae05e47909f96bb273",
+      "metadata": {
+        "sha": "645a71da53b851ed140e26ae05e47909f96bb273"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:75baaeb7b07b4f4f33840c6c6a23cd644b7c8c3d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: retry failed Turbo workers once",
+      "occurred_at": "2026-10-22T20:18:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/75baaeb7b07b4f4f33840c6c6a23cd644b7c8c3d",
+      "metadata": {
+        "sha": "75baaeb7b07b4f4f33840c6c6a23cd644b7c8c3d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9fe7e87e1e1d1500ac64dd62fea3359878b6e9a7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restore full platform integrity regression suite",
+      "occurred_at": "2026-10-22T20:16:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9fe7e87e1e1d1500ac64dd62fea3359878b6e9a7",
+      "metadata": {
+        "sha": "9fe7e87e1e1d1500ac64dd62fea3359878b6e9a7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:aaf09c8eca8aa0176e8bec0b07d126332e909521",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve main regression suite: paystack-refund-idempotency-regression.mjs",
+      "occurred_at": "2026-10-22T20:16:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/aaf09c8eca8aa0176e8bec0b07d126332e909521",
+      "metadata": {
+        "sha": "aaf09c8eca8aa0176e8bec0b07d126332e909521"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6e1db1e9baab59d3c457a8d56e7424bbcc790f00",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve main regression suite: paystack-webhook-security-regression.mjs",
+      "occurred_at": "2026-10-22T20:15:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6e1db1e9baab59d3c457a8d56e7424bbcc790f00",
+      "metadata": {
+        "sha": "6e1db1e9baab59d3c457a8d56e7424bbcc790f00"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5bc6793fae9456b86ee0c1dad2010d44d3a5635d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: require terminal worker success before completing runs",
+      "occurred_at": "2026-10-22T20:15:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5bc6793fae9456b86ee0c1dad2010d44d3a5635d",
+      "metadata": {
+        "sha": "5bc6793fae9456b86ee0c1dad2010d44d3a5635d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:60b60cbd0b86d435ce1a6514966a44b40c9581e8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve main regression suite: marketplace-payment-settlement-regression.mjs",
+      "occurred_at": "2026-10-22T20:15:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/60b60cbd0b86d435ce1a6514966a44b40c9581e8",
+      "metadata": {
+        "sha": "60b60cbd0b86d435ce1a6514966a44b40c9581e8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:2e06b8e8497a2aa23aa7c3f4ad5f37788061b908",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve main regression suite: wallet-escrow-settlement-regression.mjs",
+      "occurred_at": "2026-10-22T20:15:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/2e06b8e8497a2aa23aa7c3f4ad5f37788061b908",
+      "metadata": {
+        "sha": "2e06b8e8497a2aa23aa7c3f4ad5f37788061b908"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b05cc1ec66140a93d26f11643a35bb0d40deff6c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve main regression suite: wallet-ledger-idempotency-regression.mjs",
+      "occurred_at": "2026-10-22T20:15:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b05cc1ec66140a93d26f11643a35bb0d40deff6c",
+      "metadata": {
+        "sha": "b05cc1ec66140a93d26f11643a35bb0d40deff6c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:afba76aeb8e83a98485047fb1b0c74bf9771cc98",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve main regression suite: wallet-funding-intent-regression.mjs",
+      "occurred_at": "2026-10-22T20:15:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/afba76aeb8e83a98485047fb1b0c74bf9771cc98",
+      "metadata": {
+        "sha": "afba76aeb8e83a98485047fb1b0c74bf9771cc98"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1f452e3201dea5415e4bdb1b1e6fc628893ae1c5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover persistent workspace reuse safety",
+      "occurred_at": "2026-10-22T20:15:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1f452e3201dea5415e4bdb1b1e6fc628893ae1c5",
+      "metadata": {
+        "sha": "1f452e3201dea5415e4bdb1b1e6fc628893ae1c5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:82ab48b3484706f154d3352774ddde6075a5119b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve main regression suite: marketplace-purchase-regression.mjs",
+      "occurred_at": "2026-10-22T20:15:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/82ab48b3484706f154d3352774ddde6075a5119b",
+      "metadata": {
+        "sha": "82ab48b3484706f154d3352774ddde6075a5119b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:cbf817cc9d41c71e9ed8a5a415bfc0d97763d496",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: persist remote workspace state after commit failures",
+      "occurred_at": "2026-10-22T20:11:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/cbf817cc9d41c71e9ed8a5a415bfc0d97763d496",
+      "metadata": {
+        "sha": "cbf817cc9d41c71e9ed8a5a415bfc0d97763d496"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bcef5c25fb60aa1960813e80d8c365daeb9bb7f7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Guard canonical department filtering in regression checks",
+      "occurred_at": "2026-10-22T20:10:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bcef5c25fb60aa1960813e80d8c365daeb9bb7f7",
+      "metadata": {
+        "sha": "bcef5c25fb60aa1960813e80d8c365daeb9bb7f7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b5c8c6099a992ad49eb7bd1420596741f26864a7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Complete legacy department mapping for study group filters",
+      "occurred_at": "2026-10-22T20:10:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b5c8c6099a992ad49eb7bd1420596741f26864a7",
+      "metadata": {
+        "sha": "b5c8c6099a992ad49eb7bd1420596741f26864a7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5bc798f3e379f7c1109f2e5bd5f170f9be22f81e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Canonicalize legacy departments in study group filters",
+      "occurred_at": "2026-10-22T20:10:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5bc798f3e379f7c1109f2e5bd5f170f9be22f81e",
+      "metadata": {
+        "sha": "5bc798f3e379f7c1109f2e5bd5f170f9be22f81e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3f17df1de15874ca31c94911e30be8703d642d17",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: expose recoverable remote workspace jobs",
+      "occurred_at": "2026-10-22T20:07:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3f17df1de15874ca31c94911e30be8703d642d17",
+      "metadata": {
+        "sha": "3f17df1de15874ca31c94911e30be8703d642d17"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0f5022aeabc5065653c8b3ae27ac4f551ce7e8f5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: persist remote workspace jobs across restarts",
+      "occurred_at": "2026-10-22T20:07:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0f5022aeabc5065653c8b3ae27ac4f551ce7e8f5",
+      "metadata": {
+        "sha": "0f5022aeabc5065653c8b3ae27ac4f551ce7e8f5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6d3de190a6a9b1f1f2b1bc7f27f6e9c4e5369cf3",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: safely reuse persistent remote workspaces",
+      "occurred_at": "2026-10-22T20:05:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6d3de190a6a9b1f1f2b1bc7f27f6e9c4e5369cf3",
+      "metadata": {
+        "sha": "6d3de190a6a9b1f1f2b1bc7f27f6e9c4e5369cf3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7b2b8ef58675d7e3d4a223182fc66bce6c8ec655",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: locate runtime log across Electron user data paths",
+      "occurred_at": "2026-10-22T20:01:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7b2b8ef58675d7e3d4a223182fc66bce6c8ec655",
+      "metadata": {
+        "sha": "7b2b8ef58675d7e3d4a223182fc66bce6c8ec655"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9d8a4851345aebc4692329fcc032bfeebc157295",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Assert canonical department scope in all group policies",
+      "occurred_at": "2026-10-22T19:58:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9d8a4851345aebc4692329fcc032bfeebc157295",
+      "metadata": {
+        "sha": "9d8a4851345aebc4692329fcc032bfeebc157295"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:89394052fb8f772b50f6a0d0922d3e9ed1855d67",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix canonical department checks for group access",
+      "occurred_at": "2026-10-22T19:57:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/89394052fb8f772b50f6a0d0922d3e9ed1855d67",
+      "metadata": {
+        "sha": "89394052fb8f772b50f6a0d0922d3e9ed1855d67"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fd22cece020884878892e4ded40100c5f9353e97",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: run remote workspace safety suite in desktop tests",
+      "occurred_at": "2026-10-22T19:57:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fd22cece020884878892e4ded40100c5f9353e97",
+      "metadata": {
+        "sha": "fd22cece020884878892e4ded40100c5f9353e97"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9352bf6a02dd042c7db99037eb1cdf48b8b20bd5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: package remote workspace runtime modules",
+      "occurred_at": "2026-10-22T19:57:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9352bf6a02dd042c7db99037eb1cdf48b8b20bd5",
+      "metadata": {
+        "sha": "9352bf6a02dd042c7db99037eb1cdf48b8b20bd5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f58077b49c2fa4c9255df76cccd6cde1185eb464",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Assert group owner updates remain department-scoped",
+      "occurred_at": "2026-10-22T19:52:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f58077b49c2fa4c9255df76cccd6cde1185eb464",
+      "metadata": {
+        "sha": "f58077b49c2fa4c9255df76cccd6cde1185eb464"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7d14c342488538505ce5ec1841416540f1dac214",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Constrain group owner updates to matching campus and department",
+      "occurred_at": "2026-10-22T19:51:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7d14c342488538505ce5ec1841416540f1dac214",
+      "metadata": {
+        "sha": "7d14c342488538505ce5ec1841416540f1dac214"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:173ac7ec7b30f0a3fb25d2d7ea4066f062b0c439",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Guard legacy department normalization in regression checks",
+      "occurred_at": "2026-10-22T19:50:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/173ac7ec7b30f0a3fb25d2d7ea4066f062b0c439",
+      "metadata": {
+        "sha": "173ac7ec7b30f0a3fb25d2d7ea4066f062b0c439"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:33e92283e25135d6d4411026162ad2238c8f01c7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use canonical departments for atomic group creation",
+      "occurred_at": "2026-10-22T19:50:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/33e92283e25135d6d4411026162ad2238c8f01c7",
+      "metadata": {
+        "sha": "33e92283e25135d6d4411026162ad2238c8f01c7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8c592e14535be271b49c62413e561cca1ab81853",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Normalize legacy departments for group access compatibility",
+      "occurred_at": "2026-10-22T19:50:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8c592e14535be271b49c62413e561cca1ab81853",
+      "metadata": {
+        "sha": "8c592e14535be271b49c62413e561cca1ab81853"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6fe5b49905364d7b5340cba7fdf9e7798cc63ba5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: expose safe remote workspace API to renderer",
+      "occurred_at": "2026-10-22T19:47:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6fe5b49905364d7b5340cba7fdf9e7798cc63ba5",
+      "metadata": {
+        "sha": "6fe5b49905364d7b5340cba7fdf9e7798cc63ba5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6f5108ff84267baf5d679e008698686d24a338c6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: expose remote workspace lifecycle through desktop IPC",
+      "occurred_at": "2026-10-22T19:47:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6f5108ff84267baf5d679e008698686d24a338c6",
+      "metadata": {
+        "sha": "6f5108ff84267baf5d679e008698686d24a338c6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:15167d506bbac4d4e15518909440c534765c8ab9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "safety: require verification before remote commits",
+      "occurred_at": "2026-10-22T19:47:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/15167d506bbac4d4e15518909440c534765c8ab9",
+      "metadata": {
+        "sha": "15167d506bbac4d4e15518909440c534765c8ab9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6b8b1dc42a704a206b3811632563fe031f7dbd83",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: cover remote workspace runner credential safety",
+      "occurred_at": "2026-10-22T19:47:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6b8b1dc42a704a206b3811632563fe031f7dbd83",
+      "metadata": {
+        "sha": "6b8b1dc42a704a206b3811632563fe031f7dbd83"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:35ff3cd6952469d4ed6bf606a3b081ba5214dfd7",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: execute isolated remote workspace lifecycle",
+      "occurred_at": "2026-10-22T19:46:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/35ff3cd6952469d4ed6bf606a3b081ba5214dfd7",
+      "metadata": {
+        "sha": "35ff3cd6952469d4ed6bf606a3b081ba5214dfd7"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3446b4418c2e801a1bd213bdd162d8f1e0478305",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: resolve remote workspace CommonJS test module",
+      "occurred_at": "2026-10-22T19:45:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3446b4418c2e801a1bd213bdd162d8f1e0478305",
+      "metadata": {
+        "sha": "3446b4418c2e801a1bd213bdd162d8f1e0478305"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9b06852602b7528bd338a10ad6c85b07e88a3bc6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add campus bulletin security regression assertions",
+      "occurred_at": "2026-10-22T19:45:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9b06852602b7528bd338a10ad6c85b07e88a3bc6",
+      "metadata": {
+        "sha": "9b06852602b7528bd338a10ad6c85b07e88a3bc6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:706ddc598f6ac32e0f60796334733c86b19d06e8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Scope bulletin deletion to the author's campus",
+      "occurred_at": "2026-10-22T19:45:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/706ddc598f6ac32e0f60796334733c86b19d06e8",
+      "metadata": {
+        "sha": "706ddc598f6ac32e0f60796334733c86b19d06e8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7492b0f0ae943723b52dedc5a581e8394bfbbef1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct wallet migration regression guard regex",
+      "occurred_at": "2026-10-22T19:42:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7492b0f0ae943723b52dedc5a581e8394bfbbef1",
+      "metadata": {
+        "sha": "7492b0f0ae943723b52dedc5a581e8394bfbbef1"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1a23e711bf001bc9bac1943cc316739c3dceb0c9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Guard wallet RPC definitions against feature migration regressions",
+      "occurred_at": "2026-10-22T19:42:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1a23e711bf001bc9bac1943cc316739c3dceb0c9",
+      "metadata": {
+        "sha": "1a23e711bf001bc9bac1943cc316739c3dceb0c9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9ba1221deb64a8b027bcadba011e9aa8a9fb5a0d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve current wallet purchase safeguards in feature migration",
+      "occurred_at": "2026-10-22T19:42:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9ba1221deb64a8b027bcadba011e9aa8a9fb5a0d",
+      "metadata": {
+        "sha": "9ba1221deb64a8b027bcadba011e9aa8a9fb5a0d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:738da60619aaa81b9cd31e1f715dd22a85ae5cb2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test: include remote workspace safety tests",
+      "occurred_at": "2026-10-22T19:38:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/738da60619aaa81b9cd31e1f715dd22a85ae5cb2",
+      "metadata": {
+        "sha": "738da60619aaa81b9cd31e1f715dd22a85ae5cb2"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c3bf9a0668e34bb4bcb7590ba4e058a192c295b0",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add safe remote workspace policy and cleanup guards",
+      "occurred_at": "2026-10-22T19:38:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c3bf9a0668e34bb4bcb7590ba4e058a192c295b0",
+      "metadata": {
+        "sha": "c3bf9a0668e34bb4bcb7590ba4e058a192c295b0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a9d1cef2e0a3693f8b60607a4b9ec05528a23586",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add regression assertions for department group security and atomic creation",
+      "occurred_at": "2026-10-22T19:35:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a9d1cef2e0a3693f8b60607a4b9ec05528a23586",
+      "metadata": {
+        "sha": "a9d1cef2e0a3693f8b60607a4b9ec05528a23586"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9436ade643b5213a1d7458f665195c453af6558d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use atomic RPC when creating department study groups",
+      "occurred_at": "2026-10-22T19:35:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9436ade643b5213a1d7458f665195c453af6558d",
+      "metadata": {
+        "sha": "9436ade643b5213a1d7458f665195c453af6558d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9c1c7d94ccc224725f56aa03541f88a37d0787f5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Make department group creation and owner membership atomic",
+      "occurred_at": "2026-10-22T19:35:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9c1c7d94ccc224725f56aa03541f88a37d0787f5",
+      "metadata": {
+        "sha": "9c1c7d94ccc224725f56aa03541f88a37d0787f5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:570837fc24f991afd75a4635d306b19f6996b06e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add bounded Turbo supervisor decision policy",
+      "occurred_at": "2026-10-22T19:32:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/570837fc24f991afd75a4635d306b19f6996b06e",
+      "metadata": {
+        "sha": "570837fc24f991afd75a4635d306b19f6996b06e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e6ac1b9c49aab38a99f0f1d9d526c97447d052c8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve creator owner membership in department policy",
+      "occurred_at": "2026-10-22T19:29:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e6ac1b9c49aab38a99f0f1d9d526c97447d052c8",
+      "metadata": {
+        "sha": "e6ac1b9c49aab38a99f0f1d9d526c97447d052c8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7021648f1f4522e0c6b3684218dabdc7d59cc17f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Enforce department scope on group membership and messages",
+      "occurred_at": "2026-10-22T19:29:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7021648f1f4522e0c6b3684218dabdc7d59cc17f",
+      "metadata": {
+        "sha": "7021648f1f4522e0c6b3684218dabdc7d59cc17f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:36a0710340a1dfecf57d1c619ffbf86ebe7c3609",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: connect welcome screen to project selection",
+      "occurred_at": "2026-10-22T19:29:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/36a0710340a1dfecf57d1c619ffbf86ebe7c3609",
+      "metadata": {
+        "sha": "36a0710340a1dfecf57d1c619ffbf86ebe7c3609"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:33f6fc4df163750517df5ff7f9d60a6b03972e58",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: add open-project action to welcome screen",
+      "occurred_at": "2026-10-22T19:29:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/33f6fc4df163750517df5ff7f9d60a6b03972e58",
+      "metadata": {
+        "sha": "33f6fc4df163750517df5ff7f9d60a6b03972e58"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:dc1ef8e5539f500d75b5232dbf22b6ce0a80155c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat: allow Axiom to launch into welcome without a project",
+      "occurred_at": "2026-10-22T19:28:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/dc1ef8e5539f500d75b5232dbf22b6ce0a80155c",
+      "metadata": {
+        "sha": "dc1ef8e5539f500d75b5232dbf22b6ce0a80155c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:71003da626784c7bb5d819ee1badcb8199ebfb41",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix: restore required Solid Vite plugin dependency",
+      "occurred_at": "2026-10-22T19:06:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/71003da626784c7bb5d819ee1badcb8199ebfb41",
+      "metadata": {
+        "sha": "71003da626784c7bb5d819ee1badcb8199ebfb41"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6bef7c412c06fa3e6bcede96ada7420afeada8e2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Default release workflow to current Axiom version",
+      "occurred_at": "2026-10-22T18:58:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6bef7c412c06fa3e6bcede96ada7420afeada8e2",
+      "metadata": {
+        "sha": "6bef7c412c06fa3e6bcede96ada7420afeada8e2"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ea10080594aa3bc22460f8f7255768dc9edee233",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Preserve dependency constraints for Axiom 0.4.11",
+      "occurred_at": "2026-10-22T18:47:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ea10080594aa3bc22460f8f7255768dc9edee233",
+      "metadata": {
+        "sha": "ea10080594aa3bc22460f8f7255768dc9edee233"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bc590e588fe2e4882059342739fe38652474ff4f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Prepare Axiom 0.4.11 runtime data isolation release",
+      "occurred_at": "2026-10-22T18:46:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bc590e588fe2e4882059342739fe38652474ff4f",
+      "metadata": {
+        "sha": "bc590e588fe2e4882059342739fe38652474ff4f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1dadd48b4209a3a3fbfdee14746224639e373fa4",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Log isolated runtime data directories for startup diagnostics",
+      "occurred_at": "2026-10-22T18:39:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1dadd48b4209a3a3fbfdee14746224639e373fa4",
+      "metadata": {
+        "sha": "1dadd48b4209a3a3fbfdee14746224639e373fa4"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:410c4fbca723d66b91bc6eb8cea2bb97ab218ebd",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Cover Windows and Linux runtime data isolation",
+      "occurred_at": "2026-10-22T16:37:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/410c4fbca723d66b91bc6eb8cea2bb97ab218ebd",
+      "metadata": {
+        "sha": "410c4fbca723d66b91bc6eb8cea2bb97ab218ebd"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:938bcf38f97e0e7d4bfb03f9bafe91b5af42e5d1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Isolate Windows runtime data using APPDATA",
+      "occurred_at": "2026-10-22T16:37:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/938bcf38f97e0e7d4bfb03f9bafe91b5af42e5d1",
+      "metadata": {
+        "sha": "938bcf38f97e0e7d4bfb03f9bafe91b5af42e5d1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9085086adfdd88461f8557ff6a0ad293ce0c5335",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Include runtime environment regression tests",
+      "occurred_at": "2026-10-22T16:35:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9085086adfdd88461f8557ff6a0ad293ce0c5335",
+      "metadata": {
+        "sha": "9085086adfdd88461f8557ff6a0ad293ce0c5335"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:970b2c916a2efa3af8bb52ebdb833348074da8f9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Package runtime environment isolation helper and tests",
+      "occurred_at": "2026-10-22T16:35:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/970b2c916a2efa3af8bb52ebdb833348074da8f9",
+      "metadata": {
+        "sha": "970b2c916a2efa3af8bb52ebdb833348074da8f9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:be7e32e4a3e6d0bf7e3ffd0b43a50f2e11ba3799",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Isolate Axiom runtime database directory",
+      "occurred_at": "2026-10-22T16:35:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/be7e32e4a3e6d0bf7e3ffd0b43a50f2e11ba3799",
+      "metadata": {
+        "sha": "be7e32e4a3e6d0bf7e3ffd0b43a50f2e11ba3799"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0c76b4abc1524420fa6beac81e72e36361f46f2c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test isolated runtime data environment",
+      "occurred_at": "2026-10-22T16:35:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0c76b4abc1524420fa6beac81e72e36361f46f2c",
+      "metadata": {
+        "sha": "0c76b4abc1524420fa6beac81e72e36361f46f2c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:53180ead2739337495b74e748e010607f30e4e94",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Isolate bundled runtime database from shared installations",
+      "occurred_at": "2026-10-22T16:35:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/53180ead2739337495b74e748e010607f30e4e94",
+      "metadata": {
+        "sha": "53180ead2739337495b74e748e010607f30e4e94"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:3:2026-10-22T16:23:09Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Using AI tools",
+      "occurred_at": "2026-10-22T16:23:09Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/3",
+      "metadata": {
+        "number": 3,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a04430ad0f57dee9f33226250f7998e20302ba64",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Prepare Axiom 0.4.10 Windows startup fix release",
+      "occurred_at": "2026-10-22T16:17:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a04430ad0f57dee9f33226250f7998e20302ba64",
+      "metadata": {
+        "sha": "a04430ad0f57dee9f33226250f7998e20302ba64"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:76d20b78ab6dc4bd79a8ff4b0637163bd0df9fe1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix Windows runtime launch paths containing spaces",
+      "occurred_at": "2026-10-22T16:08:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/76d20b78ab6dc4bd79a8ff4b0637163bd0df9fe1",
+      "metadata": {
+        "sha": "76d20b78ab6dc4bd79a8ff4b0637163bd0df9fe1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f1e2bd80bfc95fe7e2650c02b431bbe0a8bc9b05",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Publish macOS and Linux packages on version tags",
+      "occurred_at": "2026-10-22T16:04:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f1e2bd80bfc95fe7e2650c02b431bbe0a8bc9b05",
+      "metadata": {
+        "sha": "f1e2bd80bfc95fe7e2650c02b431bbe0a8bc9b05"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:89f53309992cb867a9c6a2bf7d3ccdc396274f61",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix Linux package metadata for standalone releases",
+      "occurred_at": "2026-10-22T16:01:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/89f53309992cb867a9c6a2bf7d3ccdc396274f61",
+      "metadata": {
+        "sha": "89f53309992cb867a9c6a2bf7d3ccdc396274f61"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:25:2026-10-22T15:56:25Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Resolve moral choices into persistent NPC state changes",
+      "occurred_at": "2026-10-22T15:56:25Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/25",
+      "metadata": {
+        "number": 25,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:426799b329100b515242969dbe27b88e59fbbb95",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Resolve moral choices into persistent NPC state changes",
+      "occurred_at": "2026-10-22T15:56:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/426799b329100b515242969dbe27b88e59fbbb95",
+      "metadata": {
+        "sha": "426799b329100b515242969dbe27b88e59fbbb95"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:405a44cb5fc390086ba64c40372183fe25a5293a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Assert final outcome for blocked dependent task",
+      "occurred_at": "2026-10-22T15:56:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/405a44cb5fc390086ba64c40372183fe25a5293a",
+      "metadata": {
+        "sha": "405a44cb5fc390086ba64c40372183fe25a5293a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b513d64cab00a7b11070a0d7657fac312aab2687",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Align desktop package version to 0.4.9",
+      "occurred_at": "2026-10-22T15:52:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b513d64cab00a7b11070a0d7657fac312aab2687",
+      "metadata": {
+        "sha": "b513d64cab00a7b11070a0d7657fac312aab2687"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8066cd14313f503f107cd6bf4fd08eef11369843",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Bump Axiom release version to 0.4.9",
+      "occurred_at": "2026-10-22T15:52:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8066cd14313f503f107cd6bf4fd08eef11369843",
+      "metadata": {
+        "sha": "8066cd14313f503f107cd6bf4fd08eef11369843"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:25daef1318019d47a2ccfd5dd90eb062335f0427",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Assert terminal outcome for blocked queued task",
+      "occurred_at": "2026-10-22T15:52:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/25daef1318019d47a2ccfd5dd90eb062335f0427",
+      "metadata": {
+        "sha": "25daef1318019d47a2ccfd5dd90eb062335f0427"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f8abe9b010603285a7c2a69c71dd800369451817",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Assert terminal task outcome rather than initial queued event",
+      "occurred_at": "2026-10-22T15:47:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f8abe9b010603285a7c2a69c71dd800369451817",
+      "metadata": {
+        "sha": "f8abe9b010603285a7c2a69c71dd800369451817"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:236e6e05920aea3f05ec4730940e1a2d029e2fbb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Skip secret-dependent smoke jobs for Dependabot PRs",
+      "occurred_at": "2026-10-22T15:45:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/236e6e05920aea3f05ec4730940e1a2d029e2fbb",
+      "metadata": {
+        "sha": "236e6e05920aea3f05ec4730940e1a2d029e2fbb"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f1db178ab780be26723f8cc414e5e938ad7705de",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Clear stale MCP diagnostics when live checks fail",
+      "occurred_at": "2026-10-22T15:44:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f1db178ab780be26723f8cc414e5e938ad7705de",
+      "metadata": {
+        "sha": "f1db178ab780be26723f8cc414e5e938ad7705de"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:24:2026-10-22T15:36:55Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic moral option selection",
+      "occurred_at": "2026-10-22T15:36:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/24",
+      "metadata": {
+        "number": 24,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:76916689efd2f4dab0f4c1b55ec918272162a847",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic moral option selection",
+      "occurred_at": "2026-10-22T15:36:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/76916689efd2f4dab0f4c1b55ec918272162a847",
+      "metadata": {
+        "sha": "76916689efd2f4dab0f4c1b55ec918272162a847"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:23:2026-10-22T15:31:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic NPC moral choice evaluation",
+      "occurred_at": "2026-10-22T15:31:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/23",
+      "metadata": {
+        "number": 23,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fa4d1e33236a5aeca45e1d5849fdc65d097f80d3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic NPC moral choice evaluation",
+      "occurred_at": "2026-10-22T15:31:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fa4d1e33236a5aeca45e1d5849fdc65d097f80d3",
+      "metadata": {
+        "sha": "fa4d1e33236a5aeca45e1d5849fdc65d097f80d3"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a04d4a2e17b3686c499f62763ec3b1a665c11647",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Cover MCP worker probe mismatch and failure cases",
+      "occurred_at": "2026-10-22T15:25:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a04d4a2e17b3686c499f62763ec3b1a665c11647",
+      "metadata": {
+        "sha": "a04d4a2e17b3686c499f62763ec3b1a665c11647"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5fdbd11b6e5e75128be66e2d39a9441158f1cc00",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Wire live MCP diagnostics and worker probes into integration panel",
+      "occurred_at": "2026-10-22T15:25:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5fdbd11b6e5e75128be66e2d39a9441158f1cc00",
+      "metadata": {
+        "sha": "5fdbd11b6e5e75128be66e2d39a9441158f1cc00"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:22:2026-10-22T15:15:45Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add persistent NPC interpretation biases",
+      "occurred_at": "2026-10-22T15:15:45Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/22",
+      "metadata": {
+        "number": 22,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3eabf97b701dce0674eb147aa8e3b7d3d9ca8320",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add persistent NPC interpretation biases",
+      "occurred_at": "2026-10-22T15:15:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3eabf97b701dce0674eb147aa8e3b7d3d9ca8320",
+      "metadata": {
+        "sha": "3eabf97b701dce0674eb147aa8e3b7d3d9ca8320"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:1338013851ddb8927c95abe1dc756e9b1ebfed65",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Ensure appearance control exists and extend privacy coverage",
+      "occurred_at": "2026-10-22T14:59:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/1338013851ddb8927c95abe1dc756e9b1ebfed65",
+      "metadata": {
+        "sha": "1338013851ddb8927c95abe1dc756e9b1ebfed65"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:5fb99a204adbf3f43af87df80983489a13564b35",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Finalize privacy value reveal transitions",
+      "occurred_at": "2026-10-22T14:58:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/5fb99a204adbf3f43af87df80983489a13564b35",
+      "metadata": {
+        "sha": "5fb99a204adbf3f43af87df80983489a13564b35"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:809667b43c0ff981cb1f502a36cba7f93127e6db",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Notify UI when the active mineral theme changes",
+      "occurred_at": "2026-10-22T14:58:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/809667b43c0ff981cb1f502a36cba7f93127e6db",
+      "metadata": {
+        "sha": "809667b43c0ff981cb1f502a36cba7f93127e6db"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:199c63eaedb0c21cb7984269f0b661ebe614d367",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Apply privacy masking and reveal motion to rendered financial values",
+      "occurred_at": "2026-10-22T14:58:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/199c63eaedb0c21cb7984269f0b661ebe614d367",
+      "metadata": {
+        "sha": "199c63eaedb0c21cb7984269f0b661ebe614d367"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:755ff6dfb75e0b94d551fed1eb3279ab7b880650",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden responsive editorial ledger layout and interaction styling",
+      "occurred_at": "2026-10-22T14:58:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/755ff6dfb75e0b94d551fed1eb3279ab7b880650",
+      "metadata": {
+        "sha": "755ff6dfb75e0b94d551fed1eb3279ab7b880650"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:bf3f13693af3e393c7fc508ccf2687caaed5accb",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add appearance control and update theme color metadata",
+      "occurred_at": "2026-10-22T14:58:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/bf3f13693af3e393c7fc508ccf2687caaed5accb",
+      "metadata": {
+        "sha": "bf3f13693af3e393c7fc508ccf2687caaed5accb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:1364e20a46e96d07f51e3ee8904cf2adac7c3e68",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Wire theme control, privacy transitions, and ledger ingestion motion",
+      "occurred_at": "2026-10-22T14:58:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/1364e20a46e96d07f51e3ee8904cf2adac7c3e68",
+      "metadata": {
+        "sha": "1364e20a46e96d07f51e3ee8904cf2adac7c3e68"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:8603d6967c870c201221871ad4745b350d66d120",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Replace generated Material palette with fixed light and dark mineral themes",
+      "occurred_at": "2026-10-22T14:49:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/8603d6967c870c201221871ad4745b350d66d120",
+      "metadata": {
+        "sha": "8603d6967c870c201221871ad4745b350d66d120"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:6140b203b1eb0323ab67e694cab73e2859ad36c4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Redesign global styles with editorial mineral ledger system",
+      "occurred_at": "2026-10-22T14:49:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/6140b203b1eb0323ab67e694cab73e2859ad36c4",
+      "metadata": {
+        "sha": "6140b203b1eb0323ab67e694cab73e2859ad36c4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3d354e3a173d0af3f3797cfae73db573edd86d79",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Prevent repeated rumours from inflating corroboration",
+      "occurred_at": "2026-10-22T14:39:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3d354e3a173d0af3f3797cfae73db573edd86d79",
+      "metadata": {
+        "sha": "3d354e3a173d0af3f3797cfae73db573edd86d79"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:21:2026-10-22T14:39:11Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Prevent repeated rumours from inflating corroboration",
+      "occurred_at": "2026-10-22T14:39:11Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/21",
+      "metadata": {
+        "number": 21,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fc507def41a3b10e3db19a40ebc7922d1f8f885e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Retry transient Supabase Edge Function deployment failures (#40)",
+      "occurred_at": "2026-10-22T14:33:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fc507def41a3b10e3db19a40ebc7922d1f8f885e",
+      "metadata": {
+        "sha": "fc507def41a3b10e3db19a40ebc7922d1f8f885e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:20:2026-10-22T14:13:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Let direct observations challenge conflicting beliefs",
+      "occurred_at": "2026-10-22T14:13:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/20",
+      "metadata": {
+        "number": 20,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:83fd47194ca7e07287dc0159fb17c0746bf60d5d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Let direct observations challenge conflicting beliefs",
+      "occurred_at": "2026-10-22T14:13:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/83fd47194ca7e07287dc0159fb17c0746bf60d5d",
+      "metadata": {
+        "sha": "83fd47194ca7e07287dc0159fb17c0746bf60d5d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:cb36aeba912b4d5ad33e073111ce350524b54333",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Mark wallet escrow listings sold on release (#39)",
+      "occurred_at": "2026-10-22T14:13:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/cb36aeba912b4d5ad33e073111ce350524b54333",
+      "metadata": {
+        "sha": "cb36aeba912b4d5ad33e073111ce350524b54333"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:19:2026-10-22T14:01:12Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic long-term belief confidence decay",
+      "occurred_at": "2026-10-22T14:01:12Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/19",
+      "metadata": {
+        "number": 19,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a68a3e80ec3e624b03bb91e01fd9e15961263e1c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic long-term belief confidence decay (#19)",
+      "occurred_at": "2026-10-22T14:01:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a68a3e80ec3e624b03bb91e01fd9e15961263e1c",
+      "metadata": {
+        "sha": "a68a3e80ec3e624b03bb91e01fd9e15961263e1c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:0845539b017a58e290cfe927993f889019882e7d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Point wallet ledger regression at latest escrow migration (#38)",
+      "occurred_at": "2026-10-22T13:45:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/0845539b017a58e290cfe927993f889019882e7d",
+      "metadata": {
+        "sha": "0845539b017a58e290cfe927993f889019882e7d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b5ab3c412c2ed9d227a3983a7853f126317c6a8c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Make wallet ledger SQL assertions whitespace tolerant (#37)",
+      "occurred_at": "2026-10-22T13:28:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b5ab3c412c2ed9d227a3983a7853f126317c6a8c",
+      "metadata": {
+        "sha": "b5ab3c412c2ed9d227a3983a7853f126317c6a8c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:18:2026-10-22T13:27:40Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test conflicting reports about community aid",
+      "occurred_at": "2026-10-22T13:27:40Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ffb126e6acb25d83014abe5a84f762a45b244edd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test conflicting reports about community aid",
+      "occurred_at": "2026-10-22T13:27:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ffb126e6acb25d83014abe5a84f762a45b244edd",
+      "metadata": {
+        "sha": "ffb126e6acb25d83014abe5a84f762a45b244edd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:13e870b4da3faca176e4fd22c3a4a2eff97b138c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix invalid toast options syntax (#36)",
+      "occurred_at": "2026-10-22T13:24:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/13e870b4da3faca176e4fd22c3a4a2eff97b138c",
+      "metadata": {
+        "sha": "13e870b4da3faca176e4fd22c3a4a2eff97b138c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:17:2026-10-22T13:22:18Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Let aid stories improve trust and local reputation",
+      "occurred_at": "2026-10-22T13:22:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/17",
+      "metadata": {
+        "number": 17,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:70c4bc8f9541ec87e9ac2dfff9bba2f337784d55",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Let aid stories improve trust and local reputation",
+      "occurred_at": "2026-10-22T13:22:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/70c4bc8f9541ec87e9ac2dfff9bba2f337784d55",
+      "metadata": {
+        "sha": "70c4bc8f9541ec87e9ac2dfff9bba2f337784d55"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9870af58763f10af6fb6bac8521227cf99c6d241",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Wire wallet and payment regression scripts into platform suite (#34)",
+      "occurred_at": "2026-10-22T13:21:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9870af58763f10af6fb6bac8521227cf99c6d241",
+      "metadata": {
+        "sha": "9870af58763f10af6fb6bac8521227cf99c6d241"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:447461ce627cb80d199599b594eacfcbb88ec987",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Revoke obsolete client wallet funding RPC (#33)",
+      "occurred_at": "2026-10-22T13:20:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/447461ce627cb80d199599b594eacfcbb88ec987",
+      "metadata": {
+        "sha": "447461ce627cb80d199599b594eacfcbb88ec987"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bc51678a4c8b0285418a45c458057750dbf69656",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fail wallet ledger index migration with duplicate diagnostics (#32)",
+      "occurred_at": "2026-10-22T13:18:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bc51678a4c8b0285418a45c458057750dbf69656",
+      "metadata": {
+        "sha": "bc51678a4c8b0285418a45c458057750dbf69656"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:64427aaab87fed709f50473bc840843326590045",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add read-only wallet ledger integrity audit (#31)",
+      "occurred_at": "2026-10-22T13:14:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/64427aaab87fed709f50473bc840843326590045",
+      "metadata": {
+        "sha": "64427aaab87fed709f50473bc840843326590045"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:16:2026-10-22T13:14:44Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist social memories from successful aid",
+      "occurred_at": "2026-10-22T13:14:44Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7492b96efa813240d49da5f53145ebd7a78193ed",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist social memories from successful aid",
+      "occurred_at": "2026-10-22T13:14:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7492b96efa813240d49da5f53145ebd7a78193ed",
+      "metadata": {
+        "sha": "7492b96efa813240d49da5f53145ebd7a78193ed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:0ece6a38e144d041d940db327d09dfaaf0863653",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden initial Mono import deduplication reporting",
+      "occurred_at": "2026-10-22T13:13:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/0ece6a38e144d041d940db327d09dfaaf0863653",
+      "metadata": {
+        "sha": "0ece6a38e144d041d940db327d09dfaaf0863653"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a71e80b5cea0d02d19f84c13ea3f33c9f58bd717",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Report accurate Mono sync insert and update counts",
+      "occurred_at": "2026-10-22T13:13:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a71e80b5cea0d02d19f84c13ea3f33c9f58bd717",
+      "metadata": {
+        "sha": "a71e80b5cea0d02d19f84c13ea3f33c9f58bd717"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b8a5da3e1d99c313c4d34bb5369d4bb6cb847493",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Enforce wallet ledger idempotency (#30)",
+      "occurred_at": "2026-10-22T13:11:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b8a5da3e1d99c313c4d34bb5369d4bb6cb847493",
+      "metadata": {
+        "sha": "b8a5da3e1d99c313c4d34bb5369d4bb6cb847493"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:96833c562a3cc3ddc7329200d4962ad864ab3ecc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Isolate wallet escrow settlement (#29)",
+      "occurred_at": "2026-10-22T13:09:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/96833c562a3cc3ddc7329200d4962ad864ab3ecc",
+      "metadata": {
+        "sha": "96833c562a3cc3ddc7329200d4962ad864ab3ecc"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:870430e7084af1e3f78298550a36f91d556bf70e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden marketplace payment reconciliation (#28)",
+      "occurred_at": "2026-10-22T12:58:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/870430e7084af1e3f78298550a36f91d556bf70e",
+      "metadata": {
+        "sha": "870430e7084af1e3f78298550a36f91d556bf70e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:eb54d8c4f81f3f4b50a69a697d3adad86b8c38ff",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Track Paystack refunds independently (#27)",
+      "occurred_at": "2026-10-22T12:44:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/eb54d8c4f81f3f4b50a69a697d3adad86b8c38ff",
+      "metadata": {
+        "sha": "eb54d8c4f81f3f4b50a69a697d3adad86b8c38ff"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:aebb80a23c0fa1d03eb6d7c8d6a19fc5913cf99e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden Paystack webhook signature and refunds (#26)",
+      "occurred_at": "2026-10-22T12:42:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/aebb80a23c0fa1d03eb6d7c8d6a19fc5913cf99e",
+      "metadata": {
+        "sha": "aebb80a23c0fa1d03eb6d7c8d6a19fc5913cf99e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:15:2026-10-22T12:27:13Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Make automatic community aid reputation-aware",
+      "occurred_at": "2026-10-22T12:27:13Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:40451d9707fbaa5a8bc31a4aea9bf23f515b2001",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Make automatic community aid reputation-aware",
+      "occurred_at": "2026-10-22T12:27:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/40451d9707fbaa5a8bc31a4aea9bf23f515b2001",
+      "metadata": {
+        "sha": "40451d9707fbaa5a8bc31a4aea9bf23f515b2001"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:14:2026-10-22T12:16:35Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use community reputation when allocating scarce housing",
+      "occurred_at": "2026-10-22T12:16:35Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/14",
+      "metadata": {
+        "number": 14,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ce37baece4556049fa037ecc2dcae535de4af369",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use community reputation when allocating scarce housing",
+      "occurred_at": "2026-10-22T12:16:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ce37baece4556049fa037ecc2dcae535de4af369",
+      "metadata": {
+        "sha": "ce37baece4556049fa037ecc2dcae535de4af369"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6f2780c5ef7333afc87351899134c2ada9f0503d",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Create wallet funding intents before checkout (#25)",
+      "occurred_at": "2026-10-22T12:13:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6f2780c5ef7333afc87351899134c2ada9f0503d",
+      "metadata": {
+        "sha": "6f2780c5ef7333afc87351899134c2ada9f0503d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:13:2026-10-22T12:11:32Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use community reputation in deterministic hiring decisions",
+      "occurred_at": "2026-10-22T12:11:32Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/13",
+      "metadata": {
+        "number": 13,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a3787e3ece94d6f667f884ff6362cc9d106c0afc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use community reputation in deterministic hiring decisions",
+      "occurred_at": "2026-10-22T12:11:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a3787e3ece94d6f667f884ff6362cc9d106c0afc",
+      "metadata": {
+        "sha": "a3787e3ece94d6f667f884ff6362cc9d106c0afc"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4729ff22c8cd80a9afcf420d29e9a29017606336",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reject non-pending service wallet credits (#24)",
+      "occurred_at": "2026-10-22T12:09:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4729ff22c8cd80a9afcf420d29e9a29017606336",
+      "metadata": {
+        "sha": "4729ff22c8cd80a9afcf420d29e9a29017606336"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d8299ca0b4dd717d455066f6d33cb4283c8c86f0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Bind wallet credits to immutable verified funding intents (#23)",
+      "occurred_at": "2026-10-22T12:07:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d8299ca0b4dd717d455066f6d33cb4283c8c86f0",
+      "metadata": {
+        "sha": "d8299ca0b4dd717d455066f6d33cb4283c8c86f0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:89dcc33632284c11c2b9cf8743805e1ac23b7741",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add reputation-driven social ripple and cooperation",
+      "occurred_at": "2026-10-22T12:07:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/89dcc33632284c11c2b9cf8743805e1ac23b7741",
+      "metadata": {
+        "sha": "89dcc33632284c11c2b9cf8743805e1ac23b7741"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:12:2026-10-22T12:07:07Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add reputation-driven social ripple and cooperation",
+      "occurred_at": "2026-10-22T12:07:07Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/12",
+      "metadata": {
+        "number": 12,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:023aeeb29d48ee248093b77f28dafb7d7bc0e99f",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "i18n: update Bengali (bn) translation and refine terminology",
+      "occurred_at": "2026-10-22T12:02:34Z",
+      "actor": "siddiquetanvir",
+      "url": "https://github.com/michaelkage/VibeStore/commit/023aeeb29d48ee248093b77f28dafb7d7bc0e99f",
+      "metadata": {
+        "sha": "023aeeb29d48ee248093b77f28dafb7d7bc0e99f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:96ad4a9b9f2b7f1d47723e6254cc5a9edb1c7fe5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Disable legacy client-callable wallet credit RPC (#22)",
+      "occurred_at": "2026-10-22T11:59:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/96ad4a9b9f2b7f1d47723e6254cc5a9edb1c7fe5",
+      "metadata": {
+        "sha": "96ad4a9b9f2b7f1d47723e6254cc5a9edb1c7fe5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:11:2026-10-22T11:52:47Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add reputation-driven social ripple and cooperation",
+      "occurred_at": "2026-10-22T11:52:47Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/11",
+      "metadata": {
+        "number": 11,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:10:2026-10-22T11:52:43Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add reputation-driven social ripple and cooperation",
+      "occurred_at": "2026-10-22T11:52:43Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/10",
+      "metadata": {
+        "number": 10,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:55c6b6b022b112d23b3667097a39f0bfe67716da",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Reject credits for non-pending wallet funding intents (#21)",
+      "occurred_at": "2026-10-22T11:47:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/55c6b6b022b112d23b3667097a39f0bfe67716da",
+      "metadata": {
+        "sha": "55c6b6b022b112d23b3667097a39f0bfe67716da"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:08adc5aa68b81ea9eb38ef87243eae18e3a53fdf",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict legacy wallet and SKU RPC execution (#20)",
+      "occurred_at": "2026-10-22T11:41:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/08adc5aa68b81ea9eb38ef87243eae18e3a53fdf",
+      "metadata": {
+        "sha": "08adc5aa68b81ea9eb38ef87243eae18e3a53fdf"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:86434e776137022a9cc9fab273ffc820c36c8845",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Fix worker runtime event filter",
+      "occurred_at": "2026-10-22T11:40:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/86434e776137022a9cc9fab273ffc820c36c8845",
+      "metadata": {
+        "sha": "86434e776137022a9cc9fab273ffc820c36c8845"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:88eae73762385781a5891031ed66b3f8079eaf54",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "ci: run platform integrity regressions (#19)",
+      "occurred_at": "2026-10-22T11:39:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/88eae73762385781a5891031ed66b3f8079eaf54",
+      "metadata": {
+        "sha": "88eae73762385781a5891031ed66b3f8079eaf54"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1d425aa6cfe6ae8674c972112bd423cc14bf8541",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Assert skipped workers are included in blocked task summary",
+      "occurred_at": "2026-10-22T11:39:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1d425aa6cfe6ae8674c972112bd423cc14bf8541",
+      "metadata": {
+        "sha": "1d425aa6cfe6ae8674c972112bd423cc14bf8541"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c2a951585ae82d8475b9be4e234ee02ec72dedf2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test terminal outcomes for queued tasks after worker failure",
+      "occurred_at": "2026-10-22T11:36:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c2a951585ae82d8475b9be4e234ee02ec72dedf2",
+      "metadata": {
+        "sha": "c2a951585ae82d8475b9be4e234ee02ec72dedf2"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5f2ed88737e8357cb856accc795df897f974c85f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Terminalize queued tasks when a worker batch fails",
+      "occurred_at": "2026-10-22T11:36:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5f2ed88737e8357cb856accc795df897f974c85f",
+      "metadata": {
+        "sha": "5f2ed88737e8357cb856accc795df897f974c85f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:42e49cfd8b634da226f1a00b3fcd13547ba3b340",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict public execution of marketplace escrow RPCs (#18)",
+      "occurred_at": "2026-10-22T11:36:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/42e49cfd8b634da226f1a00b3fcd13547ba3b340",
+      "metadata": {
+        "sha": "42e49cfd8b634da226f1a00b3fcd13547ba3b340"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:55513c6cc77ccc5585d73031484b0adce8248705",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test worker metadata in terminal lifecycle events",
+      "occurred_at": "2026-10-22T11:34:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/55513c6cc77ccc5585d73031484b0adce8248705",
+      "metadata": {
+        "sha": "55513c6cc77ccc5585d73031484b0adce8248705"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:9:2026-10-22T11:33:28Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Give NPCs persistent beliefs and conflicting-account reasoning",
+      "occurred_at": "2026-10-22T11:33:28Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/9",
+      "metadata": {
+        "number": 9,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:40f193d7302139831ee0d852f29135e0b26fedc5",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Give NPCs persistent beliefs and conflicting-account reasoning (#9)",
+      "occurred_at": "2026-10-22T11:33:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/40f193d7302139831ee0d852f29135e0b26fedc5",
+      "metadata": {
+        "sha": "40f193d7302139831ee0d852f29135e0b26fedc5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:819a49b69531d31547cb9ae46bbe4e3ed01e2b99",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Remove upstream branding from runtime diagnostics",
+      "occurred_at": "2026-10-22T11:33:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/819a49b69531d31547cb9ae46bbe4e3ed01e2b99",
+      "metadata": {
+        "sha": "819a49b69531d31547cb9ae46bbe4e3ed01e2b99"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fd9b811420d0dab87d0e34115a617ae614ddf81f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Cover repeated terminal worker updates",
+      "occurred_at": "2026-10-22T11:32:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fd9b811420d0dab87d0e34115a617ae614ddf81f",
+      "metadata": {
+        "sha": "fd9b811420d0dab87d0e34115a617ae614ddf81f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:239d20e12366383516f8421991ec5ac639741bd2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Preserve terminal worker outcomes on same-status updates",
+      "occurred_at": "2026-10-22T11:32:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/239d20e12366383516f8421991ec5ac639741bd2",
+      "metadata": {
+        "sha": "239d20e12366383516f8421991ec5ac639741bd2"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:58f3682c52e7fb11b165c6e479d526dfa052e463",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Apply the global APK filter when the app filter is blank (#2979)",
+      "occurred_at": "2026-10-22T11:22:45Z",
+      "actor": "hdcode.dev",
+      "url": "https://github.com/michaelkage/VibeStore/commit/58f3682c52e7fb11b165c6e479d526dfa052e463",
+      "metadata": {
+        "sha": "58f3682c52e7fb11b165c6e479d526dfa052e463"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 5,
+    "failures": []
+  }
+}
