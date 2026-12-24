@@ -1,11 +1,11 @@
-import { activityApi, activityPaginate, getFile, getTree, putFile } from "./lib/github.mjs";
+import { activityApi, activityPaginate, activityPaginateRecent, getFile, getTree, putFile } from "./lib/github.mjs";
 import { getConfig } from "./lib/config.mjs";
 import { normalizeActivity, preserveFailedRepositoryEvents } from "./lib/schema.mjs";
 import { getNigeriaDayWindow } from "./lib/date.mjs";
 import { collectRepositoryActivity, discoverRepositories, parseRepositoryList, renderActivityBlock } from "./lib/activity.mjs";
 
 const config = getConfig();
-const api = Object.assign((path, options) => activityApi(path, options), { paginate: activityPaginate });
+const api = Object.assign((path, options) => activityApi(path, options), { paginate: activityPaginate, paginateRecent: activityPaginateRecent });
 const repository = process.env.GITHUB_REPOSITORY;
 if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) {
   throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
