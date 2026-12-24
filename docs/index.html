@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Daily-Log — a live, automated view of recent GitHub commits, pull requests, issues, releases and engineering activity.">
-<title>Daily-Log — GitHub activity</title>
+<meta name="description" content="A clear, automatically updated overview of engineering activity across Michael Kage's public GitHub projects.">
+<title>Daily-Log — Engineering activity, made clear</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
@@ -13,15 +13,84 @@
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
-<header><div class="shell head"><div class="brand">MK / <span>Daily-Log</span></div><nav aria-label="Main navigation"><a href="#activity" aria-current="page">Activity</a><a href="#commits">Commits</a><a href="./repositories.html">Repositories</a><a href="./analytics.html">Analytics</a><a href="#pull-requests">Pull requests</a><a href="./how-it-works.html">How it works ↗</a><a href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Repository ↗</a></nav></div></header>
+<header><div class="shell head">
+  <a class="brand" href="./index.html" aria-label="Daily-Log home">MK / <span>Daily-Log</span></a>
+  <nav aria-label="Main navigation">
+    <a href="./index.html" aria-current="page">Overview</a>
+    <a href="./repositories.html">Projects</a>
+    <a href="./analytics.html">Trends</a>
+    <a href="./how-it-works.html">How it works</a>
+    <a href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Source ↗</a>
+  </nav>
+</div></header>
 <main class="shell" id="main-content" tabindex="-1">
-<div class="topline"><span><strong><i style="color:var(--green)">●</i> Published activity snapshot</strong> · public repositories</span><span id="updated">Connecting to GitHub…</span></div>
-<section class="hero"><div><div class="eyebrow">Engineering journal / activity overview</div><h1>What’s moving<span>.</span></h1><p>The latest commits, pull requests, issues, releases and recorded engineering activity across Michael’s public GitHub work. A generated activity snapshot, refreshed automatically by GitHub Actions.</p></div><div class="hero-side"><span class="eyebrow">Activity owner</span><b><a href="https://github.com/michaelkage" target="_blank" rel="noopener noreferrer">@michaelkage</a></b><span id="sync-state">Loading recent events…</span></div></section>
-<section class="stats" aria-label="Activity totals"><div class="stat"><small>Commits shown</small><strong id="commit-count">—</strong></div><div class="stat"><small>Pull requests shown</small><strong id="pr-count">—</strong></div><div class="stat"><small>Issues shown</small><strong id="issue-count">—</strong></div><div class="stat"><small>Repositories in feed</small><strong id="repo-count">—</strong></div></section>
-<section class="section" id="commits"><div class="section-head"><div><div class="eyebrow">01 / Source history</div><h2>Latest commits</h2></div><p>Most recent commits authored by @michaelkage.</p></div><div class="panel"><div class="panel-head"><b>Commit stream</b><small>Generated snapshot · newest first</small></div><ul class="items" id="commits-list"><li class="loading">Fetching recent commits…</li></ul></div></section>
-<section class="section" id="pull-requests"><div class="section-head"><div><div class="eyebrow">02 / Collaboration</div><h2>Pull requests & issues</h2></div><p>Recent work opened or updated by @michaelkage.</p></div><div class="grid"><div class="panel"><div class="panel-head"><b>Pull requests</b><small>Latest 8</small></div><ul class="items" id="prs-list"><li class="loading">Fetching pull requests…</li></ul></div><div class="panel"><div class="panel-head"><b>Issues</b><small>Latest 8</small></div><ul class="items" id="issues-list"><li class="loading">Fetching issues…</li></ul></div><div class="panel"><div class="panel-head"><b>Releases</b><small>Latest 8 across repositories</small></div><ul class="items" id="releases-list"><li class="loading">Fetching releases…</li></ul></div></div></section>
-<section class="section" id="explore"><div class="section-head"><div><div class="eyebrow">04 / Activity discovery</div><h2>Explore activity</h2></div><p>Search and filter the published activity history.</p></div><div class="filters"><label>Search activity<input id="activity-search" type="search" placeholder="Search titles or repositories" autocomplete="off"></label><label>Event type<select id="activity-type"><option value="all">All activity</option><option value="commit">Commits</option><option value="pull_request">Pull requests</option><option value="issue">Issues</option><option value="release">Releases</option></select></label><label>Repository<select id="activity-repository"><option value="all">All repositories</option></select></label></div><ol class="timeline" id="activity-timeline" aria-live="polite"><li class="loading">Loading activity history…</li></ol><div class="timeline-actions"><button class="refresh" id="load-more" type="button" hidden>Load more activity</button><span id="timeline-count" class="meta"></span></div></section>\n<section class="section" id="activity"><div class="section-head"><div><div class="eyebrow">03 / Daily capture</div><h2>Activity log</h2></div><p>Cross-repository activity captured by the Daily-Log automation.</p></div><div class="topline" style="margin-bottom:12px"><span id="activity-date">Loading daily feed…</span><a id="activity-source" href="https://github.com/michaelkage/Daily-Log" target="_blank" rel="noopener noreferrer">Open source log ↗</a></div><div class="activity" id="activity-feed"><div class="loading">Loading the latest daily activity…</div></div></section>
-<footer class="footer"><span>DAILY-LOG / AUTOMATED ENGINEERING JOURNAL</span><span><a href="./how-it-works.html">How this works</a> · <a href="https://github.com/michaelkage/Daily-Log/actions" target="_blank" rel="noopener noreferrer">Workflow runs</a> · Updated from GitHub’s public API</span></footer>
+  <div class="status-line"><span><i class="status-dot" aria-hidden="true"></i><strong id="health-label">Loading activity status</strong><span class="status-explain"> · automatically collected from public GitHub activity</span></span><span id="updated">Checking latest snapshot…</span></div>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">A live engineering journal</div>
+      <h1>Work in progress<span>.</span></h1>
+      <p>One clear view of what’s happening across Michael’s public projects: what changed recently, which projects are active, and how activity is shifting over time.</p>
+      <div class="hero-links"><a class="primary-link" href="./repositories.html">Explore projects <span aria-hidden="true">→</span></a><a href="./analytics.html">See portfolio trends</a></div>
+    </div>
+    <aside class="hero-note">
+      <span class="eyebrow">What you’re looking at</span>
+      <strong>Real GitHub activity.<br>Automatically organised.</strong>
+      <p>Daily-Log collects public commits, pull requests, issues and releases. It groups the raw events into a readable project overview.</p>
+      <a href="./how-it-works.html">How the collection works ↗</a>
+    </aside>
+  </section>
+
+  <section class="overview-section" aria-labelledby="overview-title">
+    <div class="section-heading">
+      <div><span class="eyebrow">The big picture</span><h2 id="overview-title">Activity at a glance</h2></div>
+      <span class="range-label" id="window-label">Last 90 days</span>
+    </div>
+    <div class="overview-grid" aria-live="polite">
+      <article class="overview-card overview-total"><span class="card-label">Recorded activity</span><strong id="total-count">—</strong><span class="card-note">Events collected across all projects</span></article>
+      <article class="overview-card"><span class="card-label">Commits</span><strong id="commit-count">—</strong><span class="card-note">Code and documentation changes</span></article>
+      <article class="overview-card"><span class="card-label">Pull requests</span><strong id="pr-count">—</strong><span class="card-note">Proposed or updated changes</span></article>
+      <article class="overview-card"><span class="card-label">Projects with activity</span><strong id="repo-count">—</strong><span class="card-note">Repositories represented in this period</span></article>
+    </div>
+    <p class="plain-note">These are counts of GitHub events, not estimates of time spent, code quality or project progress.</p>
+  </section>
+
+  <section class="content-section" aria-labelledby="recent-title">
+    <div class="section-heading">
+      <div><span class="eyebrow">Recently recorded</span><h2 id="recent-title">What changed</h2><p class="section-description">The latest updates across the portfolio, newest first.</p></div>
+      <a class="text-link" href="#all-activity">Browse all activity ↓</a>
+    </div>
+    <ol class="activity-list" id="recent-activity" aria-live="polite"><li class="loading">Loading the latest updates…</li></ol>
+  </section>
+
+  <section class="content-section" aria-labelledby="projects-title">
+    <div class="section-heading">
+      <div><span class="eyebrow">Across the portfolio</span><h2 id="projects-title">Projects in motion</h2><p class="section-description">Projects with the most recorded activity in this period.</p></div>
+      <a class="text-link" href="./repositories.html">All projects →</a>
+    </div>
+    <div class="project-list" id="project-highlights"><div class="loading">Loading project activity…</div></div>
+  </section>
+
+  <section class="content-section" id="all-activity" aria-labelledby="all-activity-title">
+    <details class="explorer">
+      <summary><span><span class="eyebrow">Go deeper</span><strong id="all-activity-title">Search the activity history</strong><small>Filter recorded events by keyword, type or project.</small></span><span class="details-toggle" aria-hidden="true">＋</span></summary>
+      <div class="explorer-body">
+        <div class="filters">
+          <label>Search<input id="activity-search" type="search" placeholder="A project or change…" autocomplete="off"></label>
+          <label>Activity type<select id="activity-type"><option value="all">All types</option><option value="commit">Commits</option><option value="pull_request">Pull requests</option><option value="issue">Issues</option><option value="release">Releases</option></select></label>
+          <label>Project<select id="activity-repository"><option value="all">All projects</option></select></label>
+        </div>
+        <ol class="timeline" id="activity-timeline" aria-live="polite"><li class="loading">Preparing activity history…</li></ol>
+        <div class="timeline-actions"><button class="refresh" id="load-more" type="button" hidden>Load more</button><span id="timeline-count" class="meta"></span></div>
+      </div>
+    </details>
+  </section>
+
+  <section class="content-section about-strip">
+    <div><span class="eyebrow">A note on the numbers</span><h2>Activity is a signal, not the whole story.</h2></div>
+    <p>A busy repository isn’t automatically a better one, and a quiet week doesn’t mean a project is abandoned. Trends show where recorded work is happening; project pages and GitHub contain the context behind it.</p>
+    <a href="./analytics.html">Understand the trends →</a>
+  </section>
+  <footer class="footer"><span>DAILY-LOG <span class="footer-muted">/ AN AUTOMATED ENGINEERING JOURNAL</span></span><span><a href="./how-it-works.html">How it works</a> · <a href="https://github.com/michaelkage/Daily-Log/actions" target="_blank" rel="noopener noreferrer">Automation status</a> · <a href="https://github.com/michaelkage" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></span></footer>
 </main>
 <script src="./assets/dashboard.js" defer></script>
 </body></html>
