@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:19:25.291Z",
+  "generated_at": "2026-12-24T19:20:36.349Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10087,
-    "commit": 9672,
+    "total": 10090,
+    "commit": 9675,
     "pull_request": 413,
     "issue": 0,
     "release": 2
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 217
+      "count": 220
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -102,6 +102,45 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:6b812821c215b60715f38b94e182885e408aa705",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: format verified activity actor names",
+      "occurred_at": "2026-12-24T19:20:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6b812821c215b60715f38b94e182885e408aa705",
+      "metadata": {
+        "sha": "6b812821c215b60715f38b94e182885e408aa705"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ebd9b40834593e644270871eb644a7bb7a0fdd01",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: assert bounded issue event pagination wiring",
+      "occurred_at": "2026-12-24T19:19:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ebd9b40834593e644270871eb644a7bb7a0fdd01",
+      "metadata": {
+        "sha": "ebd9b40834593e644270871eb644a7bb7a0fdd01"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:43fe7c902d2f6289e4a2b2257619b32652ed9cec",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: capitalize GitHub event action labels",
+      "occurred_at": "2026-12-24T19:19:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/43fe7c902d2f6289e4a2b2257619b32652ed9cec",
+      "metadata": {
+        "sha": "43fe7c902d2f6289e4a2b2257619b32652ed9cec"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:0193775846685d2e942ad19e2fdae354b093adac",
       "type": "commit",
@@ -360,7 +399,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/146",
       "metadata": {
         "number": 146,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -582,7 +621,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/79",
       "metadata": {
         "number": 79,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -596,7 +635,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/81",
       "metadata": {
         "number": 81,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -636,7 +675,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/93",
       "metadata": {
         "number": 93,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -663,7 +702,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/100",
       "metadata": {
         "number": 100,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -677,7 +716,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/102",
       "metadata": {
         "number": 102,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -704,7 +743,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/131",
       "metadata": {
         "number": 131,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -718,7 +757,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/128",
       "metadata": {
         "number": 128,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -732,7 +771,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/126",
       "metadata": {
         "number": 126,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -746,7 +785,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/125",
       "metadata": {
         "number": 125,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -773,7 +812,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/125",
       "metadata": {
         "number": 125,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -787,7 +826,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/124",
       "metadata": {
         "number": 124,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -814,7 +853,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/124",
       "metadata": {
         "number": 124,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -828,7 +867,7 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
-        "action": "renamed"
+        "action": "Renamed"
       }
     },
     {
@@ -842,7 +881,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/123",
       "metadata": {
         "number": 123,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -869,7 +908,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/130",
       "metadata": {
         "number": 130,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -883,7 +922,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/129",
       "metadata": {
         "number": 129,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -897,7 +936,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/127",
       "metadata": {
         "number": 127,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -911,7 +950,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/122",
       "metadata": {
         "number": 122,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -938,7 +977,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/121",
       "metadata": {
         "number": 121,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -965,7 +1004,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/121",
       "metadata": {
         "number": 121,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -979,7 +1018,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/120",
       "metadata": {
         "number": 120,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -1006,7 +1045,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/120",
       "metadata": {
         "number": 120,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -1020,7 +1059,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/119",
       "metadata": {
         "number": 119,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -1047,7 +1086,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/119",
       "metadata": {
         "number": 119,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -1061,7 +1100,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/118",
       "metadata": {
         "number": 118,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -1088,7 +1127,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/117",
       "metadata": {
         "number": 117,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -1115,7 +1154,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/116",
       "metadata": {
         "number": 116,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -1142,7 +1181,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/115",
       "metadata": {
         "number": 115,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -1169,7 +1208,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/114",
       "metadata": {
         "number": 114,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -1196,7 +1235,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/113",
       "metadata": {
         "number": 113,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -1223,7 +1262,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/112",
       "metadata": {
         "number": 112,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -1250,7 +1289,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/111",
       "metadata": {
         "number": 111,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -1277,7 +1316,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/111",
       "metadata": {
         "number": 111,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -1291,7 +1330,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/147",
       "metadata": {
         "number": 147,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -1318,7 +1357,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/144",
       "metadata": {
         "number": 144,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -1332,7 +1371,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/144",
       "metadata": {
         "number": 144,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -1346,7 +1385,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/118",
       "metadata": {
         "number": 118,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -1360,7 +1399,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/118",
       "metadata": {
         "number": 118,
-        "action": "base ref changed"
+        "action": "Base Ref Changed"
       }
     },
     {
@@ -1387,7 +1426,7 @@
       "url": "https://github.com/michaelkage/campus-plug67/pull/133",
       "metadata": {
         "number": 133,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -1414,7 +1453,7 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
-        "action": "renamed"
+        "action": "Renamed"
       }
     },
     {
@@ -1545,7 +1584,7 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
-        "action": "renamed"
+        "action": "Renamed"
       }
     },
     {
@@ -1598,7 +1637,7 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
-        "action": "renamed"
+        "action": "Renamed"
       }
     },
     {
@@ -1612,7 +1651,7 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
-        "action": "renamed"
+        "action": "Renamed"
       }
     },
     {
@@ -1821,7 +1860,7 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
-        "action": "renamed"
+        "action": "Renamed"
       }
     },
     {
@@ -2108,7 +2147,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/7",
       "metadata": {
         "number": 7,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2122,7 +2161,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/9",
       "metadata": {
         "number": 9,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2136,7 +2175,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/11",
       "metadata": {
         "number": 11,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2150,7 +2189,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/12",
       "metadata": {
         "number": 12,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2164,7 +2203,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/13",
       "metadata": {
         "number": 13,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2178,7 +2217,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/14",
       "metadata": {
         "number": 14,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2192,7 +2231,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/15",
       "metadata": {
         "number": 15,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2206,7 +2245,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/16",
       "metadata": {
         "number": 16,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2220,7 +2259,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/17",
       "metadata": {
         "number": 17,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2234,7 +2273,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/18",
       "metadata": {
         "number": 18,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2248,7 +2287,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/19",
       "metadata": {
         "number": 19,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2262,7 +2301,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/20",
       "metadata": {
         "number": 20,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2276,7 +2315,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/21",
       "metadata": {
         "number": 21,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2290,7 +2329,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/22",
       "metadata": {
         "number": 22,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2304,7 +2343,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/23",
       "metadata": {
         "number": 23,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2318,7 +2357,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/24",
       "metadata": {
         "number": 24,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2332,7 +2371,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/25",
       "metadata": {
         "number": 25,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2346,7 +2385,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/26",
       "metadata": {
         "number": 26,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2360,7 +2399,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/27",
       "metadata": {
         "number": 27,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2374,7 +2413,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/28",
       "metadata": {
         "number": 28,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2388,7 +2427,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/30",
       "metadata": {
         "number": 30,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2402,7 +2441,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/29",
       "metadata": {
         "number": 29,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2416,7 +2455,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/32",
       "metadata": {
         "number": 32,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2430,7 +2469,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/31",
       "metadata": {
         "number": 31,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2444,7 +2483,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "head ref deleted"
+        "action": "Head Ref Deleted"
       }
     },
     {
@@ -2822,7 +2861,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/31",
       "metadata": {
         "number": 31,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -2862,7 +2901,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -2876,7 +2915,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "ready for review"
+        "action": "Ready For Review"
       }
     },
     {
@@ -3111,7 +3150,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3125,7 +3164,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3269,7 +3308,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3491,7 +3530,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3505,7 +3544,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3519,7 +3558,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3585,7 +3624,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3599,7 +3638,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3613,7 +3652,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3627,7 +3666,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3641,7 +3680,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3655,7 +3694,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3669,7 +3708,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/36",
       "metadata": {
         "number": 36,
-        "action": "reopened"
+        "action": "Reopened"
       }
     },
     {
@@ -3696,7 +3735,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/35",
       "metadata": {
         "number": 35,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -3723,7 +3762,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/34",
       "metadata": {
         "number": 34,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -3750,7 +3789,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/8",
       "metadata": {
         "number": 8,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -3764,7 +3803,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/2",
       "metadata": {
         "number": 2,
-        "action": "closed"
+        "action": "Closed"
       }
     },
     {
@@ -3778,7 +3817,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/10",
       "metadata": {
         "number": 10,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -3805,7 +3844,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/33",
       "metadata": {
         "number": 33,
-        "action": "merged"
+        "action": "Merged"
       }
     },
     {
@@ -3832,7 +3871,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/33",
       "metadata": {
         "number": 33,
-        "action": "ready for review"
+        "action": "Ready For Review"
       }
     },
     {
@@ -3846,7 +3885,7 @@
       "url": "https://github.com/michaelkage/OmniPocket/pull/33",
       "metadata": {
         "number": 33,
-        "action": "renamed"
+        "action": "Renamed"
       }
     },
     {
@@ -6667,52 +6706,12 @@
       "metadata": {
         "sha": "4845fd3ee30dc20999af98fd27465aea4a94349f"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:b6ecb176e93bfe625e32c99541fc69140ece4f5d",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "refactor(data): add singleton query client",
-      "occurred_at": "2026-12-23T12:53:29Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/b6ecb176e93bfe625e32c99541fc69140ece4f5d",
-      "metadata": {
-        "sha": "b6ecb176e93bfe625e32c99541fc69140ece4f5d"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:c5588151fd471d73b04898f2c84de97c6f8ca1c3",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "refactor(data): use shared query runtime in app shell",
-      "occurred_at": "2026-12-23T12:53:26Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/c5588151fd471d73b04898f2c84de97c6f8ca1c3",
-      "metadata": {
-        "sha": "c5588151fd471d73b04898f2c84de97c6f8ca1c3"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:104:2026-12-23T12:53:03Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(domain): establish shared domain contracts",
-      "occurred_at": "2026-12-23T12:53:03Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/104",
-      "metadata": {
-        "number": 104,
-        "action": "Merged"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:19:16.353Z",
+    "latest_snapshot_at": "2026-12-24T19:20:28.272Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
