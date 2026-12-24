@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:33:23.785Z",
+  "generated_at": "2026-12-24T14:38:24.239Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
@@ -8,253 +8,700 @@
     "to": "2026-12-24"
   },
   "data_quality": {
-    "status": "degraded",
+    "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T14:33:15.861Z",
+    "latest_snapshot_at": "2026-12-24T14:38:15.419Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
-    "available_days": 7,
-    "coverage_percent": 8,
-    "missing_dates": [
-      "2026-09-26",
-      "2026-09-27",
-      "2026-09-28",
-      "2026-09-29",
-      "2026-09-30",
-      "2026-10-01",
-      "2026-10-02",
-      "2026-10-03",
-      "2026-10-04",
-      "2026-10-05",
-      "2026-10-06",
-      "2026-10-07",
-      "2026-10-08",
-      "2026-10-09",
-      "2026-10-10",
-      "2026-10-11",
-      "2026-10-12",
-      "2026-10-13",
-      "2026-10-14",
-      "2026-10-15",
-      "2026-10-16",
-      "2026-10-17",
-      "2026-10-18",
-      "2026-10-19",
-      "2026-10-20",
-      "2026-10-21",
-      "2026-10-22",
-      "2026-10-23",
-      "2026-10-24",
-      "2026-10-25",
-      "2026-10-26",
-      "2026-10-27",
-      "2026-10-28",
-      "2026-10-29",
-      "2026-10-30",
-      "2026-10-31",
-      "2026-11-01",
-      "2026-11-02",
-      "2026-11-03",
-      "2026-11-04",
-      "2026-11-05",
-      "2026-11-06",
-      "2026-11-07",
-      "2026-11-08",
-      "2026-11-09",
-      "2026-11-10",
-      "2026-11-11",
-      "2026-11-12",
-      "2026-11-13",
-      "2026-11-14",
-      "2026-11-15",
-      "2026-11-16",
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
-      "2026-11-27",
-      "2026-11-28",
-      "2026-11-29",
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-18"
-    ],
+    "available_days": 90,
+    "coverage_percent": 100,
+    "missing_dates": [],
     "partial_dates": [],
     "failed_repository_scans": 0
   },
   "by_type": {
-    "commit": 89,
-    "pull_request": 51,
+    "commit": 9564,
+    "pull_request": 351,
     "issue": 0,
-    "release": 0
+    "release": 2
   },
   "by_repository": [
     {
-      "repository": "michaelkage/Daily-Log",
-      "count": 38
-    },
-    {
-      "repository": "michaelkage/OmniPocket",
-      "count": 38
-    },
-    {
-      "repository": "michaelkage/campus-plug67",
-      "count": 34
-    },
-    {
-      "repository": "michaelkage/NETWATCH",
-      "count": 24
-    },
-    {
       "repository": "michaelkage/Axiom",
-      "count": 2
-    },
-    {
-      "repository": "michaelkage/ForgeOS",
-      "count": 1
+      "count": 2085
     },
     {
       "repository": "michaelkage/Life-Itself",
-      "count": 1
-    },
-    {
-      "repository": "michaelkage/OmniLauncher",
-      "count": 1
+      "count": 2060
     },
     {
       "repository": "michaelkage/OmniRoute",
+      "count": 1666
+    },
+    {
+      "repository": "michaelkage/DimdianChatbot",
+      "count": 1401
+    },
+    {
+      "repository": "michaelkage/campus-plug67",
+      "count": 702
+    },
+    {
+      "repository": "michaelkage/VibeStore",
+      "count": 617
+    },
+    {
+      "repository": "michaelkage/OmniPocket",
+      "count": 495
+    },
+    {
+      "repository": "michaelkage/ForgeOS",
+      "count": 254
+    },
+    {
+      "repository": "michaelkage/DropKeep",
+      "count": 187
+    },
+    {
+      "repository": "michaelkage/Daily-Log",
+      "count": 170
+    },
+    {
+      "repository": "michaelkage/michaelkage.github.io",
+      "count": 86
+    },
+    {
+      "repository": "michaelkage/NETWATCH",
+      "count": 58
+    },
+    {
+      "repository": "michaelkage/DadPay",
+      "count": 33
+    },
+    {
+      "repository": "michaelkage/Vanguard",
+      "count": 32
+    },
+    {
+      "repository": "michaelkage/Ai-Gateway",
+      "count": 26
+    },
+    {
+      "repository": "michaelkage/Terranova",
+      "count": 16
+    },
+    {
+      "repository": "michaelkage/autonomous-media-network",
+      "count": 14
+    },
+    {
+      "repository": "michaelkage/unilag-watcher",
+      "count": 8
+    },
+    {
+      "repository": "michaelkage/The-Vault",
+      "count": 4
+    },
+    {
+      "repository": "michaelkage/OmniLauncher",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/michaelkage",
       "count": 1
     }
   ],
   "by_day": [
     {
+      "date": "2026-09-26",
+      "count": 116
+    },
+    {
+      "date": "2026-09-27",
+      "count": 33
+    },
+    {
+      "date": "2026-09-28",
+      "count": 68
+    },
+    {
+      "date": "2026-09-29",
+      "count": 242
+    },
+    {
+      "date": "2026-09-30",
+      "count": 15
+    },
+    {
+      "date": "2026-10-01",
+      "count": 29
+    },
+    {
+      "date": "2026-10-02",
+      "count": 80
+    },
+    {
+      "date": "2026-10-03",
+      "count": 12
+    },
+    {
+      "date": "2026-10-04",
+      "count": 8
+    },
+    {
+      "date": "2026-10-05",
+      "count": 73
+    },
+    {
+      "date": "2026-10-06",
+      "count": 174
+    },
+    {
+      "date": "2026-10-07",
+      "count": 65
+    },
+    {
+      "date": "2026-10-08",
+      "count": 197
+    },
+    {
+      "date": "2026-10-09",
+      "count": 74
+    },
+    {
+      "date": "2026-10-10",
+      "count": 153
+    },
+    {
+      "date": "2026-10-11",
+      "count": 22
+    },
+    {
+      "date": "2026-10-13",
+      "count": 165
+    },
+    {
+      "date": "2026-10-14",
+      "count": 218
+    },
+    {
+      "date": "2026-10-15",
+      "count": 229
+    },
+    {
+      "date": "2026-10-16",
+      "count": 387
+    },
+    {
+      "date": "2026-10-17",
+      "count": 136
+    },
+    {
+      "date": "2026-10-18",
+      "count": 212
+    },
+    {
+      "date": "2026-10-19",
+      "count": 68
+    },
+    {
+      "date": "2026-10-20",
+      "count": 63
+    },
+    {
+      "date": "2026-10-21",
+      "count": 27
+    },
+    {
+      "date": "2026-10-22",
+      "count": 197
+    },
+    {
+      "date": "2026-10-23",
+      "count": 30
+    },
+    {
+      "date": "2026-10-24",
+      "count": 46
+    },
+    {
+      "date": "2026-10-25",
+      "count": 5
+    },
+    {
+      "date": "2026-10-26",
+      "count": 83
+    },
+    {
+      "date": "2026-10-27",
+      "count": 132
+    },
+    {
+      "date": "2026-10-28",
+      "count": 94
+    },
+    {
+      "date": "2026-10-29",
+      "count": 210
+    },
+    {
+      "date": "2026-10-31",
+      "count": 111
+    },
+    {
+      "date": "2026-11-01",
+      "count": 14
+    },
+    {
+      "date": "2026-11-02",
+      "count": 92
+    },
+    {
+      "date": "2026-11-03",
+      "count": 372
+    },
+    {
+      "date": "2026-11-04",
+      "count": 1
+    },
+    {
+      "date": "2026-11-09",
+      "count": 316
+    },
+    {
+      "date": "2026-11-10",
+      "count": 885
+    },
+    {
+      "date": "2026-11-11",
+      "count": 611
+    },
+    {
+      "date": "2026-11-12",
+      "count": 493
+    },
+    {
+      "date": "2026-11-13",
+      "count": 2
+    },
+    {
+      "date": "2026-11-14",
+      "count": 8
+    },
+    {
+      "date": "2026-11-15",
+      "count": 1
+    },
+    {
+      "date": "2026-11-17",
+      "count": 467
+    },
+    {
+      "date": "2026-11-18",
+      "count": 11
+    },
+    {
+      "date": "2026-11-19",
+      "count": 33
+    },
+    {
+      "date": "2026-11-20",
+      "count": 68
+    },
+    {
+      "date": "2026-11-21",
+      "count": 334
+    },
+    {
+      "date": "2026-11-22",
+      "count": 195
+    },
+    {
+      "date": "2026-11-23",
+      "count": 636
+    },
+    {
+      "date": "2026-11-24",
+      "count": 823
+    },
+    {
+      "date": "2026-11-26",
+      "count": 36
+    },
+    {
+      "date": "2026-12-02",
+      "count": 10
+    },
+    {
+      "date": "2026-12-03",
+      "count": 5
+    },
+    {
+      "date": "2026-12-04",
+      "count": 74
+    },
+    {
+      "date": "2026-12-05",
+      "count": 37
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2
+    },
+    {
+      "date": "2026-12-11",
+      "count": 10
+    },
+    {
+      "date": "2026-12-12",
+      "count": 64
+    },
+    {
+      "date": "2026-12-13",
+      "count": 3
+    },
+    {
       "date": "2026-12-16",
-      "count": 7
+      "count": 14
     },
     {
       "date": "2026-12-17",
-      "count": 24
+      "count": 81
+    },
+    {
+      "date": "2026-12-18",
+      "count": 15
+    },
+    {
+      "date": "2026-12-21",
+      "count": 65
+    },
+    {
+      "date": "2026-12-22",
+      "count": 30
+    },
+    {
+      "date": "2026-12-23",
+      "count": 224
     },
     {
       "date": "2026-12-24",
-      "count": 109
+      "count": 111
     }
   ],
   "by_weekday": [
     {
+      "weekday": "Monday",
+      "count": 1401
+    },
+    {
+      "weekday": "Tuesday",
+      "count": 3353
+    },
+    {
       "weekday": "Wednesday",
-      "count": 7
+      "count": 1290
     },
     {
       "weekday": "Thursday",
-      "count": 133
+      "count": 1621
+    },
+    {
+      "weekday": "Friday",
+      "count": 740
+    },
+    {
+      "weekday": "Saturday",
+      "count": 1017
+    },
+    {
+      "weekday": "Sunday",
+      "count": 495
     }
   ],
   "by_hour": [
     {
+      "hour": 0,
+      "count": 81
+    },
+    {
+      "hour": 1,
+      "count": 123
+    },
+    {
+      "hour": 2,
+      "count": 45
+    },
+    {
+      "hour": 3,
+      "count": 178
+    },
+    {
+      "hour": 4,
+      "count": 83
+    },
+    {
+      "hour": 5,
+      "count": 130
+    },
+    {
+      "hour": 6,
+      "count": 78
+    },
+    {
+      "hour": 7,
+      "count": 108
+    },
+    {
       "hour": 8,
-      "count": 4
+      "count": 158
     },
     {
       "hour": 9,
-      "count": 20
+      "count": 460
+    },
+    {
+      "hour": 10,
+      "count": 394
+    },
+    {
+      "hour": 11,
+      "count": 405
     },
     {
       "hour": 12,
-      "count": 1
+      "count": 500
     },
     {
       "hour": 13,
-      "count": 10
+      "count": 605
     },
     {
       "hour": 14,
-      "count": 32
+      "count": 725
     },
     {
       "hour": 15,
-      "count": 67
+      "count": 875
+    },
+    {
+      "hour": 16,
+      "count": 1120
+    },
+    {
+      "hour": 17,
+      "count": 979
+    },
+    {
+      "hour": 18,
+      "count": 720
+    },
+    {
+      "hour": 19,
+      "count": 348
     },
     {
       "hour": 20,
-      "count": 3
+      "count": 562
     },
     {
       "hour": 21,
-      "count": 3
+      "count": 743
+    },
+    {
+      "hour": 22,
+      "count": 359
+    },
+    {
+      "hour": 23,
+      "count": 138
     }
   ],
   "by_repository_type": [
     {
-      "repository": "michaelkage/Daily-Log",
-      "type": "commit",
-      "count": 38
-    },
-    {
-      "repository": "michaelkage/campus-plug67",
-      "type": "commit",
-      "count": 32
-    },
-    {
-      "repository": "michaelkage/OmniPocket",
-      "type": "pull_request",
-      "count": 31
-    },
-    {
-      "repository": "michaelkage/NETWATCH",
-      "type": "commit",
-      "count": 12
-    },
-    {
-      "repository": "michaelkage/NETWATCH",
-      "type": "pull_request",
-      "count": 12
-    },
-    {
-      "repository": "michaelkage/OmniPocket",
-      "type": "commit",
-      "count": 7
-    },
-    {
       "repository": "michaelkage/Axiom",
-      "type": "pull_request",
-      "count": 2
+      "type": "commit",
+      "count": 2047
+    },
+    {
+      "repository": "michaelkage/Life-Itself",
+      "type": "commit",
+      "count": 2023
+    },
+    {
+      "repository": "michaelkage/OmniRoute",
+      "type": "commit",
+      "count": 1647
+    },
+    {
+      "repository": "michaelkage/DimdianChatbot",
+      "type": "commit",
+      "count": 1381
+    },
+    {
+      "repository": "michaelkage/VibeStore",
+      "type": "commit",
+      "count": 614
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "type": "pull_request",
-      "count": 2
+      "type": "commit",
+      "count": 564
+    },
+    {
+      "repository": "michaelkage/OmniPocket",
+      "type": "commit",
+      "count": 459
     },
     {
       "repository": "michaelkage/ForgeOS",
+      "type": "commit",
+      "count": 242
+    },
+    {
+      "repository": "michaelkage/DropKeep",
+      "type": "commit",
+      "count": 186
+    },
+    {
+      "repository": "michaelkage/Daily-Log",
+      "type": "commit",
+      "count": 162
+    },
+    {
+      "repository": "michaelkage/campus-plug67",
       "type": "pull_request",
-      "count": 1
+      "count": 138
+    },
+    {
+      "repository": "michaelkage/michaelkage.github.io",
+      "type": "commit",
+      "count": 86
     },
     {
       "repository": "michaelkage/Life-Itself",
       "type": "pull_request",
+      "count": 37
+    },
+    {
+      "repository": "michaelkage/Axiom",
+      "type": "pull_request",
+      "count": 36
+    },
+    {
+      "repository": "michaelkage/OmniPocket",
+      "type": "pull_request",
+      "count": 36
+    },
+    {
+      "repository": "michaelkage/Vanguard",
+      "type": "commit",
+      "count": 30
+    },
+    {
+      "repository": "michaelkage/DadPay",
+      "type": "commit",
+      "count": 29
+    },
+    {
+      "repository": "michaelkage/NETWATCH",
+      "type": "commit",
+      "count": 29
+    },
+    {
+      "repository": "michaelkage/NETWATCH",
+      "type": "pull_request",
+      "count": 29
+    },
+    {
+      "repository": "michaelkage/Ai-Gateway",
+      "type": "commit",
+      "count": 26
+    },
+    {
+      "repository": "michaelkage/DimdianChatbot",
+      "type": "pull_request",
+      "count": 20
+    },
+    {
+      "repository": "michaelkage/OmniRoute",
+      "type": "pull_request",
+      "count": 19
+    },
+    {
+      "repository": "michaelkage/Terranova",
+      "type": "commit",
+      "count": 16
+    },
+    {
+      "repository": "michaelkage/autonomous-media-network",
+      "type": "commit",
+      "count": 12
+    },
+    {
+      "repository": "michaelkage/ForgeOS",
+      "type": "pull_request",
+      "count": 12
+    },
+    {
+      "repository": "michaelkage/Daily-Log",
+      "type": "pull_request",
+      "count": 8
+    },
+    {
+      "repository": "michaelkage/unilag-watcher",
+      "type": "commit",
+      "count": 7
+    },
+    {
+      "repository": "michaelkage/DadPay",
+      "type": "pull_request",
+      "count": 4
+    },
+    {
+      "repository": "michaelkage/VibeStore",
+      "type": "pull_request",
+      "count": 3
+    },
+    {
+      "repository": "michaelkage/autonomous-media-network",
+      "type": "pull_request",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/Axiom",
+      "type": "release",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/The-Vault",
+      "type": "commit",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/The-Vault",
+      "type": "pull_request",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/Vanguard",
+      "type": "pull_request",
+      "count": 2
+    },
+    {
+      "repository": "michaelkage/DropKeep",
+      "type": "pull_request",
+      "count": 1
+    },
+    {
+      "repository": "michaelkage/michaelkage",
+      "type": "commit",
+      "count": 1
+    },
+    {
+      "repository": "michaelkage/OmniLauncher",
+      "type": "commit",
       "count": 1
     },
     {
@@ -263,7 +710,7 @@
       "count": 1
     },
     {
-      "repository": "michaelkage/OmniRoute",
+      "repository": "michaelkage/unilag-watcher",
       "type": "pull_request",
       "count": 1
     }
@@ -273,85 +720,85 @@
       {
         "start": "2026-09-21",
         "end": "2026-09-27",
-        "count": 0,
+        "count": 149,
         "complete": false
       },
       {
         "start": "2026-09-28",
         "end": "2026-10-04",
-        "count": 0,
+        "count": 454,
         "complete": true
       },
       {
         "start": "2026-10-05",
         "end": "2026-10-11",
-        "count": 0,
+        "count": 758,
         "complete": true
       },
       {
         "start": "2026-10-12",
         "end": "2026-10-18",
-        "count": 0,
+        "count": 1347,
         "complete": true
       },
       {
         "start": "2026-10-19",
         "end": "2026-10-25",
-        "count": 0,
+        "count": 436,
         "complete": true
       },
       {
         "start": "2026-10-26",
         "end": "2026-11-01",
-        "count": 0,
+        "count": 644,
         "complete": true
       },
       {
         "start": "2026-11-02",
         "end": "2026-11-08",
-        "count": 0,
+        "count": 465,
         "complete": true
       },
       {
         "start": "2026-11-09",
         "end": "2026-11-15",
-        "count": 0,
+        "count": 2316,
         "complete": true
       },
       {
         "start": "2026-11-16",
         "end": "2026-11-22",
-        "count": 0,
+        "count": 1108,
         "complete": true
       },
       {
         "start": "2026-11-23",
         "end": "2026-11-29",
-        "count": 0,
+        "count": 1495,
         "complete": true
       },
       {
         "start": "2026-11-30",
         "end": "2026-12-06",
-        "count": 0,
+        "count": 128,
         "complete": true
       },
       {
         "start": "2026-12-07",
         "end": "2026-12-13",
-        "count": 0,
+        "count": 77,
         "complete": true
       },
       {
         "start": "2026-12-14",
         "end": "2026-12-20",
-        "count": 31,
+        "count": 110,
         "complete": true
       },
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
-        "count": 109,
+        "count": 430,
         "complete": false
       }
     ],
@@ -359,29 +806,202 @@
       {
         "start": "2026-09-01",
         "end": "2026-09-30",
-        "count": 0,
+        "count": 474,
         "complete": false
       },
       {
         "start": "2026-10-01",
         "end": "2026-10-31",
-        "count": 0,
+        "count": 3300,
         "complete": true
       },
       {
         "start": "2026-11-01",
         "end": "2026-11-30",
-        "count": 0,
+        "count": 5398,
         "complete": true
       },
       {
         "start": "2026-12-01",
         "end": "2026-12-31",
-        "count": 140,
+        "count": 745,
         "complete": false
       }
     ],
     "repository_weekly": [
+      {
+        "repository": "michaelkage/Ai-Gateway",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 26,
+            "by_type": {
+              "commit": 26,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
       {
         "repository": "michaelkage/Axiom",
         "periods": [
@@ -424,21 +1044,21 @@
           {
             "start": "2026-10-12",
             "end": "2026-10-18",
-            "count": 0,
+            "count": 442,
             "by_type": {
-              "commit": 0,
+              "commit": 440,
               "pull_request": 0,
               "issue": 0,
-              "release": 0
+              "release": 2
             },
             "complete": true
           },
           {
             "start": "2026-10-19",
             "end": "2026-10-25",
-            "count": 0,
+            "count": 81,
             "by_type": {
-              "commit": 0,
+              "commit": 81,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -448,9 +1068,9 @@
           {
             "start": "2026-10-26",
             "end": "2026-11-01",
-            "count": 0,
+            "count": 106,
             "by_type": {
-              "commit": 0,
+              "commit": 106,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -460,9 +1080,9 @@
           {
             "start": "2026-11-02",
             "end": "2026-11-08",
-            "count": 0,
+            "count": 53,
             "by_type": {
-              "commit": 0,
+              "commit": 53,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -472,10 +1092,10 @@
           {
             "start": "2026-11-09",
             "end": "2026-11-15",
-            "count": 0,
+            "count": 1086,
             "by_type": {
-              "commit": 0,
-              "pull_request": 0,
+              "commit": 1061,
+              "pull_request": 25,
               "issue": 0,
               "release": 0
             },
@@ -484,9 +1104,9 @@
           {
             "start": "2026-11-16",
             "end": "2026-11-22",
-            "count": 0,
+            "count": 169,
             "by_type": {
-              "commit": 0,
+              "commit": 169,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -496,10 +1116,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 0,
+            "count": 141,
             "by_type": {
-              "commit": 0,
-              "pull_request": 0,
+              "commit": 137,
+              "pull_request": 4,
               "issue": 0,
               "release": 0
             },
@@ -532,10 +1152,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 2,
+            "count": 6,
             "by_type": {
               "commit": 0,
-              "pull_request": 2,
+              "pull_request": 6,
               "issue": 0,
               "release": 0
             },
@@ -544,340 +1164,6 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          }
-        ]
-      },
-      {
-        "repository": "michaelkage/Daily-Log",
-        "periods": [
-          {
-            "start": "2026-09-21",
-            "end": "2026-09-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-05",
-            "end": "2026-10-11",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-12",
-            "end": "2026-10-18",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-19",
-            "end": "2026-10-25",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-26",
-            "end": "2026-11-01",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-02",
-            "end": "2026-11-08",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-09",
-            "end": "2026-11-15",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-16",
-            "end": "2026-11-22",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-23",
-            "end": "2026-11-29",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-30",
-            "end": "2026-12-06",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-07",
-            "end": "2026-12-13",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-14",
-            "end": "2026-12-20",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-21",
-            "end": "2026-12-27",
-            "count": 38,
-            "by_type": {
-              "commit": 38,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          }
-        ]
-      },
-      {
-        "repository": "michaelkage/ForgeOS",
-        "periods": [
-          {
-            "start": "2026-09-21",
-            "end": "2026-09-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-05",
-            "end": "2026-10-11",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-12",
-            "end": "2026-10-18",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-19",
-            "end": "2026-10-25",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-26",
-            "end": "2026-11-01",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-02",
-            "end": "2026-11-08",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-09",
-            "end": "2026-11-15",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-16",
-            "end": "2026-11-22",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-23",
-            "end": "2026-11-29",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-30",
-            "end": "2026-12-06",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-07",
-            "end": "2026-12-13",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-14",
-            "end": "2026-12-20",
             "count": 1,
             "by_type": {
               "commit": 0,
@@ -885,543 +1171,12 @@
               "issue": 0,
               "release": 0
             },
-            "complete": true
-          },
-          {
-            "start": "2026-12-21",
-            "end": "2026-12-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
             "complete": false
           }
         ]
       },
       {
-        "repository": "michaelkage/Life-Itself",
-        "periods": [
-          {
-            "start": "2026-09-21",
-            "end": "2026-09-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-05",
-            "end": "2026-10-11",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-12",
-            "end": "2026-10-18",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-19",
-            "end": "2026-10-25",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-26",
-            "end": "2026-11-01",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-02",
-            "end": "2026-11-08",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-09",
-            "end": "2026-11-15",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-16",
-            "end": "2026-11-22",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-23",
-            "end": "2026-11-29",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-30",
-            "end": "2026-12-06",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-07",
-            "end": "2026-12-13",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-14",
-            "end": "2026-12-20",
-            "count": 1,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 1,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-21",
-            "end": "2026-12-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          }
-        ]
-      },
-      {
-        "repository": "michaelkage/NETWATCH",
-        "periods": [
-          {
-            "start": "2026-09-21",
-            "end": "2026-09-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-05",
-            "end": "2026-10-11",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-12",
-            "end": "2026-10-18",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-19",
-            "end": "2026-10-25",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-26",
-            "end": "2026-11-01",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-02",
-            "end": "2026-11-08",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-09",
-            "end": "2026-11-15",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-16",
-            "end": "2026-11-22",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-23",
-            "end": "2026-11-29",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-30",
-            "end": "2026-12-06",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-07",
-            "end": "2026-12-13",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-14",
-            "end": "2026-12-20",
-            "count": 24,
-            "by_type": {
-              "commit": 12,
-              "pull_request": 12,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-21",
-            "end": "2026-12-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          }
-        ]
-      },
-      {
-        "repository": "michaelkage/OmniLauncher",
-        "periods": [
-          {
-            "start": "2026-09-21",
-            "end": "2026-09-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-05",
-            "end": "2026-10-11",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-12",
-            "end": "2026-10-18",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-19",
-            "end": "2026-10-25",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-26",
-            "end": "2026-11-01",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-02",
-            "end": "2026-11-08",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-09",
-            "end": "2026-11-15",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-16",
-            "end": "2026-11-22",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-23",
-            "end": "2026-11-29",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-30",
-            "end": "2026-12-06",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-07",
-            "end": "2026-12-13",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-14",
-            "end": "2026-12-20",
-            "count": 1,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 1,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-21",
-            "end": "2026-12-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          }
-        ]
-      },
-      {
-        "repository": "michaelkage/OmniPocket",
+        "repository": "michaelkage/DadPay",
         "periods": [
           {
             "start": "2026-09-21",
@@ -1574,352 +1329,6 @@
             "by_type": {
               "commit": 0,
               "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-21",
-            "end": "2026-12-27",
-            "count": 38,
-            "by_type": {
-              "commit": 7,
-              "pull_request": 31,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          }
-        ]
-      },
-      {
-        "repository": "michaelkage/OmniRoute",
-        "periods": [
-          {
-            "start": "2026-09-21",
-            "end": "2026-09-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-05",
-            "end": "2026-10-11",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-12",
-            "end": "2026-10-18",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-19",
-            "end": "2026-10-25",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-26",
-            "end": "2026-11-01",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-02",
-            "end": "2026-11-08",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-09",
-            "end": "2026-11-15",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-16",
-            "end": "2026-11-22",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-23",
-            "end": "2026-11-29",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-30",
-            "end": "2026-12-06",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-07",
-            "end": "2026-12-13",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-14",
-            "end": "2026-12-20",
-            "count": 1,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 1,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-21",
-            "end": "2026-12-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          }
-        ]
-      },
-      {
-        "repository": "michaelkage/campus-plug67",
-        "periods": [
-          {
-            "start": "2026-09-21",
-            "end": "2026-09-27",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-05",
-            "end": "2026-10-11",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-12",
-            "end": "2026-10-18",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-19",
-            "end": "2026-10-25",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-10-26",
-            "end": "2026-11-01",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-02",
-            "end": "2026-11-08",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-09",
-            "end": "2026-11-15",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-16",
-            "end": "2026-11-22",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-23",
-            "end": "2026-11-29",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-11-30",
-            "end": "2026-12-06",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-07",
-            "end": "2026-12-13",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": true
-          },
-          {
-            "start": "2026-12-14",
-            "end": "2026-12-20",
-            "count": 1,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -1930,8 +1339,3122 @@
             "end": "2026-12-27",
             "count": 33,
             "by_type": {
-              "commit": 32,
+              "commit": 29,
+              "pull_request": 4,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/Daily-Log",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 11,
+            "by_type": {
+              "commit": 11,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 36,
+            "by_type": {
+              "commit": 36,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 123,
+            "by_type": {
+              "commit": 115,
+              "pull_request": 8,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/DimdianChatbot",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 878,
+            "by_type": {
+              "commit": 878,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 523,
+            "by_type": {
+              "commit": 503,
+              "pull_request": 20,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/DropKeep",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 115,
+            "by_type": {
+              "commit": 115,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 72,
+            "by_type": {
+              "commit": 71,
               "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/ForgeOS",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 6,
+            "by_type": {
+              "commit": 6,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 3,
+            "by_type": {
+              "commit": 3,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 4,
+            "by_type": {
+              "commit": 4,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 3,
+            "by_type": {
+              "commit": 3,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 2,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 3,
+            "by_type": {
+              "commit": 3,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 18,
+            "by_type": {
+              "commit": 18,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 210,
+            "by_type": {
+              "commit": 201,
+              "pull_request": 9,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 2,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 2,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 1,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/Life-Itself",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 3,
+            "by_type": {
+              "commit": 3,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 86,
+            "by_type": {
+              "commit": 85,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 122,
+            "by_type": {
+              "commit": 98,
+              "pull_request": 24,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 321,
+            "by_type": {
+              "commit": 321,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 212,
+            "by_type": {
+              "commit": 212,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 1031,
+            "by_type": {
+              "commit": 1031,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 8,
+            "by_type": {
+              "commit": 8,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 273,
+            "by_type": {
+              "commit": 264,
+              "pull_request": 9,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 2,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 2,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 1,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/NETWATCH",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 53,
+            "by_type": {
+              "commit": 27,
+              "pull_request": 26,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 5,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/OmniLauncher",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 1,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/OmniPocket",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 109,
+            "by_type": {
+              "commit": 104,
+              "pull_request": 5,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 35,
+            "by_type": {
+              "commit": 35,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 14,
+            "by_type": {
+              "commit": 14,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 11,
+            "by_type": {
+              "commit": 11,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 114,
+            "by_type": {
+              "commit": 114,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 154,
+            "by_type": {
+              "commit": 154,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 19,
+            "by_type": {
+              "commit": 19,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 38,
+            "by_type": {
+              "commit": 7,
+              "pull_request": 31,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/OmniRoute",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 2,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 343,
+            "by_type": {
+              "commit": 343,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 623,
+            "by_type": {
+              "commit": 623,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 629,
+            "by_type": {
+              "commit": 629,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 42,
+            "by_type": {
+              "commit": 42,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 1,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 9,
+            "by_type": {
+              "commit": 4,
+              "pull_request": 5,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 10,
+            "by_type": {
+              "commit": 3,
+              "pull_request": 7,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 2,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 3,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 2,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 2,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/Terranova",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 16,
+            "by_type": {
+              "commit": 16,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/The-Vault",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 4,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 2,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/Vanguard",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 27,
+            "by_type": {
+              "commit": 25,
+              "pull_request": 2,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 5,
+            "by_type": {
+              "commit": 5,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/VibeStore",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 2,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 7,
+            "by_type": {
+              "commit": 7,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 129,
+            "by_type": {
+              "commit": 129,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 96,
+            "by_type": {
+              "commit": 96,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 20,
+            "by_type": {
+              "commit": 20,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 4,
+            "by_type": {
+              "commit": 4,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 16,
+            "by_type": {
+              "commit": 16,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 25,
+            "by_type": {
+              "commit": 25,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 317,
+            "by_type": {
+              "commit": 314,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/autonomous-media-network",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 2,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 5,
+            "by_type": {
+              "commit": 5,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 1,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 6,
+            "by_type": {
+              "commit": 5,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/campus-plug67",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 19,
+            "by_type": {
+              "commit": 16,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 55,
+            "by_type": {
+              "commit": 55,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 83,
+            "by_type": {
+              "commit": 82,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 57,
+            "by_type": {
+              "commit": 54,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 81,
+            "by_type": {
+              "commit": 77,
+              "pull_request": 4,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 81,
+            "by_type": {
+              "commit": 29,
+              "pull_request": 52,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 39,
+            "by_type": {
+              "commit": 20,
+              "pull_request": 19,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 23,
+            "by_type": {
+              "commit": 10,
+              "pull_request": 13,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 3,
+            "by_type": {
+              "commit": 3,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 22,
+            "by_type": {
+              "commit": 4,
+              "pull_request": 18,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 3,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 1,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 9,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 9,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 226,
+            "by_type": {
+              "commit": 214,
+              "pull_request": 12,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/michaelkage",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/michaelkage.github.io",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 86,
+            "by_type": {
+              "commit": 86,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/unilag-watcher",
+        "periods": [
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-09-28",
+            "end": "2026-10-04",
+            "count": 5,
+            "by_type": {
+              "commit": 5,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-05",
+            "end": "2026-10-11",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-12",
+            "end": "2026-10-18",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-25",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-11-01",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-15",
+            "count": 3,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-16",
+            "end": "2026-11-22",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-23",
+            "end": "2026-11-29",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-06",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-07",
+            "end": "2026-12-13",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-20",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-21",
+            "end": "2026-12-27",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -1942,7 +4465,113 @@
     ],
     "repository_monthly": [
       {
+        "repository": "michaelkage/Ai-Gateway",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 26,
+            "by_type": {
+              "commit": 26,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
         "repository": "michaelkage/Axiom",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 629,
+            "by_type": {
+              "commit": 627,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 2
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 1449,
+            "by_type": {
+              "commit": 1420,
+              "pull_request": 29,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 7,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 7,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/DadPay",
         "periods": [
           {
             "start": "2026-09-01",
@@ -1983,10 +4612,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 2,
+            "count": 33,
             "by_type": {
-              "commit": 0,
-              "pull_request": 2,
+              "commit": 29,
+              "pull_request": 4,
               "issue": 0,
               "release": 0
             },
@@ -2024,6 +4653,47 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
+            "count": 11,
+            "by_type": {
+              "commit": 11,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 159,
+            "by_type": {
+              "commit": 151,
+              "pull_request": 8,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/DimdianChatbot",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
             "count": 0,
             "by_type": {
               "commit": 0,
@@ -2034,11 +4704,23 @@
             "complete": true
           },
           {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 1401,
+            "by_type": {
+              "commit": 1381,
+              "pull_request": 20,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 38,
+            "count": 0,
             "by_type": {
-              "commit": 38,
+              "commit": 0,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2048,7 +4730,7 @@
         ]
       },
       {
-        "repository": "michaelkage/ForgeOS",
+        "repository": "michaelkage/DropKeep",
         "periods": [
           {
             "start": "2026-09-01",
@@ -2089,10 +4771,63 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 1,
+            "count": 187,
+            "by_type": {
+              "commit": 186,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/ForgeOS",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 4,
+            "by_type": {
+              "commit": 4,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 14,
+            "by_type": {
+              "commit": 14,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 233,
+            "by_type": {
+              "commit": 224,
+              "pull_request": 9,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 3,
             "by_type": {
               "commit": 0,
-              "pull_request": 1,
+              "pull_request": 3,
               "issue": 0,
               "release": 0
             },
@@ -2118,10 +4853,10 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 0,
+            "count": 533,
             "by_type": {
-              "commit": 0,
-              "pull_request": 0,
+              "commit": 508,
+              "pull_request": 25,
               "issue": 0,
               "release": 0
             },
@@ -2130,10 +4865,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 0,
+            "count": 1524,
             "by_type": {
-              "commit": 0,
-              "pull_request": 0,
+              "commit": 1515,
+              "pull_request": 9,
               "issue": 0,
               "release": 0
             },
@@ -2142,10 +4877,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 1,
+            "count": 3,
             "by_type": {
               "commit": 0,
-              "pull_request": 1,
+              "pull_request": 3,
               "issue": 0,
               "release": 0
             },
@@ -2195,10 +4930,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 24,
+            "count": 58,
             "by_type": {
-              "commit": 12,
-              "pull_request": 12,
+              "commit": 29,
+              "pull_request": 29,
               "issue": 0,
               "release": 0
             },
@@ -2236,9 +4971,9 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 0,
+            "count": 1,
             "by_type": {
-              "commit": 0,
+              "commit": 1,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2265,10 +5000,10 @@
           {
             "start": "2026-09-01",
             "end": "2026-09-30",
-            "count": 0,
+            "count": 132,
             "by_type": {
-              "commit": 0,
-              "pull_request": 0,
+              "commit": 127,
+              "pull_request": 5,
               "issue": 0,
               "release": 0
             },
@@ -2277,9 +5012,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 0,
+            "count": 151,
             "by_type": {
-              "commit": 0,
+              "commit": 151,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2289,9 +5024,9 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 0,
+            "count": 174,
             "by_type": {
-              "commit": 0,
+              "commit": 174,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2318,9 +5053,62 @@
           {
             "start": "2026-09-01",
             "end": "2026-09-30",
-            "count": 0,
+            "count": 262,
             "by_type": {
-              "commit": 0,
+              "commit": 262,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 1377,
+            "by_type": {
+              "commit": 1377,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 10,
+            "by_type": {
+              "commit": 4,
+              "pull_request": 6,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 17,
+            "by_type": {
+              "commit": 4,
+              "pull_request": 13,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/Terranova",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 16,
+            "by_type": {
+              "commit": 16,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2354,10 +5142,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 1,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 1,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -2366,7 +5154,7 @@
         ]
       },
       {
-        "repository": "michaelkage/campus-plug67",
+        "repository": "michaelkage/The-Vault",
         "periods": [
           {
             "start": "2026-09-01",
@@ -2395,6 +5183,47 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
+            "count": 4,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 2,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/Vanguard",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
             "count": 0,
             "by_type": {
               "commit": 0,
@@ -2405,12 +5234,342 @@
             "complete": true
           },
           {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 32,
+            "by_type": {
+              "commit": 30,
+              "pull_request": 2,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 34,
+            "count": 0,
             "by_type": {
-              "commit": 32,
-              "pull_request": 2,
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/VibeStore",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 2,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 239,
+            "by_type": {
+              "commit": 239,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 376,
+            "by_type": {
+              "commit": 373,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/autonomous-media-network",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 8,
+            "by_type": {
+              "commit": 7,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 6,
+            "by_type": {
+              "commit": 5,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/campus-plug67",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 58,
+            "by_type": {
+              "commit": 55,
+              "pull_request": 3,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 318,
+            "by_type": {
+              "commit": 258,
+              "pull_request": 60,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 87,
+            "by_type": {
+              "commit": 37,
+              "pull_request": 50,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 239,
+            "by_type": {
+              "commit": 214,
+              "pull_request": 25,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/michaelkage",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 1,
+            "by_type": {
+              "commit": 1,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/michaelkage.github.io",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 86,
+            "by_type": {
+              "commit": 86,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          }
+        ]
+      },
+      {
+        "repository": "michaelkage/unilag-watcher",
+        "periods": [
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-30",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": false
+          },
+          {
+            "start": "2026-10-01",
+            "end": "2026-10-31",
+            "count": 5,
+            "by_type": {
+              "commit": 5,
+              "pull_request": 0,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-11-01",
+            "end": "2026-11-30",
+            "count": 3,
+            "by_type": {
+              "commit": 2,
+              "pull_request": 1,
+              "issue": 0,
+              "release": 0
+            },
+            "complete": true
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-31",
+            "count": 0,
+            "by_type": {
+              "commit": 0,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -2426,97 +5585,97 @@
           "start": "2026-11-23",
           "end": "2026-12-06",
           "weeks": 2,
-          "total_events": 0
+          "total_events": 1623
         },
         "current": {
           "start": "2026-12-07",
           "end": "2026-12-20",
           "weeks": 2,
-          "total_events": 31
+          "total_events": 187
         },
-        "total_change": 31,
-        "total_change_percent": null
+        "total_change": -1436,
+        "total_change_percent": -88
       },
       "repositories": [
         {
           "repository": "michaelkage/NETWATCH",
-          "current_events": 24,
+          "current_events": 53,
           "previous_events": 0,
-          "change": 24,
+          "change": 53,
           "change_percent": null,
-          "current_share_percent": 77.4,
+          "current_share_percent": 28.3,
           "previous_share_percent": 0,
-          "share_change_points": 77.4,
-          "direction": "gaining"
-        },
-        {
-          "repository": "michaelkage/Axiom",
-          "current_events": 2,
-          "previous_events": 0,
-          "change": 2,
-          "change_percent": null,
-          "current_share_percent": 6.5,
-          "previous_share_percent": 0,
-          "share_change_points": 6.5,
-          "direction": "gaining"
-        },
-        {
-          "repository": "michaelkage/campus-plug67",
-          "current_events": 1,
-          "previous_events": 0,
-          "change": 1,
-          "change_percent": null,
-          "current_share_percent": 3.2,
-          "previous_share_percent": 0,
-          "share_change_points": 3.2,
-          "direction": "gaining"
-        },
-        {
-          "repository": "michaelkage/ForgeOS",
-          "current_events": 1,
-          "previous_events": 0,
-          "change": 1,
-          "change_percent": null,
-          "current_share_percent": 3.2,
-          "previous_share_percent": 0,
-          "share_change_points": 3.2,
-          "direction": "gaining"
-        },
-        {
-          "repository": "michaelkage/Life-Itself",
-          "current_events": 1,
-          "previous_events": 0,
-          "change": 1,
-          "change_percent": null,
-          "current_share_percent": 3.2,
-          "previous_share_percent": 0,
-          "share_change_points": 3.2,
-          "direction": "gaining"
-        },
-        {
-          "repository": "michaelkage/OmniLauncher",
-          "current_events": 1,
-          "previous_events": 0,
-          "change": 1,
-          "change_percent": null,
-          "current_share_percent": 3.2,
-          "previous_share_percent": 0,
-          "share_change_points": 3.2,
-          "direction": "gaining"
-        },
-        {
-          "repository": "michaelkage/OmniRoute",
-          "current_events": 1,
-          "previous_events": 0,
-          "change": 1,
-          "change_percent": null,
-          "current_share_percent": 3.2,
-          "previous_share_percent": 0,
-          "share_change_points": 3.2,
+          "share_change_points": 28.3,
           "direction": "gaining"
         },
         {
           "repository": "michaelkage/Daily-Log",
+          "current_events": 36,
+          "previous_events": 0,
+          "change": 36,
+          "change_percent": null,
+          "current_share_percent": 19.3,
+          "previous_share_percent": 0,
+          "share_change_points": 19.3,
+          "direction": "gaining"
+        },
+        {
+          "repository": "michaelkage/Ai-Gateway",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/autonomous-media-network",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/DadPay",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/michaelkage",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/michaelkage.github.io",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/OmniLauncher",
           "current_events": 0,
           "previous_events": 0,
           "change": 0,
@@ -2536,37 +5695,143 @@
           "previous_share_percent": 0,
           "share_change_points": 0,
           "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/Terranova",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/The-Vault",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/unilag-watcher",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/Vanguard",
+          "current_events": 0,
+          "previous_events": 0,
+          "change": 0,
+          "change_percent": null,
+          "current_share_percent": 0,
+          "previous_share_percent": 0,
+          "share_change_points": 0,
+          "direction": "steady"
+        },
+        {
+          "repository": "michaelkage/OmniRoute",
+          "current_events": 5,
+          "previous_events": 19,
+          "change": -14,
+          "change_percent": -74,
+          "current_share_percent": 2.7,
+          "previous_share_percent": 1.2,
+          "share_change_points": 1.5,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/campus-plug67",
+          "current_events": 10,
+          "previous_events": 25,
+          "change": -15,
+          "change_percent": -60,
+          "current_share_percent": 5.3,
+          "previous_share_percent": 1.5,
+          "share_change_points": 3.8,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/DropKeep",
+          "current_events": 72,
+          "previous_events": 115,
+          "change": -43,
+          "change_percent": -37,
+          "current_share_percent": 38.5,
+          "previous_share_percent": 7.1,
+          "share_change_points": 31.4,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/Axiom",
+          "current_events": 6,
+          "previous_events": 141,
+          "change": -135,
+          "change_percent": -96,
+          "current_share_percent": 3.2,
+          "previous_share_percent": 8.7,
+          "share_change_points": -5.5,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/ForgeOS",
+          "current_events": 3,
+          "previous_events": 210,
+          "change": -207,
+          "change_percent": -99,
+          "current_share_percent": 1.6,
+          "previous_share_percent": 12.9,
+          "share_change_points": -11.3,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/Life-Itself",
+          "current_events": 2,
+          "previous_events": 273,
+          "change": -271,
+          "change_percent": -99,
+          "current_share_percent": 1.1,
+          "previous_share_percent": 16.8,
+          "share_change_points": -15.8,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/VibeStore",
+          "current_events": 0,
+          "previous_events": 317,
+          "change": -317,
+          "change_percent": -100,
+          "current_share_percent": 0,
+          "previous_share_percent": 19.5,
+          "share_change_points": -19.5,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/DimdianChatbot",
+          "current_events": 0,
+          "previous_events": 523,
+          "change": -523,
+          "change_percent": -100,
+          "current_share_percent": 0,
+          "previous_share_percent": 32.2,
+          "share_change_points": -32.2,
+          "direction": "losing"
         }
       ],
       "coverage": {
-        "complete": false,
-        "missing_dates": [
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-26",
-          "2026-11-27",
-          "2026-11-28",
-          "2026-11-29",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-05",
-          "2026-12-06",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-14",
-          "2026-12-15",
-          "2026-12-16",
-          "2026-12-18"
-        ],
+        "complete": true,
+        "missing_dates": [],
         "partial_dates": []
       }
     },
@@ -2578,17 +5843,17 @@
         "weeks": 5
       },
       "counts": {
-        "emerging": 7,
-        "sustained": 0,
-        "dormant": 0,
-        "returning": 0
+        "emerging": 2,
+        "sustained": 3,
+        "dormant": 4,
+        "returning": 2
       },
       "groups": {
         "emerging": [
           {
             "repository": "michaelkage/NETWATCH",
-            "total_events": 24,
-            "latest_week_events": 24,
+            "total_events": 53,
+            "latest_week_events": 53,
             "active_weeks_recent": 1,
             "last_active_week": "2026-12-14",
             "weeks_since_activity": 0,
@@ -2598,69 +5863,9 @@
             }
           },
           {
-            "repository": "michaelkage/Axiom",
-            "total_events": 2,
-            "latest_week_events": 2,
-            "active_weeks_recent": 1,
-            "last_active_week": "2026-12-14",
-            "weeks_since_activity": 0,
-            "window": {
-              "start": "2026-11-16",
-              "end": "2026-12-20"
-            }
-          },
-          {
-            "repository": "michaelkage/campus-plug67",
-            "total_events": 1,
-            "latest_week_events": 1,
-            "active_weeks_recent": 1,
-            "last_active_week": "2026-12-14",
-            "weeks_since_activity": 0,
-            "window": {
-              "start": "2026-11-16",
-              "end": "2026-12-20"
-            }
-          },
-          {
-            "repository": "michaelkage/ForgeOS",
-            "total_events": 1,
-            "latest_week_events": 1,
-            "active_weeks_recent": 1,
-            "last_active_week": "2026-12-14",
-            "weeks_since_activity": 0,
-            "window": {
-              "start": "2026-11-16",
-              "end": "2026-12-20"
-            }
-          },
-          {
-            "repository": "michaelkage/Life-Itself",
-            "total_events": 1,
-            "latest_week_events": 1,
-            "active_weeks_recent": 1,
-            "last_active_week": "2026-12-14",
-            "weeks_since_activity": 0,
-            "window": {
-              "start": "2026-11-16",
-              "end": "2026-12-20"
-            }
-          },
-          {
-            "repository": "michaelkage/OmniLauncher",
-            "total_events": 1,
-            "latest_week_events": 1,
-            "active_weeks_recent": 1,
-            "last_active_week": "2026-12-14",
-            "weeks_since_activity": 0,
-            "window": {
-              "start": "2026-11-16",
-              "end": "2026-12-20"
-            }
-          },
-          {
-            "repository": "michaelkage/OmniRoute",
-            "total_events": 1,
-            "latest_week_events": 1,
+            "repository": "michaelkage/Daily-Log",
+            "total_events": 36,
+            "latest_week_events": 36,
             "active_weeks_recent": 1,
             "last_active_week": "2026-12-14",
             "weeks_since_activity": 0,
@@ -2670,46 +5875,124 @@
             }
           }
         ],
-        "sustained": [],
-        "dormant": [],
-        "returning": []
+        "sustained": [
+          {
+            "repository": "michaelkage/campus-plug67",
+            "total_events": 38,
+            "latest_week_events": 9,
+            "active_weeks_recent": 5,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/OmniRoute",
+            "total_events": 25,
+            "latest_week_events": 3,
+            "active_weeks_recent": 5,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/ForgeOS",
+            "total_events": 231,
+            "latest_week_events": 1,
+            "active_weeks_recent": 4,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          }
+        ],
+        "dormant": [
+          {
+            "repository": "michaelkage/DimdianChatbot",
+            "total_events": 1401,
+            "latest_week_events": 0,
+            "active_weeks_recent": 2,
+            "last_active_week": "2026-11-23",
+            "weeks_since_activity": 3,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/VibeStore",
+            "total_events": 342,
+            "latest_week_events": 0,
+            "active_weeks_recent": 2,
+            "last_active_week": "2026-11-23",
+            "weeks_since_activity": 3,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/Vanguard",
+            "total_events": 5,
+            "latest_week_events": 0,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-11-16",
+            "weeks_since_activity": 4,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/OmniPocket",
+            "total_events": 1,
+            "latest_week_events": 0,
+            "active_weeks_recent": 1,
+            "last_active_week": "2026-11-16",
+            "weeks_since_activity": 4,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          }
+        ],
+        "returning": [
+          {
+            "repository": "michaelkage/Axiom",
+            "total_events": 316,
+            "latest_week_events": 6,
+            "active_weeks_recent": 3,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          },
+          {
+            "repository": "michaelkage/Life-Itself",
+            "total_events": 283,
+            "latest_week_events": 2,
+            "active_weeks_recent": 3,
+            "last_active_week": "2026-12-14",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-16",
+              "end": "2026-12-20"
+            }
+          }
+        ]
       },
       "coverage": {
-        "complete": false,
-        "missing_dates": [
-          "2026-11-16",
-          "2026-11-17",
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-21",
-          "2026-11-22",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-26",
-          "2026-11-27",
-          "2026-11-28",
-          "2026-11-29",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-05",
-          "2026-12-06",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-14",
-          "2026-12-15",
-          "2026-12-16",
-          "2026-12-18"
-        ],
+        "complete": true,
+        "missing_dates": [],
         "partial_dates": []
       }
     },
@@ -2718,29 +6001,29 @@
         "current": {
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 31
+          "count": 110
         },
         "previous": {
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 0
+          "count": 77
         },
-        "change": 31,
-        "change_percent": null
+        "change": 33,
+        "change_percent": 43
       },
       "month": {
         "current": {
           "start": "2026-11-01",
           "end": "2026-11-30",
-          "count": 0
+          "count": 5398
         },
         "previous": {
           "start": "2026-10-01",
           "end": "2026-10-31",
-          "count": 0
+          "count": 3300
         },
-        "change": 0,
-        "change_percent": null
+        "change": 2098,
+        "change_percent": 64
       }
     }
   }
