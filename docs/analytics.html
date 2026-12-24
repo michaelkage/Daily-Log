@@ -26,11 +26,22 @@
    $("focus-losing").innerHTML='<p class="empty">Four complete weeks are needed before direction can be calculated.</p>';
   }else{
    const comparison=focus.comparison||{},signed=value=>(value>0?"+":"")+value;
-   $("focus-summary").innerHTML=[["Portfolio events",comparison.current.total_events],["Previous window",comparison.previous.total_events],["Net change",signed(comparison.total_change)],["Portfolio change",comparison.total_change_percent===null?"No baseline":signed(comparison.total_change_percent)+"%"]].map(([label,value])=>'<div class="metric"><small>'+esc(label)+'</small><strong>'+esc(value)+'</strong></div>').join("");
+   const portfolio=focus.portfolio||{};
+   const topThreeChange=portfolio.top_three_share_change_points??0;
+   $("focus-summary").innerHTML=[
+    ["Portfolio events",comparison.current.total_events],
+    ["Previous window",comparison.previous.total_events],
+    ["Net change",signed(comparison.total_change)],
+    ["Portfolio change",comparison.total_change_percent===null?"No baseline":signed(comparison.total_change_percent)+"%"],
+    ["Active projects",String(portfolio.current_active_repositories??0)+" · was "+String(portfolio.previous_active_repositories??0)],
+    ["Newly active",portfolio.newly_active_repositories?.length??0],
+    ["Went quiet",portfolio.inactive_repositories?.length??0],
+    ["Top 3 activity share",String(portfolio.top_three_share_current_percent??0)+"% · "+signed(topThreeChange)+" pp"]
+   ].map(([label,value])=>'<div class="metric"><small>'+esc(label)+'</small><strong>'+esc(value)+'</strong></div>').join("");
    const renderFocus=(id,positive)=>{const selected=(focus.repositories||[]).filter(item=>positive?item.change>0:item.change<0).sort((a,b)=>positive?b.change-a.change:a.change-b.change).slice(0,8),root=$(id);if(!selected.length){root.innerHTML='<p class="empty">No repositories '+(positive?"gained":"lost")+' recorded activity in this comparison.</p>';return}const max=Math.max(1,...selected.map(item=>Math.abs(item.change)));root.innerHTML=selected.map(item=>'<div class="items"><li><a href="./repository.html?repo='+encodeURIComponent(item.repository)+'">'+esc(item.repository.split("/").pop())+'</a><span class="meta">'+esc(signed(item.change)+' events · '+(item.change_percent===null?"no prior baseline":signed(item.change_percent)+"%")+' · share '+signed(item.share_change_points)+' pp')+'</span><div class="bar-track" role="img" aria-label="'+esc(Math.abs(item.change)+' event change')+'"><div class="bar-fill" style="width:'+Math.abs(item.change)/max*100+'%"></div></div></li></div>').join("")};
    renderFocus("focus-gaining",true);renderFocus("focus-losing",false);
    const coverage=focus.coverage||{complete:true,missing_dates:[],partial_dates:[]};const coverageNote=coverage.complete?"Snapshot coverage complete for compared dates.":"CAUTION: comparison has incomplete collection coverage ("+coverage.missing_dates.length+" missing dates, "+coverage.partial_dates.length+" partial dates); repository direction may be understated.";
-   $("focus-periods").textContent=coverageNote+" Previous: "+comparison.previous.start+"–"+comparison.previous.end+" · Current: "+comparison.current.start+"–"+comparison.current.end+". Share change is measured in percentage points of all recorded portfolio events.";
+   $("focus-periods").textContent=coverageNote+" Previous: "+comparison.previous.start+"–"+comparison.previous.end+" · Current: "+comparison.current.start+"–"+comparison.current.end+". Share change is measured in percentage points of all recorded portfolio events. Top-three share shows how much activity is concentrated in the three busiest projects; a rising share means activity is becoming less evenly distributed.";
   }
   const lifecycle=trends.project_lifecycle||{};
   const lifecycleLabels={emerging:"Emerging",sustained:"Sustained",dormant:"Dormant",returning:"Returning"};
