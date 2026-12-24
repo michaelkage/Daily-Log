@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:37:46.162Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-12-11T23:00:00.000Z",
+    "until": "2026-12-12T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 64,
+  "events": [
+    {
+      "id": "michaelkage/DropKeep:commit:b173d61c10867cc54c72f6b2569d62e4982b0b4e",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "ci: remove conflicting docs-only Pages deployment",
+      "occurred_at": "2026-12-12T12:25:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/b173d61c10867cc54c72f6b2569d62e4982b0b4e",
+      "metadata": {
+        "sha": "b173d61c10867cc54c72f6b2569d62e4982b0b4e"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:pull_request:1:2026-12-12T12:25:01Z",
+      "type": "pull_request",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat: advance DropKeep toward full notes feature parity",
+      "occurred_at": "2026-12-12T12:25:01Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/DropKeep/pull/1",
+      "metadata": {
+        "number": 1,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:d7a5440e56fe69b967de45df132b20fe2da3713a",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "Merge full feature parity into main",
+      "occurred_at": "2026-12-12T12:24:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/d7a5440e56fe69b967de45df132b20fe2da3713a",
+      "metadata": {
+        "sha": "d7a5440e56fe69b967de45df132b20fe2da3713a"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:e2c00647c25b01a965d2859632547d4d76d2b3e1",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs: clarify cloud sync implementation status",
+      "occurred_at": "2026-12-12T12:17:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/e2c00647c25b01a965d2859632547d4d76d2b3e1",
+      "metadata": {
+        "sha": "e2c00647c25b01a965d2859632547d4d76d2b3e1"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:160c5a2ef05288837dbbcd3d0177042752a553a8",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs: align Supabase setup with implemented adapter",
+      "occurred_at": "2026-12-12T12:17:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/160c5a2ef05288837dbbcd3d0177042752a553a8",
+      "metadata": {
+        "sha": "160c5a2ef05288837dbbcd3d0177042752a553a8"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:8d36200d3ef8678b992e9785e40167cebe144840",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): cover concurrent Supabase token refresh",
+      "occurred_at": "2026-12-12T12:14:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/8d36200d3ef8678b992e9785e40167cebe144840",
+      "metadata": {
+        "sha": "8d36200d3ef8678b992e9785e40167cebe144840"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:5b9a8be7cb592b4f984f302c5c419d5e7961c6e9",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): serialize Supabase session refresh",
+      "occurred_at": "2026-12-12T12:14:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/5b9a8be7cb592b4f984f302c5c419d5e7961c6e9",
+      "metadata": {
+        "sha": "5b9a8be7cb592b4f984f302c5c419d5e7961c6e9"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:1e2e4de9e67f402128ec7be5b897cd5ebdb35ea7",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(cloud): document Supabase adapter implementation status",
+      "occurred_at": "2026-12-12T12:14:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/1e2e4de9e67f402128ec7be5b897cd5ebdb35ea7",
+      "metadata": {
+        "sha": "1e2e4de9e67f402128ec7be5b897cd5ebdb35ea7"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:186c982c0193d02c97cf13fcf8e03a74405f7b26",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): preserve Supabase sessions during transient failures",
+      "occurred_at": "2026-12-12T12:13:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/186c982c0193d02c97cf13fcf8e03a74405f7b26",
+      "metadata": {
+        "sha": "186c982c0193d02c97cf13fcf8e03a74405f7b26"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:43fd63312b05cf2dba1f6e1f8f4a485ef072568a",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): type mocked fetch calls correctly",
+      "occurred_at": "2026-12-12T12:11:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/43fd63312b05cf2dba1f6e1f8f4a485ef072568a",
+      "metadata": {
+        "sha": "43fd63312b05cf2dba1f6e1f8f4a485ef072568a"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:16b4ed7a2ab01ade6965f74e1ac0570eca0f74d3",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): cover Supabase adapter auth and sync mapping",
+      "occurred_at": "2026-12-12T12:11:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/16b4ed7a2ab01ade6965f74e1ac0570eca0f74d3",
+      "metadata": {
+        "sha": "16b4ed7a2ab01ade6965f74e1ac0570eca0f74d3"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:28ae294b2e3a0b1c1025f068c1b8a1342fafd212",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): preserve existing blobs and handle empty pull pages",
+      "occurred_at": "2026-12-12T12:10:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/28ae294b2e3a0b1c1025f068c1b8a1342fafd212",
+      "metadata": {
+        "sha": "28ae294b2e3a0b1c1025f068c1b8a1342fafd212"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:07e17a75c782aab211c19122a0d10341e3af8d19",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(cloud): add Supabase auth and data adapter",
+      "occurred_at": "2026-12-12T12:09:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/07e17a75c782aab211c19122a0d10341e3af8d19",
+      "metadata": {
+        "sha": "07e17a75c782aab211c19122a0d10341e3af8d19"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:c8f8e705e04912f8ec76e81dd8c798d0623f1428",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(cloud): define explicit provider sign-in credentials",
+      "occurred_at": "2026-12-12T12:08:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/c8f8e705e04912f8ec76e81dd8c798d0623f1428",
+      "metadata": {
+        "sha": "c8f8e705e04912f8ec76e81dd8c798d0623f1428"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:8feeb7cb1794349768fb415c6be63a70bd33667b",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): assert valid composite cursor tuple ordering",
+      "occurred_at": "2026-12-12T12:06:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/8feeb7cb1794349768fb415c6be63a70bd33667b",
+      "metadata": {
+        "sha": "8feeb7cb1794349768fb415c6be63a70bd33667b"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:fd1cbd207c12a2fe9b0ae8e71163b451ac96d26a",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(cloud): document durable sync engine implementation",
+      "occurred_at": "2026-12-12T12:03:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/fd1cbd207c12a2fe9b0ae8e71163b451ac96d26a",
+      "metadata": {
+        "sha": "fd1cbd207c12a2fe9b0ae8e71163b451ac96d26a"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:6833b14680fcc86a284f233ddf4ca3ddf976d0cd",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): stop sync immediately when account profile changes",
+      "occurred_at": "2026-12-12T12:03:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/6833b14680fcc86a284f233ddf4ca3ddf976d0cd",
+      "metadata": {
+        "sha": "6833b14680fcc86a284f233ddf4ca3ddf976d0cd"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:1f84044bb144f5c8c50adcefef154dfee4d1dc19",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): assert composite cursor regression directly",
+      "occurred_at": "2026-12-12T12:03:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/1f84044bb144f5c8c50adcefef154dfee4d1dc19",
+      "metadata": {
+        "sha": "1f84044bb144f5c8c50adcefef154dfee4d1dc19"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:b55d6c0df0b0840a5896044b59c56347f25f7b0f",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): capture the indexeddb store after profile selection",
+      "occurred_at": "2026-12-12T12:02:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/b55d6c0df0b0840a5896044b59c56347f25f7b0f",
+      "metadata": {
+        "sha": "b55d6c0df0b0840a5896044b59c56347f25f7b0f"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:a21bbaf59f7474934d5ba21464d744b26feb0ced",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): verify stable page ordering and cursor integrity",
+      "occurred_at": "2026-12-12T12:01:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/a21bbaf59f7474934d5ba21464d744b26feb0ced",
+      "metadata": {
+        "sha": "a21bbaf59f7474934d5ba21464d744b26feb0ced"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:d216e14273f63340977476d25af70c3cdae0eabb",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): enforce ordered pages and bound sync outbox",
+      "occurred_at": "2026-12-12T12:01:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/d216e14273f63340977476d25af70c3cdae0eabb",
+      "metadata": {
+        "sha": "d216e14273f63340977476d25af70c3cdae0eabb"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:4d94eeec5428e0a862efffb0ec725052c737edbe",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): pin sync state to the initiating account profile",
+      "occurred_at": "2026-12-12T12:00:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/4d94eeec5428e0a862efffb0ec725052c737edbe",
+      "metadata": {
+        "sha": "4d94eeec5428e0a862efffb0ec725052c737edbe"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:ccfec8671188ada8fd34fbb84514d10e8da09dfa",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): cover tuple cursor ordering",
+      "occurred_at": "2026-12-12T12:00:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/ccfec8671188ada8fd34fbb84514d10e8da09dfa",
+      "metadata": {
+        "sha": "ccfec8671188ada8fd34fbb84514d10e8da09dfa"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:567793d1b5606a34d435e6e22606d644515b66a6",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(cloud): define composite sync cursor ordering",
+      "occurred_at": "2026-12-12T12:00:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/567793d1b5606a34d435e6e22606d644515b66a6",
+      "metadata": {
+        "sha": "567793d1b5606a34d435e6e22606d644515b66a6"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:9bc1355550c7a0dc4459a61dab26fff884613121",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(cloud): validate sync state and compare tuple cursors",
+      "occurred_at": "2026-12-12T12:00:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/9bc1355550c7a0dc4459a61dab26fff884613121",
+      "metadata": {
+        "sha": "9bc1355550c7a0dc4459a61dab26fff884613121"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:1d751eaa4aadc97d9a53f818847c0986129e678f",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(cloud): cover durable sync engine behavior",
+      "occurred_at": "2026-12-12T11:59:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/1d751eaa4aadc97d9a53f818847c0986129e678f",
+      "metadata": {
+        "sha": "1d751eaa4aadc97d9a53f818847c0986129e678f"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:d9f5847776522087bcaa47f79dbf9d6f979bd6cd",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(cloud): add durable provider-neutral sync engine",
+      "occurred_at": "2026-12-12T11:59:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/d9f5847776522087bcaa47f79dbf9d6f979bd6cd",
+      "metadata": {
+        "sha": "d9f5847776522087bcaa47f79dbf9d6f979bd6cd"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:commit:85c43785ced371b7c82aeb8ab38a3cfad67f0a8e",
+      "type": "commit",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci: enable Rust systems validation workflow",
+      "occurred_at": "2026-12-12T11:58:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniRoute/commit/85c43785ced371b7c82aeb8ab38a3cfad67f0a8e",
+      "metadata": {
+        "sha": "85c43785ced371b7c82aeb8ab38a3cfad67f0a8e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:pull_request:16:2026-12-12T11:58:22Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "ci: enable Rust systems validation workflow",
+      "occurred_at": "2026-12-12T11:58:22Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniRoute/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:ad0906a4837d632c52b257412d1c5ff2fb13580b",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(supabase): guard authenticated private mutation helper",
+      "occurred_at": "2026-12-12T11:51:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/ad0906a4837d632c52b257412d1c5ff2fb13580b",
+      "metadata": {
+        "sha": "ad0906a4837d632c52b257412d1c5ff2fb13580b"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:c0a7670b25ef62f7f5a6385c7470a2fb2ff088e6",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(cloud): document Supabase write and cursor boundaries",
+      "occurred_at": "2026-12-12T11:50:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/c0a7670b25ef62f7f5a6385c7470a2fb2ff088e6",
+      "metadata": {
+        "sha": "c0a7670b25ef62f7f5a6385c7470a2fb2ff088e6"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:50dbfa3c02c67e07cbc75e3e6dc921071a96db81",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(supabase): explain private mutation write boundary",
+      "occurred_at": "2026-12-12T11:50:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/50dbfa3c02c67e07cbc75e3e6dc921071a96db81",
+      "metadata": {
+        "sha": "50dbfa3c02c67e07cbc75e3e6dc921071a96db81"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:f969512519de39d372e1234c35c459f89c08f828",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(supabase): verify writes are restricted to validated RPC",
+      "occurred_at": "2026-12-12T11:50:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/f969512519de39d372e1234c35c459f89c08f828",
+      "metadata": {
+        "sha": "f969512519de39d372e1234c35c459f89c08f828"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:f9f1e02eee22a966bb81f15b35ad876affe3206a",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): reuse private object check for attachment updates",
+      "occurred_at": "2026-12-12T11:50:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/f9f1e02eee22a966bb81f15b35ad876affe3206a",
+      "metadata": {
+        "sha": "f9f1e02eee22a966bb81f15b35ad876affe3206a"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:f023da122fe2f12b3e4613c6b2e2a677bb19c847",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): verify attachment objects through private authorization helper",
+      "occurred_at": "2026-12-12T11:50:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/f023da122fe2f12b3e4613c6b2e2a677bb19c847",
+      "metadata": {
+        "sha": "f023da122fe2f12b3e4613c6b2e2a677bb19c847"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:76bd226da381dff054a607033399c2d5ed1b0fe1",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): force cloud writes through validated private mutation RPC",
+      "occurred_at": "2026-12-12T11:50:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/76bd226da381dff054a607033399c2d5ed1b0fe1",
+      "metadata": {
+        "sha": "76bd226da381dff054a607033399c2d5ed1b0fe1"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:0079cab7ecfe03084cbeb37ef9117751a813567a",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(supabase): document server-side note and attachment validation",
+      "occurred_at": "2026-12-12T11:49:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/0079cab7ecfe03084cbeb37ef9117751a813567a",
+      "metadata": {
+        "sha": "0079cab7ecfe03084cbeb37ef9117751a813567a"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:e0dbca23a16f2d6b4e2774e48d3cc96165fa8f20",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(supabase): assert server-side local-only and attachment guards",
+      "occurred_at": "2026-12-12T11:49:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/e0dbca23a16f2d6b4e2774e48d3cc96165fa8f20",
+      "metadata": {
+        "sha": "e0dbca23a16f2d6b4e2774e48d3cc96165fa8f20"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:ae2c3c49cbd5c9ed8a53fc6c29b5327722934776",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): enforce local-only and attachment boundaries server-side",
+      "occurred_at": "2026-12-12T11:49:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/ae2c3c49cbd5c9ed8a53fc6c29b5327722934776",
+      "metadata": {
+        "sha": "ae2c3c49cbd5c9ed8a53fc6c29b5327722934776"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:7b8aab82fca5e74f4638fb3c7c59111e257f5d30",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(storage): preserve service-worker share target handoff across profiles",
+      "occurred_at": "2026-12-12T11:49:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/7b8aab82fca5e74f4638fb3c7c59111e257f5d30",
+      "metadata": {
+        "sha": "7b8aab82fca5e74f4638fb3c7c59111e257f5d30"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:cb23e671e44eb89a7a94e87bec60ff301d157967",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(supabase): guard stable pagination and idempotent write semantics",
+      "occurred_at": "2026-12-12T11:48:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/cb23e671e44eb89a7a94e87bec60ff301d157967",
+      "metadata": {
+        "sha": "cb23e671e44eb89a7a94e87bec60ff301d157967"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:0f3e2e76c59fb4b4a1f94a86637edde5a7cab82b",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): make sync cursors stable at millisecond precision",
+      "occurred_at": "2026-12-12T11:48:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/0f3e2e76c59fb4b4a1f94a86637edde5a7cab82b",
+      "metadata": {
+        "sha": "0f3e2e76c59fb4b4a1f94a86637edde5a7cab82b"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:861715a6350d524fd8e8f57a4c9c590dfc643d69",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(supabase): document cursor RPC and explicit least privilege",
+      "occurred_at": "2026-12-12T11:47:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/861715a6350d524fd8e8f57a4c9c590dfc643d69",
+      "metadata": {
+        "sha": "861715a6350d524fd8e8f57a4c9c590dfc643d69"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:ca333c9144e2ea3a446fa400a59327a7462ffaac",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(supabase): cover pull RPC and attachment identity policies",
+      "occurred_at": "2026-12-12T11:47:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/ca333c9144e2ea3a446fa400a59327a7462ffaac",
+      "metadata": {
+        "sha": "ca333c9144e2ea3a446fa400a59327a7462ffaac"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:7ab8eb16f1b9fcc704bde74d33277e1aa226eb31",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): reset authenticated default grants before least privilege",
+      "occurred_at": "2026-12-12T11:47:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/7ab8eb16f1b9fcc704bde74d33277e1aa226eb31",
+      "metadata": {
+        "sha": "7ab8eb16f1b9fcc704bde74d33277e1aa226eb31"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:d58bcadfa7a7297c55b30087d9f5a92dd10625d9",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(supabase): add RLS-scoped cursor pull RPC and attachment metadata upsert",
+      "occurred_at": "2026-12-12T11:47:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/d58bcadfa7a7297c55b30087d9f5a92dd10625d9",
+      "metadata": {
+        "sha": "d58bcadfa7a7297c55b30087d9f5a92dd10625d9"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:f3a7c1e25423f7bf388b2796fcf2919b54cf7308",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): avoid exposing mutation log for idempotent RPC",
+      "occurred_at": "2026-12-12T11:46:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/f3a7c1e25423f7bf388b2796fcf2919b54cf7308",
+      "metadata": {
+        "sha": "f3a7c1e25423f7bf388b2796fcf2919b54cf7308"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:eef2227393d39f74886057405181670c67b3c1fb",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(supabase): assert schema RLS and function boundaries",
+      "occurred_at": "2026-12-12T11:45:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/eef2227393d39f74886057405181670c67b3c1fb",
+      "metadata": {
+        "sha": "eef2227393d39f74886057405181670c67b3c1fb"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:271e6402748d26261b02cb2be1befff06b0484c2",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): revoke public execution from owner trigger helper",
+      "occurred_at": "2026-12-12T11:45:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/271e6402748d26261b02cb2be1befff06b0484c2",
+      "metadata": {
+        "sha": "271e6402748d26261b02cb2be1befff06b0484c2"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:6a400e63d6f89bb556240d9da6fd891c49500f07",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): correct realtime publication block delimiter",
+      "occurred_at": "2026-12-12T11:44:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/6a400e63d6f89bb556240d9da6fd891c49500f07",
+      "metadata": {
+        "sha": "6a400e63d6f89bb556240d9da6fd891c49500f07"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:e9664f4b22b295443c9d090044dc6810ff004165",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): pin SQL delimiters and immutable workspace ownership",
+      "occurred_at": "2026-12-12T11:44:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/e9664f4b22b295443c9d090044dc6810ff004165",
+      "metadata": {
+        "sha": "e9664f4b22b295443c9d090044dc6810ff004165"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:8634800a9f2f124a98b45ba918900c8c7f7e7f54",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs: link Supabase BYO project setup",
+      "occurred_at": "2026-12-12T11:43:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/8634800a9f2f124a98b45ba918900c8c7f7e7f54",
+      "metadata": {
+        "sha": "8634800a9f2f124a98b45ba918900c8c7f7e7f54"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:24af056bb7d2f04c7fb8f475e2a45302abb552d3",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(cloud): record local account isolation and Supabase schema status",
+      "occurred_at": "2026-12-12T11:43:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/24af056bb7d2f04c7fb8f475e2a45302abb552d3",
+      "metadata": {
+        "sha": "24af056bb7d2f04c7fb8f475e2a45302abb552d3"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:3c4a2bec5af06b23f4b24e4bdfe404437a6810d7",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "docs(supabase): add BYO project setup and schema limits",
+      "occurred_at": "2026-12-12T11:43:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/3c4a2bec5af06b23f4b24e4bdfe404437a6810d7",
+      "metadata": {
+        "sha": "3c4a2bec5af06b23f4b24e4bdfe404437a6810d7"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:87c43e1001503a1508b438ca0f1ff1e2be469d95",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "chore(supabase): keep bootstrap SQL separate from generated migrations",
+      "occurred_at": "2026-12-12T11:42:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/87c43e1001503a1508b438ca0f1ff1e2be469d95",
+      "metadata": {
+        "sha": "87c43e1001503a1508b438ca0f1ff1e2be469d95"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:91afa0c0499dc03cf8da9eb1bdefa28253192352",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(supabase): add workspace schema bootstrap SQL",
+      "occurred_at": "2026-12-12T11:42:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/91afa0c0499dc03cf8da9eb1bdefa28253192352",
+      "metadata": {
+        "sha": "91afa0c0499dc03cf8da9eb1bdefa28253192352"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:2fda63ba392e8c8d2834dbc782fd23bca4545ff5",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): enforce immutable workspace record identities",
+      "occurred_at": "2026-12-12T11:41:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/2fda63ba392e8c8d2834dbc782fd23bca4545ff5",
+      "metadata": {
+        "sha": "2fda63ba392e8c8d2834dbc782fd23bca4545ff5"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:2408079b4dea0fd0b462d14cc161352461209ab6",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(supabase): isolate privileged RLS helpers in private schema",
+      "occurred_at": "2026-12-12T11:40:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/2408079b4dea0fd0b462d14cc161352461209ab6",
+      "metadata": {
+        "sha": "2408079b4dea0fd0b462d14cc161352461209ab6"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:63b7acd51a66827da52e5dcd0098b8c39dc2135e",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(supabase): add workspace schema with RLS and idempotent sync RPC",
+      "occurred_at": "2026-12-12T11:37:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/63b7acd51a66827da52e5dcd0098b8c39dc2135e",
+      "metadata": {
+        "sha": "63b7acd51a66827da52e5dcd0098b8c39dc2135e"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:2da87eb4bfd968a3c640ed56ca04c675008a03c1",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "fix(storage): route scoped operations to IndexedDB",
+      "occurred_at": "2026-12-12T11:34:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/2da87eb4bfd968a3c640ed56ca04c675008a03c1",
+      "metadata": {
+        "sha": "2da87eb4bfd968a3c640ed56ca04c675008a03c1"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:ba0b74b83960e0cf3654c10c8ba7f6b09e1bd490",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(workspace): switch isolated storage profiles safely",
+      "occurred_at": "2026-12-12T11:33:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/ba0b74b83960e0cf3654c10c8ba7f6b09e1bd490",
+      "metadata": {
+        "sha": "ba0b74b83960e0cf3654c10c8ba7f6b09e1bd490"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:13e18603f21260de97ef5270f18da11cf0c00d0c",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "refactor(storage): expose active profile event key",
+      "occurred_at": "2026-12-12T11:33:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/13e18603f21260de97ef5270f18da11cf0c00d0c",
+      "metadata": {
+        "sha": "13e18603f21260de97ef5270f18da11cf0c00d0c"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:2746b0885d27bdfaf5fef93f0712608a210a753a",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "test(storage): verify account namespace isolation",
+      "occurred_at": "2026-12-12T11:33:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/2746b0885d27bdfaf5fef93f0712608a210a753a",
+      "metadata": {
+        "sha": "2746b0885d27bdfaf5fef93f0712608a210a753a"
+      }
+    },
+    {
+      "id": "michaelkage/DropKeep:commit:6ffc83558b7cb588acaeba1871065fbf00486b8e",
+      "type": "commit",
+      "repository": "michaelkage/DropKeep",
+      "owner": "michaelkage",
+      "title": "feat(storage): add isolated account storage namespaces",
+      "occurred_at": "2026-12-12T11:32:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DropKeep/commit/6ffc83558b7cb588acaeba1871065fbf00486b8e",
+      "metadata": {
+        "sha": "6ffc83558b7cb588acaeba1871065fbf00486b8e"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 2,
+    "failures": []
+  }
+}
