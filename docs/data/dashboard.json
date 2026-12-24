@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:48:11.751Z",
+  "generated_at": "2026-12-24T18:53:05.057Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,9 +9,9 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 10001,
-    "commit": 9614,
-    "pull_request": 385,
+    "total": 10004,
+    "commit": 9616,
+    "pull_request": 386,
     "issue": 0,
     "release": 2
   },
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 196
+      "count": 198
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -94,7 +94,7 @@
     },
     {
       "repository": "michaelkage/OmniLauncher",
-      "count": 2
+      "count": 3
     },
     {
       "repository": "michaelkage/michaelkage",
@@ -103,16 +103,56 @@
   ],
   "events": [
     {
-      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T17:47:51Z",
+      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T18:52:50Z",
       "type": "pull_request",
       "repository": "michaelkage/Life-Itself",
       "owner": "michaelkage",
       "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
-      "occurred_at": "2026-12-24T17:47:51Z",
+      "occurred_at": "2026-12-24T18:52:50Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:32b5faeb3971763e1753c7a8f8ebfd082af0bf48",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: cover commit timestamp window consistency",
+      "occurred_at": "2026-12-24T18:52:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/32b5faeb3971763e1753c7a8f8ebfd082af0bf48",
+      "metadata": {
+        "sha": "32b5faeb3971763e1753c7a8f8ebfd082af0bf48"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:09d2fb100a964bc2250f967aaad2633c61ba5edc",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: use committer timestamps for commit activity",
+      "occurred_at": "2026-12-24T18:52:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/09d2fb100a964bc2250f967aaad2633c61ba5edc",
+      "metadata": {
+        "sha": "09d2fb100a964bc2250f967aaad2633c61ba5edc"
+      }
+    },
+    {
+      "id": "michaelkage/OmniLauncher:pull_request:1:2026-12-24T18:35:50Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniLauncher",
+      "owner": "michaelkage",
+      "title": "Build Omni's declarative launcher engine and optional access layer",
+      "occurred_at": "2026-12-24T18:35:50Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniLauncher/pull/1",
+      "metadata": {
+        "number": 1,
         "action": "Updated"
       }
     },
@@ -6656,51 +6696,12 @@
       "metadata": {
         "sha": "f5eb1aad2c107981ea63e74e0a428d1dca450bae"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:49d646637cee85415fcdc0d2ce362a9779c34320",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:07Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/49d646637cee85415fcdc0d2ce362a9779c34320",
-      "metadata": {
-        "sha": "49d646637cee85415fcdc0d2ce362a9779c34320"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:875a2cfd3fe71df65d7ecb5e01875a1155ce5e81",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:05Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/875a2cfd3fe71df65d7ecb5e01875a1155ce5e81",
-      "metadata": {
-        "sha": "875a2cfd3fe71df65d7ecb5e01875a1155ce5e81"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:eab97cbbbe4176f72ac8f08e20f08651323419ab",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "feat(rust): implement native CLI and verification suite",
-      "occurred_at": "2026-12-21T21:12:03Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/eab97cbbbe4176f72ac8f08e20f08651323419ab",
-      "metadata": {
-        "sha": "eab97cbbbe4176f72ac8f08e20f08651323419ab"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T17:48:01.751Z",
+    "latest_snapshot_at": "2026-12-24T18:52:56.844Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
