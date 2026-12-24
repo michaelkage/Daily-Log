@@ -1,0 +1,1468 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:51.447Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-30T23:00:00.000Z",
+    "until": "2026-10-31T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 111,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:d3c88e0a6fb5e02ccaecbb51e25fd381d4299531",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Resolve relative changelog links against the release (#3470)",
+      "occurred_at": "2026-10-31T22:16:24Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/d3c88e0a6fb5e02ccaecbb51e25fd381d4299531",
+      "metadata": {
+        "sha": "d3c88e0a6fb5e02ccaecbb51e25fd381d4299531"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:9b044613eff8778c00920df5b4d719c0632831bf",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Prefer the ABI-specific APK when the saved choice is universal (#3473)",
+      "occurred_at": "2026-10-31T22:08:32Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/9b044613eff8778c00920df5b4d719c0632831bf",
+      "metadata": {
+        "sha": "9b044613eff8778c00920df5b4d719c0632831bf"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:44f01477869869db1943b58079ef0e81001cc84d",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Fix signing certificate checks on Android 9 and 10 (#3475)",
+      "occurred_at": "2026-10-31T21:47:00Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/44f01477869869db1943b58079ef0e81001cc84d",
+      "metadata": {
+        "sha": "44f01477869869db1943b58079ef0e81001cc84d"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:ef0eed86adaac91dc9b18f9fde3b045d99ad538b",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Fall back to dart:io when Android memory DCL is restricted (#3442)",
+      "occurred_at": "2026-10-31T20:47:23Z",
+      "actor": "ImranR",
+      "url": "https://github.com/michaelkage/VibeStore/commit/ef0eed86adaac91dc9b18f9fde3b045d99ad538b",
+      "metadata": {
+        "sha": "ef0eed86adaac91dc9b18f9fde3b045d99ad538b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b0b2bc56befdaf340864d3dbf22d8d0e09b4dcb6",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden Mono transaction deletion and reconnection",
+      "occurred_at": "2026-10-31T18:33:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b0b2bc56befdaf340864d3dbf22d8d0e09b4dcb6",
+      "metadata": {
+        "sha": "b0b2bc56befdaf340864d3dbf22d8d0e09b4dcb6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5fa0a1199c6752af184b1d2598f8630749a987db",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test distinct misconduct review statuses",
+      "occurred_at": "2026-10-31T18:26:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5fa0a1199c6752af184b1d2598f8630749a987db",
+      "metadata": {
+        "sha": "5fa0a1199c6752af184b1d2598f8630749a987db"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5bed9d359f0e155bd444357f608008dac3076bbe",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Clarify misconduct review status mapping",
+      "occurred_at": "2026-10-31T18:25:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5bed9d359f0e155bd444357f608008dac3076bbe",
+      "metadata": {
+        "sha": "5bed9d359f0e155bd444357f608008dac3076bbe"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:89ad7e695d010dce182dffdc5ee5d327d4eddcae",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Preserve dismissal and review state in political bridge",
+      "occurred_at": "2026-10-31T18:25:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/89ad7e695d010dce182dffdc5ee5d327d4eddcae",
+      "metadata": {
+        "sha": "89ad7e695d010dce182dffdc5ee5d327d4eddcae"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9ed764b0ad7987f384ba1e197ea24ca8f6c5126d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Preserve distinct institutional review states",
+      "occurred_at": "2026-10-31T18:25:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9ed764b0ad7987f384ba1e197ea24ca8f6c5126d",
+      "metadata": {
+        "sha": "9ed764b0ad7987f384ba1e197ea24ca8f6c5126d"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:e4b71068f6ee045ff30e4865a8d82f4047eb78ea",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "manifest: Fork hardware/broadcom/wlan",
+      "occurred_at": "2026-10-31T18:25:17Z",
+      "actor": "Nolen Johnson",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/e4b71068f6ee045ff30e4865a8d82f4047eb78ea",
+      "metadata": {
+        "sha": "e4b71068f6ee045ff30e4865a8d82f4047eb78ea"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8542ae2c1f637445428da138f89b3f007cb35515",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document misconduct political bridge",
+      "occurred_at": "2026-10-31T18:24:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8542ae2c1f637445428da138f89b3f007cb35515",
+      "metadata": {
+        "sha": "8542ae2c1f637445428da138f89b3f007cb35515"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b0e439690d65bc3dda5d946e6c430bd1b1575dd8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export misconduct political bridge",
+      "occurred_at": "2026-10-31T18:24:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b0e439690d65bc3dda5d946e6c430bd1b1575dd8",
+      "metadata": {
+        "sha": "b0e439690d65bc3dda5d946e6c430bd1b1575dd8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:068df4482a0d9176595014f12c89de06b769e802",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document misconduct political integration",
+      "occurred_at": "2026-10-31T18:24:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/068df4482a0d9176595014f12c89de06b769e802",
+      "metadata": {
+        "sha": "068df4482a0d9176595014f12c89de06b769e802"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:78bcf04cbad8f98cf9defa5c113647d7d9a60298",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Log renderer load failures and console diagnostics",
+      "occurred_at": "2026-10-31T18:23:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/78bcf04cbad8f98cf9defa5c113647d7d9a60298",
+      "metadata": {
+        "sha": "78bcf04cbad8f98cf9defa5c113647d7d9a60298"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:30510e949ff008adc862b5c2f0f6366335d97ed7",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test misconduct-to-politics integration",
+      "occurred_at": "2026-10-31T18:23:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/30510e949ff008adc862b5c2f0f6366335d97ed7",
+      "metadata": {
+        "sha": "30510e949ff008adc862b5c2f0f6366335d97ed7"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:dbf5f875d5bef619688f9292addb7ca9accccc65",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Bridge misconduct review history into institutional politics",
+      "occurred_at": "2026-10-31T18:23:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/dbf5f875d5bef619688f9292addb7ca9accccc65",
+      "metadata": {
+        "sha": "dbf5f875d5bef619688f9292addb7ca9accccc65"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a7245342608ab7e0a60796489c73d2f573c71d67",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Make goal history assertion realm-safe",
+      "occurred_at": "2026-10-31T18:23:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a7245342608ab7e0a60796489c73d2f573c71d67",
+      "metadata": {
+        "sha": "a7245342608ab7e0a60796489c73d2f573c71d67"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d6d4a9329e3e31931d7b03c67db1563ad5a0eaed",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional outcome dynamics",
+      "occurred_at": "2026-10-31T18:21:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d6d4a9329e3e31931d7b03c67db1563ad5a0eaed",
+      "metadata": {
+        "sha": "d6d4a9329e3e31931d7b03c67db1563ad5a0eaed"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b9778c4335e305e948afa03f8e0854282e99a144",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Restore Tiptap suggestion dependency version",
+      "occurred_at": "2026-10-31T18:21:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b9778c4335e305e948afa03f8e0854282e99a144",
+      "metadata": {
+        "sha": "b9778c4335e305e948afa03f8e0854282e99a144"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:623e7e599742977bb6cc37a771f94a438079aab0",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test packaged renderer assets in desktop CI",
+      "occurred_at": "2026-10-31T18:21:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/623e7e599742977bb6cc37a771f94a438079aab0",
+      "metadata": {
+        "sha": "623e7e599742977bb6cc37a771f94a438079aab0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:de6aa48ccca3c9b2cf6f5ae779a839bfa0e45b53",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional outcome adapter",
+      "occurred_at": "2026-10-31T18:21:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/de6aa48ccca3c9b2cf6f5ae779a839bfa0e45b53",
+      "metadata": {
+        "sha": "de6aa48ccca3c9b2cf6f5ae779a839bfa0e45b53"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:fcbf4a4f179ef772e230e16cad5e685de75a5d93",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Add packaged renderer asset smoke test",
+      "occurred_at": "2026-10-31T18:21:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/fcbf4a4f179ef772e230e16cad5e685de75a5d93",
+      "metadata": {
+        "sha": "fcbf4a4f179ef772e230e16cad5e685de75a5d93"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:225a6a2622727830ced000453155fd82a48f1ecd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document evidence-aware institutional outcomes",
+      "occurred_at": "2026-10-31T18:21:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/225a6a2622727830ced000453155fd82a48f1ecd",
+      "metadata": {
+        "sha": "225a6a2622727830ced000453155fd82a48f1ecd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7f3a4a62591322e9b5a6fdd87ec983acc0394be9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test evidence-aware institutional outcome effects",
+      "occurred_at": "2026-10-31T18:20:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7f3a4a62591322e9b5a6fdd87ec983acc0394be9",
+      "metadata": {
+        "sha": "7f3a4a62591322e9b5a6fdd87ec983acc0394be9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5bd3ccc2aa25dd46ba33f069d228e04fba44f162",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add evidence-aware institutional outcome adapter",
+      "occurred_at": "2026-10-31T18:20:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5bd3ccc2aa25dd46ba33f069d228e04fba44f162",
+      "metadata": {
+        "sha": "5bd3ccc2aa25dd46ba33f069d228e04fba44f162"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4ce62f365eec304cfcacbc04f207d31aa21e2c8b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: finish Street & Sovereign Ore foundation polish (#70)",
+      "occurred_at": "2026-10-31T18:19:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4ce62f365eec304cfcacbc04f207d31aa21e2c8b",
+      "metadata": {
+        "sha": "4ce62f365eec304cfcacbc04f207d31aa21e2c8b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:70:2026-10-31T18:19:16Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: finish Street & Sovereign Ore foundation polish",
+      "occurred_at": "2026-10-31T18:19:16Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/70",
+      "metadata": {
+        "number": 70,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:aaa7e7ff7ee1264a09252ab21fbc7fec22ef2bd6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Make Playwright inference deterministic with a local mock provider",
+      "occurred_at": "2026-10-31T17:26:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/aaa7e7ff7ee1264a09252ab21fbc7fec22ef2bd6",
+      "metadata": {
+        "sha": "aaa7e7ff7ee1264a09252ab21fbc7fec22ef2bd6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cf724f4b89895eed4ed0a437b40794a749e34f33",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test conflicting lobbying request replay rejection",
+      "occurred_at": "2026-10-31T17:13:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cf724f4b89895eed4ed0a437b40794a749e34f33",
+      "metadata": {
+        "sha": "cf724f4b89895eed4ed0a437b40794a749e34f33"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d5c448734231183b3736a669b561bd592833693f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Bind lobbying event identity to request and policy inputs",
+      "occurred_at": "2026-10-31T17:12:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d5c448734231183b3736a669b561bd592833693f",
+      "metadata": {
+        "sha": "d5c448734231183b3736a669b561bd592833693f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:49a2aba7f1c7d76fd51cd62f099c2a5a7ab099f4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix institution ID in rivalry test fixture",
+      "occurred_at": "2026-10-31T17:12:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/49a2aba7f1c7d76fd51cd62f099c2a5a7ab099f4",
+      "metadata": {
+        "sha": "49a2aba7f1c7d76fd51cd62f099c2a5a7ab099f4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:4e5b2fd621703abcbe6d3a997ebe3dea0b8e40c3",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test protection for manual transaction edits",
+      "occurred_at": "2026-10-31T17:12:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/4e5b2fd621703abcbe6d3a997ebe3dea0b8e40c3",
+      "metadata": {
+        "sha": "4e5b2fd621703abcbe6d3a997ebe3dea0b8e40c3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:1f12967348e13457302f0f3acf93fdaee2537b82",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Preserve manually edited bank transaction fields",
+      "occurred_at": "2026-10-31T17:12:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/1f12967348e13457302f0f3acf93fdaee2537b82",
+      "metadata": {
+        "sha": "1f12967348e13457302f0f3acf93fdaee2537b82"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b7226145c87371ea02af71925622898d621e445b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Track manual edits to imported transactions",
+      "occurred_at": "2026-10-31T17:12:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b7226145c87371ea02af71925622898d621e445b",
+      "metadata": {
+        "sha": "b7226145c87371ea02af71925622898d621e445b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fa00086ac76020d630235fc0e1894843e3c70707",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional lobbying and coalition outcomes",
+      "occurred_at": "2026-10-31T17:11:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fa00086ac76020d630235fc0e1894843e3c70707",
+      "metadata": {
+        "sha": "fa00086ac76020d630235fc0e1894843e3c70707"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:19a27e1af814c8cb9d1f8480f1350e54bad504a5",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document coalition-aware institutional lobbying",
+      "occurred_at": "2026-10-31T17:11:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/19a27e1af814c8cb9d1f8480f1350e54bad504a5",
+      "metadata": {
+        "sha": "19a27e1af814c8cb9d1f8480f1350e54bad504a5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:497efc7747396b88301d701c3f177cb33835f91a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional lobbying system",
+      "occurred_at": "2026-10-31T17:11:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/497efc7747396b88301d701c3f177cb33835f91a",
+      "metadata": {
+        "sha": "497efc7747396b88301d701c3f177cb33835f91a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:03a080732339a7a4c2e790d66f302d2e4dc3cdaf",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct coalition and batch lobbying test expectations",
+      "occurred_at": "2026-10-31T17:11:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/03a080732339a7a4c2e790d66f302d2e4dc3cdaf",
+      "metadata": {
+        "sha": "03a080732339a7a4c2e790d66f302d2e4dc3cdaf"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8d7dfe566798066d2a8fe3bbdbc7f5d76dffa968",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test coalition-aware institutional lobbying",
+      "occurred_at": "2026-10-31T17:10:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8d7dfe566798066d2a8fe3bbdbc7f5d76dffa968",
+      "metadata": {
+        "sha": "8d7dfe566798066d2a8fe3bbdbc7f5d76dffa968"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:415f2966a866202cb0d9d336f61d8b10fe202d7c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add coalition-aware institutional lobbying outcomes",
+      "occurred_at": "2026-10-31T17:10:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/415f2966a866202cb0d9d336f61d8b10fe202d7c",
+      "metadata": {
+        "sha": "415f2966a866202cb0d9d336f61d8b10fe202d7c"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:9af351476c327246d8b54772b5f374fe6fc3f0b2",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test initial and partial Mono feed completeness",
+      "occurred_at": "2026-10-31T17:09:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/9af351476c327246d8b54772b5f374fe6fc3f0b2",
+      "metadata": {
+        "sha": "9af351476c327246d8b54772b5f374fe6fc3f0b2"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:2f43dbb3af9a6afaffa8b99ca635b2855ff7580a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Return transaction feed completeness on initial link",
+      "occurred_at": "2026-10-31T17:09:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/2f43dbb3af9a6afaffa8b99ca635b2855ff7580a",
+      "metadata": {
+        "sha": "2f43dbb3af9a6afaffa8b99ca635b2855ff7580a"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:03e231617932d8bb1cabe31a872326d208ab8c62",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Treat partial Mono data as incomplete history",
+      "occurred_at": "2026-10-31T17:09:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/03e231617932d8bb1cabe31a872326d208ab8c62",
+      "metadata": {
+        "sha": "03e231617932d8bb1cabe31a872326d208ab8c62"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:69:2026-10-31T17:09:09Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: refine gigs, booking and insight surfaces",
+      "occurred_at": "2026-10-31T17:09:09Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/69",
+      "metadata": {
+        "number": 69,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:af0c485352116dda4f97a296db215e73edebd474",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: refine gigs, booking and insight surfaces (#69)",
+      "occurred_at": "2026-10-31T17:09:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/af0c485352116dda4f97a296db215e73edebd474",
+      "metadata": {
+        "sha": "af0c485352116dda4f97a296db215e73edebd474"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:68:2026-10-31T17:09:04Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: make auth and exchange controls theme-safe",
+      "occurred_at": "2026-10-31T17:09:04Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/68",
+      "metadata": {
+        "number": 68,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5008c34bbe2f3c8b3a47a9679549ee1981068b8b",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: make auth and exchange controls theme-safe (#68)",
+      "occurred_at": "2026-10-31T17:09:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5008c34bbe2f3c8b3a47a9679549ee1981068b8b",
+      "metadata": {
+        "sha": "5008c34bbe2f3c8b3a47a9679549ee1981068b8b"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:67:2026-10-31T17:09:00Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: finish academic, legal and tier surfaces",
+      "occurred_at": "2026-10-31T17:09:00Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/67",
+      "metadata": {
+        "number": 67,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:783a97281457ae92ed96d24b8c78a0bc922ff772",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: finish academic, legal and tier surfaces (#67)",
+      "occurred_at": "2026-10-31T17:08:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/783a97281457ae92ed96d24b8c78a0bc922ff772",
+      "metadata": {
+        "sha": "783a97281457ae92ed96d24b8c78a0bc922ff772"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:66:2026-10-31T17:08:55Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify reviews, wallet and recovery surfaces",
+      "occurred_at": "2026-10-31T17:08:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/66",
+      "metadata": {
+        "number": 66,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8e229d8b8d5c72f102e7bcb77592fbd6d6e0e17e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: unify reviews, wallet and recovery surfaces (#66)",
+      "occurred_at": "2026-10-31T17:08:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8e229d8b8d5c72f102e7bcb77592fbd6d6e0e17e",
+      "metadata": {
+        "sha": "8e229d8b8d5c72f102e7bcb77592fbd6d6e0e17e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:1c2f75cdeb0565b1548d7c05613a23f2ef4813a3",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Load automatic bank sync module in lifecycle tests",
+      "occurred_at": "2026-10-31T16:55:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/1c2f75cdeb0565b1548d7c05613a23f2ef4813a3",
+      "metadata": {
+        "sha": "1c2f75cdeb0565b1548d7c05613a23f2ef4813a3"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:08733a205dd07cc314fb5ad411c03756855884ee",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Ensure unsupported bank adapters exit syncing state",
+      "occurred_at": "2026-10-31T16:55:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/08733a205dd07cc314fb5ad411c03756855884ee",
+      "metadata": {
+        "sha": "08733a205dd07cc314fb5ad411c03756855884ee"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:cb5b9b5aba5c82a262fd339988e9037337a40be8",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test automatic multi-bank sync lifecycle",
+      "occurred_at": "2026-10-31T16:55:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/cb5b9b5aba5c82a262fd339988e9037337a40be8",
+      "metadata": {
+        "sha": "cb5b9b5aba5c82a262fd339988e9037337a40be8"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:cf60c483810d53d085faf9b74842d065f8639ee0",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Harden automatic multi-bank sync lifecycle",
+      "occurred_at": "2026-10-31T16:54:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/cf60c483810d53d085faf9b74842d065f8639ee0",
+      "metadata": {
+        "sha": "cf60c483810d53d085faf9b74842d065f8639ee0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:93bd63ffb4d393fbac227e155966333ef387bf3d",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional politics world checkpoint support",
+      "occurred_at": "2026-10-31T16:52:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/93bd63ffb4d393fbac227e155966333ef387bf3d",
+      "metadata": {
+        "sha": "93bd63ffb4d393fbac227e155966333ef387bf3d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f8a9fadaa1d6aabdeafab92f11882a20083b63bb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document political history checkpoint integration",
+      "occurred_at": "2026-10-31T16:52:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f8a9fadaa1d6aabdeafab92f11882a20083b63bb",
+      "metadata": {
+        "sha": "f8a9fadaa1d6aabdeafab92f11882a20083b63bb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1d607ea458141037b108719bd2ddb3a5de694a86",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test political history checkpoint round trip",
+      "occurred_at": "2026-10-31T16:52:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1d607ea458141037b108719bd2ddb3a5de694a86",
+      "metadata": {
+        "sha": "1d607ea458141037b108719bd2ddb3a5de694a86"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:07478eddf562902ef8499f5200d922f6fa1c5a85",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist institutional political history in world checkpoints",
+      "occurred_at": "2026-10-31T16:52:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/07478eddf562902ef8499f5200d922f6fa1c5a85",
+      "metadata": {
+        "sha": "07478eddf562902ef8499f5200d922f6fa1c5a85"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b0e1c5c7ce14f752014fff8921ce2255001f25b4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use tolerant comparison for floating-point influence",
+      "occurred_at": "2026-10-31T16:50:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b0e1c5c7ce14f752014fff8921ce2255001f25b4",
+      "metadata": {
+        "sha": "b0e1c5c7ce14f752014fff8921ce2255001f25b4"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a360d0b042453fe046ffa128514ef83d06ce200b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test interrupted and duplicate sync lifecycle",
+      "occurred_at": "2026-10-31T16:50:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a360d0b042453fe046ffa128514ef83d06ce200b",
+      "metadata": {
+        "sha": "a360d0b042453fe046ffa128514ef83d06ce200b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e098ee80a76e78ec5a6a733e5c451c3ae1bef7ee",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Recover interrupted bank sync state",
+      "occurred_at": "2026-10-31T16:50:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e098ee80a76e78ec5a6a733e5c451c3ae1bef7ee",
+      "metadata": {
+        "sha": "e098ee80a76e78ec5a6a733e5c451c3ae1bef7ee"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b0b4c572a285a92d8c21d9b7f98709f0ca676545",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional political history in README",
+      "occurred_at": "2026-10-31T16:49:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b0b4c572a285a92d8c21d9b7f98709f0ca676545",
+      "metadata": {
+        "sha": "b0b4c572a285a92d8c21d9b7f98709f0ca676545"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7aa8ac76fcf751bf01b146abf08ce889c144d75f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional political history API",
+      "occurred_at": "2026-10-31T16:49:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7aa8ac76fcf751bf01b146abf08ce889c144d75f",
+      "metadata": {
+        "sha": "7aa8ac76fcf751bf01b146abf08ce889c144d75f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:91a3e5f36f49923fe33e5f61f671f8f85a8f2042",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional political history",
+      "occurred_at": "2026-10-31T16:49:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/91a3e5f36f49923fe33e5f61f671f8f85a8f2042",
+      "metadata": {
+        "sha": "91a3e5f36f49923fe33e5f61f671f8f85a8f2042"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3213e5183786e7e49ad47bffa1eb4e79f756df35",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional political event replay and persistence",
+      "occurred_at": "2026-10-31T16:48:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3213e5183786e7e49ad47bffa1eb4e79f756df35",
+      "metadata": {
+        "sha": "3213e5183786e7e49ad47bffa1eb4e79f756df35"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:d3fc0efc763b32181ada67c6c59762afea7b5a88",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add concurrent Mono sync regression assertions",
+      "occurred_at": "2026-10-31T16:48:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/d3fc0efc763b32181ada67c6c59762afea7b5a88",
+      "metadata": {
+        "sha": "d3fc0efc763b32181ada67c6c59762afea7b5a88"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:6e049e5dba9757a88e1b58d27da9fad1822019a3",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Prevent overlapping Mono account syncs",
+      "occurred_at": "2026-10-31T16:48:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/6e049e5dba9757a88e1b58d27da9fad1822019a3",
+      "metadata": {
+        "sha": "6e049e5dba9757a88e1b58d27da9fad1822019a3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:960dee80c24948829ea2df56def9d3ee10affbdb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add event-sourced institutional political dynamics",
+      "occurred_at": "2026-10-31T16:48:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/960dee80c24948829ea2df56def9d3ee10affbdb",
+      "metadata": {
+        "sha": "960dee80c24948829ea2df56def9d3ee10affbdb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:3f0aef71ebe8981c5832e244686cdf49894587ab",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Cover duplicate Mono transaction reconciliation",
+      "occurred_at": "2026-10-31T16:46:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/3f0aef71ebe8981c5832e244686cdf49894587ab",
+      "metadata": {
+        "sha": "3f0aef71ebe8981c5832e244686cdf49894587ab"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:a1ec49e5890613c6ca11350ff51105fce0c9fc52",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Validate Mono records before applying duplicate-ID suppression",
+      "occurred_at": "2026-10-31T16:46:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/a1ec49e5890613c6ca11350ff51105fce0c9fc52",
+      "metadata": {
+        "sha": "a1ec49e5890613c6ca11350ff51105fce0c9fc52"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:95e276ed004260893e38a3a1f80d0ffb861c9bf0",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Show duplicate provider records in sync diagnostics",
+      "occurred_at": "2026-10-31T16:46:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/95e276ed004260893e38a3a1f80d0ffb861c9bf0",
+      "metadata": {
+        "sha": "95e276ed004260893e38a3a1f80d0ffb861c9bf0"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:8a6581ffcd2f0908b054bcbe75efc4916656b21e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Deduplicate Mono transaction records before database upsert",
+      "occurred_at": "2026-10-31T16:46:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/8a6581ffcd2f0908b054bcbe75efc4916656b21e",
+      "metadata": {
+        "sha": "8a6581ffcd2f0908b054bcbe75efc4916656b21e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:8c49309271468c0a76c9b83b3726949d5368e7d6",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Ignore duplicate Mono records during local reconciliation",
+      "occurred_at": "2026-10-31T16:46:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/8c49309271468c0a76c9b83b3726949d5368e7d6",
+      "metadata": {
+        "sha": "8c49309271468c0a76c9b83b3726949d5368e7d6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5929f6870eef6c317370c9e24546de56767fad1e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document department resource competition",
+      "occurred_at": "2026-10-31T16:44:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5929f6870eef6c317370c9e24546de56767fad1e",
+      "metadata": {
+        "sha": "5929f6870eef6c317370c9e24546de56767fad1e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f431b7190f2d0dd6c71dc8bc1b0fc7d3479c0926",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional resource allocation in README",
+      "occurred_at": "2026-10-31T16:44:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f431b7190f2d0dd6c71dc8bc1b0fc7d3479c0926",
+      "metadata": {
+        "sha": "f431b7190f2d0dd6c71dc8bc1b0fc7d3479c0926"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:11866f57f6e2a9044a7b5fe154ca2eebd76b86cb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional resource allocation API",
+      "occurred_at": "2026-10-31T16:44:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/11866f57f6e2a9044a7b5fe154ca2eebd76b86cb",
+      "metadata": {
+        "sha": "11866f57f6e2a9044a7b5fe154ca2eebd76b86cb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a8508177178a5b66aad9987e897609b0468cd4dd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional resource allocation planning",
+      "occurred_at": "2026-10-31T16:43:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a8508177178a5b66aad9987e897609b0468cd4dd",
+      "metadata": {
+        "sha": "a8508177178a5b66aad9987e897609b0468cd4dd"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:74d1e715120956bf702abce0f5e372386d3895dd",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Reset native button chrome in session list",
+      "occurred_at": "2026-10-31T16:43:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/74d1e715120956bf702abce0f5e372386d3895dd",
+      "metadata": {
+        "sha": "74d1e715120956bf702abce0f5e372386d3895dd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:43fdd2cbe3cb0f1634917f01d801d0c601471899",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic institutional resource allocation planning",
+      "occurred_at": "2026-10-31T16:43:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/43fdd2cbe3cb0f1634917f01d801d0c601471899",
+      "metadata": {
+        "sha": "43fdd2cbe3cb0f1634917f01d801d0c601471899"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:3960ac6d9dad25364d427d8ed249861765333c0f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Style accessible session switcher controls",
+      "occurred_at": "2026-10-31T16:43:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/3960ac6d9dad25364d427d8ed249861765333c0f",
+      "metadata": {
+        "sha": "3960ac6d9dad25364d427d8ed249861765333c0f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:59751e99e2a61a0559743ace2c5e76812c158bc2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Make session switcher items keyboard accessible",
+      "occurred_at": "2026-10-31T16:43:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/59751e99e2a61a0559743ace2c5e76812c158bc2",
+      "metadata": {
+        "sha": "59751e99e2a61a0559743ace2c5e76812c158bc2"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:06239b8150613a6304b11b052b289e68e7bb22ea",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test Mono transaction feed completeness safeguards",
+      "occurred_at": "2026-10-31T16:42:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/06239b8150613a6304b11b052b289e68e7bb22ea",
+      "metadata": {
+        "sha": "06239b8150613a6304b11b052b289e68e7bb22ea"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:0b217f5658d184afce88ea42c79e507b4bf9b838",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Defer opening balance reconciliation for incomplete Mono feeds",
+      "occurred_at": "2026-10-31T16:42:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/0b217f5658d184afce88ea42c79e507b4bf9b838",
+      "metadata": {
+        "sha": "0b217f5658d184afce88ea42c79e507b4bf9b838"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:dc3351c6c72e9e28c8ba0fb73176faa26920375d",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Report whether Mono's transaction feed is complete",
+      "occurred_at": "2026-10-31T16:42:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/dc3351c6c72e9e28c8ba0fb73176faa26920375d",
+      "metadata": {
+        "sha": "dc3351c6c72e9e28c8ba0fb73176faa26920375d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7c3457e10716b93ba8256b5dbb30bcb538c22cad",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Update E2E fixture for explicit workflow plan confirmation",
+      "occurred_at": "2026-10-31T16:42:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7c3457e10716b93ba8256b5dbb30bcb538c22cad",
+      "metadata": {
+        "sha": "7c3457e10716b93ba8256b5dbb30bcb538c22cad"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:464e6d0eb6c5e85996bab1482097e837e84ab6ac",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix signed bias weight validation syntax",
+      "occurred_at": "2026-10-31T16:41:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/464e6d0eb6c5e85996bab1482097e837e84ab6ac",
+      "metadata": {
+        "sha": "464e6d0eb6c5e85996bab1482097e837e84ab6ac"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:9f63c94e1e955aeceb5c52cd34ab495a4f6ba867",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard lifecycle status visibility in bank activity ledger",
+      "occurred_at": "2026-10-31T16:40:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/9f63c94e1e955aeceb5c52cd34ab495a4f6ba867",
+      "metadata": {
+        "sha": "9f63c94e1e955aeceb5c52cd34ab495a4f6ba867"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:326303f55928a020b55f8fbc8645e7e09b60e4e9",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Show provider transaction lifecycle in activity ledger",
+      "occurred_at": "2026-10-31T16:40:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/326303f55928a020b55f8fbc8645e7e09b60e4e9",
+      "metadata": {
+        "sha": "326303f55928a020b55f8fbc8645e7e09b60e4e9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0803f2d053503139631f834c321598409b9d14f8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional decision dynamics in README",
+      "occurred_at": "2026-10-31T16:40:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0803f2d053503139631f834c321598409b9d14f8",
+      "metadata": {
+        "sha": "0803f2d053503139631f834c321598409b9d14f8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4a259fdfefe6a685ea2e41e11bb8ff9623e7ba11",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional decision dynamics API",
+      "occurred_at": "2026-10-31T16:40:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4a259fdfefe6a685ea2e41e11bb8ff9623e7ba11",
+      "metadata": {
+        "sha": "4a259fdfefe6a685ea2e41e11bb8ff9623e7ba11"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6117102092a877609cdbeab61aa36b9ad7220663",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Render user prompts with Markdown formatting",
+      "occurred_at": "2026-10-31T16:40:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6117102092a877609cdbeab61aa36b9ad7220663",
+      "metadata": {
+        "sha": "6117102092a877609cdbeab61aa36b9ad7220663"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9850df4b7ab145c90b018d8e56419191b6f397eb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional decision dynamics",
+      "occurred_at": "2026-10-31T16:40:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9850df4b7ab145c90b018d8e56419191b6f397eb",
+      "metadata": {
+        "sha": "9850df4b7ab145c90b018d8e56419191b6f397eb"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:905804471132777ec1c7ab6bf677837a12121b5d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Polish Axiom desktop workspace visual system",
+      "occurred_at": "2026-10-31T16:40:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/905804471132777ec1c7ab6bf677837a12121b5d",
+      "metadata": {
+        "sha": "905804471132777ec1c7ab6bf677837a12121b5d"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6e98bceb8b5b6baffb77923c0ebfa77e2e15db4b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional decision pressure and bias ranking",
+      "occurred_at": "2026-10-31T16:40:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6e98bceb8b5b6baffb77923c0ebfa77e2e15db4b",
+      "metadata": {
+        "sha": "6e98bceb8b5b6baffb77923c0ebfa77e2e15db4b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cc86ec7b1b4a776c45aadeacfe88a204f34d4689",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Allow institutional employee bias cues to be positive or negative",
+      "occurred_at": "2026-10-31T16:39:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cc86ec7b1b4a776c45aadeacfe88a204f34d4689",
+      "metadata": {
+        "sha": "cc86ec7b1b4a776c45aadeacfe88a204f34d4689"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b0004e6ac9963e828684e04ebb3c3ed8a6779020",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add deterministic institutional decision pressure model",
+      "occurred_at": "2026-10-31T16:39:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b0004e6ac9963e828684e04ebb3c3ed8a6779020",
+      "metadata": {
+        "sha": "b0004e6ac9963e828684e04ebb3c3ed8a6779020"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:5f47f1e9390c3a01bbe29f14d0193190cbfe05b2",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test bank transaction lifecycle transitions across financial views",
+      "occurred_at": "2026-10-31T16:39:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/5f47f1e9390c3a01bbe29f14d0193190cbfe05b2",
+      "metadata": {
+        "sha": "5f47f1e9390c3a01bbe29f14d0193190cbfe05b2"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b42d2f9960441321e2d5c111558bf5e9f317504e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Normalize transaction lifecycle statuses in financial engine",
+      "occurred_at": "2026-10-31T16:39:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b42d2f9960441321e2d5c111558bf5e9f317504e",
+      "metadata": {
+        "sha": "b42d2f9960441321e2d5c111558bf5e9f317504e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:4809d62b4af254770f5ba3bb5d9a931ab7a5e0f9",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Test unsupported provider currency rejection",
+      "occurred_at": "2026-10-31T16:34:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/4809d62b4af254770f5ba3bb5d9a931ab7a5e0f9",
+      "metadata": {
+        "sha": "4809d62b4af254770f5ba3bb5d9a931ab7a5e0f9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:873bcf6b042728af991e66c3b9c3f87619afbee4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Reject unsupported provider account currencies",
+      "occurred_at": "2026-10-31T16:34:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/873bcf6b042728af991e66c3b9c3f87619afbee4",
+      "metadata": {
+        "sha": "873bcf6b042728af991e66c3b9c3f87619afbee4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8d7fb6ec5ef6a205b12e15c644f49816eb3f212f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional response options",
+      "occurred_at": "2026-10-31T16:33:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8d7fb6ec5ef6a205b12e15c644f49816eb3f212f",
+      "metadata": {
+        "sha": "8d7fb6ec5ef6a205b12e15c644f49816eb3f212f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bd15c81afe9cbc2d3d923b89c5c861025307e71f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: sharpen live meetup and mobile handoff interfaces (#65)",
+      "occurred_at": "2026-10-31T16:33:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bd15c81afe9cbc2d3d923b89c5c861025307e71f",
+      "metadata": {
+        "sha": "bd15c81afe9cbc2d3d923b89c5c861025307e71f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:65:2026-10-31T16:33:40Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: sharpen live meetup and mobile handoff interfaces",
+      "occurred_at": "2026-10-31T16:33:40Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/65",
+      "metadata": {
+        "number": 65,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:51d811842af98058254f53a02a4f299b140170d6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: align wallet, campus hub and bulletin with Street Ore (#64)",
+      "occurred_at": "2026-10-31T16:33:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/51d811842af98058254f53a02a4f299b140170d6",
+      "metadata": {
+        "sha": "51d811842af98058254f53a02a4f299b140170d6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:64:2026-10-31T16:33:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style: align wallet, campus hub and bulletin with Street Ore",
+      "occurred_at": "2026-10-31T16:33:36Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/64",
+      "metadata": {
+        "number": 64,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:eb46d7acdea8062436b1e17b6c2bf634b35af62f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export institutional response planner API",
+      "occurred_at": "2026-10-31T16:33:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/eb46d7acdea8062436b1e17b6c2bf634b35af62f",
+      "metadata": {
+        "sha": "eb46d7acdea8062436b1e17b6c2bf634b35af62f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:bc42d530a3024210b4d8993f5d0a299fae151d3c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document institutional response options",
+      "occurred_at": "2026-10-31T16:33:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/bc42d530a3024210b4d8993f5d0a299fae151d3c",
+      "metadata": {
+        "sha": "bc42d530a3024210b4d8993f5d0a299fae151d3c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:03c04f8138f06ddd332d2da4e2917edae817bda0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test institutional response option planning",
+      "occurred_at": "2026-10-31T16:33:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/03c04f8138f06ddd332d2da4e2917edae817bda0",
+      "metadata": {
+        "sha": "03c04f8138f06ddd332d2da4e2917edae817bda0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1ac43b8247b6a0f22fd2d3a1f723931005a2716e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add institution-specific response option planner",
+      "occurred_at": "2026-10-31T16:33:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1ac43b8247b6a0f22fd2d3a1f723931005a2716e",
+      "metadata": {
+        "sha": "1ac43b8247b6a0f22fd2d3a1f723931005a2716e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a82e64a5ba442f85da344b1cffaf5340db9f7140",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix institutional review context threshold expectation",
+      "occurred_at": "2026-10-31T16:32:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a82e64a5ba442f85da344b1cffaf5340db9f7140",
+      "metadata": {
+        "sha": "a82e64a5ba442f85da344b1cffaf5340db9f7140"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 6,
+    "failures": []
+  }
+}
