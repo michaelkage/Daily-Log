@@ -1,17 +1,937 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T02:57:11.034Z",
+  "generated_at": "2026-12-24T14:20:12.973Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-23T23:00:00.000Z",
-    "until": "2026-12-24T02:57:08.004Z",
+    "until": "2026-12-24T14:20:10.620Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 0,
-  "events": [],
+  "total_events": 70,
+  "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:4756870b26d45a8f8c0f1546faf36cdbb59bfa89",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(automation): run collector after pipeline code changes",
+      "occurred_at": "2026-12-24T14:19:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/4756870b26d45a8f8c0f1546faf36cdbb59bfa89",
+      "metadata": {
+        "sha": "4756870b26d45a8f8c0f1546faf36cdbb59bfa89"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:bc49c2694698fe0aa513769fa117b612df39901c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(data): remove self-generated bot activity",
+      "occurred_at": "2026-12-24T14:19:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bc49c2694698fe0aa513769fa117b612df39901c",
+      "metadata": {
+        "sha": "bc49c2694698fe0aa513769fa117b612df39901c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:61e1eef51a419539c3ef1c754d1ae372e65109a2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(data): remove self-generated bot activity",
+      "occurred_at": "2026-12-24T14:19:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/61e1eef51a419539c3ef1c754d1ae372e65109a2",
+      "metadata": {
+        "sha": "61e1eef51a419539c3ef1c754d1ae372e65109a2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:dab6e5bb8e25a1715c926485c21dc4da991a61e7",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(data): remove self-generated bot activity",
+      "occurred_at": "2026-12-24T14:19:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/dab6e5bb8e25a1715c926485c21dc4da991a61e7",
+      "metadata": {
+        "sha": "dab6e5bb8e25a1715c926485c21dc4da991a61e7"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:e260ddb97c9d15a1e125904ee76a738764014a4c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(data): remove self-generated bot activity",
+      "occurred_at": "2026-12-24T14:19:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/e260ddb97c9d15a1e125904ee76a738764014a4c",
+      "metadata": {
+        "sha": "e260ddb97c9d15a1e125904ee76a738764014a4c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:bee6a8e4b0d7842b2091590486177c21bd59d3ac",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(data): remove self-generated bot activity",
+      "occurred_at": "2026-12-24T14:19:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bee6a8e4b0d7842b2091590486177c21bd59d3ac",
+      "metadata": {
+        "sha": "bee6a8e4b0d7842b2091590486177c21bd59d3ac"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5041a7248d14c9a211e69a0ae503702cba90d567",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(data): remove self-generated bot activity",
+      "occurred_at": "2026-12-24T14:19:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5041a7248d14c9a211e69a0ae503702cba90d567",
+      "metadata": {
+        "sha": "5041a7248d14c9a211e69a0ae503702cba90d567"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:92072bc27745f3b5e67131b1eb005c0f093dc5f5",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(log): remove automation-only empty entry",
+      "occurred_at": "2026-12-24T14:19:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/92072bc27745f3b5e67131b1eb005c0f093dc5f5",
+      "metadata": {
+        "sha": "92072bc27745f3b5e67131b1eb005c0f093dc5f5"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:597b7522dc0b4e63ec530affe65c8a2972e1d9f1",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(log): remove automation-only empty entry",
+      "occurred_at": "2026-12-24T14:19:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/597b7522dc0b4e63ec530affe65c8a2972e1d9f1",
+      "metadata": {
+        "sha": "597b7522dc0b4e63ec530affe65c8a2972e1d9f1"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:257d0798f127eaafa1d5c2c47aa10c71078271d2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(log): remove automation-only empty entry",
+      "occurred_at": "2026-12-24T14:19:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/257d0798f127eaafa1d5c2c47aa10c71078271d2",
+      "metadata": {
+        "sha": "257d0798f127eaafa1d5c2c47aa10c71078271d2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:71a3678edb3e3f830d5df45925a40929cc2e65da",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(log): remove automation-only empty entry",
+      "occurred_at": "2026-12-24T14:19:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/71a3678edb3e3f830d5df45925a40929cc2e65da",
+      "metadata": {
+        "sha": "71a3678edb3e3f830d5df45925a40929cc2e65da"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:c9de03319ddebbfacb716dc561d6971ba49ffc7f",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(log): remove automation-only empty entry",
+      "occurred_at": "2026-12-24T14:19:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/c9de03319ddebbfacb716dc561d6971ba49ffc7f",
+      "metadata": {
+        "sha": "c9de03319ddebbfacb716dc561d6971ba49ffc7f"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:678cc0d6afc6718c20e1ea8129fb43b09d9dc43e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(log): remove automation-only empty entry",
+      "occurred_at": "2026-12-24T14:19:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/678cc0d6afc6718c20e1ea8129fb43b09d9dc43e",
+      "metadata": {
+        "sha": "678cc0d6afc6718c20e1ea8129fb43b09d9dc43e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(log): remove automation-only empty entry",
+      "occurred_at": "2026-12-24T14:19:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2",
+      "metadata": {
+        "sha": "5d67cc6c576de1d8e9e497f6097ea9c7976c4cd2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:e14e53861bc752bd368cd5743c9b4490af75ccb2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(analytics): cover calendar-day snapshot completeness",
+      "occurred_at": "2026-12-24T14:17:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/e14e53861bc752bd368cd5743c9b4490af75ccb2",
+      "metadata": {
+        "sha": "e14e53861bc752bd368cd5743c9b4490af75ccb2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2f8a40b8b96834cbd276abfcc259f5b29333b66d",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(analytics): include zero-activity days in snapshot coverage",
+      "occurred_at": "2026-12-24T14:17:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2f8a40b8b96834cbd276abfcc259f5b29333b66d",
+      "metadata": {
+        "sha": "2f8a40b8b96834cbd276abfcc259f5b29333b66d"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:846033e79d7d3e4ffcd000e29c2e9d8d4bea9475",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(collector): define GitHub bot actor predicate",
+      "occurred_at": "2026-12-24T14:16:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/846033e79d7d3e4ffcd000e29c2e9d8d4bea9475",
+      "metadata": {
+        "sha": "846033e79d7d3e4ffcd000e29c2e9d8d4bea9475"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ebe08ccdb988e8966b45b3b4bbfa3af8af96c496",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(collector): parse archive paths without escaped regex",
+      "occurred_at": "2026-12-24T14:16:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ebe08ccdb988e8966b45b3b4bbfa3af8af96c496",
+      "metadata": {
+        "sha": "ebe08ccdb988e8966b45b3b4bbfa3af8af96c496"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(collector): safely create logs only for human activity",
+      "occurred_at": "2026-12-24T14:15:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5",
+      "metadata": {
+        "sha": "fbb2ad425ff42589cb3d3cc8b0a2413d88c2a9a5"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:355e3b66f297c54972e6862fbeabb30dc423695e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(pages): deploy after scheduled data refresh",
+      "occurred_at": "2026-12-24T14:15:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/355e3b66f297c54972e6862fbeabb30dc423695e",
+      "metadata": {
+        "sha": "355e3b66f297c54972e6862fbeabb30dc423695e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5e08387ebef6e935ce775a358cd498c65f547afb",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(automation): stop generating empty daily entries",
+      "occurred_at": "2026-12-24T14:15:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5e08387ebef6e935ce775a358cd498c65f547afb",
+      "metadata": {
+        "sha": "5e08387ebef6e935ce775a358cd498c65f547afb"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:9312bc3f26a202c57302f78bd5f91e3c1d1df8b1",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(journal): create entries only for real activity",
+      "occurred_at": "2026-12-24T14:15:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/9312bc3f26a202c57302f78bd5f91e3c1d1df8b1",
+      "metadata": {
+        "sha": "9312bc3f26a202c57302f78bd5f91e3c1d1df8b1"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:025617d10b533df19c9ed57409816193a7c838e3",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(collector): reject automation-only activity",
+      "occurred_at": "2026-12-24T14:15:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/025617d10b533df19c9ed57409816193a7c838e3",
+      "metadata": {
+        "sha": "025617d10b533df19c9ed57409816193a7c838e3"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:4e7a54f7d24472fe962d549abee32f4f7ad8356d",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(collector): ignore bot-generated activity",
+      "occurred_at": "2026-12-24T14:15:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/4e7a54f7d24472fe962d549abee32f4f7ad8356d",
+      "metadata": {
+        "sha": "4e7a54f7d24472fe962d549abee32f4f7ad8356d"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T14:12:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Polish Campus Plug navigation, marketplace and motion",
+      "occurred_at": "2026-12-24T14:12:36Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
+      "metadata": {
+        "number": 146,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:31:2026-12-24T14:12:31Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: normalize IndexedDB ledger and persist offline outbox",
+      "occurred_at": "2026-12-24T14:12:31Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/31",
+      "metadata": {
+        "number": 31,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:58ef9c8128812457f2b57ad558697654ba998552",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized storage and Activity hardening",
+      "occurred_at": "2026-12-24T14:11:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/58ef9c8128812457f2b57ad558697654ba998552",
+      "metadata": {
+        "sha": "58ef9c8128812457f2b57ad558697654ba998552"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:36:2026-12-24T14:11:51Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: port normalized IndexedDB storage foundation",
+      "occurred_at": "2026-12-24T14:11:51Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
+      "metadata": {
+        "number": 36,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bf87824cde6c9fbb2ebf88768a5a11be92189cc4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix department portal crash from AlertTriangle icon reference",
+      "occurred_at": "2026-12-24T13:27:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bf87824cde6c9fbb2ebf88768a5a11be92189cc4",
+      "metadata": {
+        "sha": "bf87824cde6c9fbb2ebf88768a5a11be92189cc4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e553aad05162507a49b0390fe8629dde659ea2e4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Scope passkey support to the configured production hostname",
+      "occurred_at": "2026-12-24T13:25:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e553aad05162507a49b0390fe8629dde659ea2e4",
+      "metadata": {
+        "sha": "e553aad05162507a49b0390fe8629dde659ea2e4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d2412c159cf9a0fb6c795be09267b3f1c31965e5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix public profile verification route parameter",
+      "occurred_at": "2026-12-24T13:25:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d2412c159cf9a0fb6c795be09267b3f1c31965e5",
+      "metadata": {
+        "sha": "d2412c159cf9a0fb6c795be09267b3f1c31965e5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b2b67826aa4d758982984c939ecad93f3136d43f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Document valid GitHub Pages WebAuthn configuration",
+      "occurred_at": "2026-12-24T13:25:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b2b67826aa4d758982984c939ecad93f3136d43f",
+      "metadata": {
+        "sha": "b2b67826aa4d758982984c939ecad93f3136d43f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bf3dc7d21eefa1fa461590d65d44a7e219a02009",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct WebAuthn guidance for GitHub Pages subdomain",
+      "occurred_at": "2026-12-24T13:25:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bf3dc7d21eefa1fa461590d65d44a7e219a02009",
+      "metadata": {
+        "sha": "bf3dc7d21eefa1fa461590d65d44a7e219a02009"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ca165c2e6df2d18956e4d26f3c84f8bdac4f11c3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Configure WebAuthn for the verified GitHub Pages RP ID",
+      "occurred_at": "2026-12-24T13:25:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ca165c2e6df2d18956e4d26f3c84f8bdac4f11c3",
+      "metadata": {
+        "sha": "ca165c2e6df2d18956e4d26f3c84f8bdac4f11c3"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:933b41b99aa3610194018773954123fd97891b93",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Enable WebAuthn on the project's GitHub Pages hostname",
+      "occurred_at": "2026-12-24T13:25:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/933b41b99aa3610194018773954123fd97891b93",
+      "metadata": {
+        "sha": "933b41b99aa3610194018773954123fd97891b93"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:03d4480b3b56043c68e78006aaa22324b56e4b02",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict CORS to Campus Plug Pages and local development",
+      "occurred_at": "2026-12-24T13:24:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/03d4480b3b56043c68e78006aaa22324b56e4b02",
+      "metadata": {
+        "sha": "03d4480b3b56043c68e78006aaa22324b56e4b02"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:e4e78efb41126f08f01784f7512c8a4e64cd40e4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Align Supabase Auth guidance with GitHub Pages route",
+      "occurred_at": "2026-12-24T13:23:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/e4e78efb41126f08f01784f7512c8a4e64cd40e4",
+      "metadata": {
+        "sha": "e4e78efb41126f08f01784f7512c8a4e64cd40e4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dd7c769aa85d17c6323153db891be96f5265a87e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Pin session handoff redirects to the official Pages app",
+      "occurred_at": "2026-12-24T13:23:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dd7c769aa85d17c6323153db891be96f5265a87e",
+      "metadata": {
+        "sha": "dd7c769aa85d17c6323153db891be96f5265a87e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:bbb88d27e77ec9a9e5697b2dc3e50b99a2aed3a0",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use the real GitHub Pages auth callback route",
+      "occurred_at": "2026-12-24T13:23:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/bbb88d27e77ec9a9e5697b2dc3e50b99a2aed3a0",
+      "metadata": {
+        "sha": "bbb88d27e77ec9a9e5697b2dc3e50b99a2aed3a0"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f7d563566ce0b9206ac52a442ec56ec4c8302ee7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use GitHub Pages-aware passkey capability check",
+      "occurred_at": "2026-12-24T13:22:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f7d563566ce0b9206ac52a442ec56ec4c8302ee7",
+      "metadata": {
+        "sha": "f7d563566ce0b9206ac52a442ec56ec4c8302ee7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b3c61bfd88edb0824c5cca26ec4d638eae6fc5db",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Hide passkey controls on GitHub Pages hosting",
+      "occurred_at": "2026-12-24T13:22:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b3c61bfd88edb0824c5cca26ec4d638eae6fc5db",
+      "metadata": {
+        "sha": "b3c61bfd88edb0824c5cca26ec4d638eae6fc5db"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ed98d070b91d118c90eb2c8666c9e72e79af03dc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Disable passkeys on shared GitHub Pages domains",
+      "occurred_at": "2026-12-24T13:22:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ed98d070b91d118c90eb2c8666c9e72e79af03dc",
+      "metadata": {
+        "sha": "ed98d070b91d118c90eb2c8666c9e72e79af03dc"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f477dd57ec62199eeea39a7e5321cc2897cfe07a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix verification page link label",
+      "occurred_at": "2026-12-24T13:22:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f477dd57ec62199eeea39a7e5321cc2897cfe07a",
+      "metadata": {
+        "sha": "f477dd57ec62199eeea39a7e5321cc2897cfe07a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:ce8ab2f775cf241acf5d170df3db1e415e8c93a2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct production URL and passkey setup guidance",
+      "occurred_at": "2026-12-24T13:21:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/ce8ab2f775cf241acf5d170df3db1e415e8c93a2",
+      "metadata": {
+        "sha": "ce8ab2f775cf241acf5d170df3db1e415e8c93a2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:497417c3a46d6c7d31ca92871a542fb7d223e6fa",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Document GitHub Pages origin and WebAuthn limits",
+      "occurred_at": "2026-12-24T13:21:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/497417c3a46d6c7d31ca92871a542fb7d223e6fa",
+      "metadata": {
+        "sha": "497417c3a46d6c7d31ca92871a542fb7d223e6fa"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c1bfcda5bac4fb016bc814eaa7693a9e8894faf9",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct security reporting contact",
+      "occurred_at": "2026-12-24T13:21:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c1bfcda5bac4fb016bc814eaa7693a9e8894faf9",
+      "metadata": {
+        "sha": "c1bfcda5bac4fb016bc814eaa7693a9e8894faf9"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9d2c97bab69e3dbc186641149ee15c9f5d9b9e96",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Remove unowned-domain privacy contact address",
+      "occurred_at": "2026-12-24T13:21:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9d2c97bab69e3dbc186641149ee15c9f5d9b9e96",
+      "metadata": {
+        "sha": "9d2c97bab69e3dbc186641149ee15c9f5d9b9e96"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b2b284395966f4f76fcc8ea0f21aeb8e640456b8",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Remove unowned-domain legal contact addresses",
+      "occurred_at": "2026-12-24T13:21:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b2b284395966f4f76fcc8ea0f21aeb8e640456b8",
+      "metadata": {
+        "sha": "b2b284395966f4f76fcc8ea0f21aeb8e640456b8"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9dc67e1bf35861408ff88364af6ce1b55f6658b7",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct Campus Plug share-card destination branding",
+      "occurred_at": "2026-12-24T13:21:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9dc67e1bf35861408ff88364af6ce1b55f6658b7",
+      "metadata": {
+        "sha": "9dc67e1bf35861408ff88364af6ce1b55f6658b7"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:7c1fe238ea8b828d73b82eb19b80ae2704248d46",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Generate profile QR links on the GitHub Pages deployment",
+      "occurred_at": "2026-12-24T13:21:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/7c1fe238ea8b828d73b82eb19b80ae2704248d46",
+      "metadata": {
+        "sha": "7c1fe238ea8b828d73b82eb19b80ae2704248d46"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:236285db92da301b5349d4c8b65b35fad00d9d70",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct public profile verification branding and link",
+      "occurred_at": "2026-12-24T13:21:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/236285db92da301b5349d4c8b65b35fad00d9d70",
+      "metadata": {
+        "sha": "236285db92da301b5349d4c8b65b35fad00d9d70"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:544ebdd797fdd780681e299da82dbccbc254442a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fail closed on passkeys without owned-domain WebAuthn configuration",
+      "occurred_at": "2026-12-24T13:21:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/544ebdd797fdd780681e299da82dbccbc254442a",
+      "metadata": {
+        "sha": "544ebdd797fdd780681e299da82dbccbc254442a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c33066e3fd7bfca62ec8477f4ee2cf6c6f3d7e02",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use GitHub Pages as session handoff redirect default",
+      "occurred_at": "2026-12-24T13:21:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c33066e3fd7bfca62ec8477f4ee2cf6c6f3d7e02",
+      "metadata": {
+        "sha": "c33066e3fd7bfca62ec8477f4ee2cf6c6f3d7e02"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4f1efc9bdafabe444feb98d82e1e1958e92fce88",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Remove unowned domain from Edge Function CORS",
+      "occurred_at": "2026-12-24T13:21:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4f1efc9bdafabe444feb98d82e1e1958e92fce88",
+      "metadata": {
+        "sha": "4f1efc9bdafabe444feb98d82e1e1958e92fce88"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b080d94bc1608411ee3aa7c2b14086dc03f759db",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix Campus Plug cross-navigation to GitHub Pages",
+      "occurred_at": "2026-12-24T13:19:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b080d94bc1608411ee3aa7c2b14086dc03f759db",
+      "metadata": {
+        "sha": "b080d94bc1608411ee3aa7c2b14086dc03f759db"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:877cf1c7204c3835ec21422c370848232a3b73c2",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(department): correct responsive portal login layout",
+      "occurred_at": "2026-12-24T13:17:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/877cf1c7204c3835ec21422c370848232a3b73c2",
+      "metadata": {
+        "sha": "877cf1c7204c3835ec21422c370848232a3b73c2"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b4aec21e22af736f0ec5042e1d845881e3e0729f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(department): add staff shortcuts and visual dashboard cards",
+      "occurred_at": "2026-12-24T13:16:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b4aec21e22af736f0ec5042e1d845881e3e0729f",
+      "metadata": {
+        "sha": "b4aec21e22af736f0ec5042e1d845881e3e0729f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c151e563d6d49f946dd5a15a3f440610d719c5dd",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "style(department): improve icon visibility and quick navigation",
+      "occurred_at": "2026-12-24T13:16:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c151e563d6d49f946dd5a15a3f440610d719c5dd",
+      "metadata": {
+        "sha": "c151e563d6d49f946dd5a15a3f440610d719c5dd"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b4e66fe1bbffca14c814cae375c1a0c5128979f3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "feat(department): add visual quick navigation and Campus Plug discovery",
+      "occurred_at": "2026-12-24T13:16:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b4e66fe1bbffca14c814cae375c1a0c5128979f3",
+      "metadata": {
+        "sha": "b4e66fe1bbffca14c814cae375c1a0c5128979f3"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6a22cf0a0f11221b0f754cd68b7ae20089675192",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "fix(escrow): label countdown as dispute deadline",
+      "occurred_at": "2026-12-24T13:04:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6a22cf0a0f11221b0f754cd68b7ae20089675192",
+      "metadata": {
+        "sha": "6a22cf0a0f11221b0f754cd68b7ae20089675192"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:35:2026-12-24T12:35:25Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add real financial statistics and historical charts",
+      "occurred_at": "2026-12-24T12:35:25Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/35",
+      "metadata": {
+        "number": 35,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:3f80a4dba0c130cc9828c03345e42999a2a5176b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add real financial statistics and historical charts",
+      "occurred_at": "2026-12-24T12:32:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/3f80a4dba0c130cc9828c03345e42999a2a5176b",
+      "metadata": {
+        "sha": "3f80a4dba0c130cc9828c03345e42999a2a5176b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:34:2026-12-24T12:29:16Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add recurring transactions and calendar-based activity",
+      "occurred_at": "2026-12-24T12:29:16Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/34",
+      "metadata": {
+        "number": 34,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:33:2026-12-24T12:28:45Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Build native Android OmniPocket wealth experience",
+      "occurred_at": "2026-12-24T12:28:45Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/33",
+      "metadata": {
+        "number": 33,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:12054f494a499ccc5533f25b5b84628ed59ed81f",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Add recurring transactions and calendar-based activity",
+      "occurred_at": "2026-12-24T12:26:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/12054f494a499ccc5533f25b5b84628ed59ed81f",
+      "metadata": {
+        "sha": "12054f494a499ccc5533f25b5b84628ed59ed81f"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:8:2026-12-24T12:24:02Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Fix Mono transaction sync deduplication",
+      "occurred_at": "2026-12-24T12:24:02Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/8",
+      "metadata": {
+        "number": 8,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:2:2026-12-24T12:24:00Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Final green validation",
+      "occurred_at": "2026-12-24T12:24:00Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/2",
+      "metadata": {
+        "number": 2,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:pull_request:10:2026-12-24T12:22:36Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: guard scheduled Mono transaction sync",
+      "occurred_at": "2026-12-24T12:22:36Z",
+      "actor": null,
+      "url": "https://github.com/michaelkage/OmniPocket/pull/10",
+      "metadata": {
+        "number": 10,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:df0eed1ed7f65c33a5065be6fb6cecd7f0dbc24b",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Guard scheduled Mono transaction sync",
+      "occurred_at": "2026-12-24T12:22:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/df0eed1ed7f65c33a5065be6fb6cecd7f0dbc24b",
+      "metadata": {
+        "sha": "df0eed1ed7f65c33a5065be6fb6cecd7f0dbc24b"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:e129a86f81e13afeae685a9d138acf25c5ae888a",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "Build native Android OmniPocket wealth experience",
+      "occurred_at": "2026-12-24T12:17:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/e129a86f81e13afeae685a9d138acf25c5ae888a",
+      "metadata": {
+        "sha": "e129a86f81e13afeae685a9d138acf25c5ae888a"
+      }
+    }
+  ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 1,
+    "repositories_with_activity": 3,
     "failures": []
   }
 }
