@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:25.966Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-20T23:00:00.000Z",
+    "until": "2026-10-21T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 27,
+  "events": [
+    {
+      "id": "michaelkage/VibeStore:commit:93ceaf2ee99b99dd0dea97f97041480d22141dcc",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Final update German (de) translation",
+      "occurred_at": "2026-10-21T19:56:18Z",
+      "actor": "R7010A",
+      "url": "https://github.com/michaelkage/VibeStore/commit/93ceaf2ee99b99dd0dea97f97041480d22141dcc",
+      "metadata": {
+        "sha": "93ceaf2ee99b99dd0dea97f97041480d22141dcc"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:88b3209af69a52d852699509d4b395d966473514",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Merge 'lineage-24.0' into 17.0",
+      "occurred_at": "2026-10-21T16:35:43Z",
+      "actor": "Pranav Vashi",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/88b3209af69a52d852699509d4b395d966473514",
+      "metadata": {
+        "sha": "88b3209af69a52d852699509d4b395d966473514"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:9a52940b9bc0bc7b198d41c690c6e7a31691e024",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Clean up unused RuStore error",
+      "occurred_at": "2026-10-21T16:20:47Z",
+      "actor": "skrimix",
+      "url": "https://github.com/michaelkage/VibeStore/commit/9a52940b9bc0bc7b198d41c690c6e7a31691e024",
+      "metadata": {
+        "sha": "9a52940b9bc0bc7b198d41c690c6e7a31691e024"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:1c0461894dc1d7e5333e1946853ecd3d94720b76",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Fix RuStore download url fetching",
+      "occurred_at": "2026-10-21T16:06:14Z",
+      "actor": "skrimix",
+      "url": "https://github.com/michaelkage/VibeStore/commit/1c0461894dc1d7e5333e1946853ecd3d94720b76",
+      "metadata": {
+        "sha": "1c0461894dc1d7e5333e1946853ecd3d94720b76"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:74d79b9bc92616cdb6c2880a2f269e5d64d7d6aa",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Add files via upload",
+      "occurred_at": "2026-10-21T14:49:11Z",
+      "actor": "R7010A",
+      "url": "https://github.com/michaelkage/VibeStore/commit/74d79b9bc92616cdb6c2880a2f269e5d64d7d6aa",
+      "metadata": {
+        "sha": "74d79b9bc92616cdb6c2880a2f269e5d64d7d6aa"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:17:2026-10-21T14:44:52Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix marketplace reserved-state and RPC types",
+      "occurred_at": "2026-10-21T14:44:52Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/17",
+      "metadata": {
+        "number": 17,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:396ed9271990ffba92b3f013002c860045ba365a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix marketplace reserved-state and RPC types",
+      "occurred_at": "2026-10-21T14:35:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/396ed9271990ffba92b3f013002c860045ba365a",
+      "metadata": {
+        "sha": "396ed9271990ffba92b3f013002c860045ba365a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:16:2026-10-21T14:31:55Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix cross-provider marketplace purchase consistency",
+      "occurred_at": "2026-10-21T14:31:55Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/16",
+      "metadata": {
+        "number": 16,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:1b4bae1bf1c2ae1e93f436af5f121499ad19ff03",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix cross-provider marketplace purchase consistency",
+      "occurred_at": "2026-10-21T14:31:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/1b4bae1bf1c2ae1e93f436af5f121499ad19ff03",
+      "metadata": {
+        "sha": "1b4bae1bf1c2ae1e93f436af5f121499ad19ff03"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:cb1bc4fa463b41cb97170a2645424a756708302b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Make ghost consequences personality- and history-driven",
+      "occurred_at": "2026-10-21T14:17:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/cb1bc4fa463b41cb97170a2645424a756708302b",
+      "metadata": {
+        "sha": "cb1bc4fa463b41cb97170a2645424a756708302b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:8:2026-10-21T14:17:25Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Make ghost consequences personality- and history-driven",
+      "occurred_at": "2026-10-21T14:17:25Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/8",
+      "metadata": {
+        "number": 8,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:7:2026-10-21T13:00:13Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use absolute timeline hours for ghost memories",
+      "occurred_at": "2026-10-21T13:00:13Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/7",
+      "metadata": {
+        "number": 7,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:17e363ce465a07a7ca5141a2d1720950a8a91a91",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Use absolute timeline hours for ghost memories",
+      "occurred_at": "2026-10-21T13:00:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/17e363ce465a07a7ca5141a2d1720950a8a91a91",
+      "metadata": {
+        "sha": "17e363ce465a07a7ca5141a2d1720950a8a91a91"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:6:2026-10-21T12:56:29Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Give ghost manifestations distinct social memories",
+      "occurred_at": "2026-10-21T12:56:29Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/6",
+      "metadata": {
+        "number": 6,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:1b3eb5297746ac627487ed487f0ee5ee767bbb4c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Give ghost manifestations distinct social memories",
+      "occurred_at": "2026-10-21T12:56:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/1b3eb5297746ac627487ed487f0ee5ee767bbb4c",
+      "metadata": {
+        "sha": "1b3eb5297746ac627487ed487f0ee5ee767bbb4c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:b3ff6075708273aa7782405e2ef63842f20b9f0a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix Campus Wallet micro-escrow HTTP 409 conflicts",
+      "occurred_at": "2026-10-21T12:52:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/b3ff6075708273aa7782405e2ef63842f20b9f0a",
+      "metadata": {
+        "sha": "b3ff6075708273aa7782405e2ef63842f20b9f0a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:15:2026-10-21T12:52:31Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix Campus Wallet micro-escrow HTTP 409 conflicts",
+      "occurred_at": "2026-10-21T12:52:31Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/15",
+      "metadata": {
+        "number": 15,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:375aa68f01a655b840a205d7ff193aec14a5dbe5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Cover stale logs and conflicting terminal worker events",
+      "occurred_at": "2026-10-21T12:47:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/375aa68f01a655b840a205d7ff193aec14a5dbe5",
+      "metadata": {
+        "sha": "375aa68f01a655b840a205d7ff193aec14a5dbe5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:197439a675e4c584ae7521dda92d48ad0185ed5d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Keep worker terminal outcomes immutable across stale events",
+      "occurred_at": "2026-10-21T12:47:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/197439a675e4c584ae7521dda92d48ad0185ed5d",
+      "metadata": {
+        "sha": "197439a675e4c584ae7521dda92d48ad0185ed5d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e2c803f388cc49045c18aee8981d44a42e25a84d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Test terminal worker state against delayed updates",
+      "occurred_at": "2026-10-21T12:44:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e2c803f388cc49045c18aee8981d44a42e25a84d",
+      "metadata": {
+        "sha": "e2c803f388cc49045c18aee8981d44a42e25a84d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:4d2b54d28081e48fcbdff1502b6bc982e3c53807",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Prevent late worker events from reopening completed tasks",
+      "occurred_at": "2026-10-21T12:44:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/4d2b54d28081e48fcbdff1502b6bc982e3c53807",
+      "metadata": {
+        "sha": "4d2b54d28081e48fcbdff1502b6bc982e3c53807"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c2bd547ac03b81b65f0aa9442e4cc2e9c73b9cfa",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Run worker persistence and workspace recovery tests in desktop suite",
+      "occurred_at": "2026-10-21T12:44:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c2bd547ac03b81b65f0aa9442e4cc2e9c73b9cfa",
+      "metadata": {
+        "sha": "c2bd547ac03b81b65f0aa9442e4cc2e9c73b9cfa"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:5:2026-10-21T12:43:24Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Connect ghost influence to world events and replay tests",
+      "occurred_at": "2026-10-21T12:43:24Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/5",
+      "metadata": {
+        "number": 5,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7df01cc30f936695463554b481fc6effa706c875",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Connect ghost influence to world events and replay tests",
+      "occurred_at": "2026-10-21T12:40:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7df01cc30f936695463554b481fc6effa706c875",
+      "metadata": {
+        "sha": "7df01cc30f936695463554b481fc6effa706c875"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:16fc704b7707f2e61d03e80e066bdfd6e77aa095",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Include MCP runtime diagnostics in desktop test suite",
+      "occurred_at": "2026-10-21T12:36:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/16fc704b7707f2e61d03e80e066bdfd6e77aa095",
+      "metadata": {
+        "sha": "16fc704b7707f2e61d03e80e066bdfd6e77aa095"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7335df2baaf8a84894aa80cebef2a5900182f020",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Preserve worker logs across lifecycle updates",
+      "occurred_at": "2026-10-21T12:32:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7335df2baaf8a84894aa80cebef2a5900182f020",
+      "metadata": {
+        "sha": "7335df2baaf8a84894aa80cebef2a5900182f020"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7764a6d482fa0632892685dac0375ec10fc59c37",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "Rebrand worker lifecycle diagnostics for Axiom",
+      "occurred_at": "2026-10-21T12:31:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7764a6d482fa0632892685dac0375ec10fc59c37",
+      "metadata": {
+        "sha": "7764a6d482fa0632892685dac0375ec10fc59c37"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 5,
+    "failures": []
+  }
+}
