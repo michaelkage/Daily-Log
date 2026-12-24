@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:21:53.022Z",
+  "generated_at": "2026-12-24T19:28:03.017Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
@@ -10,7 +10,7 @@
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:21:44.556Z",
+    "latest_snapshot_at": "2026-12-24T19:27:54.943Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
@@ -21,51 +21,51 @@
     "failed_repository_scans": 0
   },
   "by_type": {
-    "commit": 9678,
-    "pull_request": 413,
+    "commit": 10860,
+    "pull_request": 606,
     "issue": 0,
     "release": 2
   },
   "by_repository": [
     {
       "repository": "michaelkage/Axiom",
-      "count": 2085
+      "count": 2114
     },
     {
       "repository": "michaelkage/Life-Itself",
-      "count": 2066
-    },
-    {
-      "repository": "michaelkage/OmniRoute",
-      "count": 1666
-    },
-    {
-      "repository": "michaelkage/DimdianChatbot",
-      "count": 1401
+      "count": 2073
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 795
+      "count": 2032
+    },
+    {
+      "repository": "michaelkage/OmniRoute",
+      "count": 1664
+    },
+    {
+      "repository": "michaelkage/DimdianChatbot",
+      "count": 1414
     },
     {
       "repository": "michaelkage/VibeStore",
-      "count": 617
+      "count": 626
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 519
+      "count": 586
     },
     {
       "repository": "michaelkage/ForgeOS",
-      "count": 254
+      "count": 249
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 223
+      "count": 234
     },
     {
       "repository": "michaelkage/DropKeep",
-      "count": 187
+      "count": 188
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -73,7 +73,7 @@
     },
     {
       "repository": "michaelkage/NETWATCH",
-      "count": 58
+      "count": 61
     },
     {
       "repository": "michaelkage/DadPay",
@@ -88,12 +88,12 @@
       "count": 26
     },
     {
-      "repository": "michaelkage/Terranova",
-      "count": 16
+      "repository": "michaelkage/autonomous-media-network",
+      "count": 19
     },
     {
-      "repository": "michaelkage/autonomous-media-network",
-      "count": 14
+      "repository": "michaelkage/Terranova",
+      "count": 16
     },
     {
       "repository": "michaelkage/unilag-watcher",
@@ -119,11 +119,11 @@
     },
     {
       "date": "2026-09-27",
-      "count": 33
+      "count": 35
     },
     {
       "date": "2026-09-28",
-      "count": 68
+      "count": 69
     },
     {
       "date": "2026-09-29",
@@ -171,7 +171,7 @@
     },
     {
       "date": "2026-10-10",
-      "count": 153
+      "count": 154
     },
     {
       "date": "2026-10-11",
@@ -179,31 +179,31 @@
     },
     {
       "date": "2026-10-13",
-      "count": 165
+      "count": 169
     },
     {
       "date": "2026-10-14",
-      "count": 218
+      "count": 217
     },
     {
       "date": "2026-10-15",
-      "count": 229
+      "count": 231
     },
     {
       "date": "2026-10-16",
-      "count": 387
+      "count": 386
     },
     {
       "date": "2026-10-17",
-      "count": 136
+      "count": 138
     },
     {
       "date": "2026-10-18",
-      "count": 212
+      "count": 213
     },
     {
       "date": "2026-10-19",
-      "count": 68
+      "count": 67
     },
     {
       "date": "2026-10-20",
@@ -215,7 +215,7 @@
     },
     {
       "date": "2026-10-22",
-      "count": 197
+      "count": 222
     },
     {
       "date": "2026-10-23",
@@ -223,7 +223,7 @@
     },
     {
       "date": "2026-10-24",
-      "count": 46
+      "count": 47
     },
     {
       "date": "2026-10-25",
@@ -231,7 +231,7 @@
     },
     {
       "date": "2026-10-26",
-      "count": 83
+      "count": 87
     },
     {
       "date": "2026-10-27",
@@ -255,11 +255,11 @@
     },
     {
       "date": "2026-11-02",
-      "count": 92
+      "count": 99
     },
     {
       "date": "2026-11-03",
-      "count": 372
+      "count": 435
     },
     {
       "date": "2026-11-04",
@@ -267,19 +267,19 @@
     },
     {
       "date": "2026-11-09",
-      "count": 316
+      "count": 378
     },
     {
       "date": "2026-11-10",
-      "count": 885
+      "count": 1007
     },
     {
       "date": "2026-11-11",
-      "count": 611
+      "count": 687
     },
     {
       "date": "2026-11-12",
-      "count": 493
+      "count": 612
     },
     {
       "date": "2026-11-13",
@@ -307,35 +307,35 @@
     },
     {
       "date": "2026-11-20",
-      "count": 68
+      "count": 69
     },
     {
       "date": "2026-11-21",
-      "count": 334
+      "count": 487
     },
     {
       "date": "2026-11-22",
-      "count": 195
+      "count": 243
     },
     {
       "date": "2026-11-23",
-      "count": 636
+      "count": 765
     },
     {
       "date": "2026-11-24",
-      "count": 823
+      "count": 960
     },
     {
       "date": "2026-11-26",
-      "count": 36
+      "count": 267
     },
     {
       "date": "2026-12-02",
-      "count": 10
+      "count": 177
     },
     {
       "date": "2026-12-03",
-      "count": 5
+      "count": 2
     },
     {
       "date": "2026-12-04",
@@ -351,23 +351,23 @@
     },
     {
       "date": "2026-12-11",
-      "count": 10
+      "count": 11
     },
     {
       "date": "2026-12-12",
-      "count": 64
+      "count": 66
     },
     {
       "date": "2026-12-13",
-      "count": 3
+      "count": 17
     },
     {
       "date": "2026-12-16",
-      "count": 14
+      "count": 20
     },
     {
       "date": "2026-12-17",
-      "count": 81
+      "count": 79
     },
     {
       "date": "2026-12-18",
@@ -375,49 +375,49 @@
     },
     {
       "date": "2026-12-21",
-      "count": 65
+      "count": 63
     },
     {
       "date": "2026-12-22",
-      "count": 30
+      "count": 28
     },
     {
       "date": "2026-12-23",
-      "count": 224
+      "count": 228
     },
     {
       "date": "2026-12-24",
-      "count": 287
+      "count": 289
     }
   ],
   "by_weekday": [
     {
       "weekday": "Monday",
-      "count": 1401
+      "count": 1601
     },
     {
       "weekday": "Tuesday",
-      "count": 3353
+      "count": 3677
     },
     {
       "weekday": "Wednesday",
-      "count": 1290
+      "count": 1542
     },
     {
       "weekday": "Thursday",
-      "count": 1797
+      "count": 2171
     },
     {
       "weekday": "Friday",
-      "count": 740
+      "count": 741
     },
     {
       "weekday": "Saturday",
-      "count": 1017
+      "count": 1176
     },
     {
       "weekday": "Sunday",
-      "count": 495
+      "count": 560
     }
   ],
   "by_hour": [
@@ -427,7 +427,7 @@
     },
     {
       "hour": 1,
-      "count": 123
+      "count": 122
     },
     {
       "hour": 2,
@@ -435,7 +435,7 @@
     },
     {
       "hour": 3,
-      "count": 178
+      "count": 177
     },
     {
       "hour": 4,
@@ -443,79 +443,79 @@
     },
     {
       "hour": 5,
-      "count": 130
+      "count": 129
     },
     {
       "hour": 6,
-      "count": 78
+      "count": 76
     },
     {
       "hour": 7,
-      "count": 108
+      "count": 111
     },
     {
       "hour": 8,
-      "count": 158
+      "count": 191
     },
     {
       "hour": 9,
-      "count": 460
+      "count": 486
     },
     {
       "hour": 10,
-      "count": 394
+      "count": 453
     },
     {
       "hour": 11,
-      "count": 405
+      "count": 484
     },
     {
       "hour": 12,
-      "count": 501
+      "count": 629
     },
     {
       "hour": 13,
-      "count": 606
+      "count": 826
     },
     {
       "hour": 14,
-      "count": 738
+      "count": 836
     },
     {
       "hour": 15,
-      "count": 900
+      "count": 951
     },
     {
       "hour": 16,
-      "count": 1139
+      "count": 1247
     },
     {
       "hour": 17,
-      "count": 1000
+      "count": 1093
     },
     {
       "hour": 18,
-      "count": 782
+      "count": 906
     },
     {
       "hour": 19,
-      "count": 351
+      "count": 438
     },
     {
       "hour": 20,
-      "count": 593
+      "count": 761
     },
     {
       "hour": 21,
-      "count": 743
+      "count": 785
     },
     {
       "hour": 22,
-      "count": 359
+      "count": 378
     },
     {
       "hour": 23,
-      "count": 138
+      "count": 180
     }
   ],
   "by_repository_type": [
@@ -530,6 +530,11 @@
       "count": 2023
     },
     {
+      "repository": "michaelkage/campus-plug67",
+      "type": "commit",
+      "count": 1798
+    },
+    {
       "repository": "michaelkage/OmniRoute",
       "type": "commit",
       "count": 1647
@@ -538,11 +543,6 @@
       "repository": "michaelkage/DimdianChatbot",
       "type": "commit",
       "count": 1381
-    },
-    {
-      "repository": "michaelkage/campus-plug67",
-      "type": "commit",
-      "count": 619
     },
     {
       "repository": "michaelkage/VibeStore",
@@ -557,12 +557,17 @@
     {
       "repository": "michaelkage/ForgeOS",
       "type": "commit",
-      "count": 242
+      "count": 244
+    },
+    {
+      "repository": "michaelkage/campus-plug67",
+      "type": "pull_request",
+      "count": 234
     },
     {
       "repository": "michaelkage/Daily-Log",
       "type": "commit",
-      "count": 215
+      "count": 216
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -570,9 +575,9 @@
       "count": 186
     },
     {
-      "repository": "michaelkage/campus-plug67",
+      "repository": "michaelkage/OmniPocket",
       "type": "pull_request",
-      "count": 176
+      "count": 121
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -580,19 +585,24 @@
       "count": 86
     },
     {
-      "repository": "michaelkage/OmniPocket",
+      "repository": "michaelkage/Axiom",
       "type": "pull_request",
-      "count": 54
+      "count": 65
     },
     {
       "repository": "michaelkage/Life-Itself",
       "type": "pull_request",
-      "count": 43
+      "count": 50
     },
     {
-      "repository": "michaelkage/Axiom",
+      "repository": "michaelkage/DimdianChatbot",
       "type": "pull_request",
-      "count": 36
+      "count": 33
+    },
+    {
+      "repository": "michaelkage/NETWATCH",
+      "type": "pull_request",
+      "count": 32
     },
     {
       "repository": "michaelkage/Vanguard",
@@ -610,24 +620,19 @@
       "count": 29
     },
     {
-      "repository": "michaelkage/NETWATCH",
-      "type": "pull_request",
-      "count": 29
-    },
-    {
       "repository": "michaelkage/Ai-Gateway",
       "type": "commit",
       "count": 26
     },
     {
-      "repository": "michaelkage/DimdianChatbot",
+      "repository": "michaelkage/Daily-Log",
       "type": "pull_request",
-      "count": 20
+      "count": 18
     },
     {
       "repository": "michaelkage/OmniRoute",
       "type": "pull_request",
-      "count": 19
+      "count": 17
     },
     {
       "repository": "michaelkage/Terranova",
@@ -640,14 +645,14 @@
       "count": 12
     },
     {
-      "repository": "michaelkage/ForgeOS",
+      "repository": "michaelkage/VibeStore",
       "type": "pull_request",
       "count": 12
     },
     {
-      "repository": "michaelkage/Daily-Log",
+      "repository": "michaelkage/autonomous-media-network",
       "type": "pull_request",
-      "count": 8
+      "count": 7
     },
     {
       "repository": "michaelkage/unilag-watcher",
@@ -655,23 +660,23 @@
       "count": 7
     },
     {
+      "repository": "michaelkage/ForgeOS",
+      "type": "pull_request",
+      "count": 5
+    },
+    {
       "repository": "michaelkage/DadPay",
       "type": "pull_request",
       "count": 4
     },
     {
-      "repository": "michaelkage/VibeStore",
-      "type": "pull_request",
-      "count": 3
-    },
-    {
-      "repository": "michaelkage/autonomous-media-network",
-      "type": "pull_request",
+      "repository": "michaelkage/Axiom",
+      "type": "release",
       "count": 2
     },
     {
-      "repository": "michaelkage/Axiom",
-      "type": "release",
+      "repository": "michaelkage/DropKeep",
+      "type": "pull_request",
       "count": 2
     },
     {
@@ -688,11 +693,6 @@
       "repository": "michaelkage/Vanguard",
       "type": "pull_request",
       "count": 2
-    },
-    {
-      "repository": "michaelkage/DropKeep",
-      "type": "pull_request",
-      "count": 1
     },
     {
       "repository": "michaelkage/michaelkage",
@@ -720,85 +720,85 @@
       {
         "start": "2026-09-21",
         "end": "2026-09-27",
-        "count": 149,
+        "count": 151,
         "complete": false
       },
       {
         "start": "2026-09-28",
         "end": "2026-10-04",
-        "count": 454,
+        "count": 455,
         "complete": true
       },
       {
         "start": "2026-10-05",
         "end": "2026-10-11",
-        "count": 758,
+        "count": 759,
         "complete": true
       },
       {
         "start": "2026-10-12",
         "end": "2026-10-18",
-        "count": 1347,
+        "count": 1354,
         "complete": true
       },
       {
         "start": "2026-10-19",
         "end": "2026-10-25",
-        "count": 436,
+        "count": 461,
         "complete": true
       },
       {
         "start": "2026-10-26",
         "end": "2026-11-01",
-        "count": 644,
+        "count": 648,
         "complete": true
       },
       {
         "start": "2026-11-02",
         "end": "2026-11-08",
-        "count": 465,
+        "count": 535,
         "complete": true
       },
       {
         "start": "2026-11-09",
         "end": "2026-11-15",
-        "count": 2316,
+        "count": 2695,
         "complete": true
       },
       {
         "start": "2026-11-16",
         "end": "2026-11-22",
-        "count": 1108,
+        "count": 1310,
         "complete": true
       },
       {
         "start": "2026-11-23",
         "end": "2026-11-29",
-        "count": 1495,
+        "count": 1992,
         "complete": true
       },
       {
         "start": "2026-11-30",
         "end": "2026-12-06",
-        "count": 128,
+        "count": 292,
         "complete": true
       },
       {
         "start": "2026-12-07",
         "end": "2026-12-13",
-        "count": 77,
+        "count": 94,
         "complete": true
       },
       {
         "start": "2026-12-14",
         "end": "2026-12-20",
-        "count": 110,
+        "count": 114,
         "complete": true
       },
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
-        "count": 606,
+        "count": 608,
         "complete": false
       }
     ],
@@ -806,25 +806,25 @@
       {
         "start": "2026-09-01",
         "end": "2026-09-30",
-        "count": 474,
+        "count": 477,
         "complete": false
       },
       {
         "start": "2026-10-01",
         "end": "2026-10-31",
-        "count": 3300,
+        "count": 3337,
         "complete": true
       },
       {
         "start": "2026-11-01",
         "end": "2026-11-30",
-        "count": 5398,
+        "count": 6546,
         "complete": true
       },
       {
         "start": "2026-12-01",
         "end": "2026-12-31",
-        "count": 921,
+        "count": 1108,
         "complete": false
       }
     ],
@@ -1044,10 +1044,10 @@
           {
             "start": "2026-10-12",
             "end": "2026-10-18",
-            "count": 442,
+            "count": 444,
             "by_type": {
               "commit": 440,
-              "pull_request": 0,
+              "pull_request": 2,
               "issue": 0,
               "release": 2
             },
@@ -1080,10 +1080,10 @@
           {
             "start": "2026-11-02",
             "end": "2026-11-08",
-            "count": 53,
+            "count": 54,
             "by_type": {
               "commit": 53,
-              "pull_request": 0,
+              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -1092,10 +1092,10 @@
           {
             "start": "2026-11-09",
             "end": "2026-11-15",
-            "count": 1086,
+            "count": 1111,
             "by_type": {
               "commit": 1061,
-              "pull_request": 25,
+              "pull_request": 50,
               "issue": 0,
               "release": 0
             },
@@ -1104,10 +1104,10 @@
           {
             "start": "2026-11-16",
             "end": "2026-11-22",
-            "count": 169,
+            "count": 170,
             "by_type": {
               "commit": 169,
-              "pull_request": 0,
+              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -1116,10 +1116,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 141,
+            "count": 143,
             "by_type": {
               "commit": 137,
-              "pull_request": 4,
+              "pull_request": 6,
               "issue": 0,
               "release": 0
             },
@@ -1140,10 +1140,10 @@
           {
             "start": "2026-12-07",
             "end": "2026-12-13",
-            "count": 0,
+            "count": 1,
             "by_type": {
               "commit": 0,
-              "pull_request": 0,
+              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -1152,10 +1152,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 6,
+            "count": 3,
             "by_type": {
               "commit": 0,
-              "pull_request": 6,
+              "pull_request": 3,
               "issue": 0,
               "release": 0
             },
@@ -1438,10 +1438,10 @@
           {
             "start": "2026-11-09",
             "end": "2026-11-15",
-            "count": 11,
+            "count": 16,
             "by_type": {
               "commit": 11,
-              "pull_request": 0,
+              "pull_request": 5,
               "issue": 0,
               "release": 0
             },
@@ -1498,10 +1498,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 36,
+            "count": 40,
             "by_type": {
               "commit": 36,
-              "pull_request": 0,
+              "pull_request": 4,
               "issue": 0,
               "release": 0
             },
@@ -1510,10 +1510,10 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 176,
+            "count": 178,
             "by_type": {
-              "commit": 168,
-              "pull_request": 8,
+              "commit": 169,
+              "pull_request": 9,
               "issue": 0,
               "release": 0
             },
@@ -1623,10 +1623,10 @@
           {
             "start": "2026-11-16",
             "end": "2026-11-22",
-            "count": 878,
+            "count": 880,
             "by_type": {
               "commit": 878,
-              "pull_request": 0,
+              "pull_request": 2,
               "issue": 0,
               "release": 0
             },
@@ -1635,10 +1635,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 523,
+            "count": 534,
             "by_type": {
               "commit": 503,
-              "pull_request": 20,
+              "pull_request": 31,
               "issue": 0,
               "release": 0
             },
@@ -1832,10 +1832,10 @@
           {
             "start": "2026-12-07",
             "end": "2026-12-13",
-            "count": 72,
+            "count": 73,
             "by_type": {
               "commit": 71,
-              "pull_request": 1,
+              "pull_request": 2,
               "issue": 0,
               "release": 0
             },
@@ -1873,9 +1873,9 @@
           {
             "start": "2026-09-21",
             "end": "2026-09-27",
-            "count": 1,
+            "count": 3,
             "by_type": {
-              "commit": 1,
+              "commit": 3,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -1909,9 +1909,9 @@
           {
             "start": "2026-10-12",
             "end": "2026-10-18",
-            "count": 4,
+            "count": 3,
             "by_type": {
-              "commit": 4,
+              "commit": 3,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -1933,9 +1933,9 @@
           {
             "start": "2026-10-26",
             "end": "2026-11-01",
-            "count": 1,
+            "count": 0,
             "by_type": {
-              "commit": 1,
+              "commit": 0,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -1945,9 +1945,9 @@
           {
             "start": "2026-11-02",
             "end": "2026-11-08",
-            "count": 2,
+            "count": 4,
             "by_type": {
-              "commit": 2,
+              "commit": 4,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -1981,10 +1981,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 210,
+            "count": 206,
             "by_type": {
               "commit": 201,
-              "pull_request": 9,
+              "pull_request": 5,
               "issue": 0,
               "release": 0
             },
@@ -2005,10 +2005,10 @@
           {
             "start": "2026-12-07",
             "end": "2026-12-13",
-            "count": 2,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 2,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -2017,10 +2017,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 1,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 1,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -2082,10 +2082,10 @@
           {
             "start": "2026-10-12",
             "end": "2026-10-18",
-            "count": 86,
+            "count": 88,
             "by_type": {
               "commit": 85,
-              "pull_request": 1,
+              "pull_request": 3,
               "issue": 0,
               "release": 0
             },
@@ -2094,10 +2094,10 @@
           {
             "start": "2026-10-19",
             "end": "2026-10-25",
-            "count": 122,
+            "count": 123,
             "by_type": {
               "commit": 98,
-              "pull_request": 24,
+              "pull_request": 25,
               "issue": 0,
               "release": 0
             },
@@ -2154,10 +2154,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 273,
+            "count": 280,
             "by_type": {
               "commit": 264,
-              "pull_request": 9,
+              "pull_request": 16,
               "issue": 0,
               "release": 0
             },
@@ -2190,10 +2190,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 2,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 2,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -2202,10 +2202,10 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 7,
+            "count": 6,
             "by_type": {
               "commit": 0,
-              "pull_request": 7,
+              "pull_request": 6,
               "issue": 0,
               "release": 0
             },
@@ -2363,10 +2363,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 53,
+            "count": 56,
             "by_type": {
               "commit": 27,
-              "pull_request": 26,
+              "pull_request": 29,
               "issue": 0,
               "release": 0
             },
@@ -2464,10 +2464,10 @@
           {
             "start": "2026-11-02",
             "end": "2026-11-08",
-            "count": 1,
+            "count": 2,
             "by_type": {
               "commit": 1,
-              "pull_request": 0,
+              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -2548,10 +2548,10 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 1,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 1,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -2577,10 +2577,10 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 35,
+            "count": 36,
             "by_type": {
               "commit": 35,
-              "pull_request": 0,
+              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -2625,10 +2625,10 @@
           {
             "start": "2026-10-26",
             "end": "2026-11-01",
-            "count": 114,
+            "count": 116,
             "by_type": {
               "commit": 114,
-              "pull_request": 0,
+              "pull_request": 2,
               "issue": 0,
               "release": 0
             },
@@ -2637,10 +2637,10 @@
           {
             "start": "2026-11-02",
             "end": "2026-11-08",
-            "count": 154,
+            "count": 171,
             "by_type": {
               "commit": 154,
-              "pull_request": 0,
+              "pull_request": 17,
               "issue": 0,
               "release": 0
             },
@@ -2649,10 +2649,10 @@
           {
             "start": "2026-11-09",
             "end": "2026-11-15",
-            "count": 19,
+            "count": 66,
             "by_type": {
               "commit": 19,
-              "pull_request": 0,
+              "pull_request": 47,
               "issue": 0,
               "release": 0
             },
@@ -2846,10 +2846,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 9,
+            "count": 12,
             "by_type": {
               "commit": 4,
-              "pull_request": 5,
+              "pull_request": 8,
               "issue": 0,
               "release": 0
             },
@@ -2858,10 +2858,10 @@
           {
             "start": "2026-11-30",
             "end": "2026-12-06",
-            "count": 10,
+            "count": 9,
             "by_type": {
               "commit": 3,
-              "pull_request": 7,
+              "pull_request": 6,
               "issue": 0,
               "release": 0
             },
@@ -2870,10 +2870,10 @@
           {
             "start": "2026-12-07",
             "end": "2026-12-13",
-            "count": 2,
+            "count": 3,
             "by_type": {
               "commit": 1,
-              "pull_request": 1,
+              "pull_request": 2,
               "issue": 0,
               "release": 0
             },
@@ -2882,10 +2882,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 3,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 3,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -2894,10 +2894,10 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 2,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 2,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -3538,10 +3538,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 317,
+            "count": 326,
             "by_type": {
               "commit": 314,
-              "pull_request": 3,
+              "pull_request": 12,
               "issue": 0,
               "release": 0
             },
@@ -3663,10 +3663,10 @@
           {
             "start": "2026-10-26",
             "end": "2026-11-01",
-            "count": 1,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 1,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -3687,10 +3687,10 @@
           {
             "start": "2026-11-09",
             "end": "2026-11-15",
-            "count": 6,
+            "count": 12,
             "by_type": {
               "commit": 5,
-              "pull_request": 1,
+              "pull_request": 7,
               "issue": 0,
               "release": 0
             },
@@ -3800,10 +3800,10 @@
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
-            "count": 83,
+            "count": 84,
             "by_type": {
               "commit": 82,
-              "pull_request": 1,
+              "pull_request": 2,
               "issue": 0,
               "release": 0
             },
@@ -3812,10 +3812,10 @@
           {
             "start": "2026-10-12",
             "end": "2026-10-18",
-            "count": 57,
+            "count": 61,
             "by_type": {
               "commit": 54,
-              "pull_request": 3,
+              "pull_request": 7,
               "issue": 0,
               "release": 0
             },
@@ -3824,10 +3824,10 @@
           {
             "start": "2026-10-19",
             "end": "2026-10-25",
-            "count": 81,
+            "count": 105,
             "by_type": {
               "commit": 77,
-              "pull_request": 4,
+              "pull_request": 28,
               "issue": 0,
               "release": 0
             },
@@ -3836,10 +3836,10 @@
           {
             "start": "2026-10-26",
             "end": "2026-11-01",
-            "count": 81,
+            "count": 85,
             "by_type": {
               "commit": 29,
-              "pull_request": 52,
+              "pull_request": 56,
               "issue": 0,
               "release": 0
             },
@@ -3848,9 +3848,9 @@
           {
             "start": "2026-11-02",
             "end": "2026-11-08",
-            "count": 39,
+            "count": 88,
             "by_type": {
-              "commit": 20,
+              "commit": 69,
               "pull_request": 19,
               "issue": 0,
               "release": 0
@@ -3860,10 +3860,10 @@
           {
             "start": "2026-11-09",
             "end": "2026-11-15",
-            "count": 23,
+            "count": 319,
             "by_type": {
-              "commit": 10,
-              "pull_request": 13,
+              "commit": 301,
+              "pull_request": 18,
               "issue": 0,
               "release": 0
             },
@@ -3872,10 +3872,10 @@
           {
             "start": "2026-11-16",
             "end": "2026-11-22",
-            "count": 3,
+            "count": 202,
             "by_type": {
-              "commit": 3,
-              "pull_request": 0,
+              "commit": 190,
+              "pull_request": 12,
               "issue": 0,
               "release": 0
             },
@@ -3884,10 +3884,10 @@
           {
             "start": "2026-11-23",
             "end": "2026-11-29",
-            "count": 22,
+            "count": 491,
             "by_type": {
-              "commit": 4,
-              "pull_request": 18,
+              "commit": 472,
+              "pull_request": 19,
               "issue": 0,
               "release": 0
             },
@@ -3896,9 +3896,9 @@
           {
             "start": "2026-11-30",
             "end": "2026-12-06",
-            "count": 3,
+            "count": 168,
             "by_type": {
-              "commit": 0,
+              "commit": 165,
               "pull_request": 3,
               "issue": 0,
               "release": 0
@@ -3908,9 +3908,9 @@
           {
             "start": "2026-12-07",
             "end": "2026-12-13",
-            "count": 1,
+            "count": 17,
             "by_type": {
-              "commit": 0,
+              "commit": 16,
               "pull_request": 1,
               "issue": 0,
               "release": 0
@@ -3920,10 +3920,10 @@
           {
             "start": "2026-12-14",
             "end": "2026-12-20",
-            "count": 9,
+            "count": 15,
             "by_type": {
-              "commit": 0,
-              "pull_request": 9,
+              "commit": 2,
+              "pull_request": 13,
               "issue": 0,
               "release": 0
             },
@@ -3932,10 +3932,10 @@
           {
             "start": "2026-12-21",
             "end": "2026-12-27",
-            "count": 319,
+            "count": 323,
             "by_type": {
-              "commit": 269,
-              "pull_request": 50,
+              "commit": 270,
+              "pull_request": 53,
               "issue": 0,
               "release": 0
             },
@@ -4535,10 +4535,10 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 629,
+            "count": 631,
             "by_type": {
               "commit": 627,
-              "pull_request": 0,
+              "pull_request": 2,
               "issue": 0,
               "release": 2
             },
@@ -4547,10 +4547,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 1449,
+            "count": 1478,
             "by_type": {
               "commit": 1420,
-              "pull_request": 29,
+              "pull_request": 58,
               "issue": 0,
               "release": 0
             },
@@ -4559,10 +4559,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 7,
+            "count": 5,
             "by_type": {
               "commit": 0,
-              "pull_request": 7,
+              "pull_request": 5,
               "issue": 0,
               "release": 0
             },
@@ -4653,10 +4653,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 11,
+            "count": 16,
             "by_type": {
               "commit": 11,
-              "pull_request": 0,
+              "pull_request": 5,
               "issue": 0,
               "release": 0
             },
@@ -4665,10 +4665,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 212,
+            "count": 218,
             "by_type": {
-              "commit": 204,
-              "pull_request": 8,
+              "commit": 205,
+              "pull_request": 13,
               "issue": 0,
               "release": 0
             },
@@ -4706,10 +4706,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 1401,
+            "count": 1414,
             "by_type": {
               "commit": 1381,
-              "pull_request": 20,
+              "pull_request": 33,
               "issue": 0,
               "release": 0
             },
@@ -4771,10 +4771,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 187,
+            "count": 188,
             "by_type": {
               "commit": 186,
-              "pull_request": 1,
+              "pull_request": 2,
               "issue": 0,
               "release": 0
             },
@@ -4788,9 +4788,9 @@
           {
             "start": "2026-09-01",
             "end": "2026-09-30",
-            "count": 4,
+            "count": 6,
             "by_type": {
-              "commit": 4,
+              "commit": 6,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -4800,9 +4800,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 14,
+            "count": 12,
             "by_type": {
-              "commit": 14,
+              "commit": 12,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -4812,10 +4812,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 233,
+            "count": 231,
             "by_type": {
-              "commit": 224,
-              "pull_request": 9,
+              "commit": 226,
+              "pull_request": 5,
               "issue": 0,
               "release": 0
             },
@@ -4824,10 +4824,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 3,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 3,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -4853,10 +4853,10 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 533,
+            "count": 536,
             "by_type": {
               "commit": 508,
-              "pull_request": 25,
+              "pull_request": 28,
               "issue": 0,
               "release": 0
             },
@@ -4865,10 +4865,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 1524,
+            "count": 1531,
             "by_type": {
               "commit": 1515,
-              "pull_request": 9,
+              "pull_request": 16,
               "issue": 0,
               "release": 0
             },
@@ -4877,10 +4877,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 9,
+            "count": 6,
             "by_type": {
               "commit": 0,
-              "pull_request": 9,
+              "pull_request": 6,
               "issue": 0,
               "release": 0
             },
@@ -4930,10 +4930,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 58,
+            "count": 61,
             "by_type": {
               "commit": 29,
-              "pull_request": 29,
+              "pull_request": 32,
               "issue": 0,
               "release": 0
             },
@@ -4971,10 +4971,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 1,
+            "count": 2,
             "by_type": {
               "commit": 1,
-              "pull_request": 0,
+              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -4983,10 +4983,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 1,
+            "count": 0,
             "by_type": {
               "commit": 0,
-              "pull_request": 1,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -5000,10 +5000,10 @@
           {
             "start": "2026-09-01",
             "end": "2026-09-30",
-            "count": 132,
+            "count": 133,
             "by_type": {
               "commit": 127,
-              "pull_request": 5,
+              "pull_request": 6,
               "issue": 0,
               "release": 0
             },
@@ -5012,10 +5012,10 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 151,
+            "count": 153,
             "by_type": {
               "commit": 151,
-              "pull_request": 0,
+              "pull_request": 2,
               "issue": 0,
               "release": 0
             },
@@ -5024,10 +5024,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 174,
+            "count": 238,
             "by_type": {
               "commit": 174,
-              "pull_request": 0,
+              "pull_request": 64,
               "issue": 0,
               "release": 0
             },
@@ -5077,10 +5077,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 10,
+            "count": 13,
             "by_type": {
               "commit": 4,
-              "pull_request": 6,
+              "pull_request": 9,
               "issue": 0,
               "release": 0
             },
@@ -5089,10 +5089,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 17,
+            "count": 12,
             "by_type": {
               "commit": 4,
-              "pull_request": 13,
+              "pull_request": 8,
               "issue": 0,
               "release": 0
             },
@@ -5289,10 +5289,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 376,
+            "count": 385,
             "by_type": {
               "commit": 373,
-              "pull_request": 3,
+              "pull_request": 12,
               "issue": 0,
               "release": 0
             },
@@ -5330,10 +5330,10 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 8,
+            "count": 7,
             "by_type": {
               "commit": 7,
-              "pull_request": 1,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -5342,10 +5342,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 6,
+            "count": 12,
             "by_type": {
               "commit": 5,
-              "pull_request": 1,
+              "pull_request": 7,
               "issue": 0,
               "release": 0
             },
@@ -5383,10 +5383,10 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 318,
+            "count": 351,
             "by_type": {
               "commit": 258,
-              "pull_request": 60,
+              "pull_request": 93,
               "issue": 0,
               "release": 0
             },
@@ -5395,10 +5395,10 @@
           {
             "start": "2026-11-01",
             "end": "2026-11-30",
-            "count": 87,
+            "count": 1100,
             "by_type": {
-              "commit": 37,
-              "pull_request": 50,
+              "commit": 1032,
+              "pull_request": 68,
               "issue": 0,
               "release": 0
             },
@@ -5407,10 +5407,10 @@
           {
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "count": 332,
+            "count": 523,
             "by_type": {
-              "commit": 269,
-              "pull_request": 63,
+              "commit": 453,
+              "pull_request": 70,
               "issue": 0,
               "release": 0
             },
@@ -5585,55 +5585,57 @@
           "start": "2026-11-23",
           "end": "2026-12-06",
           "weeks": 2,
-          "total_events": 1623
+          "total_events": 2284
         },
         "current": {
           "start": "2026-12-07",
           "end": "2026-12-20",
           "weeks": 2,
-          "total_events": 187
+          "total_events": 208
         },
-        "total_change": -1436,
-        "total_change_percent": -88
+        "total_change": -2076,
+        "total_change_percent": -91
       },
       "portfolio": {
         "previous_active_repositories": 8,
-        "current_active_repositories": 8,
+        "current_active_repositories": 6,
         "newly_active_repositories": [
           "michaelkage/Daily-Log",
           "michaelkage/NETWATCH"
         ],
         "inactive_repositories": [
           "michaelkage/DimdianChatbot",
+          "michaelkage/ForgeOS",
+          "michaelkage/Life-Itself",
           "michaelkage/VibeStore"
         ],
-        "top_three_share_previous_percent": 68.6,
-        "top_three_share_current_percent": 86.1,
-        "top_three_share_change_points": 17.5,
-        "concentration_previous": 0.2,
-        "concentration_current": 0.271
+        "top_three_share_previous_percent": 66.5,
+        "top_three_share_current_percent": 81.3,
+        "top_three_share_change_points": 14.7,
+        "concentration_previous": 0.188,
+        "concentration_current": 0.257
       },
       "repositories": [
         {
           "repository": "michaelkage/NETWATCH",
-          "current_events": 53,
+          "current_events": 56,
           "previous_events": 0,
-          "change": 53,
+          "change": 56,
           "change_percent": null,
-          "current_share_percent": 28.3,
+          "current_share_percent": 26.9,
           "previous_share_percent": 0,
-          "share_change_points": 28.3,
+          "share_change_points": 26.9,
           "direction": "gaining"
         },
         {
           "repository": "michaelkage/Daily-Log",
-          "current_events": 36,
+          "current_events": 40,
           "previous_events": 0,
-          "change": 36,
+          "change": 40,
           "change_percent": null,
-          "current_share_percent": 19.3,
+          "current_share_percent": 19.2,
           "previous_share_percent": 0,
-          "share_change_points": 19.3,
+          "share_change_points": 19.2,
           "direction": "gaining"
         },
         {
@@ -5759,90 +5761,90 @@
         },
         {
           "repository": "michaelkage/OmniRoute",
-          "current_events": 5,
-          "previous_events": 19,
-          "change": -14,
-          "change_percent": -74,
-          "current_share_percent": 2.7,
-          "previous_share_percent": 1.2,
-          "share_change_points": 1.5,
-          "direction": "losing"
-        },
-        {
-          "repository": "michaelkage/campus-plug67",
-          "current_events": 10,
-          "previous_events": 25,
-          "change": -15,
-          "change_percent": -60,
-          "current_share_percent": 5.3,
-          "previous_share_percent": 1.5,
-          "share_change_points": 3.8,
+          "current_events": 3,
+          "previous_events": 21,
+          "change": -18,
+          "change_percent": -86,
+          "current_share_percent": 1.4,
+          "previous_share_percent": 0.9,
+          "share_change_points": 0.5,
           "direction": "losing"
         },
         {
           "repository": "michaelkage/DropKeep",
-          "current_events": 72,
+          "current_events": 73,
           "previous_events": 115,
-          "change": -43,
+          "change": -42,
           "change_percent": -37,
-          "current_share_percent": 38.5,
-          "previous_share_percent": 7.1,
-          "share_change_points": 31.4,
+          "current_share_percent": 35.1,
+          "previous_share_percent": 5,
+          "share_change_points": 30.1,
           "direction": "losing"
         },
         {
           "repository": "michaelkage/Axiom",
-          "current_events": 6,
-          "previous_events": 141,
-          "change": -135,
-          "change_percent": -96,
-          "current_share_percent": 3.2,
-          "previous_share_percent": 8.7,
-          "share_change_points": -5.5,
+          "current_events": 4,
+          "previous_events": 143,
+          "change": -139,
+          "change_percent": -97,
+          "current_share_percent": 1.9,
+          "previous_share_percent": 6.3,
+          "share_change_points": -4.3,
           "direction": "losing"
         },
         {
           "repository": "michaelkage/ForgeOS",
-          "current_events": 3,
-          "previous_events": 210,
-          "change": -207,
-          "change_percent": -99,
-          "current_share_percent": 1.6,
-          "previous_share_percent": 12.9,
-          "share_change_points": -11.3,
+          "current_events": 0,
+          "previous_events": 206,
+          "change": -206,
+          "change_percent": -100,
+          "current_share_percent": 0,
+          "previous_share_percent": 9,
+          "share_change_points": -9,
           "direction": "losing"
         },
         {
           "repository": "michaelkage/Life-Itself",
-          "current_events": 2,
-          "previous_events": 273,
-          "change": -271,
-          "change_percent": -99,
-          "current_share_percent": 1.1,
-          "previous_share_percent": 16.8,
-          "share_change_points": -15.8,
+          "current_events": 0,
+          "previous_events": 280,
+          "change": -280,
+          "change_percent": -100,
+          "current_share_percent": 0,
+          "previous_share_percent": 12.3,
+          "share_change_points": -12.3,
           "direction": "losing"
         },
         {
           "repository": "michaelkage/VibeStore",
           "current_events": 0,
-          "previous_events": 317,
-          "change": -317,
+          "previous_events": 326,
+          "change": -326,
           "change_percent": -100,
           "current_share_percent": 0,
-          "previous_share_percent": 19.5,
-          "share_change_points": -19.5,
+          "previous_share_percent": 14.3,
+          "share_change_points": -14.3,
           "direction": "losing"
         },
         {
           "repository": "michaelkage/DimdianChatbot",
           "current_events": 0,
-          "previous_events": 523,
-          "change": -523,
+          "previous_events": 534,
+          "change": -534,
           "change_percent": -100,
           "current_share_percent": 0,
-          "previous_share_percent": 32.2,
-          "share_change_points": -32.2,
+          "previous_share_percent": 23.4,
+          "share_change_points": -23.4,
+          "direction": "losing"
+        },
+        {
+          "repository": "michaelkage/campus-plug67",
+          "current_events": 32,
+          "previous_events": 659,
+          "change": -627,
+          "change_percent": -95,
+          "current_share_percent": 15.4,
+          "previous_share_percent": 28.9,
+          "share_change_points": -13.5,
           "direction": "losing"
         }
       ],
@@ -5860,10 +5862,10 @@
         "weeks": 5
       },
       "counts": {
-        "emerging": 3,
+        "emerging": 2,
         "sustained": 2,
-        "dormant": 3,
-        "returning": 0
+        "dormant": 5,
+        "returning": 1
       },
       "groups": {
         "emerging": [
@@ -5892,26 +5894,13 @@
               "start": "2026-11-23",
               "end": "2026-12-24"
             }
-          },
-          {
-            "repository": "michaelkage/OmniLauncher",
-            "total_events": 1,
-            "latest_week_events": 1,
-            "active_weeks_recent": 1,
-            "last_active_date": "2026-12-22",
-            "last_active_week": "2026-12-21",
-            "weeks_since_activity": 0,
-            "window": {
-              "start": "2026-11-23",
-              "end": "2026-12-24"
-            }
           }
         ],
         "sustained": [
           {
             "repository": "michaelkage/campus-plug67",
-            "total_events": 354,
-            "latest_week_events": 319,
+            "total_events": 1014,
+            "latest_week_events": 323,
             "active_weeks_recent": 5,
             "last_active_date": "2026-12-24",
             "last_active_week": "2026-12-21",
@@ -5922,10 +5911,10 @@
             }
           },
           {
-            "repository": "michaelkage/OmniRoute",
-            "total_events": 26,
-            "latest_week_events": 2,
-            "active_weeks_recent": 5,
+            "repository": "michaelkage/Axiom",
+            "total_events": 148,
+            "latest_week_events": 1,
+            "active_weeks_recent": 4,
             "last_active_date": "2026-12-22",
             "last_active_week": "2026-12-21",
             "weeks_since_activity": 0,
@@ -5938,7 +5927,7 @@
         "dormant": [
           {
             "repository": "michaelkage/DimdianChatbot",
-            "total_events": 523,
+            "total_events": 534,
             "latest_week_events": 0,
             "active_weeks_recent": 1,
             "last_active_date": "2026-11-26",
@@ -5951,7 +5940,20 @@
           },
           {
             "repository": "michaelkage/VibeStore",
-            "total_events": 317,
+            "total_events": 326,
+            "latest_week_events": 0,
+            "active_weeks_recent": 1,
+            "last_active_date": "2026-11-26",
+            "last_active_week": "2026-11-23",
+            "weeks_since_activity": 4,
+            "window": {
+              "start": "2026-11-23",
+              "end": "2026-12-24"
+            }
+          },
+          {
+            "repository": "michaelkage/ForgeOS",
+            "total_events": 206,
             "latest_week_events": 0,
             "active_weeks_recent": 1,
             "last_active_date": "2026-11-26",
@@ -5964,7 +5966,7 @@
           },
           {
             "repository": "michaelkage/DropKeep",
-            "total_events": 187,
+            "total_events": 188,
             "latest_week_events": 0,
             "active_weeks_recent": 2,
             "last_active_date": "2026-12-12",
@@ -5974,37 +5976,64 @@
               "start": "2026-11-23",
               "end": "2026-12-24"
             }
+          },
+          {
+            "repository": "michaelkage/OmniRoute",
+            "total_events": 24,
+            "latest_week_events": 0,
+            "active_weeks_recent": 3,
+            "last_active_date": "2026-12-12",
+            "last_active_week": "2026-12-07",
+            "weeks_since_activity": 2,
+            "window": {
+              "start": "2026-11-23",
+              "end": "2026-12-24"
+            }
           }
         ],
-        "returning": []
+        "returning": [
+          {
+            "repository": "michaelkage/Life-Itself",
+            "total_events": 286,
+            "latest_week_events": 6,
+            "active_weeks_recent": 2,
+            "last_active_date": "2026-12-24",
+            "last_active_week": "2026-12-21",
+            "weeks_since_activity": 0,
+            "window": {
+              "start": "2026-11-23",
+              "end": "2026-12-24"
+            }
+          }
+        ]
       },
       "profiles": [
-        {
-          "repository": "michaelkage/campus-plug67",
-          "status": "growing",
-          "previous_window_events": 4,
-          "current_window_events": 328,
-          "change": 324,
-          "change_percent": 8100,
-          "active_weeks_recent": 5
-        },
         {
           "repository": "michaelkage/Daily-Log",
           "status": "new_activity",
           "previous_window_events": 0,
-          "current_window_events": 212,
-          "change": 212,
+          "current_window_events": 218,
+          "change": 218,
           "change_percent": null,
           "active_weeks_recent": 2
         },
         {
           "repository": "michaelkage/DropKeep",
           "status": "declining",
-          "previous_window_events": 187,
+          "previous_window_events": 188,
           "current_window_events": 0,
-          "change": -187,
+          "change": -188,
           "change_percent": -100,
           "active_weeks_recent": 2
+        },
+        {
+          "repository": "michaelkage/campus-plug67",
+          "status": "growing",
+          "previous_window_events": 185,
+          "current_window_events": 338,
+          "change": 153,
+          "change_percent": 83,
+          "active_weeks_recent": 5
         },
         {
           "repository": "michaelkage/OmniPocket",
@@ -6019,8 +6048,8 @@
           "repository": "michaelkage/NETWATCH",
           "status": "new_activity",
           "previous_window_events": 0,
-          "current_window_events": 58,
-          "change": 58,
+          "current_window_events": 61,
+          "change": 61,
           "change_percent": null,
           "active_weeks_recent": 2
         },
@@ -6034,52 +6063,43 @@
           "active_weeks_recent": 1
         },
         {
-          "repository": "michaelkage/Life-Itself",
-          "status": "new_activity",
-          "previous_window_events": 0,
-          "current_window_events": 9,
-          "change": 9,
-          "change_percent": null,
-          "active_weeks_recent": 3
-        },
-        {
-          "repository": "michaelkage/Axiom",
-          "status": "new_activity",
-          "previous_window_events": 0,
-          "current_window_events": 7,
-          "change": 7,
-          "change_percent": null,
-          "active_weeks_recent": 3
-        },
-        {
           "repository": "michaelkage/OmniRoute",
           "status": "declining",
           "previous_window_events": 12,
-          "current_window_events": 5,
-          "change": -7,
-          "change_percent": -58,
-          "active_weeks_recent": 5
-        },
-        {
-          "repository": "michaelkage/ForgeOS",
-          "status": "insufficient_signal",
-          "previous_window_events": 2,
-          "current_window_events": 1,
-          "change": -1,
-          "change_percent": -50,
+          "current_window_events": 0,
+          "change": -12,
+          "change_percent": -100,
           "active_weeks_recent": 3
         },
         {
-          "repository": "michaelkage/OmniLauncher",
+          "repository": "michaelkage/Life-Itself",
           "status": "new_activity",
           "previous_window_events": 0,
-          "current_window_events": 1,
-          "change": 1,
+          "current_window_events": 6,
+          "change": 6,
+          "change_percent": null,
+          "active_weeks_recent": 2
+        },
+        {
+          "repository": "michaelkage/Axiom",
+          "status": "insufficient_signal",
+          "previous_window_events": 1,
+          "current_window_events": 4,
+          "change": 3,
+          "change_percent": 300,
+          "active_weeks_recent": 4
+        },
+        {
+          "repository": "michaelkage/DimdianChatbot",
+          "status": "insufficient_signal",
+          "previous_window_events": 0,
+          "current_window_events": 0,
+          "change": 0,
           "change_percent": null,
           "active_weeks_recent": 1
         },
         {
-          "repository": "michaelkage/DimdianChatbot",
+          "repository": "michaelkage/ForgeOS",
           "status": "insufficient_signal",
           "previous_window_events": 0,
           "current_window_events": 0,
@@ -6108,29 +6128,29 @@
         "current": {
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 110
+          "count": 114
         },
         "previous": {
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 77
+          "count": 94
         },
-        "change": 33,
-        "change_percent": 43
+        "change": 20,
+        "change_percent": 21
       },
       "month": {
         "current": {
           "start": "2026-11-01",
           "end": "2026-11-30",
-          "count": 5398
+          "count": 6546
         },
         "previous": {
           "start": "2026-10-01",
           "end": "2026-10-31",
-          "count": 3300
+          "count": 3337
         },
-        "change": 2098,
-        "change_percent": 64
+        "change": 3209,
+        "change_percent": 96
       }
     }
   }
