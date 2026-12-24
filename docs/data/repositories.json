@@ -27151,12 +27151,12 @@
     "total_events": 2061,
     "events": [
       {
-        "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T15:24:25Z",
+        "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T15:25:16Z",
         "type": "pull_request",
         "repository": "michaelkage/Life-Itself",
         "owner": "michaelkage",
-        "title": "[WIP] Rust simulation foundation and Phase 1 gameplay contracts",
-        "occurred_at": "2026-12-24T15:24:25Z",
+        "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–2",
+        "occurred_at": "2026-12-24T15:25:16Z",
         "actor": "michaelkage",
         "url": "https://github.com/michaelkage/Life-Itself/pull/37",
         "metadata": {
@@ -123442,8 +123442,21 @@
   },
   "michaelkage/Daily-Log": {
     "repository": "michaelkage/Daily-Log",
-    "total_events": 181,
+    "total_events": 182,
     "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:289bdb6b0d6f2832b40e0c95521e66e5bdfc76a3",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix: classify low-volume dormant project trends",
+        "occurred_at": "2026-12-24T15:24:47Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/289bdb6b0d6f2832b40e0c95521e66e5bdfc76a3",
+        "metadata": {
+          "sha": "289bdb6b0d6f2832b40e0c95521e66e5bdfc76a3"
+        }
+      },
       {
         "id": "michaelkage/Daily-Log:commit:52684b9055de4f7a0968b86d3afb9e4f3e148a49",
         "type": "commit",
