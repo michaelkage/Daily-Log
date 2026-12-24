@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:35:44.496Z",
+  "generated_at": "2026-12-24T19:25:33.369Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-10-27T23:00:00.000Z",
@@ -491,7 +491,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:50:2026-10-28T13:35:27Z",
+      "id": "michaelkage/campus-plug67:pull_request:34479121512",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
@@ -648,7 +648,7 @@
       }
     },
     {
-      "id": "michaelkage/campus-plug67:pull_request:51:2026-10-28T11:07:24Z",
+      "id": "michaelkage/campus-plug67:pull_request:34466451507",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
