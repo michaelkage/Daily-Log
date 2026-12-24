@@ -1,14 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:29:51.496Z",
+  "generated_at": "2026-12-24T14:30:22.670Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-23T23:00:00.000Z",
-    "until": "2026-12-24T14:29:48.813Z",
+    "until": "2026-12-24T14:30:19.899Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 98,
+  "total_events": 103,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:50a4e534a8b9ebe2f96d1690f269d04ec8119d24",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(pages): deploy after historical backfill completes",
+      "occurred_at": "2026-12-24T14:30:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/50a4e534a8b9ebe2f96d1690f269d04ec8119d24",
+      "metadata": {
+        "sha": "50a4e534a8b9ebe2f96d1690f269d04ec8119d24"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:774b01039059c85bd8016c09d58476a5ac8b2e8c",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat(android): add versioned Room persistence foundation",
+      "occurred_at": "2026-12-24T14:30:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/774b01039059c85bd8016c09d58476a5ac8b2e8c",
+      "metadata": {
+        "sha": "774b01039059c85bd8016c09d58476a5ac8b2e8c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:da78119440bba2941f00ed670c7d68c17e5c3e2a",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(workflows): serialize daily collection with historical backfill",
+      "occurred_at": "2026-12-24T14:30:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/da78119440bba2941f00ed670c7d68c17e5c3e2a",
+      "metadata": {
+        "sha": "da78119440bba2941f00ed670c7d68c17e5c3e2a"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:613337aee91497dd92d0fb581a613599fdf3804c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "chore(backfill): default to a 90-day history rebuild",
+      "occurred_at": "2026-12-24T14:29:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/613337aee91497dd92d0fb581a613599fdf3804c",
+      "metadata": {
+        "sha": "613337aee91497dd92d0fb581a613599fdf3804c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:454d8ed5f30837a1da3cc904e549e56bcd03e1f8",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(backfill): preserve real Markdown line breaks",
+      "occurred_at": "2026-12-24T14:29:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/454d8ed5f30837a1da3cc904e549e56bcd03e1f8",
+      "metadata": {
+        "sha": "454d8ed5f30837a1da3cc904e549e56bcd03e1f8"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:b87182b8e312e4a7c9ade20fe90b469552940920",
       "type": "commit",
