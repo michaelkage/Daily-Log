@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:16:20.681Z",
+  "generated_at": "2026-12-24T15:18:04.484Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 9922,
-    "commit": 9568,
+    "total": 9928,
+    "commit": 9574,
     "pull_request": 352,
     "issue": 0,
     "release": 2
@@ -54,7 +54,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 174
+      "count": 180
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -102,6 +102,98 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T15:17:41Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Polish Campus Plug navigation, marketplace and motion",
+      "occurred_at": "2026-12-24T15:17:41Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
+      "metadata": {
+        "number": 146,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:561add16981db74d24b598cd52ae5b2c2cb3ffbc",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs(analytics): clarify calendar-day snapshot coverage",
+      "occurred_at": "2026-12-24T15:17:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/561add16981db74d24b598cd52ae5b2c2cb3ffbc",
+      "metadata": {
+        "sha": "561add16981db74d24b598cd52ae5b2c2cb3ffbc"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:7cddb1e848ca5b813e9df9574f6d0315529e2d56",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(github): include content decoder in syntax checks",
+      "occurred_at": "2026-12-24T15:17:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7cddb1e848ca5b813e9df9574f6d0315529e2d56",
+      "metadata": {
+        "sha": "7cddb1e848ca5b813e9df9574f6d0315529e2d56"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:678f776c9bf95ecfca408f97b08c5d46912d3c96",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(github): assert large-file blob fallback is wired",
+      "occurred_at": "2026-12-24T15:17:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/678f776c9bf95ecfca408f97b08c5d46912d3c96",
+      "metadata": {
+        "sha": "678f776c9bf95ecfca408f97b08c5d46912d3c96"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:dbd102251dba6535c936edff2665efb3056ac26b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(github): cover large file content decoding",
+      "occurred_at": "2026-12-24T15:17:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/dbd102251dba6535c936edff2665efb3056ac26b",
+      "metadata": {
+        "sha": "dbd102251dba6535c936edff2665efb3056ac26b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:66c5dd2d914559e600aa5470b8c2eaf262253f06",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(github): add validated GitHub content decoder",
+      "occurred_at": "2026-12-24T15:16:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/66c5dd2d914559e600aa5470b8c2eaf262253f06",
+      "metadata": {
+        "sha": "66c5dd2d914559e600aa5470b8c2eaf262253f06"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5d5175deb46a34fcf4156314cb6ec6d156269c49",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(github): read large repository files through Git blob API",
+      "occurred_at": "2026-12-24T15:16:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5d5175deb46a34fcf4156314cb6ec6d156269c49",
+      "metadata": {
+        "sha": "5d5175deb46a34fcf4156314cb6ec6d156269c49"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:519632969ad282509bec78e224bb2e4bcd678303",
       "type": "commit",
@@ -165,20 +257,6 @@
       "url": "https://github.com/michaelkage/Life-Itself/pull/37",
       "metadata": {
         "number": 37,
-        "action": "Updated"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T15:13:35Z",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "Polish Campus Plug navigation, marketplace and motion",
-      "occurred_at": "2026-12-24T15:13:35Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/146",
-      "metadata": {
-        "number": 146,
         "action": "Updated"
       }
     },
@@ -6620,90 +6698,12 @@
       "metadata": {
         "sha": "4ad632710c86aeb4baccbf78bc31550e86d83de6"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:d581d22032a4af8de915e4c2a4ac53a29d816777",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Fix homepage activity counters",
-      "occurred_at": "2026-12-17T08:32:04Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/d581d22032a4af8de915e4c2a4ac53a29d816777",
-      "metadata": {
-        "sha": "d581d22032a4af8de915e4c2a4ac53a29d816777"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:7db9861fda061a3dd8f1c64f32dd08385aa8d708",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Make live GitHub activity the Pages homepage",
-      "occurred_at": "2026-12-17T08:31:51Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/7db9861fda061a3dd8f1c64f32dd08385aa8d708",
-      "metadata": {
-        "sha": "7db9861fda061a3dd8f1c64f32dd08385aa8d708"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:5c2fcc5ce1dbd47764fc6959bf8c3c3ffa41c092",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Add dedicated How it works documentation page",
-      "occurred_at": "2026-12-17T08:31:48Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/5c2fcc5ce1dbd47764fc6959bf8c3c3ffa41c092",
-      "metadata": {
-        "sha": "5c2fcc5ce1dbd47764fc6959bf8c3c3ffa41c092"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:6478a86b81248dd30f9872c9f2ff659187a325b1",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "docs(readme): explain daily Nigeria-local capture timing",
-      "occurred_at": "2026-12-17T08:25:26Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/6478a86b81248dd30f9872c9f2ff659187a325b1",
-      "metadata": {
-        "sha": "6478a86b81248dd30f9872c9f2ff659187a325b1"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:af2743021f1c686c7ed5451e616aa6b59370a0d0",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "docs(dashboard): document Nigeria-local capture schedule",
-      "occurred_at": "2026-12-17T08:25:23Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/af2743021f1c686c7ed5451e616aa6b59370a0d0",
-      "metadata": {
-        "sha": "af2743021f1c686c7ed5451e616aa6b59370a0d0"
-      }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:deaf86e04508cde80a9b0e6a766965f32daae5f1",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "test(activity): cover Nigeria-local daily windows",
-      "occurred_at": "2026-12-17T08:24:31Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/deaf86e04508cde80a9b0e6a766965f32daae5f1",
-      "metadata": {
-        "sha": "deaf86e04508cde80a9b0e6a766965f32daae5f1"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T15:16:10.986Z",
+    "latest_snapshot_at": "2026-12-24T15:17:54.817Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
