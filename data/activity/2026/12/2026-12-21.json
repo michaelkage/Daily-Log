@@ -1,17 +1,868 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T01:37:48.123Z",
+  "generated_at": "2026-12-24T14:38:07.455Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-20T23:00:00.000Z",
-    "until": "2026-12-21T01:37:45.278Z",
+    "until": "2026-12-21T22:59:59.999Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 0,
-  "events": [],
+  "total_events": 65,
+  "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:4c1573fbe6edfb27f8d8508a6126f9e92a8a63d5",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): report invalid collection windows with precise error type",
+      "occurred_at": "2026-12-21T21:35:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/4c1573fbe6edfb27f8d8508a6126f9e92a8a63d5",
+      "metadata": {
+        "sha": "4c1573fbe6edfb27f8d8508a6126f9e92a8a63d5"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:9672bb4d4a980ab79549d83a9c5f31369460c92c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): distinguish invalid collection windows from repository names",
+      "occurred_at": "2026-12-21T21:35:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/9672bb4d4a980ab79549d83a9c5f31369460c92c",
+      "metadata": {
+        "sha": "9672bb4d4a980ab79549d83a9c5f31369460c92c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:144:2026-12-21T21:35:26Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Begin Rust re-architecture with audited domain core",
+      "occurred_at": "2026-12-21T21:35:26Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/144",
+      "metadata": {
+        "number": 144,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:7dcf789b67cee07540cfe239f8de224adb569541",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs(rust): document end-to-end native collection workflow",
+      "occurred_at": "2026-12-21T21:34:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7dcf789b67cee07540cfe239f8de224adb569541",
+      "metadata": {
+        "sha": "7dcf789b67cee07540cfe239f8de224adb569541"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:e510f71cca772607d6d7a843160c7b9507ca1c95",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): retry GitHub secondary rate limits using Retry-After",
+      "occurred_at": "2026-12-21T21:34:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/e510f71cca772607d6d7a843160c7b9507ca1c95",
+      "metadata": {
+        "sha": "e510f71cca772607d6d7a843160c7b9507ca1c95"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:1aa000d94077bebbabe292e653d3dbb35269ea99",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): keep collector CLI compatible with declared MSRV",
+      "occurred_at": "2026-12-21T21:34:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/1aa000d94077bebbabe292e653d3dbb35269ea99",
+      "metadata": {
+        "sha": "1aa000d94077bebbabe292e653d3dbb35269ea99"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2a597f8812c22de43fadd362751820ab08e12c7e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add end-to-end snapshot collection command",
+      "occurred_at": "2026-12-21T21:33:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2a597f8812c22de43fadd362751820ab08e12c7e",
+      "metadata": {
+        "sha": "2a597f8812c22de43fadd362751820ab08e12c7e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:32e4fad642d19163c7cab0333ec88437d3f1edcd",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): connect collector engine to native CLI",
+      "occurred_at": "2026-12-21T21:33:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/32e4fad642d19163c7cab0333ec88437d3f1edcd",
+      "metadata": {
+        "sha": "32e4fad642d19163c7cab0333ec88437d3f1edcd"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:6c31e534290f867970e553f9b560854431a2eb26",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement concurrent GitHub activity collection",
+      "occurred_at": "2026-12-21T21:33:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6c31e534290f867970e553f9b560854431a2eb26",
+      "metadata": {
+        "sha": "6c31e534290f867970e553f9b560854431a2eb26"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:08add5cbf2a8570330c990792460db3fecee2491",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement concurrent GitHub activity collection",
+      "occurred_at": "2026-12-21T21:33:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/08add5cbf2a8570330c990792460db3fecee2491",
+      "metadata": {
+        "sha": "08add5cbf2a8570330c990792460db3fecee2491"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5c9757968b1fe44cca14baf1cfab7b5db655115f",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement concurrent GitHub activity collection",
+      "occurred_at": "2026-12-21T21:33:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5c9757968b1fe44cca14baf1cfab7b5db655115f",
+      "metadata": {
+        "sha": "5c9757968b1fe44cca14baf1cfab7b5db655115f"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:8501d83ddad935ae81658f835a698bdc3351d44b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement concurrent GitHub activity collection",
+      "occurred_at": "2026-12-21T21:33:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/8501d83ddad935ae81658f835a698bdc3351d44b",
+      "metadata": {
+        "sha": "8501d83ddad935ae81658f835a698bdc3351d44b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:6b39284ff6f87c717ffd5d536c6b26ff2522e55c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement concurrent GitHub activity collection",
+      "occurred_at": "2026-12-21T21:33:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6b39284ff6f87c717ffd5d536c6b26ff2522e55c",
+      "metadata": {
+        "sha": "6b39284ff6f87c717ffd5d536c6b26ff2522e55c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:d307dea4df38f84f3a5afeb37ee8628629e0df81",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add repository collection engine workspace crate",
+      "occurred_at": "2026-12-21T21:32:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d307dea4df38f84f3a5afeb37ee8628629e0df81",
+      "metadata": {
+        "sha": "d307dea4df38f84f3a5afeb37ee8628629e0df81"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:d76020475163e3b75b981286c5bee10d2193f217",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs(rust): add authenticated repository discovery command",
+      "occurred_at": "2026-12-21T21:31:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d76020475163e3b75b981286c5bee10d2193f217",
+      "metadata": {
+        "sha": "d76020475163e3b75b981286c5bee10d2193f217"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:d1ef6224c919161e0ead3986111012bcf4dd28d2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): expose paginated repository discovery in CLI",
+      "occurred_at": "2026-12-21T21:31:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d1ef6224c919161e0ead3986111012bcf4dd28d2",
+      "metadata": {
+        "sha": "d1ef6224c919161e0ead3986111012bcf4dd28d2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:80a71c4f556756d26764a0641ce973ea94ab1269",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): wire GitHub client into native CLI",
+      "occurred_at": "2026-12-21T21:31:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/80a71c4f556756d26764a0641ce973ea94ab1269",
+      "metadata": {
+        "sha": "80a71c4f556756d26764a0641ce973ea94ab1269"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ccacb6571c91f81a17b6f61055f2b4b91fffbbe6",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): remove duplicate GitHub crate dependency",
+      "occurred_at": "2026-12-21T21:31:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ccacb6571c91f81a17b6f61055f2b4b91fffbbe6",
+      "metadata": {
+        "sha": "ccacb6571c91f81a17b6f61055f2b4b91fffbbe6"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:d6e5761024fc828bd1fcf9b3be40ef0ed722724c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "docs(rust): document GitHub client and collection boundary",
+      "occurred_at": "2026-12-21T21:31:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d6e5761024fc828bd1fcf9b3be40ef0ed722724c",
+      "metadata": {
+        "sha": "d6e5761024fc828bd1fcf9b3be40ef0ed722724c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ab92af794818065605848627623929c2230e6565",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement complete authenticated repository discovery",
+      "occurred_at": "2026-12-21T21:30:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ab92af794818065605848627623929c2230e6565",
+      "metadata": {
+        "sha": "ab92af794818065605848627623929c2230e6565"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:bfa2c204c2e487e11038bf5ef7f70dd6212dd3ec",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): export typed GitHub repository metadata",
+      "occurred_at": "2026-12-21T21:30:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bfa2c204c2e487e11038bf5ef7f70dd6212dd3ec",
+      "metadata": {
+        "sha": "bfa2c204c2e487e11038bf5ef7f70dd6212dd3ec"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:49688d89db09f9a0dc5192f9eca8be964c21c5d4",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed GitHub repository metadata",
+      "occurred_at": "2026-12-21T21:30:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/49688d89db09f9a0dc5192f9eca8be964c21c5d4",
+      "metadata": {
+        "sha": "49688d89db09f9a0dc5192f9eca8be964c21c5d4"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:34b23e474c937a2d652def97867d9e1c3facdf35",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): declare JSON error dependency for GitHub client",
+      "occurred_at": "2026-12-21T21:30:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/34b23e474c937a2d652def97867d9e1c3facdf35",
+      "metadata": {
+        "sha": "34b23e474c937a2d652def97867d9e1c3facdf35"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:d04c67155ffd8cb770f46c97e26beeaec3c29de4",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): honor configured GitHub client user agent",
+      "occurred_at": "2026-12-21T21:30:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d04c67155ffd8cb770f46c97e26beeaec3c29de4",
+      "metadata": {
+        "sha": "d04c67155ffd8cb770f46c97e26beeaec3c29de4"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:da4cf88459fe168ee74a2db266458e4b16649e82",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
+      "occurred_at": "2026-12-21T21:30:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/da4cf88459fe168ee74a2db266458e4b16649e82",
+      "metadata": {
+        "sha": "da4cf88459fe168ee74a2db266458e4b16649e82"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2fc912baea8b420c345a535cf4e38bd848f18492",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
+      "occurred_at": "2026-12-21T21:30:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2fc912baea8b420c345a535cf4e38bd848f18492",
+      "metadata": {
+        "sha": "2fc912baea8b420c345a535cf4e38bd848f18492"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2c18cccacd328d8b8f3158252be855a341197171",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
+      "occurred_at": "2026-12-21T21:30:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2c18cccacd328d8b8f3158252be855a341197171",
+      "metadata": {
+        "sha": "2c18cccacd328d8b8f3158252be855a341197171"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:979868163e37d2a04be85c34beae16862587339a",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add bounded GitHub REST client with pagination and retries",
+      "occurred_at": "2026-12-21T21:30:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/979868163e37d2a04be85c34beae16862587339a",
+      "metadata": {
+        "sha": "979868163e37d2a04be85c34beae16862587339a"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:29a153c21f678aaaa7d481a6b452e14caf595126",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add networking dependencies and GitHub client workspace crate",
+      "occurred_at": "2026-12-21T21:29:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/29a153c21f678aaaa7d481a6b452e14caf595126",
+      "metadata": {
+        "sha": "29a153c21f678aaaa7d481a6b452e14caf595126"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:85751042335e613fa6d1980ea39175ee4640f584",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): resolve Clippy findings and scope CI concurrency",
+      "occurred_at": "2026-12-21T21:29:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/85751042335e613fa6d1980ea39175ee4640f584",
+      "metadata": {
+        "sha": "85751042335e613fa6d1980ea39175ee4640f584"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:7f975cb33be28f136747bacfdfce07f8dc09320d",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): resolve Clippy findings and scope CI concurrency",
+      "occurred_at": "2026-12-21T21:29:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7f975cb33be28f136747bacfdfce07f8dc09320d",
+      "metadata": {
+        "sha": "7f975cb33be28f136747bacfdfce07f8dc09320d"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:4b6ac269faea3fcb0929a98119de898b345599e9",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): resolve Clippy findings and scope CI concurrency",
+      "occurred_at": "2026-12-21T21:29:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/4b6ac269faea3fcb0929a98119de898b345599e9",
+      "metadata": {
+        "sha": "4b6ac269faea3fcb0929a98119de898b345599e9"
+      }
+    },
+    {
+      "id": "michaelkage/OmniRoute:pull_request:18:2026-12-21T21:25:12Z",
+      "type": "pull_request",
+      "repository": "michaelkage/OmniRoute",
+      "owner": "michaelkage",
+      "title": "perf(rust): add optimized release profile and quantization benchmarks",
+      "occurred_at": "2026-12-21T21:25:12Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/OmniRoute/pull/18",
+      "metadata": {
+        "number": 18,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:50c9b4ffb07f4fd4d0a03fc8892a41db7685c895",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): re-export the activity schema version constant",
+      "occurred_at": "2026-12-21T21:14:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/50c9b4ffb07f4fd4d0a03fc8892a41db7685c895",
+      "metadata": {
+        "sha": "50c9b4ffb07f4fd4d0a03fc8892a41db7685c895"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:626729f074cc781249d63476cb0ff327d09acd4a",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "style(rust): apply rustfmt layout to CLI and benchmarks",
+      "occurred_at": "2026-12-21T21:14:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/626729f074cc781249d63476cb0ff327d09acd4a",
+      "metadata": {
+        "sha": "626729f074cc781249d63476cb0ff327d09acd4a"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:06287401fe9c42867667a487223a170f724e1243",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "style(rust): apply rustfmt layout to CLI and benchmarks",
+      "occurred_at": "2026-12-21T21:14:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/06287401fe9c42867667a487223a170f724e1243",
+      "metadata": {
+        "sha": "06287401fe9c42867667a487223a170f724e1243"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:d9de4176702d517b9dff05d4945811f07ea57a0b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "style(rust): format and refine analytics implementation",
+      "occurred_at": "2026-12-21T21:13:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d9de4176702d517b9dff05d4945811f07ea57a0b",
+      "metadata": {
+        "sha": "d9de4176702d517b9dff05d4945811f07ea57a0b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:543f41281026378942e94241b022335fb6668acb",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "style(rust): apply rustfmt formatting to core and contract tests",
+      "occurred_at": "2026-12-21T21:13:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/543f41281026378942e94241b022335fb6668acb",
+      "metadata": {
+        "sha": "543f41281026378942e94241b022335fb6668acb"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ebabd99a35b0b9f840e187c4089c86ed32eb62f6",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "style(rust): apply rustfmt formatting to core and contract tests",
+      "occurred_at": "2026-12-21T21:13:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ebabd99a35b0b9f840e187c4089c86ed32eb62f6",
+      "metadata": {
+        "sha": "ebabd99a35b0b9f840e187c4089c86ed32eb62f6"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:0634a0f400ad75e563adaada8e7bc87a0bfac245",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "style(rust): apply rustfmt formatting to core and contract tests",
+      "occurred_at": "2026-12-21T21:13:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/0634a0f400ad75e563adaada8e7bc87a0bfac245",
+      "metadata": {
+        "sha": "0634a0f400ad75e563adaada8e7bc87a0bfac245"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:25e056dc266d299ea6856a8893cecc7136e5e108",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf(rust): remove per-event date string allocation and match sparse analytics output",
+      "occurred_at": "2026-12-21T21:12:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/25e056dc266d299ea6856a8893cecc7136e5e108",
+      "metadata": {
+        "sha": "25e056dc266d299ea6856a8893cecc7136e5e108"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:73a520577feaad4f854e5ba441f237243eba9ac0",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): make event kinds deterministically orderable",
+      "occurred_at": "2026-12-21T21:12:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/73a520577feaad4f854e5ba441f237243eba9ac0",
+      "metadata": {
+        "sha": "73a520577feaad4f854e5ba441f237243eba9ac0"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:06c54989e6b8b86e65b3491a9314fcf2ec3aadc2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): tighten public types and remove avoidable path allocations",
+      "occurred_at": "2026-12-21T21:12:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/06c54989e6b8b86e65b3491a9314fcf2ec3aadc2",
+      "metadata": {
+        "sha": "06c54989e6b8b86e65b3491a9314fcf2ec3aadc2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:46e934311d60d5266b04ea7338738868f27a7bfc",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): tighten public types and remove avoidable path allocations",
+      "occurred_at": "2026-12-21T21:12:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/46e934311d60d5266b04ea7338738868f27a7bfc",
+      "metadata": {
+        "sha": "46e934311d60d5266b04ea7338738868f27a7bfc"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:82acbecab81fd82766d203c7425eafb37da87260",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(rust): tighten public types and remove avoidable path allocations",
+      "occurred_at": "2026-12-21T21:12:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/82acbecab81fd82766d203c7425eafb37da87260",
+      "metadata": {
+        "sha": "82acbecab81fd82766d203c7425eafb37da87260"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:01e9ce0d30f6ad7ab7194b4f69bc3fe98337122d",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement native CLI and verification suite",
+      "occurred_at": "2026-12-21T21:12:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/01e9ce0d30f6ad7ab7194b4f69bc3fe98337122d",
+      "metadata": {
+        "sha": "01e9ce0d30f6ad7ab7194b4f69bc3fe98337122d"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:8b470c9998dca57ed241248acecb609d0bb34b11",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement native CLI and verification suite",
+      "occurred_at": "2026-12-21T21:12:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/8b470c9998dca57ed241248acecb609d0bb34b11",
+      "metadata": {
+        "sha": "8b470c9998dca57ed241248acecb609d0bb34b11"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:f5eb1aad2c107981ea63e74e0a428d1dca450bae",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement native CLI and verification suite",
+      "occurred_at": "2026-12-21T21:12:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/f5eb1aad2c107981ea63e74e0a428d1dca450bae",
+      "metadata": {
+        "sha": "f5eb1aad2c107981ea63e74e0a428d1dca450bae"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:49d646637cee85415fcdc0d2ce362a9779c34320",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement native CLI and verification suite",
+      "occurred_at": "2026-12-21T21:12:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/49d646637cee85415fcdc0d2ce362a9779c34320",
+      "metadata": {
+        "sha": "49d646637cee85415fcdc0d2ce362a9779c34320"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:875a2cfd3fe71df65d7ecb5e01875a1155ce5e81",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement native CLI and verification suite",
+      "occurred_at": "2026-12-21T21:12:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/875a2cfd3fe71df65d7ecb5e01875a1155ce5e81",
+      "metadata": {
+        "sha": "875a2cfd3fe71df65d7ecb5e01875a1155ce5e81"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:eab97cbbbe4176f72ac8f08e20f08651323419ab",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): implement native CLI and verification suite",
+      "occurred_at": "2026-12-21T21:12:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/eab97cbbbe4176f72ac8f08e20f08651323419ab",
+      "metadata": {
+        "sha": "eab97cbbbe4176f72ac8f08e20f08651323419ab"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2f74463b77123c8ec3e593f316ceced25814a507",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add Criterion benchmark dependency",
+      "occurred_at": "2026-12-21T21:11:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2f74463b77123c8ec3e593f316ceced25814a507",
+      "metadata": {
+        "sha": "2f74463b77123c8ec3e593f316ceced25814a507"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:068f9b70acbb4b4d406bd2079ac471cd4e1a0bed",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/068f9b70acbb4b4d406bd2079ac471cd4e1a0bed",
+      "metadata": {
+        "sha": "068f9b70acbb4b4d406bd2079ac471cd4e1a0bed"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:f8c580c4d4a7a915bc33df3eedd19f21740ba0f8",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/f8c580c4d4a7a915bc33df3eedd19f21740ba0f8",
+      "metadata": {
+        "sha": "f8c580c4d4a7a915bc33df3eedd19f21740ba0f8"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2c439c59e01fad2428ac804305e41094af4999a2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2c439c59e01fad2428ac804305e41094af4999a2",
+      "metadata": {
+        "sha": "2c439c59e01fad2428ac804305e41094af4999a2"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:a6d176f7dc4687ec7948cf4f7791d87500ac729e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/a6d176f7dc4687ec7948cf4f7791d87500ac729e",
+      "metadata": {
+        "sha": "a6d176f7dc4687ec7948cf4f7791d87500ac729e"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:2351791f536c691efb12162334aecc254b7621ca",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/2351791f536c691efb12162334aecc254b7621ca",
+      "metadata": {
+        "sha": "2351791f536c691efb12162334aecc254b7621ca"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:4bee13187316150cd722dd7cba6fec4afc7a375b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/4bee13187316150cd722dd7cba6fec4afc7a375b",
+      "metadata": {
+        "sha": "4bee13187316150cd722dd7cba6fec4afc7a375b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:a405756d6093e0a589910278e83d8ffb06618f44",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/a405756d6093e0a589910278e83d8ffb06618f44",
+      "metadata": {
+        "sha": "a405756d6093e0a589910278e83d8ffb06618f44"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:067226d3508525d5daddce59e3bb0a1c981e818e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(rust): add typed core and analytics foundation",
+      "occurred_at": "2026-12-21T21:11:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/067226d3508525d5daddce59e3bb0a1c981e818e",
+      "metadata": {
+        "sha": "067226d3508525d5daddce59e3bb0a1c981e818e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:143:2026-12-21T21:07:10Z",
+      "type": "pull_request",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Restrict privileged operations to protected main branch",
+      "occurred_at": "2026-12-21T21:07:10Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/campus-plug67/pull/143",
+      "metadata": {
+        "number": 143,
+        "action": "Closed"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:28:2026-12-21T19:03:03Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Fix Termux installation and add Android release workflow",
+      "occurred_at": "2026-12-21T19:03:03Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/28",
+      "metadata": {
+        "number": 28,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:04892028fd1c36b73c3ee779f3971f95c99616f3",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Fix Termux installation and add Android release workflow (#28)",
+      "occurred_at": "2026-12-21T18:59:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/04892028fd1c36b73c3ee779f3971f95c99616f3",
+      "metadata": {
+        "sha": "04892028fd1c36b73c3ee779f3971f95c99616f3"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:pull_request:27:2026-12-21T18:57:39Z",
+      "type": "pull_request",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Bound Android probe history retention",
+      "occurred_at": "2026-12-21T18:57:39Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/NETWATCH/pull/27",
+      "metadata": {
+        "number": 27,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:3a1070c1a02f176233fd8523de9536e4032e320a",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Bound Android probe history retention (#27)",
+      "occurred_at": "2026-12-21T18:57:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/3a1070c1a02f176233fd8523de9536e4032e320a",
+      "metadata": {
+        "sha": "3a1070c1a02f176233fd8523de9536e4032e320a"
+      }
+    }
+  ],
   "collection": {
-    "repositories_scanned": 29,
-    "repositories_with_activity": 1,
+    "repositories_scanned": 30,
+    "repositories_with_activity": 4,
     "failures": []
   }
 }
