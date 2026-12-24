@@ -189,6 +189,17 @@ export function buildPortfolioFocus(repositoryWeekly, weeklyPeriods) {
     };
   });
   repositories.sort((a, b) => b.change - a.change || b.current_events - a.current_events || a.repository.localeCompare(b.repository));
+  const previousActive = repositories.filter(item => item.previous_events > 0);
+  const currentActive = repositories.filter(item => item.current_events > 0);
+  const previousTopThreeShare = previousTotal
+    ? previousActive.slice().sort((a, b) => b.previous_events - a.previous_events).slice(0, 3).reduce((sum, item) => sum + item.previous_events, 0) / previousTotal * 100
+    : 0;
+  const currentTopThreeShare = currentTotal
+    ? currentActive.slice().sort((a, b) => b.current_events - a.current_events).slice(0, 3).reduce((sum, item) => sum + item.current_events, 0) / currentTotal * 100
+    : 0;
+  const concentration = (items, total) => total
+    ? items.reduce((sum, item) => sum + (item.current_events / total) ** 2, 0)
+    : 0;
   return {
     available: true,
     comparison: {
@@ -197,10 +208,20 @@ export function buildPortfolioFocus(repositoryWeekly, weeklyPeriods) {
       total_change: currentTotal - previousTotal,
       total_change_percent: previousTotal === 0 ? null : Math.round((currentTotal - previousTotal) / previousTotal * 100),
     },
+    portfolio: {
+      previous_active_repositories: previousActive.length,
+      current_active_repositories: currentActive.length,
+      newly_active_repositories: currentActive.filter(item => item.previous_events === 0).map(item => item.repository).sort(),
+      inactive_repositories: previousActive.filter(item => item.current_events === 0).map(item => item.repository).sort(),
+      top_three_share_previous_percent: Math.round(previousTopThreeShare * 10) / 10,
+      top_three_share_current_percent: Math.round(currentTopThreeShare * 10) / 10,
+      top_three_share_change_points: Math.round((currentTopThreeShare - previousTopThreeShare) * 10) / 10,
+      concentration_previous: Math.round((previousTotal ? previousActive.reduce((sum, item) => sum + (item.previous_events / previousTotal) ** 2, 0) : 0) * 1000) / 1000,
+      concentration_current: Math.round(concentration(currentActive, currentTotal) * 1000) / 1000,
+    },
     repositories,
   };
 }
-
 
 /** Classifies repository activity using complete weeks only. */
 export function buildProjectLifecycle(repositoryWeekly, weeklyPeriods) {
