@@ -1,14 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:16:10.986Z",
+  "generated_at": "2026-12-24T15:17:31.771Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-23T23:00:00.000Z",
-    "until": "2026-12-24T15:16:08.459Z",
+    "until": "2026-12-24T15:17:28.612Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 116,
+  "total_events": 121,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:7cddb1e848ca5b813e9df9574f6d0315529e2d56",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(github): include content decoder in syntax checks",
+      "occurred_at": "2026-12-24T15:17:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7cddb1e848ca5b813e9df9574f6d0315529e2d56",
+      "metadata": {
+        "sha": "7cddb1e848ca5b813e9df9574f6d0315529e2d56"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:678f776c9bf95ecfca408f97b08c5d46912d3c96",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(github): assert large-file blob fallback is wired",
+      "occurred_at": "2026-12-24T15:17:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/678f776c9bf95ecfca408f97b08c5d46912d3c96",
+      "metadata": {
+        "sha": "678f776c9bf95ecfca408f97b08c5d46912d3c96"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:dbd102251dba6535c936edff2665efb3056ac26b",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(github): cover large file content decoding",
+      "occurred_at": "2026-12-24T15:17:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/dbd102251dba6535c936edff2665efb3056ac26b",
+      "metadata": {
+        "sha": "dbd102251dba6535c936edff2665efb3056ac26b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:66c5dd2d914559e600aa5470b8c2eaf262253f06",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(github): add validated GitHub content decoder",
+      "occurred_at": "2026-12-24T15:16:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/66c5dd2d914559e600aa5470b8c2eaf262253f06",
+      "metadata": {
+        "sha": "66c5dd2d914559e600aa5470b8c2eaf262253f06"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:5d5175deb46a34fcf4156314cb6ec6d156269c49",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(github): read large repository files through Git blob API",
+      "occurred_at": "2026-12-24T15:16:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/5d5175deb46a34fcf4156314cb6ec6d156269c49",
+      "metadata": {
+        "sha": "5d5175deb46a34fcf4156314cb6ec6d156269c49"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:519632969ad282509bec78e224bb2e4bcd678303",
       "type": "commit",
