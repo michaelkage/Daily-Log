@@ -40,16 +40,10 @@ test("captures PR, issue and release activity even when there are no commits", a
       html_url: "https://github.com/acme/project",
     };
     if (path.includes("/commits?")) return [];
-    if (path.includes("/pulls?")) return [{
-      number: 7, title: "Ship feature", state: "closed",
-      merged_at: "2026-12-16T12:00:00.000Z", updated_at: "2026-12-16T12:00:00.000Z",
-      html_url: "https://github.com/acme/project/pull/7",
-    }];
-    if (path.includes("/issues?")) return [{
-      number: 9, title: "Track regression", state: "open",
-      created_at: "2026-12-16T13:00:00.000Z", updated_at: "2026-12-16T13:00:00.000Z",
-      html_url: "https://github.com/acme/project/issues/9",
-    }];
+    if (path.includes("/issues/events")) return [
+      { id: 7001, event: "merged", created_at: "2026-12-16T12:00:00.000Z", actor: { login: "reviewer" }, issue: { number: 7, title: "Ship feature", html_url: "https://github.com/acme/project/pull/7", pull_request: { merged_at: "2026-12-16T12:00:00.000Z" } } },
+      { id: 9001, event: "opened", created_at: "2026-12-16T13:00:00.000Z", actor: { login: "reporter" }, issue: { number: 9, title: "Track regression", html_url: "https://github.com/acme/project/issues/9" } },
+    ];
     if (path.includes("/releases")) return [{
       name: "v1.2.0", tag_name: "v1.2.0", published_at: "2026-12-16T14:00:00.000Z",
       html_url: "https://github.com/acme/project/releases/tag/v1.2.0",
@@ -61,13 +55,17 @@ test("captures PR, issue and release activity even when there are no commits", a
   assert.equal(result.commits.length, 0);
   assert.equal(result.pulls.length, 1);
   assert.equal(result.pulls[0].action, "Merged");
+  assert.equal(result.pulls[0].actor, "reviewer");
+  assert.equal(result.pulls[0].eventId, "7001");
   assert.equal(result.issues.length, 1);
   assert.equal(result.issues[0].action, "Opened");
+  assert.equal(result.issues[0].actor, "reporter");
+  assert.equal(result.issues[0].eventId, "9001");
   assert.equal(result.releases.length, 1);
   assert.equal(result.releases[0].tagName, "v1.2.0");
   assert.equal(result.releases[0].publishedAt, "2026-12-16T14:00:00.000Z");
   assert.equal(result.releases[0].author, null);
-  assert.ok(calls.some((path) => path.includes("/issues?")));
+  assert.ok(calls.some((path) => path.includes("/issues/events")));
 });
 
 test("collects every page from activity endpoints when pagination is available", async () => {
@@ -83,7 +81,7 @@ test("collects every page from activity endpoints when pagination is available",
       { sha: "page-two", commit: { message: "Second page", author: { date: "2026-12-16T11:00:00.000Z", name: "Dev" } }, html_url: "https://github.com/acme/busy/commit/page-two" },
     ];
     if (path.includes("/pulls?")) return [];
-    if (path.includes("/issues?")) return [];
+    if (path.includes("/issues/events")) return [];
     if (path.endsWith("/releases")) return [];
     throw new Error("Unexpected paginated path: " + path);
   };
@@ -91,10 +89,9 @@ test("collects every page from activity endpoints when pagination is available",
   const result = await collectRepositoryActivity(api, "acme/busy", since, until);
   assert.equal(result.commits.length, 2);
   assert.deepEqual(result.commits.map(item => item.sha), ["page-one", "page-two"]);
-  assert.equal(calls.length, 4);
+  assert.equal(calls.length, 3);
   assert.ok(calls.some(path => path.includes("/commits?")));
-  assert.ok(calls.some(path => path.includes("/pulls?")));
-  assert.ok(calls.some(path => path.includes("/issues?")));
+  assert.ok(calls.some(path => path.includes("/issues/events")));
   assert.ok(calls.some(path => path.endsWith("/releases")));
 });
 
@@ -120,7 +117,7 @@ test("uses the committer timestamp consistently for commit activity windows and 
       },
     ];
     if (path.includes("/pulls?")) return [];
-    if (path.includes("/issues?")) return [];
+    if (path.includes("/issues/events")) return [];
     if (path.includes("/releases")) return [];
     throw new Error("Unexpected API path: " + path);
   };
@@ -139,7 +136,7 @@ test("ignores GitHub Actions bot activity instead of treating automation commits
       commit: { message: "chore(log): create daily entry", author: { name: "github-actions[bot]", date: "2026-12-16T10:00:00.000Z" } },
     }];
     if (path.includes("/pulls?")) return [];
-    if (path.includes("/issues?")) return [];
+    if (path.includes("/issues/events")) return [];
     if (path.includes("/releases")) return [];
     throw new Error("Unexpected API path: " + path);
   };
@@ -151,7 +148,7 @@ test("ignores activity outside the requested time window", async () => {
     if (path === "/repos/acme/quiet") return { html_url: "https://github.com/acme/quiet" };
     if (path.includes("/commits?")) return [];
     if (path.includes("/pulls?")) return [];
-    if (path.includes("/issues?")) return [];
+    if (path.includes("/issues/events")) return [];
     if (path.includes("/releases")) return [{
       name: "old", published_at: "2026-12-15T23:59:59.000Z",
       html_url: "https://github.com/acme/quiet/releases/tag/old",
