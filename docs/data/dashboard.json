@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:18:04.484Z",
+  "generated_at": "2026-12-24T15:24:36.744Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 9928,
-    "commit": 9574,
+    "total": 9929,
+    "commit": 9575,
     "pull_request": 352,
     "issue": 0,
     "release": 2
@@ -54,7 +54,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 180
+      "count": 181
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -103,12 +103,39 @@
   ],
   "events": [
     {
-      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T15:17:41Z",
+      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T15:24:25Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "[WIP] Rust simulation foundation and Phase 1 gameplay contracts",
+      "occurred_at": "2026-12-24T15:24:25Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
+      "metadata": {
+        "number": 37,
+        "action": "Updated"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:52684b9055de4f7a0968b86d3afb9e4f3e148a49",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat: add repository activity direction profiles",
+      "occurred_at": "2026-12-24T15:24:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/52684b9055de4f7a0968b86d3afb9e4f3e148a49",
+      "metadata": {
+        "sha": "52684b9055de4f7a0968b86d3afb9e4f3e148a49"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:pull_request:146:2026-12-24T15:22:39Z",
       "type": "pull_request",
       "repository": "michaelkage/campus-plug67",
       "owner": "michaelkage",
       "title": "Polish Campus Plug navigation, marketplace and motion",
-      "occurred_at": "2026-12-24T15:17:41Z",
+      "occurred_at": "2026-12-24T15:22:39Z",
       "actor": "michaelkage",
       "url": "https://github.com/michaelkage/campus-plug67/pull/146",
       "metadata": {
@@ -244,20 +271,6 @@
       "url": "https://github.com/michaelkage/Daily-Log/commit/a12a7dc4999dbdcb2429dd185dde30d1830c5ce9",
       "metadata": {
         "sha": "a12a7dc4999dbdcb2429dd185dde30d1830c5ce9"
-      }
-    },
-    {
-      "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T15:14:48Z",
-      "type": "pull_request",
-      "repository": "michaelkage/Life-Itself",
-      "owner": "michaelkage",
-      "title": "[WIP] Rust simulation foundation and Phase 1 gameplay contracts",
-      "occurred_at": "2026-12-24T15:14:48Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/Life-Itself/pull/37",
-      "metadata": {
-        "number": 37,
-        "action": "Updated"
       }
     },
     {
@@ -6685,25 +6698,12 @@
       "metadata": {
         "sha": "acb3216a682acf0782b3fe0f1dc44ed820c9c23b"
       }
-    },
-    {
-      "id": "michaelkage/Daily-Log:commit:4ad632710c86aeb4baccbf78bc31550e86d83de6",
-      "type": "commit",
-      "repository": "michaelkage/Daily-Log",
-      "owner": "michaelkage",
-      "title": "Add recent releases to activity dashboard",
-      "occurred_at": "2026-12-17T08:35:56Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/Daily-Log/commit/4ad632710c86aeb4baccbf78bc31550e86d83de6",
-      "metadata": {
-        "sha": "4ad632710c86aeb4baccbf78bc31550e86d83de6"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T15:17:54.817Z",
+    "latest_snapshot_at": "2026-12-24T15:24:29.136Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
