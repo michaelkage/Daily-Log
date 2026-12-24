@@ -6,7 +6,7 @@ import { normalizeActivity, preserveFailedRepositoryEvents } from "./lib/schema.
 
 const config = getConfig();
 const repository = process.env.GITHUB_REPOSITORY;
-if (!repository || !/^[^/]+\\/[^/]+$/.test(repository)) throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
+if (!repository || !/^[^/]+\/[^/]+$/.test(repository)) throw new Error("GITHUB_REPOSITORY must be in owner/repository format.");
 const days = Number(process.env.BACKFILL_DAYS ?? 90);
 if (!Number.isInteger(days) || days < 1 || days > 365) throw new Error("BACKFILL_DAYS must be an integer between 1 and 365.");
 
@@ -80,7 +80,7 @@ if (failures.length === repositories.length) {
 
 const tree = await getTree();
 if (tree.truncated) throw new Error("Git tree response was truncated; refusing to calculate archive day numbers.");
-const archivePattern = /^logs\\/\\d{4}\\/\\d{2}\\/\\d{4}-\\d{2}-\\d{2}\\.md$/;
+const archivePattern = /^logs\/\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.md$/;
 let archiveDayNumber = (tree.tree ?? []).filter((item) => archivePattern.test(item.path)).length + 1;
 const template = await getFile("template.md");
 if (!template) throw new Error("template.md is missing.");
@@ -101,7 +101,7 @@ for (const date of dates) {
     .replace("{date}", date);
   const existingSnapshot = await getFile(dataPath);
   preserveFailedRepositoryEvents(snapshot, existingSnapshot?.content, failures);
-  await putFile(dataPath, JSON.stringify(snapshot, null, 2) + "\\n", "data(backfill): snapshot " + date, existingSnapshot?.sha);
+  await putFile(dataPath, JSON.stringify(snapshot, null, 2) + "\n", "data(backfill): snapshot " + date, existingSnapshot?.sha);
 
   const archivePath = config.journal.archivePath
     .replace("{year}", date.slice(0, 4))
@@ -117,10 +117,10 @@ for (const date of dates) {
         .replaceAll("{{GITHUB_ACTIVITY}}", "_Activity was collected from GitHub history._");
     }
     const block = renderActivityBlock(results, failures);
-    const marker = /<!-- ACTIVITY:START -->[\\s\\S]*?<!-- ACTIVITY:END -->/;
+    const marker = /<!-- ACTIVITY:START -->[\s\\S]*?<!-- ACTIVITY:END -->/;
     content = marker.test(content)
       ? content.replace(marker, block)
-      : content.trimEnd() + "\\n\\n" + block + "\\n";
+      : content.trimEnd() + "\n\n" + block + "\n";
     await putFile(archivePath, content, "chore(backfill): archive activity for " + date, existingEntry?.sha);
   }
 
