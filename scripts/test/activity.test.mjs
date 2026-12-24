@@ -95,6 +95,22 @@ test("collects every page from activity endpoints when pagination is available",
   assert.ok(calls.some(path => path.endsWith("/releases")));
 });
 
+test("ignores GitHub Actions bot activity instead of treating automation commits as engineering work", async () => {
+  const api = async (path) => {
+    if (path === "/repos/acme/automated") return { html_url: "https://github.com/acme/automated" };
+    if (path.includes("/commits?")) return [{
+      sha: "automation-commit",
+      author: { login: "github-actions[bot]" },
+      commit: { message: "chore(log): create daily entry", author: { name: "github-actions[bot]", date: "2026-12-16T10:00:00.000Z" } },
+    }];
+    if (path.includes("/pulls?")) return [];
+    if (path.includes("/issues?")) return [];
+    if (path.includes("/releases")) return [];
+    throw new Error("Unexpected API path: " + path);
+  };
+  assert.equal(await collectRepositoryActivity(api, "acme/automated", since, until), null);
+});
+
 test("ignores activity outside the requested time window", async () => {
   const api = async (path) => {
     if (path === "/repos/acme/quiet") return { html_url: "https://github.com/acme/quiet" };
