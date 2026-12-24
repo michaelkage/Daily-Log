@@ -1,0 +1,2553 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:36:50.851Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-11-21T23:00:00.000Z",
+    "until": "2026-11-22T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 195,
+  "events": [
+    {
+      "id": "michaelkage/ForgeOS:commit:c5ff06d9b20a904297478d6ed0a884e8bed487a3",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Avoid npm cache setup until a lockfile is committed",
+      "occurred_at": "2026-11-22T18:22:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/c5ff06d9b20a904297478d6ed0a884e8bed487a3",
+      "metadata": {
+        "sha": "c5ff06d9b20a904297478d6ed0a884e8bed487a3"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:8503641027ca7e4752eaf7896b348d30c1618f50",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Align sample origin with local bind address",
+      "occurred_at": "2026-11-22T18:22:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/8503641027ca7e4752eaf7896b348d30c1618f50",
+      "metadata": {
+        "sha": "8503641027ca7e4752eaf7896b348d30c1618f50"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:70140728170956d50947f1074ab401498b05574d",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Align default browser origin with local bind address",
+      "occurred_at": "2026-11-22T18:22:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/70140728170956d50947f1074ab401498b05574d",
+      "metadata": {
+        "sha": "70140728170956d50947f1074ab401498b05574d"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:599dcdd3373d689c9261a3b16f566da3e7b1d17a",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add CI typecheck and build for platform API",
+      "occurred_at": "2026-11-22T18:21:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/599dcdd3373d689c9261a3b16f566da3e7b1d17a",
+      "metadata": {
+        "sha": "599dcdd3373d689c9261a3b16f566da3e7b1d17a"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:dba8177599ddc43d494f4c71cd39af45552354e1",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Document the browser configurator and admin device inventory",
+      "occurred_at": "2026-11-22T18:21:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/dba8177599ddc43d494f4c71cd39af45552354e1",
+      "metadata": {
+        "sha": "dba8177599ddc43d494f4c71cd39af45552354e1"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:3aadea905ae73dd4bb7806505507f287de67849a",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add admin device inventory and preserve disabled ROM compatibility records",
+      "occurred_at": "2026-11-22T18:21:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/3aadea905ae73dd4bb7806505507f287de67849a",
+      "metadata": {
+        "sha": "3aadea905ae73dd4bb7806505507f287de67849a"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:81a1e434a9d4b6b50508b00c5c97d31f624cc1a7",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Require nonempty verified ROM support for enabled devices",
+      "occurred_at": "2026-11-22T18:21:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/81a1e434a9d4b6b50508b00c5c97d31f624cc1a7",
+      "metadata": {
+        "sha": "81a1e434a9d4b6b50508b00c5c97d31f624cc1a7"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:f23940e5621c2c8c0d397dd93bd4d0674779faab",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Tighten validation and session typing",
+      "occurred_at": "2026-11-22T18:20:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/f23940e5621c2c8c0d397dd93bd4d0674779faab",
+      "metadata": {
+        "sha": "f23940e5621c2c8c0d397dd93bd4d0674779faab"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:0fcb2638e490b0ba6911ada02de81959e6c21230",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Tighten validation and session typing",
+      "occurred_at": "2026-11-22T18:20:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/0fcb2638e490b0ba6911ada02de81959e6c21230",
+      "metadata": {
+        "sha": "0fcb2638e490b0ba6911ada02de81959e6c21230"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:6573a1634209f41211bd20e11c4b2c38f683ba28",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Tighten validation and session typing",
+      "occurred_at": "2026-11-22T18:20:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/6573a1634209f41211bd20e11c4b2c38f683ba28",
+      "metadata": {
+        "sha": "6573a1634209f41211bd20e11c4b2c38f683ba28"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:1ab3ee817c2d55e9f43fe2383410ae23565401b0",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add browser ROM configurator and device admin workflow",
+      "occurred_at": "2026-11-22T18:20:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/1ab3ee817c2d55e9f43fe2383410ae23565401b0",
+      "metadata": {
+        "sha": "1ab3ee817c2d55e9f43fe2383410ae23565401b0"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:1fe6ce88cf53adf31c494bf4926dba362fff5984",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Serve ROM configurator UI and enable credentialed same-origin/API CORS",
+      "occurred_at": "2026-11-22T18:19:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/1fe6ce88cf53adf31c494bf4926dba362fff5984",
+      "metadata": {
+        "sha": "1fe6ce88cf53adf31c494bf4926dba362fff5984"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:925e0baa98d94668f528c24e73049a5f8c706297",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Serve ROM configurator UI and enable credentialed same-origin/API CORS",
+      "occurred_at": "2026-11-22T18:19:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/925e0baa98d94668f528c24e73049a5f8c706297",
+      "metadata": {
+        "sha": "925e0baa98d94668f528c24e73049a5f8c706297"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:c9f7e5ee2253c7b074eec2eefc90d363b04f7281",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Serve ROM configurator UI and enable credentialed same-origin/API CORS",
+      "occurred_at": "2026-11-22T18:19:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/c9f7e5ee2253c7b074eec2eefc90d363b04f7281",
+      "metadata": {
+        "sha": "c9f7e5ee2253c7b074eec2eefc90d363b04f7281"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:327eb4673b9e56ed28fd402e0bcd09cff249f850",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Serve ROM configurator UI and enable credentialed same-origin/API CORS",
+      "occurred_at": "2026-11-22T18:19:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/327eb4673b9e56ed28fd402e0bcd09cff249f850",
+      "metadata": {
+        "sha": "327eb4673b9e56ed28fd402e0bcd09cff249f850"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:8f0f7a6f83cd678d4da20a4d7e1ac7a18abe35d3",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Implement authentication, device management and ROM configuration API",
+      "occurred_at": "2026-11-22T18:18:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/8f0f7a6f83cd678d4da20a4d7e1ac7a18abe35d3",
+      "metadata": {
+        "sha": "8f0f7a6f83cd678d4da20a4d7e1ac7a18abe35d3"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:191528b27e01bc540efd597beae8bce2c08c7359",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "test(api): cover Android manifest permission analysis",
+      "occurred_at": "2026-11-22T18:17:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/191528b27e01bc540efd597beae8bce2c08c7359",
+      "metadata": {
+        "sha": "191528b27e01bc540efd597beae8bce2c08c7359"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:8c9f3bece4ac6a8eff6d48121e1398342c0a852c",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "docs(api): add local setup and backend CI",
+      "occurred_at": "2026-11-22T18:17:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/8c9f3bece4ac6a8eff6d48121e1398342c0a852c",
+      "metadata": {
+        "sha": "8c9f3bece4ac6a8eff6d48121e1398342c0a852c"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:52a599f666d9d0bc42a082c8b6d765bd7c8400b0",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "docs(api): add local setup and backend CI",
+      "occurred_at": "2026-11-22T18:17:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/52a599f666d9d0bc42a082c8b6d765bd7c8400b0",
+      "metadata": {
+        "sha": "52a599f666d9d0bc42a082c8b6d765bd7c8400b0"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:6591cbafad57741e501ceb6f912038cf6d37a908",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "fix(api): import HTTP client exception type",
+      "occurred_at": "2026-11-22T18:17:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/6591cbafad57741e501ceb6f912038cf6d37a908",
+      "metadata": {
+        "sha": "6591cbafad57741e501ceb6f912038cf6d37a908"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:4d008d6800278dd08b9798f32911ca8a9bfc8de1",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): implement discovery and static inspection endpoints",
+      "occurred_at": "2026-11-22T18:17:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/4d008d6800278dd08b9798f32911ca8a9bfc8de1",
+      "metadata": {
+        "sha": "4d008d6800278dd08b9798f32911ca8a9bfc8de1"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:e53c2ee3549508e0fc4903b2dbaebf2fc19eb657",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): implement discovery and static inspection endpoints",
+      "occurred_at": "2026-11-22T18:17:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/e53c2ee3549508e0fc4903b2dbaebf2fc19eb657",
+      "metadata": {
+        "sha": "e53c2ee3549508e0fc4903b2dbaebf2fc19eb657"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:445366d4baf1a28f76dfaa0888b8c401c5bbe541",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): implement discovery and static inspection endpoints",
+      "occurred_at": "2026-11-22T18:17:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/445366d4baf1a28f76dfaa0888b8c401c5bbe541",
+      "metadata": {
+        "sha": "445366d4baf1a28f76dfaa0888b8c401c5bbe541"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:d21c7383d66ce1b9374499306e82353b95996442",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): implement discovery and static inspection endpoints",
+      "occurred_at": "2026-11-22T18:17:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/d21c7383d66ce1b9374499306e82353b95996442",
+      "metadata": {
+        "sha": "d21c7383d66ce1b9374499306e82353b95996442"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:249d2c7a91dc0012bcfaef4dbc1209341dd30daa",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(ai): add provider abstraction and manifest inspection",
+      "occurred_at": "2026-11-22T18:16:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/249d2c7a91dc0012bcfaef4dbc1209341dd30daa",
+      "metadata": {
+        "sha": "249d2c7a91dc0012bcfaef4dbc1209341dd30daa"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:6e748b6774f97a3f82263969cb273f93c1d87270",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(ai): add provider abstraction and manifest inspection",
+      "occurred_at": "2026-11-22T18:16:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/6e748b6774f97a3f82263969cb273f93c1d87270",
+      "metadata": {
+        "sha": "6e748b6774f97a3f82263969cb273f93c1d87270"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:a57b6915133c4868947269a475fbf75ef4041001",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(ai): add provider abstraction and manifest inspection",
+      "occurred_at": "2026-11-22T18:16:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/a57b6915133c4868947269a475fbf75ef4041001",
+      "metadata": {
+        "sha": "a57b6915133c4868947269a475fbf75ef4041001"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:25681f9cc1c18b7bbc54bcaaaf086bec81af1e32",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(ai): add provider abstraction and manifest inspection",
+      "occurred_at": "2026-11-22T18:16:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/25681f9cc1c18b7bbc54bcaaaf086bec81af1e32",
+      "metadata": {
+        "sha": "25681f9cc1c18b7bbc54bcaaaf086bec81af1e32"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:fdaa229c79ec0e11f241c23fe10b17825af152e6",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(ai): add provider abstraction and manifest inspection",
+      "occurred_at": "2026-11-22T18:16:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/fdaa229c79ec0e11f241c23fe10b17825af152e6",
+      "metadata": {
+        "sha": "fdaa229c79ec0e11f241c23fe10b17825af152e6"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:4d7c2e3923e54aabdc85b74c5ef23831542626fb",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add configuration and database contracts",
+      "occurred_at": "2026-11-22T18:16:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/4d7c2e3923e54aabdc85b74c5ef23831542626fb",
+      "metadata": {
+        "sha": "4d7c2e3923e54aabdc85b74c5ef23831542626fb"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:9cdfee0d1bc02d2691cdcd372548fb937dd66817",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add configuration and database contracts",
+      "occurred_at": "2026-11-22T18:16:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/9cdfee0d1bc02d2691cdcd372548fb937dd66817",
+      "metadata": {
+        "sha": "9cdfee0d1bc02d2691cdcd372548fb937dd66817"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:88a7e1b983e1b94402baa39ea23084d4e2fdb417",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add configuration and database contracts",
+      "occurred_at": "2026-11-22T18:16:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/88a7e1b983e1b94402baa39ea23084d4e2fdb417",
+      "metadata": {
+        "sha": "88a7e1b983e1b94402baa39ea23084d4e2fdb417"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:5229297963a29c6674b7f0ac33b727af0fcc120c",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add configuration and database contracts",
+      "occurred_at": "2026-11-22T18:16:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/5229297963a29c6674b7f0ac33b727af0fcc120c",
+      "metadata": {
+        "sha": "5229297963a29c6674b7f0ac33b727af0fcc120c"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:94796a60f3731a7463ee6f9d8987ae263912fe45",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add FastAPI service scaffold",
+      "occurred_at": "2026-11-22T18:16:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/94796a60f3731a7463ee6f9d8987ae263912fe45",
+      "metadata": {
+        "sha": "94796a60f3731a7463ee6f9d8987ae263912fe45"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:8fdca0ad09443af5475dd3868974b13baaacb881",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add FastAPI service scaffold",
+      "occurred_at": "2026-11-22T18:16:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/8fdca0ad09443af5475dd3868974b13baaacb881",
+      "metadata": {
+        "sha": "8fdca0ad09443af5475dd3868974b13baaacb881"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:2e3edb065ae2bba9f63ae81f5f5b96f584aea079",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add FastAPI service scaffold",
+      "occurred_at": "2026-11-22T18:16:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/2e3edb065ae2bba9f63ae81f5f5b96f584aea079",
+      "metadata": {
+        "sha": "2e3edb065ae2bba9f63ae81f5f5b96f584aea079"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:3ee286672e3c803f86117316946583780340df0e",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "feat(api): add FastAPI service scaffold",
+      "occurred_at": "2026-11-22T18:16:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/VibeStore/commit/3ee286672e3c803f86117316946583780340df0e",
+      "metadata": {
+        "sha": "3ee286672e3c803f86117316946583780340df0e"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:41f0a6e61dea02d8cb617c64d6461f742edca2ea",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Add ForgeOS auth, device and ROM configuration foundation",
+      "occurred_at": "2026-11-22T18:16:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/41f0a6e61dea02d8cb617c64d6461f742edca2ea",
+      "metadata": {
+        "sha": "41f0a6e61dea02d8cb617c64d6461f742edca2ea"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ba3da9e1a4a59bdb6dd0d9ed2ef9edc294da9d62",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "fix: normalize staff test output newlines",
+      "occurred_at": "2026-11-22T17:56:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ba3da9e1a4a59bdb6dd0d9ed2ef9edc294da9d62",
+      "metadata": {
+        "sha": "ba3da9e1a4a59bdb6dd0d9ed2ef9edc294da9d62"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:bb0f0eadac3dade13f610ba619e48df05614812b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "test: cover CLI last-owner protection",
+      "occurred_at": "2026-11-22T17:56:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/bb0f0eadac3dade13f610ba619e48df05614812b",
+      "metadata": {
+        "sha": "bb0f0eadac3dade13f610ba619e48df05614812b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2139735edb21f47567b5ee502d9628af8f226b80",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "security: enforce last-owner invariant in legacy CLI provisioner",
+      "occurred_at": "2026-11-22T17:53:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2139735edb21f47567b5ee502d9628af8f226b80",
+      "metadata": {
+        "sha": "2139735edb21f47567b5ee502d9628af8f226b80"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c59503daa48b0578c3d57f116b6f575483e8f5b9",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "security: enforce last-owner invariant in CLI role tool",
+      "occurred_at": "2026-11-22T17:53:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c59503daa48b0578c3d57f116b6f575483e8f5b9",
+      "metadata": {
+        "sha": "c59503daa48b0578c3d57f116b6f575483e8f5b9"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:33a45acd00a003d1bcc9f63ab5a8081cc961f5fb",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "security: preserve final staff owner in CLI role tools",
+      "occurred_at": "2026-11-22T17:51:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/33a45acd00a003d1bcc9f63ab5a8081cc961f5fb",
+      "metadata": {
+        "sha": "33a45acd00a003d1bcc9f63ab5a8081cc961f5fb"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:0de601860eb174fa9b99b503de269f12464d2c0b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "docs: repair milestone status table formatting",
+      "occurred_at": "2026-11-22T17:50:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/0de601860eb174fa9b99b503de269f12464d2c0b",
+      "metadata": {
+        "sha": "0de601860eb174fa9b99b503de269f12464d2c0b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:deed10f53f6117665dfaa115466419783a47dcb9",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Assert WordPress POST assertions bind the exact staff endpoint",
+      "occurred_at": "2026-11-22T17:34:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/deed10f53f6117665dfaa115466419783a47dcb9",
+      "metadata": {
+        "sha": "deed10f53f6117665dfaa115466419783a47dcb9"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:40816bdde752713e1559128da1d63959c9507394",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Keep WordPress proxy tests compatible with PHP 7.4",
+      "occurred_at": "2026-11-22T17:33:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/40816bdde752713e1559128da1d63959c9507394",
+      "metadata": {
+        "sha": "40816bdde752713e1559128da1d63959c9507394"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b6369dfdde4a5a7adee16129547197dd52bb640c",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add WordPress staff proxy HMAC and upstream status contract tests",
+      "occurred_at": "2026-11-22T17:33:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b6369dfdde4a5a7adee16129547197dd52bb640c",
+      "metadata": {
+        "sha": "b6369dfdde4a5a7adee16129547197dd52bb640c"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:528ee90fb8f3cf94c599fd8f54b58c4de33de2cc",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Persist sanitized staff settings in WordPress plugin test fixture",
+      "occurred_at": "2026-11-22T17:32:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/528ee90fb8f3cf94c599fd8f54b58c4de33de2cc",
+      "metadata": {
+        "sha": "528ee90fb8f3cf94c599fd8f54b58c4de33de2cc"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:68d987ecc0a0ac6f2dcf0613034ee444062d75f4",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Avoid audit noise for unchanged staff access settings",
+      "occurred_at": "2026-11-22T17:31:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/68d987ecc0a0ac6f2dcf0613034ee444062d75f4",
+      "metadata": {
+        "sha": "68d987ecc0a0ac6f2dcf0613034ee444062d75f4"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:174357548dd7725dfd419ef5639938672783738c",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Assert idempotent staff reply responses omit internal author IDs",
+      "occurred_at": "2026-11-22T17:30:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/174357548dd7725dfd419ef5639938672783738c",
+      "metadata": {
+        "sha": "174357548dd7725dfd419ef5639938672783738c"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:91c5cc649977605f820a0dca9d8df16cd1a2f7be",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Keep staff reply API response shape stable on idempotent replay",
+      "occurred_at": "2026-11-22T17:30:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/91c5cc649977605f820a0dca9d8df16cd1a2f7be",
+      "metadata": {
+        "sha": "91c5cc649977605f820a0dca9d8df16cd1a2f7be"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:77224d7b86a49393e1f32c0658e7e1850e5e7caa",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test staff reply idempotency keys are bound to the original author",
+      "occurred_at": "2026-11-22T17:29:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/77224d7b86a49393e1f32c0658e7e1850e5e7caa",
+      "metadata": {
+        "sha": "77224d7b86a49393e1f32c0658e7e1850e5e7caa"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:cb16b6bd19d0307f80e578369f2d3fedbb5826dc",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Bind staff reply idempotency keys to the original staff author",
+      "occurred_at": "2026-11-22T17:29:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/cb16b6bd19d0307f80e578369f2d3fedbb5826dc",
+      "metadata": {
+        "sha": "cb16b6bd19d0307f80e578369f2d3fedbb5826dc"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:e72206b74015ae53d3f8512749dc93ae59bcf05b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Use actual Unicode code-point test payloads",
+      "occurred_at": "2026-11-22T17:28:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/e72206b74015ae53d3f8512749dc93ae59bcf05b",
+      "metadata": {
+        "sha": "e72206b74015ae53d3f8512749dc93ae59bcf05b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6ca37232b645001ffc5d6ca755d2d6fcf11d36fa",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Exercise maximum Unicode payload handling on staff notes and replies",
+      "occurred_at": "2026-11-22T17:27:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6ca37232b645001ffc5d6ca755d2d6fcf11d36fa",
+      "metadata": {
+        "sha": "6ca37232b645001ffc5d6ca755d2d6fcf11d36fa"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b10d1d28fc70795665ff708f1f403667f5b5bf7b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Size staff JSON body limits for worst-case escaped UTF-8 text",
+      "occurred_at": "2026-11-22T17:26:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b10d1d28fc70795665ff708f1f403667f5b5bf7b",
+      "metadata": {
+        "sha": "b10d1d28fc70795665ff708f1f403667f5b5bf7b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c87638c50a3615ff91e9c222b477dd8b944c2f1d",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Size staff JSON body limits for worst-case escaped UTF-8 text",
+      "occurred_at": "2026-11-22T17:26:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c87638c50a3615ff91e9c222b477dd8b944c2f1d",
+      "metadata": {
+        "sha": "c87638c50a3615ff91e9c222b477dd8b944c2f1d"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c093b5e3afb6dc7f1c0a6b598b14ed39ec3d7400",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Verify private note bodies are excluded from conversation search",
+      "occurred_at": "2026-11-22T17:24:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c093b5e3afb6dc7f1c0a6b598b14ed39ec3d7400",
+      "metadata": {
+        "sha": "c093b5e3afb6dc7f1c0a6b598b14ed39ec3d7400"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f5452c87346a370198cf4db15a52d4d72ae86e00",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test nonce retention for accepted future-dated assertions",
+      "occurred_at": "2026-11-22T17:21:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f5452c87346a370198cf4db15a52d4d72ae86e00",
+      "metadata": {
+        "sha": "f5452c87346a370198cf4db15a52d4d72ae86e00"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6b62c95a1a31c87fbd91e4c786d8ac99b6a222ff",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Retain assertion nonces through the full configured clock-skew acceptance window",
+      "occurred_at": "2026-11-22T17:21:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6b62c95a1a31c87fbd91e4c786d8ac99b6a222ff",
+      "metadata": {
+        "sha": "6b62c95a1a31c87fbd91e4c786d8ac99b6a222ff"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:45a81269818e75fcdd2a3f7cdbfa47f5419a72e5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test owner self-lockout protection through signed HTTP API",
+      "occurred_at": "2026-11-22T17:21:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/45a81269818e75fcdd2a3f7cdbfa47f5419a72e5",
+      "metadata": {
+        "sha": "45a81269818e75fcdd2a3f7cdbfa47f5419a72e5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:0af5ac8fdae594adcd2daeaadff5953a5c0c6032",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Confirm potentially disruptive staff access changes in inbox UI",
+      "occurred_at": "2026-11-22T17:20:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/0af5ac8fdae594adcd2daeaadff5953a5c0c6032",
+      "metadata": {
+        "sha": "0af5ac8fdae594adcd2daeaadff5953a5c0c6032"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:16fbcfcc974715a422423825a6988a123e21aba4",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test HTTP note idempotency conflicts return 409",
+      "occurred_at": "2026-11-22T17:20:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/16fbcfcc974715a422423825a6988a123e21aba4",
+      "metadata": {
+        "sha": "16fbcfcc974715a422423825a6988a123e21aba4"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:98019858d7333955caaca6a8f9f5c1c8dd8e7fb1",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update staff API implementation sequence",
+      "occurred_at": "2026-11-22T17:19:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/98019858d7333955caaca6a8f9f5c1c8dd8e7fb1",
+      "metadata": {
+        "sha": "98019858d7333955caaca6a8f9f5c1c8dd8e7fb1"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:fcf5140a27066321dde702d184441a4b477e33de",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document note replay response and client retry behavior",
+      "occurred_at": "2026-11-22T17:19:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/fcf5140a27066321dde702d184441a4b477e33de",
+      "metadata": {
+        "sha": "fcf5140a27066321dde702d184441a4b477e33de"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:39fd2025ec2856d438cd7048684b54a90a6da1e2",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Correct staff repository contract documentation",
+      "occurred_at": "2026-11-22T17:18:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/39fd2025ec2856d438cd7048684b54a90a6da1e2",
+      "metadata": {
+        "sha": "39fd2025ec2856d438cd7048684b54a90a6da1e2"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f39631733ee36cedae6684ee633a06a79fe016a7",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Reject malformed non-string note idempotency keys",
+      "occurred_at": "2026-11-22T17:17:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f39631733ee36cedae6684ee633a06a79fe016a7",
+      "metadata": {
+        "sha": "f39631733ee36cedae6684ee633a06a79fe016a7"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:cf7dfb28aa440c1c20b6f5ab8c3afdd3018379d5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Reuse one PDO repository per staff API request",
+      "occurred_at": "2026-11-22T17:17:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/cf7dfb28aa440c1c20b6f5ab8c3afdd3018379d5",
+      "metadata": {
+        "sha": "cf7dfb28aa440c1c20b6f5ab8c3afdd3018379d5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:407ace503baefad9ff6cca0ded1773f70fe70adc",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff deactivation and assignment-history behavior",
+      "occurred_at": "2026-11-22T17:16:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/407ace503baefad9ff6cca0ded1773f70fe70adc",
+      "metadata": {
+        "sha": "407ace503baefad9ff6cca0ded1773f70fe70adc"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:caea67e811e19c92ad050a70634f7373fe34e2bd",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff deactivation and assignment-history behavior",
+      "occurred_at": "2026-11-22T17:16:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/caea67e811e19c92ad050a70634f7373fe34e2bd",
+      "metadata": {
+        "sha": "caea67e811e19c92ad050a70634f7373fe34e2bd"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d751677e8443706859f1d3b56bbd66f990e144dd",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff deactivation and assignment-history behavior",
+      "occurred_at": "2026-11-22T17:16:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d751677e8443706859f1d3b56bbd66f990e144dd",
+      "metadata": {
+        "sha": "d751677e8443706859f1d3b56bbd66f990e144dd"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:67a16f5b72a42f69740b5e15892d51a575ef098d",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff deactivation and assignment-history behavior",
+      "occurred_at": "2026-11-22T17:16:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/67a16f5b72a42f69740b5e15892d51a575ef098d",
+      "metadata": {
+        "sha": "67a16f5b72a42f69740b5e15892d51a575ef098d"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:3b87421fb801a115b9416054feea2a8a06308ee4",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Remove unverified automatic assignment release expectation",
+      "occurred_at": "2026-11-22T17:15:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/3b87421fb801a115b9416054feea2a8a06308ee4",
+      "metadata": {
+        "sha": "3b87421fb801a115b9416054feea2a8a06308ee4"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:69921165a86de706b53d16cca977c1cd68419bca",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Keep staff deactivation lock ordering acyclic; leave reassignment explicit",
+      "occurred_at": "2026-11-22T17:15:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/69921165a86de706b53d16cca977c1cd68419bca",
+      "metadata": {
+        "sha": "69921165a86de706b53d16cca977c1cd68419bca"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c40714bab09c8135b03b2dc675f4b009d34bf1bd",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Verify disabling staff releases assigned conversations",
+      "occurred_at": "2026-11-22T17:14:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c40714bab09c8135b03b2dc675f4b009d34bf1bd",
+      "metadata": {
+        "sha": "c40714bab09c8135b03b2dc675f4b009d34bf1bd"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f5851ae64a82d48fc284767eb49d3e14fc841e2d",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Release active assignments atomically when staff accounts are disabled",
+      "occurred_at": "2026-11-22T17:14:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f5851ae64a82d48fc284767eb49d3e14fc841e2d",
+      "metadata": {
+        "sha": "f5851ae64a82d48fc284767eb49d3e14fc841e2d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f2dfe1cf4f6536be31ed0a68a84a9f34d9dcde24",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs(security): document OmniRoute privileged-operation approvals",
+      "occurred_at": "2026-11-22T17:13:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f2dfe1cf4f6536be31ed0a68a84a9f34d9dcde24",
+      "metadata": {
+        "sha": "f2dfe1cf4f6536be31ed0a68a84a9f34d9dcde24"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:6f24b0f24d203e016bd86b73ce6411cc9a0f6a6e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): format OmniRoute approval details",
+      "occurred_at": "2026-11-22T17:13:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/6f24b0f24d203e016bd86b73ce6411cc9a0f6a6e",
+      "metadata": {
+        "sha": "6f24b0f24d203e016bd86b73ce6411cc9a0f6a6e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a045a5882c3878017bff09c485d2a1d552bc7f1f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(omniroute): require native approval for credentials, install and process actions",
+      "occurred_at": "2026-11-22T17:12:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a045a5882c3878017bff09c485d2a1d552bc7f1f",
+      "metadata": {
+        "sha": "a045a5882c3878017bff09c485d2a1d552bc7f1f"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b96f6f795493404acbc6989277576f33e7085d0b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Exercise last-owner and multi-owner self-lockout policy paths",
+      "occurred_at": "2026-11-22T17:12:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b96f6f795493404acbc6989277576f33e7085d0b",
+      "metadata": {
+        "sha": "b96f6f795493404acbc6989277576f33e7085d0b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:82f5fa400c882cfe3f266b0f0361a41c56a204ee",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(filesystem): assert directory-first listing order",
+      "occurred_at": "2026-11-22T17:12:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/82f5fa400c882cfe3f266b0f0361a41c56a204ee",
+      "metadata": {
+        "sha": "82f5fa400c882cfe3f266b0f0361a41c56a204ee"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:24ca4b85c374b2deba5c7fe0d9dac28ee1f41a0c",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test malformed inbox search filters fail validation",
+      "occurred_at": "2026-11-22T17:11:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/24ca4b85c374b2deba5c7fe0d9dac28ee1f41a0c",
+      "metadata": {
+        "sha": "24ca4b85c374b2deba5c7fe0d9dac28ee1f41a0c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0e5cbd5ec43b441b6f5c9211a6a3aadb4d793f74",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(filesystem): hide credential stores and private keys from listings",
+      "occurred_at": "2026-11-22T17:11:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0e5cbd5ec43b441b6f5c9211a6a3aadb4d793f74",
+      "metadata": {
+        "sha": "0e5cbd5ec43b441b6f5c9211a6a3aadb4d793f74"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6b6d66f3871700e843b90f580465913bbea1c30a",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Reject malformed array-valued inbox filters instead of silently broadening queries",
+      "occurred_at": "2026-11-22T17:11:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6b6d66f3871700e843b90f580465913bbea1c30a",
+      "metadata": {
+        "sha": "6b6d66f3871700e843b90f580465913bbea1c30a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9c5af52acc239db1a02980d1e09b2bf8e5aaf351",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(filesystem): apply sensitive-path filters to directory listings",
+      "occurred_at": "2026-11-22T17:11:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9c5af52acc239db1a02980d1e09b2bf8e5aaf351",
+      "metadata": {
+        "sha": "9c5af52acc239db1a02980d1e09b2bf8e5aaf351"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:337f3ad5d39d6fe4d94527325bec644ae69796a2",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): redact every filesystem audit resource",
+      "occurred_at": "2026-11-22T17:11:23Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/337f3ad5d39d6fe4d94527325bec644ae69796a2",
+      "metadata": {
+        "sha": "337f3ad5d39d6fe4d94527325bec644ae69796a2"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c902ffd4acbf341a44aeb43bb47ecf222e244333",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test owner-only role enforcement through signed HTTP API",
+      "occurred_at": "2026-11-22T17:11:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c902ffd4acbf341a44aeb43bb47ecf222e244333",
+      "metadata": {
+        "sha": "c902ffd4acbf341a44aeb43bb47ecf222e244333"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:eb4c679fa087e6a4d4ef780a77a2baf539f9fd88",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(filesystem): read bounded files through complete short-read loop",
+      "occurred_at": "2026-11-22T17:11:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/eb4c679fa087e6a4d4ef780a77a2baf539f9fd88",
+      "metadata": {
+        "sha": "eb4c679fa087e6a4d4ef780a77a2baf539f9fd88"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:77f54b701b43b5b8a163792cde63f9eb5902b917",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(security): reject project-root file writes",
+      "occurred_at": "2026-11-22T17:10:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/77f54b701b43b5b8a163792cde63f9eb5902b917",
+      "metadata": {
+        "sha": "77f54b701b43b5b8a163792cde63f9eb5902b917"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c4d3c76ee41ec3e5e005635e01feff3c1bfb1282",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Preserve upstream staff API status codes through WordPress AJAX",
+      "occurred_at": "2026-11-22T17:10:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c4d3c76ee41ec3e5e005635e01feff3c1bfb1282",
+      "metadata": {
+        "sha": "c4d3c76ee41ec3e5e005635e01feff3c1bfb1282"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e6c3d8dd63e506abeef3fb5a9d12f90dbeccf806",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): deny writes targeting the project root",
+      "occurred_at": "2026-11-22T17:10:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e6c3d8dd63e506abeef3fb5a9d12f90dbeccf806",
+      "metadata": {
+        "sha": "e6c3d8dd63e506abeef3fb5a9d12f90dbeccf806"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ec2d33ab5601e6ab5cf60d367d745dfa8a918778",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Keep the selected thread consistent when filters change",
+      "occurred_at": "2026-11-22T17:09:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ec2d33ab5601e6ab5cf60d367d745dfa8a918778",
+      "metadata": {
+        "sha": "ec2d33ab5601e6ab5cf60d367d745dfa8a918778"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:8a540e3e0a94f9e3c0040090a7cbb022f56ae4ec",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): validate remote clone destination before approval",
+      "occurred_at": "2026-11-22T17:09:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/8a540e3e0a94f9e3c0040090a7cbb022f56ae4ec",
+      "metadata": {
+        "sha": "8a540e3e0a94f9e3c0040090a7cbb022f56ae4ec"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2a3740ccbffa76a852b38cd1fa2873ef45627028",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Align WordPress release version in operator documentation",
+      "occurred_at": "2026-11-22T17:09:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2a3740ccbffa76a852b38cd1fa2873ef45627028",
+      "metadata": {
+        "sha": "2a3740ccbffa76a852b38cd1fa2873ef45627028"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:95ca3a47c6a8b0aa709a53a426b66c417ce1c173",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs(security): document remote execution approval boundaries",
+      "occurred_at": "2026-11-22T17:08:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/95ca3a47c6a8b0aa709a53a426b66c417ce1c173",
+      "metadata": {
+        "sha": "95ca3a47c6a8b0aa709a53a426b66c417ce1c173"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:036f805739db1fa393fb537695f947bc2ee8f640",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Align WordPress release version in operator documentation",
+      "occurred_at": "2026-11-22T17:08:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/036f805739db1fa393fb537695f947bc2ee8f640",
+      "metadata": {
+        "sha": "036f805739db1fa393fb537695f947bc2ee8f640"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:7fe44e3021819c08e00d77036ee426847e2e1146",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(security): cover credential stores and private key paths",
+      "occurred_at": "2026-11-22T17:08:41Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/7fe44e3021819c08e00d77036ee426847e2e1146",
+      "metadata": {
+        "sha": "7fe44e3021819c08e00d77036ee426847e2e1146"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a381589488d35e7a5bf29943af3acdd7901f4901",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): match private key file extensions correctly",
+      "occurred_at": "2026-11-22T17:08:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a381589488d35e7a5bf29943af3acdd7901f4901",
+      "metadata": {
+        "sha": "a381589488d35e7a5bf29943af3acdd7901f4901"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ab9360060bc7f1ab5bc7a2ccb494a64fe8793faa",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): match private key file extensions correctly",
+      "occurred_at": "2026-11-22T17:08:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ab9360060bc7f1ab5bc7a2ccb494a64fe8793faa",
+      "metadata": {
+        "sha": "ab9360060bc7f1ab5bc7a2ccb494a64fe8793faa"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2399645a1d066b2de5d1971ec66b3e093ce97669",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test that conversation search preserves agent assignment visibility",
+      "occurred_at": "2026-11-22T17:08:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2399645a1d066b2de5d1971ec66b3e093ce97669",
+      "metadata": {
+        "sha": "2399645a1d066b2de5d1971ec66b3e093ce97669"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:362a785d8ff0ac75ff9e10cd3a9633bbc1cbda00",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(filesystem): block credential directories and private key files",
+      "occurred_at": "2026-11-22T17:08:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/362a785d8ff0ac75ff9e10cd3a9633bbc1cbda00",
+      "metadata": {
+        "sha": "362a785d8ff0ac75ff9e10cd3a9633bbc1cbda00"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c0dfc9bd15da26e8d49bc489a1a4f95e503802a9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(filesystem): deny common credential stores and private key files",
+      "occurred_at": "2026-11-22T17:08:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c0dfc9bd15da26e8d49bc489a1a4f95e503802a9",
+      "metadata": {
+        "sha": "c0dfc9bd15da26e8d49bc489a1a4f95e503802a9"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:0ac87d1e7a189e6adc86e0968b316cb4b8ba43c8",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Assert HTTP note retries report created=false",
+      "occurred_at": "2026-11-22T17:07:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/0ac87d1e7a189e6adc86e0968b316cb4b8ba43c8",
+      "metadata": {
+        "sha": "0ac87d1e7a189e6adc86e0968b316cb4b8ba43c8"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:cca8c586c04862bab7438c7e2f61862b70c5e7ac",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Assert first-write and replay status for private notes",
+      "occurred_at": "2026-11-22T17:07:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/cca8c586c04862bab7438c7e2f61862b70c5e7ac",
+      "metadata": {
+        "sha": "cca8c586c04862bab7438c7e2f61862b70c5e7ac"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:34fbe1287d2d841e326c7e61754a33097e7f0563",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): validate recovered Git push before approval",
+      "occurred_at": "2026-11-22T17:07:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/34fbe1287d2d841e326c7e61754a33097e7f0563",
+      "metadata": {
+        "sha": "34fbe1287d2d841e326c7e61754a33097e7f0563"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d943da1ce19e5b32d2a7eed593193e15f5b52f73",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Report whether an idempotent note request inserted a new note",
+      "occurred_at": "2026-11-22T17:07:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d943da1ce19e5b32d2a7eed593193e15f5b52f73",
+      "metadata": {
+        "sha": "d943da1ce19e5b32d2a7eed593193e15f5b52f73"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:bf32bf71b00c036c1425ad4e5592085a1ca2fd81",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): validate deployment and Git push targets before approval",
+      "occurred_at": "2026-11-22T17:07:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/bf32bf71b00c036c1425ad4e5592085a1ca2fd81",
+      "metadata": {
+        "sha": "bf32bf71b00c036c1425ad4e5592085a1ca2fd81"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:21b104bf7f13dcd9ecda59cb865ee4f0044e6141",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Propagate idempotent note creation status through service",
+      "occurred_at": "2026-11-22T17:07:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/21b104bf7f13dcd9ecda59cb865ee4f0044e6141",
+      "metadata": {
+        "sha": "21b104bf7f13dcd9ecda59cb865ee4f0044e6141"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:a221c419c187b2957544cf9b0d2aa0da4a9bb70e",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Return created-versus-replayed status for idempotent notes",
+      "occurred_at": "2026-11-22T17:06:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/a221c419c187b2957544cf9b0d2aa0da4a9bb70e",
+      "metadata": {
+        "sha": "a221c419c187b2957544cf9b0d2aa0da4a9bb70e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5f3a39e609f86e9537f278262263681066a17634",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): validate terminal requests before prompting for approval",
+      "occurred_at": "2026-11-22T17:06:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5f3a39e609f86e9537f278262263681066a17634",
+      "metadata": {
+        "sha": "5f3a39e609f86e9537f278262263681066a17634"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:1c0633c512a8a4dfed9fab577accc86173fcacc0",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Return note insertion status from repository contract",
+      "occurred_at": "2026-11-22T17:06:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/1c0633c512a8a4dfed9fab577accc86173fcacc0",
+      "metadata": {
+        "sha": "1c0633c512a8a4dfed9fab577accc86173fcacc0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:186740d6897a44ff86adaa4dab20a6b6ef8ba25e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): format remote-operation approval details",
+      "occurred_at": "2026-11-22T17:06:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/186740d6897a44ff86adaa4dab20a6b6ef8ba25e",
+      "metadata": {
+        "sha": "186740d6897a44ff86adaa4dab20a6b6ef8ba25e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:892df36d6e1b1f4f0b8721b9a40a899caea460d1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(remote): require approval before sending tasks or cloning repositories",
+      "occurred_at": "2026-11-22T17:06:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/892df36d6e1b1f4f0b8721b9a40a899caea460d1",
+      "metadata": {
+        "sha": "892df36d6e1b1f4f0b8721b9a40a899caea460d1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b9e911bb4e37a925c5a4cb00ae058dafb9b3bd7a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(audit): read audit history through no-follow file descriptors",
+      "occurred_at": "2026-11-22T17:05:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b9e911bb4e37a925c5a4cb00ae058dafb9b3bd7a",
+      "metadata": {
+        "sha": "b9e911bb4e37a925c5a4cb00ae058dafb9b3bd7a"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:9cc7e8f2bfe09c63b44a186fffe5b98418681bf5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update staff inbox release documentation and idempotency contracts",
+      "occurred_at": "2026-11-22T17:05:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/9cc7e8f2bfe09c63b44a186fffe5b98418681bf5",
+      "metadata": {
+        "sha": "9cc7e8f2bfe09c63b44a186fffe5b98418681bf5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d8319de0724468fef2e7dd2ffa297dc30c5d25c1",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update staff inbox release documentation and idempotency contracts",
+      "occurred_at": "2026-11-22T17:05:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d8319de0724468fef2e7dd2ffa297dc30c5d25c1",
+      "metadata": {
+        "sha": "d8319de0724468fef2e7dd2ffa297dc30c5d25c1"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:ea3c807a9cf8089ba2ec8a6421d983ce85d57835",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update staff inbox release documentation and idempotency contracts",
+      "occurred_at": "2026-11-22T17:05:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/ea3c807a9cf8089ba2ec8a6421d983ce85d57835",
+      "metadata": {
+        "sha": "ea3c807a9cf8089ba2ec8a6421d983ce85d57835"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:87cd599e49059492e92500f1ab8fe51a2ccb013f",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update staff inbox release documentation and idempotency contracts",
+      "occurred_at": "2026-11-22T17:05:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/87cd599e49059492e92500f1ab8fe51a2ccb013f",
+      "metadata": {
+        "sha": "87cd599e49059492e92500f1ab8fe51a2ccb013f"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:64506ea1d1d34ca093dcdf0710f790ae89db33cb",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update staff inbox release documentation and idempotency contracts",
+      "occurred_at": "2026-11-22T17:04:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/64506ea1d1d34ca093dcdf0710f790ae89db33cb",
+      "metadata": {
+        "sha": "64506ea1d1d34ca093dcdf0710f790ae89db33cb"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:a6b0c3f4691066cf7bd3b4cc2eb54e1477ed1ae9",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Update staff inbox release documentation and idempotency contracts",
+      "occurred_at": "2026-11-22T17:04:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/a6b0c3f4691066cf7bd3b4cc2eb54e1477ed1ae9",
+      "metadata": {
+        "sha": "a6b0c3f4691066cf7bd3b4cc2eb54e1477ed1ae9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:62f8aed0eec29dd178cb4b8a4929a75d63332b10",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(filesystem): bound directory enumeration work",
+      "occurred_at": "2026-11-22T17:04:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/62f8aed0eec29dd178cb4b8a4929a75d63332b10",
+      "metadata": {
+        "sha": "62f8aed0eec29dd178cb4b8a4929a75d63332b10"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:340b1d3b7bc96174fbf8c32f8d2debe7e165a4db",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(filesystem): cap actual bytes read after concurrent file growth",
+      "occurred_at": "2026-11-22T17:03:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/340b1d3b7bc96174fbf8c32f8d2debe7e165a4db",
+      "metadata": {
+        "sha": "340b1d3b7bc96174fbf8c32f8d2debe7e165a4db"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:39e44c49f1fabedc805cba0a73990402b11418df",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Cover idempotent staff note retries over signed HTTP",
+      "occurred_at": "2026-11-22T17:03:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/39e44c49f1fabedc805cba0a73990402b11418df",
+      "metadata": {
+        "sha": "39e44c49f1fabedc805cba0a73990402b11418df"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0c2ef7d0c02fc438d75017656ac9a5a743d5e311",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): validate audit entries and write complete JSON lines",
+      "occurred_at": "2026-11-22T17:03:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0c2ef7d0c02fc438d75017656ac9a5a743d5e311",
+      "metadata": {
+        "sha": "0c2ef7d0c02fc438d75017656ac9a5a743d5e311"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:467026678024f1394b242eab5dccb99984686369",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test internal-note retry idempotency and content conflicts",
+      "occurred_at": "2026-11-22T17:03:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/467026678024f1394b242eab5dccb99984686369",
+      "metadata": {
+        "sha": "467026678024f1394b242eab5dccb99984686369"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f78f89676b330068ab65c2666542507f3294a689",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Fence stale thread loads and make staff sends retry-idempotent",
+      "occurred_at": "2026-11-22T17:02:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f78f89676b330068ab65c2666542507f3294a689",
+      "metadata": {
+        "sha": "f78f89676b330068ab65c2666542507f3294a689"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2ed0576bf70fcd1dfdfe8fd73e69dbf4d073ba2e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(security): reject symlinked audit destinations",
+      "occurred_at": "2026-11-22T17:02:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2ed0576bf70fcd1dfdfe8fd73e69dbf4d073ba2e",
+      "metadata": {
+        "sha": "2ed0576bf70fcd1dfdfe8fd73e69dbf4d073ba2e"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:83aa088bcd6cf4e76950cc03d10ce2a0561e2a75",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs(security): document desktop enforcement boundaries",
+      "occurred_at": "2026-11-22T17:02:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/83aa088bcd6cf4e76950cc03d10ce2a0561e2a75",
+      "metadata": {
+        "sha": "83aa088bcd6cf4e76950cc03d10ce2a0561e2a75"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:41cf45bfb32935fcac86ecdd29c611eff7e319f1",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Forward stable note id through the WordPress staff proxy",
+      "occurred_at": "2026-11-22T17:01:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/41cf45bfb32935fcac86ecdd29c611eff7e319f1",
+      "metadata": {
+        "sha": "41cf45bfb32935fcac86ecdd29c611eff7e319f1"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:f5b58e0f80779580c1b9939b4fc5372e02647136",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Accept client-generated note IDs for retry-safe note creation",
+      "occurred_at": "2026-11-22T17:01:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/f5b58e0f80779580c1b9939b4fc5372e02647136",
+      "metadata": {
+        "sha": "f5b58e0f80779580c1b9939b4fc5372e02647136"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:abf9ce62aea8a4f98578ae7db9817ec98920ffa5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): append one JSON audit event per line",
+      "occurred_at": "2026-11-22T17:01:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/abf9ce62aea8a4f98578ae7db9817ec98920ffa5",
+      "metadata": {
+        "sha": "abf9ce62aea8a4f98578ae7db9817ec98920ffa5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2c695f985c1aacbf8f9e3f698d68041919609cb6",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Make internal note creation idempotent under client retries",
+      "occurred_at": "2026-11-22T17:01:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2c695f985c1aacbf8f9e3f698d68041919609cb6",
+      "metadata": {
+        "sha": "2c695f985c1aacbf8f9e3f698d68041919609cb6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e04c5609b5b5055f105a4165b46765263e4e8ef6",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(audit): reject symlinked audit files and open without following links",
+      "occurred_at": "2026-11-22T17:01:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e04c5609b5b5055f105a4165b46765263e4e8ef6",
+      "metadata": {
+        "sha": "e04c5609b5b5055f105a4165b46765263e4e8ef6"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ff950315f4fe49117b83925a2268d8accb6f761c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(security): verify bounded audit log rotation",
+      "occurred_at": "2026-11-22T17:01:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ff950315f4fe49117b83925a2268d8accb6f761c",
+      "metadata": {
+        "sha": "ff950315f4fe49117b83925a2268d8accb6f761c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5c6ca75599ec4ff4068398122adc584e85bfde9d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): format native approval details correctly",
+      "occurred_at": "2026-11-22T17:00:57Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5c6ca75599ec4ff4068398122adc584e85bfde9d",
+      "metadata": {
+        "sha": "5c6ca75599ec4ff4068398122adc584e85bfde9d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:ff27dad6289d8b9dcb4b87b9c1f7b04b1037f315",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(browser): require approval for external origins and block page-driven navigation",
+      "occurred_at": "2026-11-22T17:00:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/ff27dad6289d8b9dcb4b87b9c1f7b04b1037f315",
+      "metadata": {
+        "sha": "ff27dad6289d8b9dcb4b87b9c1f7b04b1037f315"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:2442ee767c70b98ff7577393c36970d46692de2f",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Bump WordPress plugin asset version for staff inbox updates",
+      "occurred_at": "2026-11-22T17:00:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/2442ee767c70b98ff7577393c36970d46692de2f",
+      "metadata": {
+        "sha": "2442ee767c70b98ff7577393c36970d46692de2f"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:8c930572a5e46165948c3c08decfe6db8accc646",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Style owner self-access protection notice",
+      "occurred_at": "2026-11-22T17:00:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/8c930572a5e46165948c3c08decfe6db8accc646",
+      "metadata": {
+        "sha": "8c930572a5e46165948c3c08decfe6db8accc646"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:9acc160dbeed04f96eda2cec37ce5cd2c5699a6a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(credentials): require native approval for credential writes and removal",
+      "occurred_at": "2026-11-22T16:59:58Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/9acc160dbeed04f96eda2cec37ce5cd2c5699a6a",
+      "metadata": {
+        "sha": "9acc160dbeed04f96eda2cec37ce5cd2c5699a6a"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:b8432f27441d48f0ca0912809498109cce2276a5",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Harden staff inbox UI against stale searches and owner self-lockout",
+      "occurred_at": "2026-11-22T16:59:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/b8432f27441d48f0ca0912809498109cce2276a5",
+      "metadata": {
+        "sha": "b8432f27441d48f0ca0912809498109cce2276a5"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f52577b840cb9a27c08bb9959dedaa9dab2f617f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(credentials): remove generic secret bridge from renderer",
+      "occurred_at": "2026-11-22T16:59:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f52577b840cb9a27c08bb9959dedaa9dab2f617f",
+      "metadata": {
+        "sha": "f52577b840cb9a27c08bb9959dedaa9dab2f617f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:64ab492d9b897416c1ab9bf6bbafc4b41123ccda",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(credentials): remove generic renderer credential access",
+      "occurred_at": "2026-11-22T16:59:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/64ab492d9b897416c1ab9bf6bbafc4b41123ccda",
+      "metadata": {
+        "sha": "64ab492d9b897416c1ab9bf6bbafc4b41123ccda"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:765b673e4546429008b8202060a420f6bab57ef1",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test owner self-lockout prevention",
+      "occurred_at": "2026-11-22T16:59:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/765b673e4546429008b8202060a420f6bab57ef1",
+      "metadata": {
+        "sha": "765b673e4546429008b8202060a420f6bab57ef1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:036966a3cc52ab4528c80be44b450b427dbff459",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): correct audit log newline handling",
+      "occurred_at": "2026-11-22T16:59:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/036966a3cc52ab4528c80be44b450b427dbff459",
+      "metadata": {
+        "sha": "036966a3cc52ab4528c80be44b450b427dbff459"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:cd9a5637c0a8d7bae6a871716e7aa16bf655e655",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): split audit rotation on actual line boundaries",
+      "occurred_at": "2026-11-22T16:59:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/cd9a5637c0a8d7bae6a871716e7aa16bf655e655",
+      "metadata": {
+        "sha": "cd9a5637c0a8d7bae6a871716e7aa16bf655e655"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:be776c1cbe08f8253b17e3b68f27258761072a81",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Prevent owner self-lockout during staff access changes",
+      "occurred_at": "2026-11-22T16:59:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/be776c1cbe08f8253b17e3b68f27258761072a81",
+      "metadata": {
+        "sha": "be776c1cbe08f8253b17e3b68f27258761072a81"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:2a7292f141bf2e8caf5a9e2cf346d10bef4548b1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): bound and rotate structured audit history",
+      "occurred_at": "2026-11-22T16:59:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/2a7292f141bf2e8caf5a9e2cf346d10bef4548b1",
+      "metadata": {
+        "sha": "2a7292f141bf2e8caf5a9e2cf346d10bef4548b1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:83c0cf82edcd05e1659693e8320ef7fe0f45bc90",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(filesystem): block common secret files in file adapter",
+      "occurred_at": "2026-11-22T16:58:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/83c0cf82edcd05e1659693e8320ef7fe0f45bc90",
+      "metadata": {
+        "sha": "83c0cf82edcd05e1659693e8320ef7fe0f45bc90"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:5c61b64e74c47d313799f173573961c7e244e6ca",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(security): normalize audit action IDs and redact filesystem paths",
+      "occurred_at": "2026-11-22T16:58:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/5c61b64e74c47d313799f173573961c7e244e6ca",
+      "metadata": {
+        "sha": "5c61b64e74c47d313799f173573961c7e244e6ca"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:361abd21dbfdffdd063871e0add1c2d5f43a0c4d",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat(security): expose security audit API to renderer",
+      "occurred_at": "2026-11-22T16:58:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/361abd21dbfdffdd063871e0add1c2d5f43a0c4d",
+      "metadata": {
+        "sha": "361abd21dbfdffdd063871e0add1c2d5f43a0c4d"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:63755eb9e7619847ad09a1d72fe66358eb2d116c",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat(security): expose bounded security audit history",
+      "occurred_at": "2026-11-22T16:58:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/63755eb9e7619847ad09a1d72fe66358eb2d116c",
+      "metadata": {
+        "sha": "63755eb9e7619847ad09a1d72fe66358eb2d116c"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a900e1e55e2a29eff5f3595ba15c0e146d59c5b1",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(audit): persist structured privileged-operation decisions",
+      "occurred_at": "2026-11-22T16:58:01Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a900e1e55e2a29eff5f3595ba15c0e146d59c5b1",
+      "metadata": {
+        "sha": "a900e1e55e2a29eff5f3595ba15c0e146d59c5b1"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:e9c39b41239f366f827ee124ad4915c306a7a86f",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(security): register filesystem policy tests",
+      "occurred_at": "2026-11-22T16:57:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/e9c39b41239f366f827ee124ad4915c306a7a86f",
+      "metadata": {
+        "sha": "e9c39b41239f366f827ee124ad4915c306a7a86f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:766158aeed7910b3cf1b4337421da7bcfe2334de",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(filesystem): cover symlink-safe atomic writes",
+      "occurred_at": "2026-11-22T16:57:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/766158aeed7910b3cf1b4337421da7bcfe2334de",
+      "metadata": {
+        "sha": "766158aeed7910b3cf1b4337421da7bcfe2334de"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:89124c991f09577d60821ebbabed404b19b17677",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(filesystem): prevent symlink following and use atomic writes",
+      "occurred_at": "2026-11-22T16:57:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/89124c991f09577d60821ebbabed404b19b17677",
+      "metadata": {
+        "sha": "89124c991f09577d60821ebbabed404b19b17677"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:783aaaa70175a91c61bbefd3335ac217af2fc782",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(filesystem): enforce main-process policy and native write approval",
+      "occurred_at": "2026-11-22T16:57:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/783aaaa70175a91c61bbefd3335ac217af2fc782",
+      "metadata": {
+        "sha": "783aaaa70175a91c61bbefd3335ac217af2fc782"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:d3c0666166e719b8c114ae3da03d9073717208bb",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(security): cover filesystem policy and audit store",
+      "occurred_at": "2026-11-22T16:57:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/d3c0666166e719b8c114ae3da03d9073717208bb",
+      "metadata": {
+        "sha": "d3c0666166e719b8c114ae3da03d9073717208bb"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:c21cebea5719765582e41b6787cb0d7eebc9714a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat(security): add fail-closed filesystem policy and audit store",
+      "occurred_at": "2026-11-22T16:57:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/c21cebea5719765582e41b6787cb0d7eebc9714a",
+      "metadata": {
+        "sha": "c21cebea5719765582e41b6787cb0d7eebc9714a"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:65473b0e9febe471d8a65713f348e01aaea3ca4f",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Correct staff access service documentation",
+      "occurred_at": "2026-11-22T16:28:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/65473b0e9febe471d8a65713f348e01aaea3ca4f",
+      "metadata": {
+        "sha": "65473b0e9febe471d8a65713f348e01aaea3ca4f"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:691e40de6f50e5b4bb5a89f50ada854d4ea64914",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff inbox search parameters and visibility semantics",
+      "occurred_at": "2026-11-22T16:27:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/691e40de6f50e5b4bb5a89f50ada854d4ea64914",
+      "metadata": {
+        "sha": "691e40de6f50e5b4bb5a89f50ada854d4ea64914"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:640dd154b7608dcf16ecc33bbca33c54a654605e",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Expand search tests to visitor name, phone and literal wildcard handling",
+      "occurred_at": "2026-11-22T16:27:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/640dd154b7608dcf16ecc33bbca33c54a654605e",
+      "metadata": {
+        "sha": "640dd154b7608dcf16ecc33bbca33c54a654605e"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:6ec9eae251ef0a890feaea2980c014bdb0186056",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Refresh file manifest for staff search and role management",
+      "occurred_at": "2026-11-22T16:26:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/6ec9eae251ef0a890feaea2980c014bdb0186056",
+      "metadata": {
+        "sha": "6ec9eae251ef0a890feaea2980c014bdb0186056"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:9ebfb1f91b1a3b64143b3fb8b562237fed029d9b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Test owner-managed staff disable and re-enable lifecycle",
+      "occurred_at": "2026-11-22T16:24:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/9ebfb1f91b1a3b64143b3fb8b562237fed029d9b",
+      "metadata": {
+        "sha": "9ebfb1f91b1a3b64143b3fb8b562237fed029d9b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:7d45f8defacb727eaf049ba14fa1d3bf2d49dd7b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Validate inbox search by Unicode character count",
+      "occurred_at": "2026-11-22T16:24:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/7d45f8defacb727eaf049ba14fa1d3bf2d49dd7b",
+      "metadata": {
+        "sha": "7d45f8defacb727eaf049ba14fa1d3bf2d49dd7b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:a77c09ff67baef06568d05f0c2ebd5bc613a3cba",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Show inactive assignees accurately in admin reassignment control",
+      "occurred_at": "2026-11-22T16:24:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/a77c09ff67baef06568d05f0c2ebd5bc613a3cba",
+      "metadata": {
+        "sha": "a77c09ff67baef06568d05f0c2ebd5bc613a3cba"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:5a3e11b910827b7455746d00b44f2ba05a364405",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff role API, search and current inbox capabilities",
+      "occurred_at": "2026-11-22T16:22:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/5a3e11b910827b7455746d00b44f2ba05a364405",
+      "metadata": {
+        "sha": "5a3e11b910827b7455746d00b44f2ba05a364405"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:716506184cb4b12858fe3235dbfa19de20ebc4f9",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Make inbox search literal-safe and Unicode character bounded",
+      "occurred_at": "2026-11-22T16:22:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/716506184cb4b12858fe3235dbfa19de20ebc4f9",
+      "metadata": {
+        "sha": "716506184cb4b12858fe3235dbfa19de20ebc4f9"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:d374a3afc2ed2dcb77902e0b47eb6b73cdac1e36",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff inbox search and owner access management",
+      "occurred_at": "2026-11-22T16:22:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/d374a3afc2ed2dcb77902e0b47eb6b73cdac1e36",
+      "metadata": {
+        "sha": "d374a3afc2ed2dcb77902e0b47eb6b73cdac1e36"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:4eabc079226b531f8db9f892e120eac82995a421",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff inbox search and owner access management",
+      "occurred_at": "2026-11-22T16:21:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/4eabc079226b531f8db9f892e120eac82995a421",
+      "metadata": {
+        "sha": "4eabc079226b531f8db9f892e120eac82995a421"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:8b21d54a70b36de6886725e9ef6b7381c32cc8e6",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff inbox search and owner access management",
+      "occurred_at": "2026-11-22T16:21:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/8b21d54a70b36de6886725e9ef6b7381c32cc8e6",
+      "metadata": {
+        "sha": "8b21d54a70b36de6886725e9ef6b7381c32cc8e6"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:aae9db64cb80a368785ecf0ebd35d9019e3fce3b",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Document staff inbox search and owner access management",
+      "occurred_at": "2026-11-22T16:21:35Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/aae9db64cb80a368785ecf0ebd35d9019e3fce3b",
+      "metadata": {
+        "sha": "aae9db64cb80a368785ecf0ebd35d9019e3fce3b"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:c13e36d461616d827ad5c45dc83430a96038f2fd",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add signed HTTP coverage for staff role management and conversation search",
+      "occurred_at": "2026-11-22T16:20:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/c13e36d461616d827ad5c45dc83430a96038f2fd",
+      "metadata": {
+        "sha": "c13e36d461616d827ad5c45dc83430a96038f2fd"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:5469b33fcd99859e7b02d5c89ab326dac887af33",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Fix test setup ordering for staff access policy checks",
+      "occurred_at": "2026-11-22T16:20:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/5469b33fcd99859e7b02d5c89ab326dac887af33",
+      "metadata": {
+        "sha": "5469b33fcd99859e7b02d5c89ab326dac887af33"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:a5fc49dfcbe84f3990abbe16a329a4c84468b787",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Cover owner-only role management, last-owner protection and message search",
+      "occurred_at": "2026-11-22T16:20:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/a5fc49dfcbe84f3990abbe16a329a4c84468b787",
+      "metadata": {
+        "sha": "a5fc49dfcbe84f3990abbe16a329a4c84468b787"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:94ba2d61d40af757f8106600647db69fe28fc87e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "security(mcp): require native approval before enabling integrations and probing tools",
+      "occurred_at": "2026-11-22T16:19:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/94ba2d61d40af757f8106600647db69fe28fc87e",
+      "metadata": {
+        "sha": "94ba2d61d40af757f8106600647db69fe28fc87e"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:9151e0cdcef887a607639e88d5867692e18deac0",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Style staff access panel and inbox search",
+      "occurred_at": "2026-11-22T16:19:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/9151e0cdcef887a607639e88d5867692e18deac0",
+      "metadata": {
+        "sha": "9151e0cdcef887a607639e88d5867692e18deac0"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:699b3c662512119732420469ee02cadae36ca118",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add live conversation search and owner staff access controls",
+      "occurred_at": "2026-11-22T16:18:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/699b3c662512119732420469ee02cadae36ca118",
+      "metadata": {
+        "sha": "699b3c662512119732420469ee02cadae36ca118"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:36fe6c0e71c7e4984fcabf3784c0384c5edfcef9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(plugins): assert async symlink rejection",
+      "occurred_at": "2026-11-22T16:18:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/36fe6c0e71c7e4984fcabf3784c0384c5edfcef9",
+      "metadata": {
+        "sha": "36fe6c0e71c7e4984fcabf3784c0384c5edfcef9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:f1b0bf67bab9f31dc7dd711b2897831335fa9c44",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(plugins): reject capabilities without enforced brokers",
+      "occurred_at": "2026-11-22T16:18:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/f1b0bf67bab9f31dc7dd711b2897831335fa9c44",
+      "metadata": {
+        "sha": "f1b0bf67bab9f31dc7dd711b2897831335fa9c44"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:7cf6b403533d323ae0b401816b20df8310355db0",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add staff search and owner access controls to WordPress inbox",
+      "occurred_at": "2026-11-22T16:18:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/7cf6b403533d323ae0b401816b20df8310355db0",
+      "metadata": {
+        "sha": "7cf6b403533d323ae0b401816b20df8310355db0"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:be57c4c678a3c6c5c8e7041a076064ef0a26e3e9",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "docs(plugins): document isolated runtime and current limits",
+      "occurred_at": "2026-11-22T16:18:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/be57c4c678a3c6c5c8e7041a076064ef0a26e3e9",
+      "metadata": {
+        "sha": "be57c4c678a3c6c5c8e7041a076064ef0a26e3e9"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:97e950dda929846a1708217c1156217498c66266",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(plugins): launch plugin runtime through embedded Node",
+      "occurred_at": "2026-11-22T16:18:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/97e950dda929846a1708217c1156217498c66266",
+      "metadata": {
+        "sha": "97e950dda929846a1708217c1156217498c66266"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:cd39341aba5444bd6c9710a1ff4d703760eebe03",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Include disabled identities in owner staff directory",
+      "occurred_at": "2026-11-22T16:18:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/cd39341aba5444bd6c9710a1ff4d703760eebe03",
+      "metadata": {
+        "sha": "cd39341aba5444bd6c9710a1ff4d703760eebe03"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:71c759a774837aede4dbaba75c75c3e7a1281fa3",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add owner-only staff role and access management endpoint",
+      "occurred_at": "2026-11-22T16:17:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/71c759a774837aede4dbaba75c75c3e7a1281fa3",
+      "metadata": {
+        "sha": "71c759a774837aede4dbaba75c75c3e7a1281fa3"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:44afc08901628c3662705d1fc662272f63fb0e85",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Expose bounded conversation search in staff inbox API",
+      "occurred_at": "2026-11-22T16:17:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/44afc08901628c3662705d1fc662272f63fb0e85",
+      "metadata": {
+        "sha": "44afc08901628c3662705d1fc662272f63fb0e85"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:935364e52fe4872c89ddb9f7e4b186d90b2f96c5",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "fix(plugins): keep plugin inventory available on unsupported OS",
+      "occurred_at": "2026-11-22T16:17:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/935364e52fe4872c89ddb9f7e4b186d90b2f96c5",
+      "metadata": {
+        "sha": "935364e52fe4872c89ddb9f7e4b186d90b2f96c5"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:8a348778af01df8d4bb78bce415c410c2796612a",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Enforce owner-only staff access management and pass inbox search",
+      "occurred_at": "2026-11-22T16:17:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/8a348778af01df8d4bb78bce415c410c2796612a",
+      "metadata": {
+        "sha": "8a348778af01df8d4bb78bce415c410c2796612a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:a5be528eb2b71ad610b426ace32aef949cefe6d8",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat(plugins): expose isolated plugin host API",
+      "occurred_at": "2026-11-22T16:17:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/a5be528eb2b71ad610b426ace32aef949cefe6d8",
+      "metadata": {
+        "sha": "a5be528eb2b71ad610b426ace32aef949cefe6d8"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:0b25a720c22303ceb49398d04b147b17e0eac10e",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat(plugins): connect trusted plugin host to desktop IPC",
+      "occurred_at": "2026-11-22T16:17:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/0b25a720c22303ceb49398d04b147b17e0eac10e",
+      "metadata": {
+        "sha": "0b25a720c22303ceb49398d04b147b17e0eac10e"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:9f27d4291fe0535ef1ceeda839a83c702ebcca44",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Implement owner-safe staff access updates and scoped inbox search",
+      "occurred_at": "2026-11-22T16:16:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/9f27d4291fe0535ef1ceeda839a83c702ebcca44",
+      "metadata": {
+        "sha": "9f27d4291fe0535ef1ceeda839a83c702ebcca44"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:b79bea2ef1daaa1e4314cbce257f53534ccdad8a",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat(plugins): authorize complete plugin capability set",
+      "occurred_at": "2026-11-22T16:16:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/b79bea2ef1daaa1e4314cbce257f53534ccdad8a",
+      "metadata": {
+        "sha": "b79bea2ef1daaa1e4314cbce257f53534ccdad8a"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:42c5094c7fd0763923163cf9dfe16eb805af974b",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(plugins): register plugin host tests",
+      "occurred_at": "2026-11-22T16:16:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/42c5094c7fd0763923163cf9dfe16eb805af974b",
+      "metadata": {
+        "sha": "42c5094c7fd0763923163cf9dfe16eb805af974b"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:831e66cf71e15451c7edd44a095462f960c48530",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "test(plugins): cover installed plugin host boundaries",
+      "occurred_at": "2026-11-22T16:16:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/831e66cf71e15451c7edd44a095462f960c48530",
+      "metadata": {
+        "sha": "831e66cf71e15451c7edd44a095462f960c48530"
+      }
+    },
+    {
+      "id": "michaelkage/DimdianChatbot:commit:604aee2bad6438177934adf50c63b0b4c03f110f",
+      "type": "commit",
+      "repository": "michaelkage/DimdianChatbot",
+      "owner": "michaelkage",
+      "title": "Add staff access management and conversation search contracts",
+      "occurred_at": "2026-11-22T16:16:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/DimdianChatbot/commit/604aee2bad6438177934adf50c63b0b4c03f110f",
+      "metadata": {
+        "sha": "604aee2bad6438177934adf50c63b0b4c03f110f"
+      }
+    },
+    {
+      "id": "michaelkage/Axiom:commit:1f60e9e785cc2574731bfd645ba2da4d592abe43",
+      "type": "commit",
+      "repository": "michaelkage/Axiom",
+      "owner": "michaelkage",
+      "title": "feat(plugins): add trusted installed-plugin host",
+      "occurred_at": "2026-11-22T16:16:08Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Axiom/commit/1f60e9e785cc2574731bfd645ba2da4d592abe43",
+      "metadata": {
+        "sha": "1f60e9e785cc2574731bfd645ba2da4d592abe43"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 4,
+    "failures": []
+  }
+}
