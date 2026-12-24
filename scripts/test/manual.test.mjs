@@ -82,6 +82,8 @@ test("GitHub API ETag caching stores and reuses the response body safely", () =>
   assert.match(githubClient, /responseCache\.get\(url\)/);
   assert.match(githubClient, /responseCache\.set\(url, \{ etag, data \}\)/);
   assert.match(githubClient, /response\.status === 304[\s\S]*?cachedResponse\.data/);
+  assert.match(githubClient, /data\.encoding === "none"[\s\S]*?git\/blobs/);
+  assert.match(githubClient, /decodeGitHubContent\(contentData\)/);
   assert.doesNotMatch(githubClient, /\betags\.(?:get|set)\(|\bcached\.data/);
 });
 
