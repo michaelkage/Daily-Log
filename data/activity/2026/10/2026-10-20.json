@@ -1,0 +1,840 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:35:23.276Z",
+  "owner": "michaelkage",
+  "window": {
+    "since": "2026-10-19T23:00:00.000Z",
+    "until": "2026-10-20T22:59:59.999Z",
+    "timezone": "Africa/Lagos"
+  },
+  "total_events": 63,
+  "events": [
+    {
+      "id": "michaelkage/Life-Itself:pull_request:4:2026-10-20T20:59:18Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Expose deterministic ghost actions through campaign API",
+      "occurred_at": "2026-10-20T20:59:18Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/4",
+      "metadata": {
+        "number": 4,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5e394c40e734318fc9696146db2bb3fc2f6ee651",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Expose deterministic ghost actions through campaign API",
+      "occurred_at": "2026-10-20T20:58:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5e394c40e734318fc9696146db2bb3fc2f6ee651",
+      "metadata": {
+        "sha": "5e394c40e734318fc9696146db2bb3fc2f6ee651"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:3:2026-10-20T20:54:46Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist permitted ghost actions",
+      "occurred_at": "2026-10-20T20:54:46Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/3",
+      "metadata": {
+        "number": 3,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f1908548a47f62e9c448a5e64d0b30ce3a93163b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist permitted ghost actions and apply influence",
+      "occurred_at": "2026-10-20T20:53:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f1908548a47f62e9c448a5e64d0b30ce3a93163b",
+      "metadata": {
+        "sha": "f1908548a47f62e9c448a5e64d0b30ce3a93163b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:pull_request:2:2026-10-20T20:39:56Z",
+      "type": "pull_request",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Integrate campaign archives and deterministic save/resume",
+      "occurred_at": "2026-10-20T20:39:56Z",
+      "actor": "michaelkage",
+      "url": "https://github.com/michaelkage/Life-Itself/pull/2",
+      "metadata": {
+        "number": 2,
+        "action": "Merged"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:bbb9aaa10a182424bdab08f227cd2eb8e66378da",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Integrate campaign archives and deterministic save/resume",
+      "occurred_at": "2026-10-20T20:36:59Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/bbb9aaa10a182424bdab08f227cd2eb8e66378da",
+      "metadata": {
+        "sha": "bbb9aaa10a182424bdab08f227cd2eb8e66378da"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5a42265644607f14776c7b9e4cbf462cf6521202",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document version 6 lifecycle persistence and migration status",
+      "occurred_at": "2026-10-20T20:25:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5a42265644607f14776c7b9e4cbf462cf6521202",
+      "metadata": {
+        "sha": "5a42265644607f14776c7b9e4cbf462cf6521202"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6cc2e6aa05b15edf705c45a7c9953a51610094aa",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Avoid applying medical treatment effectiveness twice",
+      "occurred_at": "2026-10-20T20:25:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6cc2e6aa05b15edf705c45a7c9953a51610094aa",
+      "metadata": {
+        "sha": "6cc2e6aa05b15edf705c45a7c9953a51610094aa"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:8a55d9f2c1cbe7922348a83c3859a5bab61a6b7e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Register world NPCs with lifecycle state before daily simulation",
+      "occurred_at": "2026-10-20T20:24:55Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/8a55d9f2c1cbe7922348a83c3859a5bab61a6b7e",
+      "metadata": {
+        "sha": "8a55d9f2c1cbe7922348a83c3859a5bab61a6b7e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e8d97cf91b7c8f019fbc8f1f6970cb2595b8bb91",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Fix versioned snapshot header buffer after format upgrade",
+      "occurred_at": "2026-10-20T20:24:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e8d97cf91b7c8f019fbc8f1f6970cb2595b8bb91",
+      "metadata": {
+        "sha": "e8d97cf91b7c8f019fbc8f1f6970cb2595b8bb91"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:645a89e038970c5dc8456079ef3ab14f55d9fc04",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add lifecycle binary save-load round-trip regression",
+      "occurred_at": "2026-10-20T20:24:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/645a89e038970c5dc8456079ef3ab14f55d9fc04",
+      "metadata": {
+        "sha": "645a89e038970c5dc8456079ef3ab14f55d9fc04"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9187b4cf25013ad538226aec31ea4b2e52015a61",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Bump world snapshot format to version 6",
+      "occurred_at": "2026-10-20T20:24:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9187b4cf25013ad538226aec31ea4b2e52015a61",
+      "metadata": {
+        "sha": "9187b4cf25013ad538226aec31ea4b2e52015a61"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:843708ce6e91bde981ee4bcbdad9171c640eceac",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Persist lifecycle state in version 6 world snapshots with v5 compatibility",
+      "occurred_at": "2026-10-20T20:24:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/843708ce6e91bde981ee4bcbdad9171c640eceac",
+      "metadata": {
+        "sha": "843708ce6e91bde981ee4bcbdad9171c640eceac"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d4cb0d1378a75d217bfa4c85d3dfcef3a6678281",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Validate and restore persisted lifecycle state",
+      "occurred_at": "2026-10-20T20:23:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d4cb0d1378a75d217bfa4c85d3dfcef3a6678281",
+      "metadata": {
+        "sha": "d4cb0d1378a75d217bfa4c85d3dfcef3a6678281"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:370aac046144c316b7bd146855d08ba6d8fea424",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Expose validated lifecycle snapshot restoration for world persistence",
+      "occurred_at": "2026-10-20T20:23:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/370aac046144c316b7bd146855d08ba6d8fea424",
+      "metadata": {
+        "sha": "370aac046144c316b7bd146855d08ba6d8fea424"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ff2cdca4f8a7cb0c44c710e7b131ad307a976236",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Include lifecycle source in differential C++ probe build",
+      "occurred_at": "2026-10-20T20:14:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ff2cdca4f8a7cb0c44c710e7b131ad307a976236",
+      "metadata": {
+        "sha": "ff2cdca4f8a7cb0c44c710e7b131ad307a976236"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7dc5b22efdfac4de33c7fce72fbe065d94c84ee0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Correct ghost receptivity regression threshold",
+      "occurred_at": "2026-10-20T20:14:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7dc5b22efdfac4de33c7fce72fbe065d94c84ee0",
+      "metadata": {
+        "sha": "7dc5b22efdfac4de33c7fce72fbe065d94c84ee0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4e0f7d1452e1010b2f23417d0a1a7d491838eb26",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document health, social, ghost and C++ lifecycle integration",
+      "occurred_at": "2026-10-20T20:13:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4e0f7d1452e1010b2f23417d0a1a7d491838eb26",
+      "metadata": {
+        "sha": "4e0f7d1452e1010b2f23417d0a1a7d491838eb26"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7634aafa106cf0eef2d74915b47c4b80c7001ba6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export daily life and ghost simulation services",
+      "occurred_at": "2026-10-20T20:13:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7634aafa106cf0eef2d74915b47c4b80c7001ba6",
+      "metadata": {
+        "sha": "7634aafa106cf0eef2d74915b47c4b80c7001ba6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3415f5003153c3eed21ab7780905d4569d1db08b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add C++ regression coverage for life and ghost systems",
+      "occurred_at": "2026-10-20T20:13:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3415f5003153c3eed21ab7780905d4569d1db08b",
+      "metadata": {
+        "sha": "3415f5003153c3eed21ab7780905d4569d1db08b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:446f10ca10249cecbb5ceac633b67dcf62b9a169",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Advance health and life state on scheduler daily ticks",
+      "occurred_at": "2026-10-20T20:13:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/446f10ca10249cecbb5ceac633b67dcf62b9a169",
+      "metadata": {
+        "sha": "446f10ca10249cecbb5ceac633b67dcf62b9a169"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0ac168eea352927fa381641f715819c8d87a8b3f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Expose lifecycle coordinator on SimulationWorld",
+      "occurred_at": "2026-10-20T20:13:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0ac168eea352927fa381641f715819c8d87a8b3f",
+      "metadata": {
+        "sha": "0ac168eea352927fa381641f715819c8d87a8b3f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c3359cb528ece23259b621bcb342e19986f401bb",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Wire lifecycle coordinator into C++ simulation core",
+      "occurred_at": "2026-10-20T20:12:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c3359cb528ece23259b621bcb342e19986f401bb",
+      "metadata": {
+        "sha": "c3359cb528ece23259b621bcb342e19986f401bb"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:014fdc95f95d2002176d74990ebc4749025c7ba9",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Avoid double-counting wages in lifecycle coordinator",
+      "occurred_at": "2026-10-20T20:12:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/014fdc95f95d2002176d74990ebc4749025c7ba9",
+      "metadata": {
+        "sha": "014fdc95f95d2002176d74990ebc4749025c7ba9"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:45de648f259e196deab73f9ccea7fe8935aed5cd",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Implement C++ daily life health obligations and ghost decisions",
+      "occurred_at": "2026-10-20T20:12:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/45de648f259e196deab73f9ccea7fe8935aed5cd",
+      "metadata": {
+        "sha": "45de648f259e196deab73f9ccea7fe8935aed5cd"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:02cc5b7463ca0a188eedfad2eb3114dd5acf7e57",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add C++ lifecycle health obligations and ghost interfaces",
+      "occurred_at": "2026-10-20T20:12:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/02cc5b7463ca0a188eedfad2eb3114dd5acf7e57",
+      "metadata": {
+        "sha": "02cc5b7463ca0a188eedfad2eb3114dd5acf7e57"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:16b2ed4f1bf31b72acc6494ec5eb356591ec933e",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test health, social support, debt after death and ghost decisions",
+      "occurred_at": "2026-10-20T20:12:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/16b2ed4f1bf31b72acc6494ec5eb356591ec933e",
+      "metadata": {
+        "sha": "16b2ed4f1bf31b72acc6494ec5eb356591ec933e"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:b5219081e018cfab6b4236debbf9d8e5ec16c2c4",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add daily health, social support, estate and ghost decision systems",
+      "occurred_at": "2026-10-20T20:11:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/b5219081e018cfab6b4236debbf9d8e5ec16c2c4",
+      "metadata": {
+        "sha": "b5219081e018cfab6b4236debbf9d8e5ec16c2c4"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ad2bc5b09036962596faa86e062bb57eac01fe90",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Document persistent life implementation and remaining integration",
+      "occurred_at": "2026-10-20T19:53:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ad2bc5b09036962596faa86e062bb57eac01fe90",
+      "metadata": {
+        "sha": "ad2bc5b09036962596faa86e062bb57eac01fe90"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0457c2af68fb80c5f60dfb24a6f270cbb72fcd64",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export campaign lifecycle manager",
+      "occurred_at": "2026-10-20T19:53:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0457c2af68fb80c5f60dfb24a6f270cbb72fcd64",
+      "metadata": {
+        "sha": "0457c2af68fb80c5f60dfb24a6f270cbb72fcd64"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:7986e58c7db7ceb59f65e5ed67f1333cd551330b",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test isolated timelines and campaign save/load",
+      "occurred_at": "2026-10-20T19:53:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/7986e58c7db7ceb59f65e5ed67f1333cd551330b",
+      "metadata": {
+        "sha": "7986e58c7db7ceb59f65e5ed67f1333cd551330b"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4107551bdc3e1ac75ff0cc458586cefd26a7cca0",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Support campaign save and load with archived timelines",
+      "occurred_at": "2026-10-20T19:53:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4107551bdc3e1ac75ff0cc458586cefd26a7cca0",
+      "metadata": {
+        "sha": "4107551bdc3e1ac75ff0cc458586cefd26a7cca0"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:d7116803c812ea110b6bc227c36e47e776b66a13",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add campaign manager for isolated archived worlds and new lives",
+      "occurred_at": "2026-10-20T19:53:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/d7116803c812ea110b6bc227c36e47e776b66a13",
+      "metadata": {
+        "sha": "d7116803c812ea110b6bc227c36e47e776b66a13"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:5fc2322b09c25ceb5f70941813059fed3f124656",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Export health and campaign life systems",
+      "occurred_at": "2026-10-20T19:33:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/5fc2322b09c25ceb5f70941813059fed3f124656",
+      "metadata": {
+        "sha": "5fc2322b09c25ceb5f70941813059fed3f124656"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:3bbb800e0f3a3650c5a79928aa1ec8f076e37757",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Test persistent health and finite campaign life transitions",
+      "occurred_at": "2026-10-20T19:33:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/3bbb800e0f3a3650c5a79928aa1ec8f076e37757",
+      "metadata": {
+        "sha": "3bbb800e0f3a3650c5a79928aa1ec8f076e37757"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a66c7e169b036c9d30426798c0e3fbd7829b8068",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "Add persistent health and finite-life simulation systems",
+      "occurred_at": "2026-10-20T19:33:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a66c7e169b036c9d30426798c0e3fbd7829b8068",
+      "metadata": {
+        "sha": "a66c7e169b036c9d30426798c0e3fbd7829b8068"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:95fa87eda3617d5b09692df09fea76c61453dfb5",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Merge 'lineage-24.0' into 17.0",
+      "occurred_at": "2026-10-20T17:32:34Z",
+      "actor": "Pranav Vashi",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/95fa87eda3617d5b09692df09fea76c61453dfb5",
+      "metadata": {
+        "sha": "95fa87eda3617d5b09692df09fea76c61453dfb5"
+      }
+    },
+    {
+      "id": "michaelkage/ForgeOS:commit:b51a0c449a3279ca55fb6d4d91d2143e42e2fff5",
+      "type": "commit",
+      "repository": "michaelkage/ForgeOS",
+      "owner": "michaelkage",
+      "title": "Fork external/conscrypt & system/ca-certificates",
+      "occurred_at": "2026-10-20T16:47:26Z",
+      "actor": "Luca Stefani",
+      "url": "https://github.com/michaelkage/ForgeOS/commit/b51a0c449a3279ca55fb6d4d91d2143e42e2fff5",
+      "metadata": {
+        "sha": "b51a0c449a3279ca55fb6d4d91d2143e42e2fff5"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:996b32ca7d762ccd5ae599ae947b12952a438eb8",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: compile adaptive decision dependency in domain probe",
+      "occurred_at": "2026-10-20T12:51:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/996b32ca7d762ccd5ae599ae947b12952a438eb8",
+      "metadata": {
+        "sha": "996b32ca7d762ccd5ae599ae947b12952a438eb8"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e76bfb0c29bbf5df12c334ed026251b8db49ae1f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: connect adaptive decisions and world diagnostics",
+      "occurred_at": "2026-10-20T12:49:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e76bfb0c29bbf5df12c334ed026251b8db49ae1f",
+      "metadata": {
+        "sha": "e76bfb0c29bbf5df12c334ed026251b8db49ae1f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:215edf287d0aff9541fed170cc7605c586119548",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: seed trusted household ties in world fixture",
+      "occurred_at": "2026-10-20T12:37:19Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/215edf287d0aff9541fed170cc7605c586119548",
+      "metadata": {
+        "sha": "215edf287d0aff9541fed170cc7605c586119548"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:29b7b009e474169361af2057dc3b52dc58946244",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: require mutual trust for shared housing",
+      "occurred_at": "2026-10-20T12:36:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/29b7b009e474169361af2057dc3b52dc58946244",
+      "metadata": {
+        "sha": "29b7b009e474169361af2057dc3b52dc58946244"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4719f252755ca197925cf627b85ec9616bff1c52",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: model affordable shared rent threshold",
+      "occurred_at": "2026-10-20T12:36:11Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4719f252755ca197925cf627b85ec9616bff1c52",
+      "metadata": {
+        "sha": "4719f252755ca197925cf627b85ec9616bff1c52"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:14f4209b8c9d641ba9046db1c222bf80ea3792dc",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: verify trust changes information spread",
+      "occurred_at": "2026-10-20T12:35:27Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/14f4209b8c9d641ba9046db1c222bf80ea3792dc",
+      "metadata": {
+        "sha": "14f4209b8c9d641ba9046db1c222bf80ea3792dc"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fd79f55da38ade2619c5e3b0b931bddda22eb036",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: verify trusted housing aid and job referrals",
+      "occurred_at": "2026-10-20T12:35:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fd79f55da38ade2619c5e3b0b931bddda22eb036",
+      "metadata": {
+        "sha": "fd79f55da38ade2619c5e3b0b931bddda22eb036"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:00b459512ad624b158787c9057ee33781cd292f3",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: make information sharing depend on relationship trust",
+      "occurred_at": "2026-10-20T12:34:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/00b459512ad624b158787c9057ee33781cd292f3",
+      "metadata": {
+        "sha": "00b459512ad624b158787c9057ee33781cd292f3"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:c8f6c389619540bc1c93729e79ad03c9f07734c6",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: make trusted ties influence housing aid and job referrals",
+      "occurred_at": "2026-10-20T12:34:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/c8f6c389619540bc1c93729e79ad03c9f07734c6",
+      "metadata": {
+        "sha": "c8f6c389619540bc1c93729e79ad03c9f07734c6"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:468db3d869bf10578288ec89499bdb773a412f21",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: verify social ties shopping and service outcomes",
+      "occurred_at": "2026-10-20T12:31:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/468db3d869bf10578288ec89499bdb773a412f21",
+      "metadata": {
+        "sha": "468db3d869bf10578288ec89499bdb773a412f21"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:0d7d0202ddfdf23551ebebab74a459846f01f756",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: make scheduled social and service activity consequential",
+      "occurred_at": "2026-10-20T12:31:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/0d7d0202ddfdf23551ebebab74a459846f01f756",
+      "metadata": {
+        "sha": "0d7d0202ddfdf23551ebebab74a459846f01f756"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e75476861485a8c4c6b62890300a3c6edb55844a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: make housing and social support conversions explicit",
+      "occurred_at": "2026-10-20T12:27:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e75476861485a8c4c6b62890300a3c6edb55844a",
+      "metadata": {
+        "sha": "e75476861485a8c4c6b62890300a3c6edb55844a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:66be8733aba21ce724cf72c8d6543951042cb688",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: remove duplicate commute regression test",
+      "occurred_at": "2026-10-20T12:27:31Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/66be8733aba21ce724cf72c8d6543951042cb688",
+      "metadata": {
+        "sha": "66be8733aba21ce724cf72c8d6543951042cb688"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:4a0ca5e7449456c9c609e2254afee8a4a66b082a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: align snapshot magic with version five",
+      "occurred_at": "2026-10-20T12:26:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/4a0ca5e7449456c9c609e2254afee8a4a66b082a",
+      "metadata": {
+        "sha": "4a0ca5e7449456c9c609e2254afee8a4a66b082a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:9c29e39939c37d0dc7ab8bd1ab01596c6b2e0177",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "fix: count unpaid payroll as lost income",
+      "occurred_at": "2026-10-20T12:26:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/9c29e39939c37d0dc7ab8bd1ab01596c6b2e0177",
+      "metadata": {
+        "sha": "9c29e39939c37d0dc7ab8bd1ab01596c6b2e0177"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:a8032eec2f4a0bf3b2ab6d5b6d5a8867e149df78",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: set commuter balance for lost-income scenario",
+      "occurred_at": "2026-10-20T12:25:51Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/a8032eec2f4a0bf3b2ab6d5b6d5a8867e149df78",
+      "metadata": {
+        "sha": "a8032eec2f4a0bf3b2ab6d5b6d5a8867e149df78"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ff261c8cf24dbd704c76538afc8818a3f6710b9a",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: cover housing occupancy and commute income loss",
+      "occurred_at": "2026-10-20T12:25:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ff261c8cf24dbd704c76538afc8818a3f6710b9a",
+      "metadata": {
+        "sha": "ff261c8cf24dbd704c76538afc8818a3f6710b9a"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:72ffe22666d5ce3a735b8f7beb18dde74b6f6965",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: link social contact and support to resident wellbeing",
+      "occurred_at": "2026-10-20T12:25:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/72ffe22666d5ce3a735b8f7beb18dde74b6f6965",
+      "metadata": {
+        "sha": "72ffe22666d5ce3a735b8f7beb18dde74b6f6965"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ff4c20bfe3ef0bcd77422d49a75246429f78d95f",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: connect missed work income to rent arrears",
+      "occurred_at": "2026-10-20T12:24:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ff4c20bfe3ef0bcd77422d49a75246429f78d95f",
+      "metadata": {
+        "sha": "ff4c20bfe3ef0bcd77422d49a75246429f78d95f"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:e3b66b46da84cdbc317d2260c74b52f5df67f31c",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: enforce housing occupancy and rent affordability",
+      "occurred_at": "2026-10-20T12:24:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/e3b66b46da84cdbc317d2260c74b52f5df67f31c",
+      "metadata": {
+        "sha": "e3b66b46da84cdbc317d2260c74b52f5df67f31c"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:f9d5276ccbca725c1081653611e6dd2942bbabd2",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: track commute disruption and attended work hours",
+      "occurred_at": "2026-10-20T12:24:14Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/f9d5276ccbca725c1081653611e6dd2942bbabd2",
+      "metadata": {
+        "sha": "f9d5276ccbca725c1081653611e6dd2942bbabd2"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:fbaab74064cb972ec755e4d8a1e1967e27a59795",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "test: advance world snapshot format version",
+      "occurred_at": "2026-10-20T12:23:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/fbaab74064cb972ec755e4d8a1e1967e27a59795",
+      "metadata": {
+        "sha": "fbaab74064cb972ec755e4d8a1e1967e27a59795"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:ffceea62b90aaa7e9345544cc2c28539cea79bca",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: persist housing and attendance outcomes",
+      "occurred_at": "2026-10-20T12:23:33Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/ffceea62b90aaa7e9345544cc2c28539cea79bca",
+      "metadata": {
+        "sha": "ffceea62b90aaa7e9345544cc2c28539cea79bca"
+      }
+    },
+    {
+      "id": "michaelkage/Life-Itself:commit:6bd024e5f27cd42a045de2661b658ec92b354cd1",
+      "type": "commit",
+      "repository": "michaelkage/Life-Itself",
+      "owner": "michaelkage",
+      "title": "feat: model housing capacity and resident work outcomes",
+      "occurred_at": "2026-10-20T12:23:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Life-Itself/commit/6bd024e5f27cd42a045de2661b658ec92b354cd1",
+      "metadata": {
+        "sha": "6bd024e5f27cd42a045de2661b658ec92b354cd1"
+      }
+    },
+    {
+      "id": "michaelkage/VibeStore:commit:135a67f03aa3b6ca189ae05d62f8827c85250e0e",
+      "type": "commit",
+      "repository": "michaelkage/VibeStore",
+      "owner": "michaelkage",
+      "title": "Update ru.json",
+      "occurred_at": "2026-10-20T09:05:29Z",
+      "actor": "solokot",
+      "url": "https://github.com/michaelkage/VibeStore/commit/135a67f03aa3b6ca189ae05d62f8827c85250e0e",
+      "metadata": {
+        "sha": "135a67f03aa3b6ca189ae05d62f8827c85250e0e"
+      }
+    }
+  ],
+  "collection": {
+    "repositories_scanned": 30,
+    "repositories_with_activity": 3,
+    "failures": []
+  }
+}
