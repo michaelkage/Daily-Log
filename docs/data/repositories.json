@@ -27165,12 +27165,12 @@
     "total_events": 2061,
     "events": [
       {
-        "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T17:47:27Z",
+        "id": "michaelkage/Life-Itself:pull_request:37:2026-12-24T17:47:51Z",
         "type": "pull_request",
         "repository": "michaelkage/Life-Itself",
         "owner": "michaelkage",
         "title": "[WIP] Rust simulation foundation and open-world gameplay phases 1–6 foundation",
-        "occurred_at": "2026-12-24T17:47:27Z",
+        "occurred_at": "2026-12-24T17:47:51Z",
         "actor": "michaelkage",
         "url": "https://github.com/michaelkage/Life-Itself/pull/37",
         "metadata": {
@@ -121750,8 +121750,34 @@
   },
   "michaelkage/Daily-Log": {
     "repository": "michaelkage/Daily-Log",
-    "total_events": 194,
+    "total_events": 196,
     "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:015825811776a54861b4711421c8c2894a228c66",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "copy: clarify current-week lifecycle analysis",
+        "occurred_at": "2026-12-24T17:47:40Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/015825811776a54861b4711421c8c2894a228c66",
+        "metadata": {
+          "sha": "015825811776a54861b4711421c8c2894a228c66"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:f6e72bbd2592c8364ab5a2692d814961726959cc",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "fix: cap lifecycle window at the current date",
+        "occurred_at": "2026-12-24T17:47:30Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/f6e72bbd2592c8364ab5a2692d814961726959cc",
+        "metadata": {
+          "sha": "f6e72bbd2592c8364ab5a2692d814961726959cc"
+        }
+      },
       {
         "id": "michaelkage/Daily-Log:commit:735297ec01e3838e2ca5c2aa582c55980e252cc9",
         "type": "commit",
