@@ -88,7 +88,7 @@ test("GitHub API ETag caching stores and reuses the response body safely", () =>
 });
 
 test("scheduled activity collector wires the authenticated API and respects concurrency limits", () => {
-  assert.match(activityCollector, /Object\.assign\(\(path, options\) => activityApi\(path, options\), \{ paginate: activityPaginate \}\)/);
+  assert.match(activityCollector, /Object\.assign\(\(path, options\) => activityApi\(path, options\), \{ paginate: activityPaginate, paginateRecent: activityPaginateRecent \}\)/);
   assert.match(activityCollector, /Math\.min\(config\.github\.maxConcurrentRepositories, repositories\.length\)/);
   assert.match(activityCollector, /await Promise\.all\(Array\.from\(/);
   assert.match(activityCollector, /const api = Object\.assign/);
