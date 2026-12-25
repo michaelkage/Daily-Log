@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:28:03.017Z",
+  "generated_at": "2026-12-25T02:48:06.476Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
-    "from": "2026-09-26",
-    "to": "2026-12-24"
+    "from": "2026-09-27",
+    "to": "2026-12-25"
   },
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-24T19:27:54.943Z",
+    "latest_snapshot_at": "2026-12-25T02:47:58.132Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
@@ -21,8 +21,8 @@
     "failed_repository_scans": 0
   },
   "by_type": {
-    "commit": 10860,
-    "pull_request": 606,
+    "commit": 10749,
+    "pull_request": 601,
     "issue": 0,
     "release": 2
   },
@@ -37,7 +37,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2032
+      "count": 2027
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -49,11 +49,11 @@
     },
     {
       "repository": "michaelkage/VibeStore",
-      "count": 626
+      "count": 624
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 586
+      "count": 477
     },
     {
       "repository": "michaelkage/ForgeOS",
@@ -113,10 +113,6 @@
     }
   ],
   "by_day": [
-    {
-      "date": "2026-09-26",
-      "count": 116
-    },
     {
       "date": "2026-09-27",
       "count": 35
@@ -413,7 +409,7 @@
     },
     {
       "weekday": "Saturday",
-      "count": 1176
+      "count": 1060
     },
     {
       "weekday": "Sunday",
@@ -423,7 +419,7 @@
   "by_hour": [
     {
       "hour": 0,
-      "count": 81
+      "count": 79
     },
     {
       "hour": 1,
@@ -475,7 +471,7 @@
     },
     {
       "hour": 13,
-      "count": 826
+      "count": 821
     },
     {
       "hour": 14,
@@ -495,19 +491,19 @@
     },
     {
       "hour": 18,
-      "count": 906
+      "count": 897
     },
     {
       "hour": 19,
-      "count": 438
+      "count": 409
     },
     {
       "hour": 20,
-      "count": 761
+      "count": 729
     },
     {
       "hour": 21,
-      "count": 785
+      "count": 746
     },
     {
       "hour": 22,
@@ -532,7 +528,7 @@
     {
       "repository": "michaelkage/campus-plug67",
       "type": "commit",
-      "count": 1798
+      "count": 1793
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -547,12 +543,12 @@
     {
       "repository": "michaelkage/VibeStore",
       "type": "commit",
-      "count": 614
+      "count": 612
     },
     {
       "repository": "michaelkage/OmniPocket",
       "type": "commit",
-      "count": 465
+      "count": 361
     },
     {
       "repository": "michaelkage/ForgeOS",
@@ -577,7 +573,7 @@
     {
       "repository": "michaelkage/OmniPocket",
       "type": "pull_request",
-      "count": 121
+      "count": 116
     },
     {
       "repository": "michaelkage/michaelkage.github.io",
@@ -720,7 +716,7 @@
       {
         "start": "2026-09-21",
         "end": "2026-09-27",
-        "count": 151,
+        "count": 35,
         "complete": false
       },
       {
@@ -806,7 +802,7 @@
       {
         "start": "2026-09-01",
         "end": "2026-09-30",
-        "count": 477,
+        "count": 361,
         "complete": false
       },
       {
@@ -2565,10 +2561,10 @@
           {
             "start": "2026-09-21",
             "end": "2026-09-27",
-            "count": 109,
+            "count": 0,
             "by_type": {
-              "commit": 104,
-              "pull_request": 5,
+              "commit": 0,
+              "pull_request": 0,
               "issue": 0,
               "release": 0
             },
@@ -3430,9 +3426,9 @@
           {
             "start": "2026-09-21",
             "end": "2026-09-27",
-            "count": 2,
+            "count": 0,
             "by_type": {
-              "commit": 2,
+              "commit": 0,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -3776,9 +3772,9 @@
           {
             "start": "2026-09-21",
             "end": "2026-09-27",
-            "count": 19,
+            "count": 14,
             "by_type": {
-              "commit": 16,
+              "commit": 11,
               "pull_request": 3,
               "issue": 0,
               "release": 0
@@ -5000,10 +4996,10 @@
           {
             "start": "2026-09-01",
             "end": "2026-09-30",
-            "count": 133,
+            "count": 24,
             "by_type": {
-              "commit": 127,
-              "pull_request": 6,
+              "commit": 23,
+              "pull_request": 1,
               "issue": 0,
               "release": 0
             },
@@ -5265,9 +5261,9 @@
           {
             "start": "2026-09-01",
             "end": "2026-09-30",
-            "count": 2,
+            "count": 0,
             "by_type": {
-              "commit": 2,
+              "commit": 0,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5371,9 +5367,9 @@
           {
             "start": "2026-09-01",
             "end": "2026-09-30",
-            "count": 58,
+            "count": 53,
             "by_type": {
-              "commit": 55,
+              "commit": 50,
               "pull_request": 3,
               "issue": 0,
               "release": 0
@@ -5858,7 +5854,7 @@
       "available": true,
       "comparison": {
         "start": "2026-11-23",
-        "end": "2026-12-24",
+        "end": "2026-12-25",
         "weeks": 5
       },
       "counts": {
@@ -5879,7 +5875,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           {
@@ -5892,7 +5888,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           }
         ],
@@ -5907,7 +5903,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           {
@@ -5920,7 +5916,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           }
         ],
@@ -5935,7 +5931,7 @@
             "weeks_since_activity": 4,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           {
@@ -5948,7 +5944,7 @@
             "weeks_since_activity": 4,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           {
@@ -5961,7 +5957,7 @@
             "weeks_since_activity": 4,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           {
@@ -5974,7 +5970,7 @@
             "weeks_since_activity": 2,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           {
@@ -5987,7 +5983,7 @@
             "weeks_since_activity": 2,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           }
         ],
@@ -6002,7 +5998,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-23",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           }
         ]
