@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:33:08.088Z",
+  "generated_at": "2026-12-26T11:07:15.181Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11369,
-    "commit": 10769,
+    "total": 11409,
+    "commit": 10809,
     "pull_request": 598,
     "issue": 0,
     "release": 2
@@ -26,7 +26,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2039
+      "count": 2054
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -42,11 +42,11 @@
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 482
+      "count": 484
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 255
+      "count": 258
     },
     {
       "repository": "michaelkage/ForgeOS",
@@ -62,7 +62,7 @@
     },
     {
       "repository": "michaelkage/NETWATCH",
-      "count": 61
+      "count": 81
     },
     {
       "repository": "michaelkage/DadPay",
@@ -98,6 +98,526 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:6620f82d4d8e385d45b3237b2fd4a864b38b4322",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: correct repository profile assertion",
+      "occurred_at": "2026-12-26T11:06:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/6620f82d4d8e385d45b3237b2fd4a864b38b4322",
+      "metadata": {
+        "sha": "6620f82d4d8e385d45b3237b2fd4a864b38b4322"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:7b6d1a54b7860073bb41202c566758fad5511768",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: cover repository activity pulse",
+      "occurred_at": "2026-12-26T11:06:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7b6d1a54b7860073bb41202c566758fad5511768",
+      "metadata": {
+        "sha": "7b6d1a54b7860073bb41202c566758fad5511768"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:7ea7586987db426abd096ef8dc89b6d15b60ca47",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat: add repository activity pulse",
+      "occurred_at": "2026-12-26T11:06:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/7ea7586987db426abd096ef8dc89b6d15b60ca47",
+      "metadata": {
+        "sha": "7ea7586987db426abd096ef8dc89b6d15b60ca47"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:a09c835c4e649ff071bea1791e46579b5fcf43eb",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Fix JavaScript syntax in the student timetable query",
+      "occurred_at": "2026-12-26T10:59:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/a09c835c4e649ff071bea1791e46579b5fcf43eb",
+      "metadata": {
+        "sha": "a09c835c4e649ff071bea1791e46579b5fcf43eb"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:cf10fd634856785dde7e482b9aaeefea8fb693ed",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "docs: clarify deployed action engine status",
+      "occurred_at": "2026-12-26T10:59:34Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/cf10fd634856785dde7e482b9aaeefea8fb693ed",
+      "metadata": {
+        "sha": "cf10fd634856785dde7e482b9aaeefea8fb693ed"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:ea19d33fd9484eec4d50b1f271090c963083bf75",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "docs: record Omni action backend deployment",
+      "occurred_at": "2026-12-26T10:59:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/ea19d33fd9484eec4d50b1f271090c963083bf75",
+      "metadata": {
+        "sha": "ea19d33fd9484eec4d50b1f271090c963083bf75"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:632e10cdd2c40e8862d57d3d599e439ce187b830",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Document Phase 5 student daily timetable experience",
+      "occurred_at": "2026-12-26T10:58:29Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/632e10cdd2c40e8862d57d3d599e439ce187b830",
+      "metadata": {
+        "sha": "632e10cdd2c40e8862d57d3d599e439ce187b830"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:61155b48c87f48939e0854f96b440007c8d0e193",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Cover the student daily timetable widget in Phase 5 regression checks",
+      "occurred_at": "2026-12-26T10:58:26Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/61155b48c87f48939e0854f96b440007c8d0e193",
+      "metadata": {
+        "sha": "61155b48c87f48939e0854f96b440007c8d0e193"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9ebe8565deea99f9887c052c58303ef9147de38c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add a live today-at-a-glance timetable to the student home",
+      "occurred_at": "2026-12-26T10:58:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9ebe8565deea99f9887c052c58303ef9147de38c",
+      "metadata": {
+        "sha": "9ebe8565deea99f9887c052c58303ef9147de38c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3a0da0acc4f2f562e8f3dc0494190e692c433b47",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Strengthen guarded chunk recovery regression assertion",
+      "occurred_at": "2026-12-26T10:57:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3a0da0acc4f2f562e8f3dc0494190e692c433b47",
+      "metadata": {
+        "sha": "3a0da0acc4f2f562e8f3dc0494190e692c433b47"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:84becce9961023c65b7bf4ca566f7f6b2b2d40ee",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Apply remember-me preference only after sign-in security checks",
+      "occurred_at": "2026-12-26T10:57:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/84becce9961023c65b7bf4ca566f7f6b2b2d40ee",
+      "metadata": {
+        "sha": "84becce9961023c65b7bf4ca566f7f6b2b2d40ee"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:54ebc029270c0593cd146e47d1c66ec2736e07d3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Document Phase 5 session reliability and student sign-in",
+      "occurred_at": "2026-12-26T10:56:44Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/54ebc029270c0593cd146e47d1c66ec2736e07d3",
+      "metadata": {
+        "sha": "54ebc029270c0593cd146e47d1c66ec2736e07d3"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c90859ce24d6fe1123937f34a95b96c340b11510",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Preserve render errors after a repeated stale-chunk failure",
+      "occurred_at": "2026-12-26T10:56:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c90859ce24d6fe1123937f34a95b96c340b11510",
+      "metadata": {
+        "sha": "c90859ce24d6fe1123937f34a95b96c340b11510"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:cba8662e79d138e2e4df1bafb56c1d4ecdec856e",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Run Phase 5 recovery checks in platform integrity suite",
+      "occurred_at": "2026-12-26T10:56:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/cba8662e79d138e2e4df1bafb56c1d4ecdec856e",
+      "metadata": {
+        "sha": "cba8662e79d138e2e4df1bafb56c1d4ecdec856e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f162dbb66f417ee92f66c4a5e5316e7e9389b900",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add Phase 5 session and chunk recovery regression checks",
+      "occurred_at": "2026-12-26T10:56:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f162dbb66f417ee92f66c4a5e5316e7e9389b900",
+      "metadata": {
+        "sha": "f162dbb66f417ee92f66c4a5e5316e7e9389b900"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:eccb1e5331447439850e297a19bd65f85d6c1cc5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Version static asset cache to invalidate stale deployment entries",
+      "occurred_at": "2026-12-26T10:55:56Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/eccb1e5331447439850e297a19bd65f85d6c1cc5",
+      "metadata": {
+        "sha": "eccb1e5331447439850e297a19bd65f85d6c1cc5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:cbe87d8783f07fd530b717ff1972d9c57e6a1e66",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Recover automatically from stale lazy-loaded deployment chunks",
+      "occurred_at": "2026-12-26T10:55:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/cbe87d8783f07fd530b717ff1972d9c57e6a1e66",
+      "metadata": {
+        "sha": "cbe87d8783f07fd530b717ff1972d9c57e6a1e66"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:f0fccd28d4ffad882d8d6530531f56583676cbc4",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add Remember me control to password and passkey sign-in",
+      "occurred_at": "2026-12-26T10:55:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/f0fccd28d4ffad882d8d6530531f56583676cbc4",
+      "metadata": {
+        "sha": "f0fccd28d4ffad882d8d6530531f56583676cbc4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:fff63c25b514f3a6d80d8481935f98893aedb962",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Harden auth session restoration and login persistence",
+      "occurred_at": "2026-12-26T10:55:46Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/fff63c25b514f3a6d80d8481935f98893aedb962",
+      "metadata": {
+        "sha": "fff63c25b514f3a6d80d8481935f98893aedb962"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:73d50be3936f6e1e492b9cc66106b5a04901d150",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add selectable secure auth-session persistence",
+      "occurred_at": "2026-12-26T10:55:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/73d50be3936f6e1e492b9cc66106b5a04901d150",
+      "metadata": {
+        "sha": "73d50be3936f6e1e492b9cc66106b5a04901d150"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:e41ba623fe39cd49e2c207fe533ca46025500229",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Clarify health score inputs in README",
+      "occurred_at": "2026-12-26T10:44:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/e41ba623fe39cd49e2c207fe533ca46025500229",
+      "metadata": {
+        "sha": "e41ba623fe39cd49e2c207fe533ca46025500229"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:7291807c050480b2fd464e19535e51aac2a1b255",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add desktop observatory construction test",
+      "occurred_at": "2026-12-26T10:43:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/7291807c050480b2fd464e19535e51aac2a1b255",
+      "metadata": {
+        "sha": "7291807c050480b2fd464e19535e51aac2a1b255"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:04d203ba70337e2f34bb0b8f639a097ef7db1c3c",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Clarify endpoint outages and reduce idle network discovery",
+      "occurred_at": "2026-12-26T10:43:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/04d203ba70337e2f34bb0b8f639a097ef7db1c3c",
+      "metadata": {
+        "sha": "04d203ba70337e2f34bb0b8f639a097ef7db1c3c"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:fa9d1cb199818847b01405f9a8a1928298ce01e8",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Remove unused desktop UI import",
+      "occurred_at": "2026-12-26T10:42:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/fa9d1cb199818847b01405f9a8a1928298ce01e8",
+      "metadata": {
+        "sha": "fa9d1cb199818847b01405f9a8a1928298ce01e8"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:dfde8d1136da557f20198f1d1e604d2b928e87ed",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Clarify independent packet delivery scoring",
+      "occurred_at": "2026-12-26T10:42:06Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/dfde8d1136da557f20198f1d1e604d2b928e87ed",
+      "metadata": {
+        "sha": "dfde8d1136da557f20198f1d1e604d2b928e87ed"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:6d43d12c85bffb6e15da9d2eea09c3167f3e2634",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Avoid duplicate health signals and throttle network discovery",
+      "occurred_at": "2026-12-26T10:42:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/6d43d12c85bffb6e15da9d2eea09c3167f3e2634",
+      "metadata": {
+        "sha": "6d43d12c85bffb6e15da9d2eea09c3167f3e2634"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:3abb3c4e25238afeaa9e86bec8e64863119dbf23",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Clarify independent health score measurements",
+      "occurred_at": "2026-12-26T10:42:00Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/3abb3c4e25238afeaa9e86bec8e64863119dbf23",
+      "metadata": {
+        "sha": "3abb3c4e25238afeaa9e86bec8e64863119dbf23"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:ca1b69687804d5b6f1dc565eaaa671dff60fa6ce",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Test monitoring profile configuration",
+      "occurred_at": "2026-12-26T10:41:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/ca1b69687804d5b6f1dc565eaaa671dff60fa6ce",
+      "metadata": {
+        "sha": "ca1b69687804d5b6f1dc565eaaa671dff60fa6ce"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:18e1ee2474bc08f28b2c1aca118995662bb1f898",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Clean passive discovery tests",
+      "occurred_at": "2026-12-26T10:41:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/18e1ee2474bc08f28b2c1aca118995662bb1f898",
+      "metadata": {
+        "sha": "18e1ee2474bc08f28b2c1aca118995662bb1f898"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:21d1595e582cc85aa206d529705e5a99bcb85c1e",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add NETWATCH implementation blueprint",
+      "occurred_at": "2026-12-26T10:41:15Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/21d1595e582cc85aa206d529705e5a99bcb85c1e",
+      "metadata": {
+        "sha": "21d1595e582cc85aa206d529705e5a99bcb85c1e"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:e57037fe77dbcc313f63435a5626513a522ca145",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add NETWATCH product logic specification",
+      "occurred_at": "2026-12-26T10:41:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/e57037fe77dbcc313f63435a5626513a522ca145",
+      "metadata": {
+        "sha": "e57037fe77dbcc313f63435a5626513a522ca145"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:0e1120e99efb0ef724f3632db04914a1e7036fa2",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Harden Signal Observatory state and settings",
+      "occurred_at": "2026-12-26T10:40:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/0e1120e99efb0ef724f3632db04914a1e7036fa2",
+      "metadata": {
+        "sha": "0e1120e99efb0ef724f3632db04914a1e7036fa2"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:b25b2404a5d9ec5bf3933d5bb671f9215e00bd65",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Document Signal Observatory desktop experience",
+      "occurred_at": "2026-12-26T10:40:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/b25b2404a5d9ec5bf3933d5bb671f9215e00bd65",
+      "metadata": {
+        "sha": "b25b2404a5d9ec5bf3933d5bb671f9215e00bd65"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:a4569baa47d3e439823d05299d713610e53f1cd4",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Launch Signal Observatory desktop",
+      "occurred_at": "2026-12-26T10:40:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/a4569baa47d3e439823d05299d713610e53f1cd4",
+      "metadata": {
+        "sha": "a4569baa47d3e439823d05299d713610e53f1cd4"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:4233305344a1fc9143794e6de35a72f5faff2270",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add system theme and monitoring profiles",
+      "occurred_at": "2026-12-26T10:40:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/4233305344a1fc9143794e6de35a72f5faff2270",
+      "metadata": {
+        "sha": "4233305344a1fc9143794e6de35a72f5faff2270"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:d1c71948f8c7d55d7a039e0659ca3124a01ea4f6",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Build Signal Observatory desktop experience",
+      "occurred_at": "2026-12-26T10:39:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/d1c71948f8c7d55d7a039e0659ca3124a01ea4f6",
+      "metadata": {
+        "sha": "d1c71948f8c7d55d7a039e0659ca3124a01ea4f6"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:c2b11f27c252e2e79c9c418de560245a37a60302",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Test passive neighbour cache parsing",
+      "occurred_at": "2026-12-26T10:38:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/c2b11f27c252e2e79c9c418de560245a37a60302",
+      "metadata": {
+        "sha": "c2b11f27c252e2e79c9c418de560245a37a60302"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:9e234a71595822b05f610ce86556913df946d15a",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add passive cross-platform neighbour discovery",
+      "occurred_at": "2026-12-26T10:38:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/9e234a71595822b05f610ce86556913df946d15a",
+      "metadata": {
+        "sha": "9e234a71595822b05f610ce86556913df946d15a"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:b82100829cd6151d58ea72919d7946f2ae08ee4d",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Test connection health scoring and confidence",
+      "occurred_at": "2026-12-26T10:38:50Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/b82100829cd6151d58ea72919d7946f2ae08ee4d",
+      "metadata": {
+        "sha": "b82100829cd6151d58ea72919d7946f2ae08ee4d"
+      }
+    },
+    {
+      "id": "michaelkage/NETWATCH:commit:4fb7e27da43da75515ef0a6591552a4c453e203a",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Add transparent connection health scoring",
+      "occurred_at": "2026-12-26T10:38:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/4fb7e27da43da75515ef0a6591552a4c453e203a",
+      "metadata": {
+        "sha": "4fb7e27da43da75515ef0a6591552a4c453e203a"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:c77aca9761efa4eb166d0a960167c0e499d16f36",
       "type": "commit",
@@ -6175,532 +6695,12 @@
       "metadata": {
         "sha": "08261fde18ded10b555712c223a9733649f89185"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:443337ac5e2acea772177669cf504fe0e263d639",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(a11y): run accessibility regression in platform suite",
-      "occurred_at": "2026-12-23T13:19:29Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/443337ac5e2acea772177669cf504fe0e263d639",
-      "metadata": {
-        "sha": "443337ac5e2acea772177669cf504fe0e263d639"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:f94cbe8d5775828ba0e725905a7a4d25dc0457fe",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(a11y): add design accessibility regression",
-      "occurred_at": "2026-12-23T13:19:26Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/f94cbe8d5775828ba0e725905a7a4d25dc0457fe",
-      "metadata": {
-        "sha": "f94cbe8d5775828ba0e725905a7a4d25dc0457fe"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:8e7f75befe1d33bb303a827c14d412eacd596ffa",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): associate service quote and dispute guidance",
-      "occurred_at": "2026-12-23T13:19:24Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/8e7f75befe1d33bb303a827c14d412eacd596ffa",
-      "metadata": {
-        "sha": "8e7f75befe1d33bb303a827c14d412eacd596ffa"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:b8ea97c1996f0b60877e6b44aeb8c0453152a01d",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): improve GearRentalPanel.tsx accessibility",
-      "occurred_at": "2026-12-23T13:19:16Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/b8ea97c1996f0b60877e6b44aeb8c0453152a01d",
-      "metadata": {
-        "sha": "b8ea97c1996f0b60877e6b44aeb8c0453152a01d"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:8e31c53698c7eac91125d39f5d09b42e6663df2e",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): improve NotificationBanner.jsx accessibility",
-      "occurred_at": "2026-12-23T13:19:12Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/8e31c53698c7eac91125d39f5d09b42e6663df2e",
-      "metadata": {
-        "sha": "8e31c53698c7eac91125d39f5d09b42e6663df2e"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4c4407e6ee88cb0f87b509ffac3818bf0850e088",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): improve Settings.jsx accessibility",
-      "occurred_at": "2026-12-23T13:19:09Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4c4407e6ee88cb0f87b509ffac3818bf0850e088",
-      "metadata": {
-        "sha": "4c4407e6ee88cb0f87b509ffac3818bf0850e088"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:51ff527491cba9f42ad1b1b297bb67497ad412fc",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): improve MyRentals.jsx accessibility",
-      "occurred_at": "2026-12-23T13:19:02Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/51ff527491cba9f42ad1b1b297bb67497ad412fc",
-      "metadata": {
-        "sha": "51ff527491cba9f42ad1b1b297bb67497ad412fc"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:ecc4496e12c1efcf60fa1b94681f8f642a0da6b3",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): improve ListingDetail.jsx accessibility",
-      "occurred_at": "2026-12-23T13:18:59Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/ecc4496e12c1efcf60fa1b94681f8f642a0da6b3",
-      "metadata": {
-        "sha": "ecc4496e12c1efcf60fa1b94681f8f642a0da6b3"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:553cf19625cd12339f0db51e2c663cb4307c6a9f",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): improve Auth.jsx accessibility",
-      "occurred_at": "2026-12-23T13:18:56Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/553cf19625cd12339f0db51e2c663cb4307c6a9f",
-      "metadata": {
-        "sha": "553cf19625cd12339f0db51e2c663cb4307c6a9f"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:bdd4a2596e714bc53e44ef607b0b771a10f6570a",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(a11y): add skip link and reduced-motion route behavior",
-      "occurred_at": "2026-12-23T13:18:48Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/bdd4a2596e714bc53e44ef607b0b771a10f6570a",
-      "metadata": {
-        "sha": "bdd4a2596e714bc53e44ef607b0b771a10f6570a"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:feb2abc051329928e7b4a256d76afd3a4efcc306",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "style(a11y): load semantic accessibility tokens",
-      "occurred_at": "2026-12-23T13:18:46Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/feb2abc051329928e7b4a256d76afd3a4efcc306",
-      "metadata": {
-        "sha": "feb2abc051329928e7b4a256d76afd3a4efcc306"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4ea8042a5731374dd6d1ca690aafae61baf9cfa0",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "style(a11y): add accessible focus and motion foundations",
-      "occurred_at": "2026-12-23T13:18:43Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4ea8042a5731374dd6d1ca690aafae61baf9cfa0",
-      "metadata": {
-        "sha": "4ea8042a5731374dd6d1ca690aafae61baf9cfa0"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:7e9e9e7b20d4056406f9e10b091ea27c23ed1396",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(workspace): run student workspace regression",
-      "occurred_at": "2026-12-23T13:18:17Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/7e9e9e7b20d4056406f9e10b091ea27c23ed1396",
-      "metadata": {
-        "sha": "7e9e9e7b20d4056406f9e10b091ea27c23ed1396"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:edbf9d353bd2c475a2c745e23d95e397021bc697",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(workspace): add dashboard integrity regression",
-      "occurred_at": "2026-12-23T13:18:12Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/edbf9d353bd2c475a2c745e23d95e397021bc697",
-      "metadata": {
-        "sha": "edbf9d353bd2c475a2c745e23d95e397021bc697"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:87b43554a5e070890151700b24ffd5f61d7993f3",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(workspace): add canonical workspace query keys",
-      "occurred_at": "2026-12-23T13:18:06Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/87b43554a5e070890151700b24ffd5f61d7993f3",
-      "metadata": {
-        "sha": "87b43554a5e070890151700b24ffd5f61d7993f3"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:28b411d0ffd9b1e19b60ea016800869c57f75da4",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(workspace): unify student dashboard and personal activity",
-      "occurred_at": "2026-12-23T13:18:00Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/28b411d0ffd9b1e19b60ea016800869c57f75da4",
-      "metadata": {
-        "sha": "28b411d0ffd9b1e19b60ea016800869c57f75da4"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:78216706b9b8031ebbfb1343705dd86ed51e87db",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(workspace): add owner-scoped student workspace data hook",
-      "occurred_at": "2026-12-23T13:17:54Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/78216706b9b8031ebbfb1343705dd86ed51e87db",
-      "metadata": {
-        "sha": "78216706b9b8031ebbfb1343705dd86ed51e87db"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:943bcfa09af5004e1ce43c9c6236ba7fab6efb10",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(workspace): cover role-aware next actions",
-      "occurred_at": "2026-12-23T13:17:49Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/943bcfa09af5004e1ce43c9c6236ba7fab6efb10",
-      "metadata": {
-        "sha": "943bcfa09af5004e1ce43c9c6236ba7fab6efb10"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:373179b446de9fb5237d5c7d53b00ba50101ac02",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(workspace): add role-aware student action model",
-      "occurred_at": "2026-12-23T13:17:43Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/373179b446de9fb5237d5c7d53b00ba50101ac02",
-      "metadata": {
-        "sha": "373179b446de9fb5237d5c7d53b00ba50101ac02"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:f4e38b846318cef38fbe9320061f0c7a60b13f5a",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(institutions): run verified identity regression",
-      "occurred_at": "2026-12-23T13:17:21Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/f4e38b846318cef38fbe9320061f0c7a60b13f5a",
-      "metadata": {
-        "sha": "f4e38b846318cef38fbe9320061f0c7a60b13f5a"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:341611ddaea71746b250948671745e7b3659aa31",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(institutions): add verified identity regression",
-      "occurred_at": "2026-12-23T13:17:19Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/341611ddaea71746b250948671745e7b3659aa31",
-      "metadata": {
-        "sha": "341611ddaea71746b250948671745e7b3659aa31"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:5b469f82dbc36a91420ba7366aa6419b597ab3da",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(institutions): add directory and membership query keys",
-      "occurred_at": "2026-12-23T13:17:12Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/5b469f82dbc36a91420ba7366aa6419b597ab3da",
-      "metadata": {
-        "sha": "5b469f82dbc36a91420ba7366aa6419b597ab3da"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:95a523ea2e47a09a507e83aa50d95b4926677ae5",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "types(institutions): add institution directory and memberships",
-      "occurred_at": "2026-12-23T13:17:07Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/95a523ea2e47a09a507e83aa50d95b4926677ae5",
-      "metadata": {
-        "sha": "95a523ea2e47a09a507e83aa50d95b4926677ae5"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:c9f8b8ee0a53715b2a2f05930ab8103ed05052cf",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(auth): derive campus identity from confirmed email domain",
-      "occurred_at": "2026-12-23T13:16:56Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/c9f8b8ee0a53715b2a2f05930ab8103ed05052cf",
-      "metadata": {
-        "sha": "c9f8b8ee0a53715b2a2f05930ab8103ed05052cf"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:6a61553fa3fb5149ae727362e7a9721224847d69",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(settings): replace free-text campus with verified memberships",
-      "occurred_at": "2026-12-23T13:16:50Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/6a61553fa3fb5149ae727362e7a9721224847d69",
-      "metadata": {
-        "sha": "6a61553fa3fb5149ae727362e7a9721224847d69"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4028199e7167c11b5029848368967e96e5cedf0a",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(institutions): add verified multi-university identity",
-      "occurred_at": "2026-12-23T13:16:45Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4028199e7167c11b5029848368967e96e5cedf0a",
-      "metadata": {
-        "sha": "4028199e7167c11b5029848368967e96e5cedf0a"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:cade5d459e3b678ee6463e7d9b6ed0e9735cbae6",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(trust): run reputation integrity regression",
-      "occurred_at": "2026-12-23T13:15:15Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/cade5d459e3b678ee6463e7d9b6ed0e9735cbae6",
-      "metadata": {
-        "sha": "cade5d459e3b678ee6463e7d9b6ed0e9735cbae6"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:7c1a4a4edbb97f3ac583e16a9d78ef948dedacc8",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(trust): add reputation integrity regression",
-      "occurred_at": "2026-12-23T13:15:13Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/7c1a4a4edbb97f3ac583e16a9d78ef948dedacc8",
-      "metadata": {
-        "sha": "7c1a4a4edbb97f3ac583e16a9d78ef948dedacc8"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:f42eccb8faafd4c2e0bad4f6a9b3edc00da2a86a",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(disputes): enqueue idempotent juror reputation events",
-      "occurred_at": "2026-12-23T13:15:10Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/f42eccb8faafd4c2e0bad4f6a9b3edc00da2a86a",
-      "metadata": {
-        "sha": "f42eccb8faafd4c2e0bad4f6a9b3edc00da2a86a"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:664eb44bca255e6d1176f93483d91eaa56a6cc4d",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(trust): claim achievements through server RPCs",
-      "occurred_at": "2026-12-23T13:14:55Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/664eb44bca255e6d1176f93483d91eaa56a6cc4d",
-      "metadata": {
-        "sha": "664eb44bca255e6d1176f93483d91eaa56a6cc4d"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:6291fd2e053330e00365cbae502052cbe0a2d98d",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(trust): make PlugScore and achievement updates server-authoritative",
-      "occurred_at": "2026-12-23T13:14:53Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/6291fd2e053330e00365cbae502052cbe0a2d98d",
-      "metadata": {
-        "sha": "6291fd2e053330e00365cbae502052cbe0a2d98d"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:3a628c736ce0b3143eb1ef13ddb4b145a30c91a6",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(offline): cover extended transient sync retries",
-      "occurred_at": "2026-12-23T13:13:18Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/3a628c736ce0b3143eb1ef13ddb4b145a30c91a6",
-      "metadata": {
-        "sha": "3a628c736ce0b3143eb1ef13ddb4b145a30c91a6"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:d55b5176b124a193f7c80534a2d4fb05f3ff3163",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(offline): keep transient handoff sync retries durable",
-      "occurred_at": "2026-12-23T13:13:15Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/d55b5176b124a193f7c80534a2d4fb05f3ff3163",
-      "metadata": {
-        "sha": "d55b5176b124a193f7c80534a2d4fb05f3ff3163"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:be0eccddb712d6acae9e1c575662e0ad524e25a7",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(offline): run offline outbox regression in platform suite",
-      "occurred_at": "2026-12-23T13:12:59Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/be0eccddb712d6acae9e1c575662e0ad524e25a7",
-      "metadata": {
-        "sha": "be0eccddb712d6acae9e1c575662e0ad524e25a7"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:3384612f4cd6a666bccd67e1e303c9d86cf1f38f",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(offline): add outbox synchronization regression",
-      "occurred_at": "2026-12-23T13:12:47Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/3384612f4cd6a666bccd67e1e303c9d86cf1f38f",
-      "metadata": {
-        "sha": "3384612f4cd6a666bccd67e1e303c9d86cf1f38f"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:c3a72070682bf31245e11ee9ea0615dcae49aa88",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(offline): add authenticated outbox sync coordinator",
-      "occurred_at": "2026-12-23T13:12:20Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/c3a72070682bf31245e11ee9ea0615dcae49aa88",
-      "metadata": {
-        "sha": "c3a72070682bf31245e11ee9ea0615dcae49aa88"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:ac36273c419de68018051577e035d7908d50d091",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(offline): add offlineSync.test.ts",
-      "occurred_at": "2026-12-23T13:10:58Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/ac36273c419de68018051577e035d7908d50d091",
-      "metadata": {
-        "sha": "ac36273c419de68018051577e035d7908d50d091"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:66df8ad27e67c82d5a7734d9517fb342e6801aba",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(offline): add offlineSync.ts",
-      "occurred_at": "2026-12-23T13:10:55Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/66df8ad27e67c82d5a7734d9517fb342e6801aba",
-      "metadata": {
-        "sha": "66df8ad27e67c82d5a7734d9517fb342e6801aba"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:c47cc92e863b84b7fa0acf0dedb0a201270e41b3",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(offline): clarify proof synchronization and expiry",
-      "occurred_at": "2026-12-23T13:10:53Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/c47cc92e863b84b7fa0acf0dedb0a201270e41b3",
-      "metadata": {
-        "sha": "c47cc92e863b84b7fa0acf0dedb0a201270e41b3"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:d8dfe0d87652d9a165b5024601f569fbbfae2f45",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(offline): retry saved handoff proofs through sync queue",
-      "occurred_at": "2026-12-23T13:10:51Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/d8dfe0d87652d9a165b5024601f569fbbfae2f45",
-      "metadata": {
-        "sha": "d8dfe0d87652d9a165b5024601f569fbbfae2f45"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T10:33:00.149Z",
+    "latest_snapshot_at": "2026-12-26T11:07:06.149Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
