@@ -9,7 +9,7 @@
  const params=new URLSearchParams(location.search),name=params.get("repo")||"";
  const title=document.getElementById("title"),list=document.getElementById("events"),count=document.getElementById("count");
  const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
- if(!/^[^/]+\\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
+ if(!/^[^/]+\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
  try{
   const indexResponse=await fetch("./data/repositories-index.json",{cache:"no-store"});
   if(!indexResponse.ok)throw new Error("Repository index unavailable");
@@ -46,7 +46,7 @@
   const mixRoot=document.getElementById("repo-type-history"),mixTypes=["commit","pull_request","issue","release"],mixPeriods=(payload.weekly||[]).filter(period=>period.count>0);
   if(!mixPeriods.length)mixRoot.innerHTML='<p class="empty">No weekly event composition available yet.</p>';
   else mixRoot.innerHTML=mixPeriods.map(period=>{const segments=mixTypes.map(type=>({type,count:period.by_type?.[type]||0})).filter(item=>item.count>0),total=segments.reduce((sum,item)=>sum+item.count,0);return '<div class="mix-row"><span>'+esc(period.start.slice(5))+(period.complete?'':' *')+'</span><div class="mix-track" role="img" aria-label="'+esc(segments.map(item=>item.type.replaceAll("_"," ")+": "+item.count).join(", "))+'">'+segments.map(item=>'<span class="mix-segment type-'+item.type+'" style="width:'+(item.count/Math.max(1,total)*100)+'%" title="'+esc(item.type.replaceAll("_"," ")+": "+item.count)+'"></span>').join("")+'</div><b>'+esc(total)+'</b></div>'}).join("")+'<p class="period-note">* Partial period</p>';
-  list.innerHTML=events.map(event=>{const safeUrl=/^https:\\/\\//i.test(event.url||"")?event.url:"#",date=new Date(event.occurred_at),when=Number.isNaN(date.valueOf())?"Date unavailable":date.toLocaleString();return '<li><time>'+esc(when)+'</time><div class="event-title"><a href="'+esc(safeUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled event")+'</a><span class="event-meta">'+esc(String(event.type||"event").replaceAll("_"," "))+" · "+esc(event.actor||"Unknown actor")+'</span></div></li>'}).join("")||'<li class="empty">No recorded events.</li>';
+  list.innerHTML=events.map(event=>{const safeUrl=/^https:\/\//i.test(event.url||"")?event.url:"#",date=new Date(event.occurred_at),when=Number.isNaN(date.valueOf())?"Date unavailable":date.toLocaleString();return '<li><time>'+esc(when)+'</time><div class="event-title"><a href="'+esc(safeUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled event")+'</a><span class="event-meta">'+esc(String(event.type||"event").replaceAll("_"," "))+" · "+esc(event.actor||"Unknown actor")+'</span></div></li>'}).join("")||'<li class="empty">No recorded events.</li>';
  }catch(error){title.textContent="Repository unavailable";list.textContent=error.message}
 })();
 </script>></body></html>
