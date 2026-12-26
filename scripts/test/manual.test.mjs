@@ -55,9 +55,9 @@ test("repository explorer and analytics pages use generated datasets", () => {
   assert.match(repository, /const grouped=new Map\(\)/);
   assert.match(repository, /kind==="pull_request"\|\|kind==="issue"/);
   assert.match(repository, /recorded updates distilled into/);
-  const repositoryScripts = [...repository.matchAll(/<script>([\\s\\S]*?)<\\/script>/gi)];
-  assert.equal(repositoryScripts.length, 1);
-  assertScriptParses(repositoryScripts[0][1], "docs/repository.html");
+  const repositoryScript = repository.split("<script>")[1]?.split("</script>")[0];
+  assert.ok(repositoryScript, "repository page should contain its inline application script");
+  assertScriptParses(repositoryScript, "docs/repository.html");
   assert.match(dashboardGenerator, /data\/repository-profiles\//);
   assert.match(dashboardGenerator, /putFiles\(repositoryFiles/);
   assert.match(dashboardGenerator, /repositoryFiles\.push\([\s\S]*?repositories-index\.json/);
