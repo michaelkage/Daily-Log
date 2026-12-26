@@ -49,6 +49,9 @@ test("repository explorer and analytics pages use generated datasets", () => {
   assert.match(dashboardGenerator, /repositoryFiles\.push\([\s\S]*?repositories-index\.json/);
   assert.match(dashboardGenerator, /eventsForRepository\.map\(\(\{ type, occurred_at, title, actor, url \}\)/);
   assert.match(analytics, /data\/analytics\.json/);
+  assert.match(analytics, /portfolio-readout/);
+  assert.match(analytics, /Top-three concentration/);
+  assert.match(analytics, /comparison coverage is incomplete/);
 });
 
 test("how-it-works manual has one self-contained inline JavaScript program that parses", () => {
