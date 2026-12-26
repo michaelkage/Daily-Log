@@ -139,8 +139,6 @@ export async function putFiles(files, message) {
   if (!Array.isArray(files) || files.length === 0) return null;
   const repository = await api("/repos/" + owner + "/" + repo);
   const branch = repository.default_branch;
-  const ref = await api("/repos/" + owner + "/" + repo + "/git/ref/heads/" + encodeURIComponent(branch));
-  const parent = await api("/repos/" + owner + "/" + repo + "/git/commits/" + ref.object.sha);
   const blobs = [];
   for (let offset = 0; offset < files.length; offset += 8) {
     const batch = files.slice(offset, offset + 8);
@@ -156,19 +154,31 @@ export async function putFiles(files, message) {
     }));
     blobs.push(...created);
   }
-  const tree = await api("/repos/" + owner + "/" + repo + "/git/trees", {
-    method: "POST",
-    body: JSON.stringify({ base_tree: parent.tree.sha, tree: blobs }),
-  });
-  const commit = await api("/repos/" + owner + "/" + repo + "/git/commits", {
-    method: "POST",
-    body: JSON.stringify({ message, tree: tree.sha, parents: [parent.sha] }),
-  });
-  await api("/repos/" + owner + "/" + repo + "/git/refs/heads/" + encodeURIComponent(branch), {
-    method: "PATCH",
-    body: JSON.stringify({ sha: commit.sha, force: false }),
-  });
-  return commit.sha;
+  for (let attempt = 0; attempt < 4; attempt += 1) {
+    const ref = await api("/repos/" + owner + "/" + repo + "/git/ref/heads/" + encodeURIComponent(branch));
+    const parent = await api("/repos/" + owner + "/" + repo + "/git/commits/" + ref.object.sha);
+    const tree = await api("/repos/" + owner + "/" + repo + "/git/trees", {
+      method: "POST",
+      body: JSON.stringify({ base_tree: parent.tree.sha, tree: blobs }),
+    });
+    const commit = await api("/repos/" + owner + "/" + repo + "/git/commits", {
+      method: "POST",
+      body: JSON.stringify({ message, tree: tree.sha, parents: [parent.sha] }),
+    });
+    try {
+      await api("/repos/" + owner + "/" + repo + "/git/refs/heads/" + encodeURIComponent(branch), {
+        method: "PATCH",
+        body: JSON.stringify({ sha: commit.sha, force: false }),
+      });
+      return commit.sha;
+    } catch (error) {
+      const conflict = String(error.message).includes("GitHub API 422") ||
+        String(error.message).includes("GitHub API 409");
+      if (!conflict || attempt === 3) throw error;
+      await delay(150 * (attempt + 1));
+    }
+  }
+  throw new Error("Could not publish generated repository profiles after concurrent updates.");
 }
 export async function deleteFile(path, sha, message) {
   return api("/repos/" + owner + "/" + repo + "/contents/" + encodePath(path), {
