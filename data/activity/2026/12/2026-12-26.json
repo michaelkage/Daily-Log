@@ -1,14 +1,157 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:23:39.887Z",
+  "generated_at": "2026-12-26T10:24:23.751Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-25T23:00:00.000Z",
-    "until": "2026-12-26T10:23:36.818Z",
+    "until": "2026-12-26T10:24:21.140Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 21,
+  "total_events": 32,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:bcc8e9d7060b5b9184e28bab5f8971f651007436",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: minimize per-repository activity payloads",
+      "occurred_at": "2026-12-26T10:24:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bcc8e9d7060b5b9184e28bab5f8971f651007436",
+      "metadata": {
+        "sha": "bcc8e9d7060b5b9184e28bab5f8971f651007436"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d5916347be569679b3d6e633b737dd8c7bbb597a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d5916347be569679b3d6e633b737dd8c7bbb597a",
+      "metadata": {
+        "sha": "d5916347be569679b3d6e633b737dd8c7bbb597a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3f801980ea480a28153262caf21c0db292d229d5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3f801980ea480a28153262caf21c0db292d229d5",
+      "metadata": {
+        "sha": "3f801980ea480a28153262caf21c0db292d229d5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5200d570758fb1d9a6482e87ee0ae5125c0ab647",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5200d570758fb1d9a6482e87ee0ae5125c0ab647",
+      "metadata": {
+        "sha": "5200d570758fb1d9a6482e87ee0ae5125c0ab647"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:007f728834dfc5da4e6d7b14db48dc8377f7d964",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/007f728834dfc5da4e6d7b14db48dc8377f7d964",
+      "metadata": {
+        "sha": "007f728834dfc5da4e6d7b14db48dc8377f7d964"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3cd0f0985abda47370482ea9caeff8d266ef8883",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3cd0f0985abda47370482ea9caeff8d266ef8883",
+      "metadata": {
+        "sha": "3cd0f0985abda47370482ea9caeff8d266ef8883"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c9f5d2ac23bdd2af28636829a1cd67e8d1de6735",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c9f5d2ac23bdd2af28636829a1cd67e8d1de6735",
+      "metadata": {
+        "sha": "c9f5d2ac23bdd2af28636829a1cd67e8d1de6735"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:eddd4f8f5f24a804de133f6df2a8f3d95437a192",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: cover split repository profile datasets",
+      "occurred_at": "2026-12-26T10:24:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/eddd4f8f5f24a804de133f6df2a8f3d95437a192",
+      "metadata": {
+        "sha": "eddd4f8f5f24a804de133f6df2a8f3d95437a192"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:45dd65f68f3557eb4b7933b59856f7818bcff29f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/45dd65f68f3557eb4b7933b59856f7818bcff29f",
+      "metadata": {
+        "sha": "45dd65f68f3557eb4b7933b59856f7818bcff29f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9f186e7ca554828b4be5060ef11b56f38181921a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Respect app-level and operating-system reduced-motion preferences",
+      "occurred_at": "2026-12-26T10:23:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9f186e7ca554828b4be5060ef11b56f38181921a",
+      "metadata": {
+        "sha": "9f186e7ca554828b4be5060ef11b56f38181921a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8b2fee59d33c1181bd2e6ef3dba9abac7694e5df",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Refine menu motion and preserve two-column mobile destination grid",
+      "occurred_at": "2026-12-26T10:23:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8b2fee59d33c1181bd2e6ef3dba9abac7694e5df",
+      "metadata": {
+        "sha": "8b2fee59d33c1181bd2e6ef3dba9abac7694e5df"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:b0f3617d32c00c1be1f0f9d21993aa88438aabef",
       "type": "commit",
