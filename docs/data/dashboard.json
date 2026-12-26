@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:24:32.412Z",
+  "generated_at": "2026-12-26T10:25:08.390Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11349,
-    "commit": 10749,
+    "total": 11355,
+    "commit": 10755,
     "pull_request": 598,
     "issue": 0,
     "release": 2
@@ -26,7 +26,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2030
+      "count": 2034
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -45,12 +45,12 @@
       "count": 482
     },
     {
-      "repository": "michaelkage/ForgeOS",
+      "repository": "michaelkage/Daily-Log",
       "count": 246
     },
     {
-      "repository": "michaelkage/Daily-Log",
-      "count": 244
+      "repository": "michaelkage/ForgeOS",
+      "count": 246
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -98,6 +98,84 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/campus-plug67:commit:48c86adc51630a73df27c0ef99b6ee7813acc336",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add selected theme state styling",
+      "occurred_at": "2026-12-26T10:24:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/48c86adc51630a73df27c0ef99b6ee7813acc336",
+      "metadata": {
+        "sha": "48c86adc51630a73df27c0ef99b6ee7813acc336"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dc44355e2afc97460f57c58a0def7ba36c2fb8d6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Ensure mobile menu item motion follows reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dc44355e2afc97460f57c58a0def7ba36c2fb8d6",
+      "metadata": {
+        "sha": "dc44355e2afc97460f57c58a0def7ba36c2fb8d6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9f514107028cdf2b15ef9f12e43219d1e0e367c1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Expose all supported display themes in settings",
+      "occurred_at": "2026-12-26T10:24:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9f514107028cdf2b15ef9f12e43219d1e0e367c1",
+      "metadata": {
+        "sha": "9f514107028cdf2b15ef9f12e43219d1e0e367c1"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:81354c3c612a287f9f3805eb16950831e707ff25",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: remove obsolete monolithic repository dataset",
+      "occurred_at": "2026-12-26T10:24:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/81354c3c612a287f9f3805eb16950831e707ff25",
+      "metadata": {
+        "sha": "81354c3c612a287f9f3805eb16950831e707ff25"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:083a5cfd05341cde6a2cbbbbfee8f001b625cda5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Extend design regression for app-level reduced-motion support",
+      "occurred_at": "2026-12-26T10:24:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/083a5cfd05341cde6a2cbbbbfee8f001b625cda5",
+      "metadata": {
+        "sha": "083a5cfd05341cde6a2cbbbbfee8f001b625cda5"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:bf2b0029f5ac15a65d5d28105940aa7d4b30dd4e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: enforce compact repository activity payloads",
+      "occurred_at": "2026-12-26T10:24:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bf2b0029f5ac15a65d5d28105940aa7d4b30dd4e",
+      "metadata": {
+        "sha": "bf2b0029f5ac15a65d5d28105940aa7d4b30dd4e"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:bcc8e9d7060b5b9184e28bab5f8971f651007436",
       "type": "commit",
@@ -6617,90 +6695,12 @@
       "metadata": {
         "sha": "74a97bbcf49e5f356d4e42167a92f0e24d0d9b54"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4b142fbfaac7e1de3d3486a286e64a1d2fc98431",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "types(services): add service escrow and dispute schemas",
-      "occurred_at": "2026-12-23T13:05:34Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4b142fbfaac7e1de3d3486a286e64a1d2fc98431",
-      "metadata": {
-        "sha": "4b142fbfaac7e1de3d3486a286e64a1d2fc98431"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:618beddef6c5a823cd42e15421aaeec9d9464314",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(services): integrate wallet escrow booking journey",
-      "occurred_at": "2026-12-23T13:05:13Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/618beddef6c5a823cd42e15421aaeec9d9464314",
-      "metadata": {
-        "sha": "618beddef6c5a823cd42e15421aaeec9d9464314"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:c8a2661ab625b3e7b2f4bfd9d96ae58c44ae8ee3",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(services): add quote funding delivery and dispute controls",
-      "occurred_at": "2026-12-23T13:05:10Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/c8a2661ab625b3e7b2f4bfd9d96ae58c44ae8ee3",
-      "metadata": {
-        "sha": "c8a2661ab625b3e7b2f4bfd9d96ae58c44ae8ee3"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:5aeca08c0fff2ab579f40a514706a9ab0bb621e1",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "types(services): add service escrow and dispute schemas",
-      "occurred_at": "2026-12-23T13:04:58Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/5aeca08c0fff2ab579f40a514706a9ab0bb621e1",
-      "metadata": {
-        "sha": "5aeca08c0fff2ab579f40a514706a9ab0bb621e1"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:a66db07f1584ef77d0905385b8583e7fe6a56e99",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(services): integrate wallet escrow booking journey",
-      "occurred_at": "2026-12-23T13:04:55Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/a66db07f1584ef77d0905385b8583e7fe6a56e99",
-      "metadata": {
-        "sha": "a66db07f1584ef77d0905385b8583e7fe6a56e99"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:68d754bbad3f739c95559e7dad4aec13d5d6387d",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(services): add quote funding delivery and dispute controls",
-      "occurred_at": "2026-12-23T13:04:52Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/68d754bbad3f739c95559e7dad4aec13d5d6387d",
-      "metadata": {
-        "sha": "68d754bbad3f739c95559e7dad4aec13d5d6387d"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T10:24:23.751Z",
+    "latest_snapshot_at": "2026-12-26T10:24:59.981Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
