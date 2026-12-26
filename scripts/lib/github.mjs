@@ -117,11 +117,21 @@ export async function getFile(path) {
   }
 }
 export async function putFile(path, content, message, sha) {
-  const body = { message, content: Buffer.from(content, "utf8").toString("base64") };
-  if (sha) body.sha = sha;
-  return api("/repos/" + owner + "/" + repo + "/contents/" + encodePath(path), {
-    method: "PUT", body: JSON.stringify(body),
-  });
+  let currentSha = sha;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    const body = { message, content: Buffer.from(content, "utf8").toString("base64") };
+    if (currentSha) body.sha = currentSha;
+    try {
+      return await api("/repos/" + owner + "/" + repo + "/contents/" + encodePath(path), {
+        method: "PUT", body: JSON.stringify(body),
+      });
+    } catch (error) {
+      if (!String(error.message).includes("GitHub API 409") || attempt === 2) throw error;
+      const latest = await getFile(path);
+      currentSha = latest?.sha;
+    }
+  }
+  throw new Error("Could not publish " + path + " after resolving concurrent updates.");
 }
 
 // Publish a related set of generated files as one atomic Git commit.
