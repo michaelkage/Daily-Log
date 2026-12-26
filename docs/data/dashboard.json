@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T11:07:15.181Z",
+  "generated_at": "2026-12-26T11:08:01.052Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11409,
-    "commit": 10809,
+    "total": 11410,
+    "commit": 10810,
     "pull_request": 598,
     "issue": 0,
     "release": 2
@@ -62,7 +62,7 @@
     },
     {
       "repository": "michaelkage/NETWATCH",
-      "count": 81
+      "count": 82
     },
     {
       "repository": "michaelkage/DadPay",
@@ -98,6 +98,19 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/NETWATCH:commit:d2ea6f30e87cffeb297bfcde660d46186ba63ed8",
+      "type": "commit",
+      "repository": "michaelkage/NETWATCH",
+      "owner": "michaelkage",
+      "title": "Fix Signal Observatory sidebar widget insertion",
+      "occurred_at": "2026-12-26T11:07:42Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/NETWATCH/commit/d2ea6f30e87cffeb297bfcde660d46186ba63ed8",
+      "metadata": {
+        "sha": "d2ea6f30e87cffeb297bfcde660d46186ba63ed8"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:6620f82d4d8e385d45b3237b2fd4a864b38b4322",
       "type": "commit",
@@ -6682,25 +6695,12 @@
       "metadata": {
         "sha": "0aef3e4cc70e28a534fa7cbb4981813e3495ae2a"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:08261fde18ded10b555712c223a9733649f89185",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): add location evidence with server-side verification",
-      "occurred_at": "2026-12-23T13:20:45Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/08261fde18ded10b555712c223a9733649f89185",
-      "metadata": {
-        "sha": "08261fde18ded10b555712c223a9733649f89185"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T11:07:06.149Z",
+    "latest_snapshot_at": "2026-12-26T11:07:51.691Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
