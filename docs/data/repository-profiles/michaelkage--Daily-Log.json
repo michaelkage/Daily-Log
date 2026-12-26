@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:23:48.083Z",
+  "generated_at": "2026-12-26T10:24:32.412Z",
   "window": {
     "days": 90,
     "from": "2026-09-28",
@@ -10,7 +10,7 @@
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T10:23:39.887Z",
+    "latest_snapshot_at": "2026-12-26T10:24:23.751Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
@@ -22,8 +22,34 @@
   },
   "repository": {
     "repository": "michaelkage/Daily-Log",
-    "total_events": 242,
+    "total_events": 244,
     "events": [
+      {
+        "id": "michaelkage/Daily-Log:commit:bcc8e9d7060b5b9184e28bab5f8971f651007436",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "perf: minimize per-repository activity payloads",
+        "occurred_at": "2026-12-26T10:24:18Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/bcc8e9d7060b5b9184e28bab5f8971f651007436",
+        "metadata": {
+          "sha": "bcc8e9d7060b5b9184e28bab5f8971f651007436"
+        }
+      },
+      {
+        "id": "michaelkage/Daily-Log:commit:eddd4f8f5f24a804de133f6df2a8f3d95437a192",
+        "type": "commit",
+        "repository": "michaelkage/Daily-Log",
+        "owner": "michaelkage",
+        "title": "test: cover split repository profile datasets",
+        "occurred_at": "2026-12-26T10:24:03Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Daily-Log/commit/eddd4f8f5f24a804de133f6df2a8f3d95437a192",
+        "metadata": {
+          "sha": "eddd4f8f5f24a804de133f6df2a8f3d95437a192"
+        }
+      },
       {
         "id": "michaelkage/Daily-Log:commit:b0f3617d32c00c1be1f0f9d21993aa88438aabef",
         "type": "commit",
@@ -3194,8 +3220,8 @@
     "repository": "michaelkage/Daily-Log",
     "status": "new_activity",
     "previous_window_events": 0,
-    "current_window_events": 226,
-    "change": 226,
+    "current_window_events": 228,
+    "change": 228,
     "change_percent": null,
     "active_weeks_recent": 2
   },
@@ -3347,9 +3373,9 @@
     {
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "count": 186,
+      "count": 188,
       "by_type": {
-        "commit": 177,
+        "commit": 179,
         "pull_request": 9,
         "issue": 0,
         "release": 0
@@ -3397,9 +3423,9 @@
     {
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "count": 226,
+      "count": 228,
       "by_type": {
-        "commit": 213,
+        "commit": 215,
         "pull_request": 13,
         "issue": 0,
         "release": 0

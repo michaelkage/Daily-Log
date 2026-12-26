@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:23:48.083Z",
+  "generated_at": "2026-12-26T10:24:32.412Z",
   "window": {
     "days": 90,
     "from": "2026-09-28",
@@ -10,7 +10,7 @@
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T10:23:39.887Z",
+    "latest_snapshot_at": "2026-12-26T10:24:23.751Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
@@ -22,8 +22,125 @@
   },
   "repository": {
     "repository": "michaelkage/campus-plug67",
-    "total_events": 2021,
+    "total_events": 2030,
     "events": [
+      {
+        "id": "michaelkage/campus-plug67:commit:d5916347be569679b3d6e633b737dd8c7bbb597a",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Use unified app and system reduced-motion preference",
+        "occurred_at": "2026-12-26T10:24:18Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/d5916347be569679b3d6e633b737dd8c7bbb597a",
+        "metadata": {
+          "sha": "d5916347be569679b3d6e633b737dd8c7bbb597a"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:3f801980ea480a28153262caf21c0db292d229d5",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Use unified app and system reduced-motion preference",
+        "occurred_at": "2026-12-26T10:24:16Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/3f801980ea480a28153262caf21c0db292d229d5",
+        "metadata": {
+          "sha": "3f801980ea480a28153262caf21c0db292d229d5"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:5200d570758fb1d9a6482e87ee0ae5125c0ab647",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Use unified app and system reduced-motion preference",
+        "occurred_at": "2026-12-26T10:24:12Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/5200d570758fb1d9a6482e87ee0ae5125c0ab647",
+        "metadata": {
+          "sha": "5200d570758fb1d9a6482e87ee0ae5125c0ab647"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:007f728834dfc5da4e6d7b14db48dc8377f7d964",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Use unified app and system reduced-motion preference",
+        "occurred_at": "2026-12-26T10:24:09Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/007f728834dfc5da4e6d7b14db48dc8377f7d964",
+        "metadata": {
+          "sha": "007f728834dfc5da4e6d7b14db48dc8377f7d964"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:3cd0f0985abda47370482ea9caeff8d266ef8883",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Use unified app and system reduced-motion preference",
+        "occurred_at": "2026-12-26T10:24:07Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/3cd0f0985abda47370482ea9caeff8d266ef8883",
+        "metadata": {
+          "sha": "3cd0f0985abda47370482ea9caeff8d266ef8883"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:c9f5d2ac23bdd2af28636829a1cd67e8d1de6735",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Use unified app and system reduced-motion preference",
+        "occurred_at": "2026-12-26T10:24:04Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/c9f5d2ac23bdd2af28636829a1cd67e8d1de6735",
+        "metadata": {
+          "sha": "c9f5d2ac23bdd2af28636829a1cd67e8d1de6735"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:45dd65f68f3557eb4b7933b59856f7818bcff29f",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Use unified app and system reduced-motion preference",
+        "occurred_at": "2026-12-26T10:24:02Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/45dd65f68f3557eb4b7933b59856f7818bcff29f",
+        "metadata": {
+          "sha": "45dd65f68f3557eb4b7933b59856f7818bcff29f"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:9f186e7ca554828b4be5060ef11b56f38181921a",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Respect app-level and operating-system reduced-motion preferences",
+        "occurred_at": "2026-12-26T10:23:54Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/9f186e7ca554828b4be5060ef11b56f38181921a",
+        "metadata": {
+          "sha": "9f186e7ca554828b4be5060ef11b56f38181921a"
+        }
+      },
+      {
+        "id": "michaelkage/campus-plug67:commit:8b2fee59d33c1181bd2e6ef3dba9abac7694e5df",
+        "type": "commit",
+        "repository": "michaelkage/campus-plug67",
+        "owner": "michaelkage",
+        "title": "Refine menu motion and preserve two-column mobile destination grid",
+        "occurred_at": "2026-12-26T10:23:38Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/campus-plug67/commit/8b2fee59d33c1181bd2e6ef3dba9abac7694e5df",
+        "metadata": {
+          "sha": "8b2fee59d33c1181bd2e6ef3dba9abac7694e5df"
+        }
+      },
       {
         "id": "michaelkage/campus-plug67:commit:f9cf15980f4873d0f03d3e2ad672af0f28116b63",
         "type": "commit",
@@ -26534,9 +26651,9 @@
     "repository": "michaelkage/campus-plug67",
     "status": "growing",
     "previous_window_events": 185,
-    "current_window_events": 346,
-    "change": 161,
-    "change_percent": 87,
+    "current_window_events": 355,
+    "change": 170,
+    "change_percent": 92,
     "active_weeks_recent": 5
   },
   "weekly": [
@@ -26687,9 +26804,9 @@
     {
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "count": 331,
+      "count": 340,
       "by_type": {
-        "commit": 278,
+        "commit": 287,
         "pull_request": 53,
         "issue": 0,
         "release": 0
@@ -26737,9 +26854,9 @@
     {
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "count": 531,
+      "count": 540,
       "by_type": {
-        "commit": 461,
+        "commit": 470,
         "pull_request": 70,
         "issue": 0,
         "release": 0
