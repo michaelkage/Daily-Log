@@ -1,0 +1,679 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T10:23:48.083Z",
+  "window": {
+    "days": 90,
+    "from": "2026-09-28",
+    "to": "2026-12-26",
+    "timezone": "Africa/Lagos"
+  },
+  "data_quality": {
+    "status": "healthy",
+    "freshness": "fresh",
+    "latest_snapshot_at": "2026-12-26T10:23:39.887Z",
+    "snapshot_age_hours": 0,
+    "freshness_threshold_hours": 36,
+    "expected_days": 90,
+    "available_days": 90,
+    "coverage_percent": 100,
+    "missing_dates": [],
+    "partial_dates": [],
+    "failed_repository_scans": 0
+  },
+  "repository": {
+    "repository": "michaelkage/DadPay",
+    "total_events": 33,
+    "events": [
+      {
+        "id": "michaelkage/DadPay:pull_request:40480614177",
+        "type": "pull_request",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Finish guided setup and safe saved-person management",
+        "occurred_at": "2026-12-23T20:10:17Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/DadPay/pull/4",
+        "metadata": {
+          "number": 4,
+          "action": "Merged"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:c11f1266f20bc11917102b93c3f229c7bc3f1c5f",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Finish guided setup and safe saved-person management",
+        "occurred_at": "2026-12-23T20:10:16Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/c11f1266f20bc11917102b93c3f229c7bc3f1c5f",
+        "metadata": {
+          "sha": "c11f1266f20bc11917102b93c3f229c7bc3f1c5f"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:4bda82f7ff53cfba17b540b39dcfef5931e2e7f3",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Improve DadPay UX and landing page",
+        "occurred_at": "2026-12-23T20:02:12Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/4bda82f7ff53cfba17b540b39dcfef5931e2e7f3",
+        "metadata": {
+          "sha": "4bda82f7ff53cfba17b540b39dcfef5931e2e7f3"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:pull_request:40479695406",
+        "type": "pull_request",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Improve DadPay UX, accessibility hierarchy and landing page",
+        "occurred_at": "2026-12-23T20:02:12Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/DadPay/pull/3",
+        "metadata": {
+          "number": 3,
+          "action": "Merged"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:pull_request:40477903634",
+        "type": "pull_request",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Redesign DadPay landing page with a real icon system",
+        "occurred_at": "2026-12-23T19:46:05Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/DadPay/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Merged"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:e8f1c62a5431164691ebdfee5a162ec36468a2a1",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Redesign DadPay landing page with Lucide icons",
+        "occurred_at": "2026-12-23T19:46:04Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/e8f1c62a5431164691ebdfee5a162ec36468a2a1",
+        "metadata": {
+          "sha": "e8f1c62a5431164691ebdfee5a162ec36468a2a1"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:0f9e6edf10d6814b6db5b13fbc1ce27e60ddcd75",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Fix Pages deployment after Actions enablement",
+        "occurred_at": "2026-12-23T19:42:42Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/0f9e6edf10d6814b6db5b13fbc1ce27e60ddcd75",
+        "metadata": {
+          "sha": "0f9e6edf10d6814b6db5b13fbc1ce27e60ddcd75"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:30ff6b1ae675f65fced1e77da891c0442c66c836",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ci: enable GitHub Pages during deployment setup",
+        "occurred_at": "2026-12-23T19:18:54Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/30ff6b1ae675f65fced1e77da891c0442c66c836",
+        "metadata": {
+          "sha": "30ff6b1ae675f65fced1e77da891c0442c66c836"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:pull_request:40474832314",
+        "type": "pull_request",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "DadPay: transparent docs, landing page and Android diagnostics improvements",
+        "occurred_at": "2026-12-23T19:18:27Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/DadPay/pull/1",
+        "metadata": {
+          "number": 1,
+          "action": "Merged"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:53587a08c611fb157fb8f3ffe52249564fc9ecea",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: add DadPay landing page and transparent engineering docs",
+        "occurred_at": "2026-12-23T19:18:26Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/53587a08c611fb157fb8f3ffe52249564fc9ecea",
+        "metadata": {
+          "sha": "53587a08c611fb157fb8f3ffe52249564fc9ecea"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:66a5d5b0e4ebab43042ebd6875bdee977ddf59ba",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: capture no-response outcome in 737 diagnostics",
+        "occurred_at": "2026-12-23T19:07:09Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/66a5d5b0e4ebab43042ebd6875bdee977ddf59ba",
+        "metadata": {
+          "sha": "66a5d5b0e4ebab43042ebd6875bdee977ddf59ba"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:c47cb7a8c2aba765ab83c0840187729d936ecce9",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "docs: clarify diagnostics and selected SIM signal",
+        "occurred_at": "2026-12-23T19:04:23Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/c47cb7a8c2aba765ab83c0840187729d936ecce9",
+        "metadata": {
+          "sha": "c47cb7a8c2aba765ab83c0840187729d936ecce9"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:2f8112c99f3219a8467631f6993b55d57138438e",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "fix: report carrier SIM routing fallback accurately",
+        "occurred_at": "2026-12-23T19:03:53Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/2f8112c99f3219a8467631f6993b55d57138438e",
+        "metadata": {
+          "sha": "2f8112c99f3219a8467631f6993b55d57138438e"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:9d66a18595646dc452b7662721d64285b3cabc8b",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: add connectivity, signal and carrier diagnostics",
+        "occurred_at": "2026-12-23T19:03:35Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/9d66a18595646dc452b7662721d64285b3cabc8b",
+        "metadata": {
+          "sha": "9d66a18595646dc452b7662721d64285b3cabc8b"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:42d71bf36c7ff475b64d8bf400bc6bb676b1952e",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: add service status to DadPay home screen",
+        "occurred_at": "2026-12-23T19:01:18Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/42d71bf36c7ff475b64d8bf400bc6bb676b1952e",
+        "metadata": {
+          "sha": "42d71bf36c7ff475b64d8bf400bc6bb676b1952e"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:1d24e0cb290e1a0824ad5051f6c7606b7b4a8bb0",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: grant network state access for service status",
+        "occurred_at": "2026-12-23T19:01:12Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/1d24e0cb290e1a0824ad5051f6c7606b7b4a8bb0",
+        "metadata": {
+          "sha": "1d24e0cb290e1a0824ad5051f6c7606b7b4a8bb0"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:d28d96c9395fb37c4a6b85c2e33bb8bc3465cfe1",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: add live network status component",
+        "occurred_at": "2026-12-23T19:01:06Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/d28d96c9395fb37c4a6b85c2e33bb8bc3465cfe1",
+        "metadata": {
+          "sha": "d28d96c9395fb37c4a6b85c2e33bb8bc3465cfe1"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:201b1e052141fecd83f92effc2ff239493e959fd",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ci: fix base64 normalization without sed",
+        "occurred_at": "2026-12-23T18:15:35Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/201b1e052141fecd83f92effc2ff239493e959fd",
+        "metadata": {
+          "sha": "201b1e052141fecd83f92effc2ff239493e959fd"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:eb821b577b369c4f7a8ac7de8fa0c4cf2e00b8bb",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ci: tolerate mobile-copied keystore encoding",
+        "occurred_at": "2026-12-23T18:12:58Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/eb821b577b369c4f7a8ac7de8fa0c4cf2e00b8bb",
+        "metadata": {
+          "sha": "eb821b577b369c4f7a8ac7de8fa0c4cf2e00b8bb"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:3004da8cfdf08376f8c145ebfcda4a6d4493dcb8",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ci: validate and normalize release keystore input",
+        "occurred_at": "2026-12-23T18:09:14Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/3004da8cfdf08376f8c145ebfcda4a6d4493dcb8",
+        "metadata": {
+          "sha": "3004da8cfdf08376f8c145ebfcda4a6d4493dcb8"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:fa4b984454d0695afd58a0c0993b2bbc6fadcfd1",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ci: add guarded temporary signing key generator workflow",
+        "occurred_at": "2026-12-23T17:30:50Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/fa4b984454d0695afd58a0c0993b2bbc6fadcfd1",
+        "metadata": {
+          "sha": "fa4b984454d0695afd58a0c0993b2bbc6fadcfd1"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:b3d6fa05e223240c14ccc9b9957f3692fa638eb3",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "a11y: make transaction confirmation readable and screen-reader friendly",
+        "occurred_at": "2026-12-23T17:25:39Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/b3d6fa05e223240c14ccc9b9957f3692fa638eb3",
+        "metadata": {
+          "sha": "b3d6fa05e223240c14ccc9b9957f3692fa638eb3"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:c17676fe7cb208c4cc8170cf491ec38dfd248cee",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: harden accessibility and transaction review; prepare signed releases",
+        "occurred_at": "2026-12-23T17:25:02Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/c17676fe7cb208c4cc8170cf491ec38dfd248cee",
+        "metadata": {
+          "sha": "c17676fe7cb208c4cc8170cf491ec38dfd248cee"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:e72e1c69a4c34492bb12fc749e3b66b672cfdc81",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ui: format Nigerian account numbers for readability",
+        "occurred_at": "2026-12-23T17:21:04Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/e72e1c69a4c34492bb12fc749e3b66b672cfdc81",
+        "metadata": {
+          "sha": "e72e1c69a4c34492bb12fc749e3b66b672cfdc81"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:23c966a56b1c8b52c0859f3befcbb26403afeb56",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ui: respect Android system bar insets",
+        "occurred_at": "2026-12-23T17:20:06Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/23c966a56b1c8b52c0859f3befcbb26403afeb56",
+        "metadata": {
+          "sha": "23c966a56b1c8b52c0859f3befcbb26403afeb56"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:f2d79fbcbb7ecc3e20b1c13d36b2fce2863a4b99",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ci: use preinstalled Android SDK on hosted runners",
+        "occurred_at": "2026-12-23T17:19:12Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/f2d79fbcbb7ecc3e20b1c13d36b2fce2863a4b99",
+        "metadata": {
+          "sha": "f2d79fbcbb7ecc3e20b1c13d36b2fce2863a4b99"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:bcce63d0aab7c30593081f3604c3d0a77d187809",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ci: install Android SDK and retain build diagnostics",
+        "occurred_at": "2026-12-23T17:18:18Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/bcce63d0aab7c30593081f3604c3d0a77d187809",
+        "metadata": {
+          "sha": "bcce63d0aab7c30593081f3604c3d0a77d187809"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:c7a17ce62d553cd29dd99e122fd964e4cfcd2c7c",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ui: keep amount entry usable with the numeric keyboard",
+        "occurred_at": "2026-12-23T17:17:47Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/c7a17ce62d553cd29dd99e122fd964e4cfcd2c7c",
+        "metadata": {
+          "sha": "c7a17ce62d553cd29dd99e122fd964e4cfcd2c7c"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:10960af4586ef1ec8895beb63fd721f78c775567",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "ui: enforce larger setup and recipient touch targets",
+        "occurred_at": "2026-12-23T17:17:32Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/10960af4586ef1ec8895beb63fd721f78c775567",
+        "metadata": {
+          "sha": "10960af4586ef1ec8895beb63fd721f78c775567"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:a3c108e212e1cca8c8407c5f56f4aedfe0a464a8",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "fix: remove invalid Compose weight import",
+        "occurred_at": "2026-12-23T17:16:52Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/a3c108e212e1cca8c8407c5f56f4aedfe0a464a8",
+        "metadata": {
+          "sha": "a3c108e212e1cca8c8407c5f56f4aedfe0a464a8"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:b27fc2820d87ed18be832c2e41e46d80a610e05d",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "fix: make legacy SIM routing fail safe",
+        "occurred_at": "2026-12-23T17:16:28Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/b27fc2820d87ed18be832c2e41e46d80a610e05d",
+        "metadata": {
+          "sha": "b27fc2820d87ed18be832c2e41e46d80a610e05d"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:2e30d440816b8ffaec481ff4b9ffb3a8c2aada1f",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "feat: build DadPay native Android USSD dialer",
+        "occurred_at": "2026-12-23T17:16:00Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/2e30d440816b8ffaec481ff4b9ffb3a8c2aada1f",
+        "metadata": {
+          "sha": "2e30d440816b8ffaec481ff4b9ffb3a8c2aada1f"
+        }
+      },
+      {
+        "id": "michaelkage/DadPay:commit:b17a8a712dfe71ccae8290989a5b0431337fc05e",
+        "type": "commit",
+        "repository": "michaelkage/DadPay",
+        "owner": "michaelkage",
+        "title": "Initial commit",
+        "occurred_at": "2026-12-23T16:56:50Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/DadPay/commit/b17a8a712dfe71ccae8290989a5b0431337fc05e",
+        "metadata": {
+          "sha": "b17a8a712dfe71ccae8290989a5b0431337fc05e"
+        }
+      }
+    ]
+  },
+  "trend": {
+    "repository": "michaelkage/DadPay",
+    "status": "new_activity",
+    "previous_window_events": 0,
+    "current_window_events": 33,
+    "change": 33,
+    "change_percent": null,
+    "active_weeks_recent": 1
+  },
+  "weekly": [
+    {
+      "start": "2026-09-28",
+      "end": "2026-10-04",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-05",
+      "end": "2026-10-11",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-18",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "count": 33,
+      "by_type": {
+        "commit": 29,
+        "pull_request": 4,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ],
+  "monthly": [
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    },
+    {
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "count": 33,
+      "by_type": {
+        "commit": 29,
+        "pull_request": 4,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ]
+}

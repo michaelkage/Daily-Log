@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T10:23:48.083Z",
+  "window": {
+    "days": 90,
+    "from": "2026-09-28",
+    "to": "2026-12-26",
+    "timezone": "Africa/Lagos"
+  },
+  "data_quality": {
+    "status": "healthy",
+    "freshness": "fresh",
+    "latest_snapshot_at": "2026-12-26T10:23:39.887Z",
+    "snapshot_age_hours": 0,
+    "freshness_threshold_hours": 36,
+    "expected_days": 90,
+    "available_days": 90,
+    "coverage_percent": 100,
+    "missing_dates": [],
+    "partial_dates": [],
+    "failed_repository_scans": 0
+  },
+  "repository": {
+    "repository": "michaelkage/autonomous-media-network",
+    "total_events": 19,
+    "events": [
+      {
+        "id": "michaelkage/autonomous-media-network:commit:a04681c872ebc1fb3a86983b8812101316413543",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Remove accidentally added publisher from main",
+        "occurred_at": "2026-11-12T17:39:35Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/a04681c872ebc1fb3a86983b8812101316413543",
+        "metadata": {
+          "sha": "a04681c872ebc1fb3a86983b8812101316413543"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:d78b0edb00176268fce5b28de6f67177fb2abe89",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Validate Telegram publisher timeout",
+        "occurred_at": "2026-11-12T17:39:16Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/d78b0edb00176268fce5b28de6f67177fb2abe89",
+        "metadata": {
+          "sha": "d78b0edb00176268fce5b28de6f67177fb2abe89"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:3dd25524e1887549fddb0aaaa86fb45d88288790",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "docs: remove remote font dependency from manual",
+        "occurred_at": "2026-11-12T15:38:53Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/3dd25524e1887549fddb0aaaa86fb45d88288790",
+        "metadata": {
+          "sha": "3dd25524e1887549fddb0aaaa86fb45d88288790"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:fbccb46ff7f636e2ea1c57f4aec4a5f886b54706",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "ci: deploy interactive field manual to GitHub Pages",
+        "occurred_at": "2026-11-12T15:38:19Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/fbccb46ff7f636e2ea1c57f4aec4a5f886b54706",
+        "metadata": {
+          "sha": "fbccb46ff7f636e2ea1c57f4aec4a5f886b54706"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:79d2c2b7df43bd2cabbf3ce8677333cfe5425891",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "docs: add interactive Autonomous Media Network field manual",
+        "occurred_at": "2026-11-12T15:38:14Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/79d2c2b7df43bd2cabbf3ce8677333cfe5425891",
+        "metadata": {
+          "sha": "79d2c2b7df43bd2cabbf3ce8677333cfe5425891"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:pull_request:35661620813",
+        "type": "pull_request",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "feat: expand AMN into a routed multi-platform media hub",
+        "occurred_at": "2026-11-10T08:52:39Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Reopened"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:pull_request:35661617663",
+        "type": "pull_request",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "feat: expand AMN into a routed multi-platform media hub",
+        "occurred_at": "2026-11-10T08:52:36Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Closed"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:pull_request:35661572105",
+        "type": "pull_request",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "feat: expand AMN into a routed multi-platform media hub",
+        "occurred_at": "2026-11-10T08:52:03Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Reopened"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:pull_request:35661566259",
+        "type": "pull_request",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "feat: expand AMN into a routed multi-platform media hub",
+        "occurred_at": "2026-11-10T08:51:58Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Closed"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:pull_request:35661428795",
+        "type": "pull_request",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "feat: expand AMN into a routed multi-platform media hub",
+        "occurred_at": "2026-11-10T08:50:17Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Reopened"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:pull_request:35661425370",
+        "type": "pull_request",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "feat: expand AMN into a routed multi-platform media hub",
+        "occurred_at": "2026-11-10T08:50:14Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Closed"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:pull_request:35661330095",
+        "type": "pull_request",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "feat: expand AMN into a routed multi-platform media hub",
+        "occurred_at": "2026-11-10T08:49:03Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Ready For Review"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:a407a75631f0dc91c0f94bb467cf0089000b1f5e",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "docs: clarify AMN_WATERMARK_TEXT requirement in README table",
+        "occurred_at": "2026-10-05T14:05:12Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/a407a75631f0dc91c0f94bb467cf0089000b1f5e",
+        "metadata": {
+          "sha": "a407a75631f0dc91c0f94bb467cf0089000b1f5e"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:e0c8103b3f803cb1534ff3db40af5afc211ea979",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Make commit step robust: handle stale directories and empty gitignored dirs",
+        "occurred_at": "2026-10-05T14:02:07Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/e0c8103b3f803cb1534ff3db40af5afc211ea979",
+        "metadata": {
+          "sha": "e0c8103b3f803cb1534ff3db40af5afc211ea979"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:6f9ee1da377e6442df7e556b355854d04056d305",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Fix CI failure: only git-add directories that exist",
+        "occurred_at": "2026-10-05T13:15:32Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/6f9ee1da377e6442df7e556b355854d04056d305",
+        "metadata": {
+          "sha": "6f9ee1da377e6442df7e556b355854d04056d305"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:d08a18b005cbf82938ba7de281b829e3ba3eab61",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Remove unusable Pexels fetcher, wire publish to CI, document secrets",
+        "occurred_at": "2026-10-05T12:24:19Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/d08a18b005cbf82938ba7de281b829e3ba3eab61",
+        "metadata": {
+          "sha": "d08a18b005cbf82938ba7de281b829e3ba3eab61"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:5403c1fb7eb6d0dcfb59014e81e99edbe38f50b2",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Make the engagement gate real and add fetchers, dedup, publishing",
+        "occurred_at": "2026-10-05T11:50:42Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/5403c1fb7eb6d0dcfb59014e81e99edbe38f50b2",
+        "metadata": {
+          "sha": "5403c1fb7eb6d0dcfb59014e81e99edbe38f50b2"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:7bb26a837ca446fc2e499c981ca8241bac865221",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Build autonomous media network pipeline and vetting engine",
+        "occurred_at": "2026-10-03T07:49:07Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/7bb26a837ca446fc2e499c981ca8241bac865221",
+        "metadata": {
+          "sha": "7bb26a837ca446fc2e499c981ca8241bac865221"
+        }
+      },
+      {
+        "id": "michaelkage/autonomous-media-network:commit:eb7e80b569e9bb8feb47c01de6d9275bec37c5b8",
+        "type": "commit",
+        "repository": "michaelkage/autonomous-media-network",
+        "owner": "michaelkage",
+        "title": "Initial commit",
+        "occurred_at": "2026-10-02T19:35:03Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/autonomous-media-network/commit/eb7e80b569e9bb8feb47c01de6d9275bec37c5b8",
+        "metadata": {
+          "sha": "eb7e80b569e9bb8feb47c01de6d9275bec37c5b8"
+        }
+      }
+    ]
+  },
+  "trend": null,
+  "weekly": [
+    {
+      "start": "2026-09-28",
+      "end": "2026-10-04",
+      "count": 2,
+      "by_type": {
+        "commit": 2,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-05",
+      "end": "2026-10-11",
+      "count": 5,
+      "by_type": {
+        "commit": 5,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-18",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "count": 12,
+      "by_type": {
+        "commit": 5,
+        "pull_request": 7,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ],
+  "monthly": [
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    },
+    {
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "count": 7,
+      "by_type": {
+        "commit": 7,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "count": 12,
+      "by_type": {
+        "commit": 5,
+        "pull_request": 7,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ]
+}

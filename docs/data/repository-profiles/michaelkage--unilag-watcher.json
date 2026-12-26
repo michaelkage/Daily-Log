@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T10:23:48.083Z",
+  "window": {
+    "days": 90,
+    "from": "2026-09-28",
+    "to": "2026-12-26",
+    "timezone": "Africa/Lagos"
+  },
+  "data_quality": {
+    "status": "healthy",
+    "freshness": "fresh",
+    "latest_snapshot_at": "2026-12-26T10:23:39.887Z",
+    "snapshot_age_hours": 0,
+    "freshness_threshold_hours": 36,
+    "expected_days": 90,
+    "available_days": 90,
+    "coverage_percent": 100,
+    "missing_dates": [],
+    "partial_dates": [],
+    "failed_repository_scans": 0
+  },
+  "repository": {
+    "repository": "michaelkage/unilag-watcher",
+    "total_events": 8,
+    "events": [
+      {
+        "id": "michaelkage/unilag-watcher:commit:288100bfad4ceb970cfe187bc52ce5511eb9099d",
+        "type": "commit",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "ci: deploy field manual to GitHub Pages",
+        "occurred_at": "2026-11-12T15:41:57Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/unilag-watcher/commit/288100bfad4ceb970cfe187bc52ce5511eb9099d",
+        "metadata": {
+          "sha": "288100bfad4ceb970cfe187bc52ce5511eb9099d"
+        }
+      },
+      {
+        "id": "michaelkage/unilag-watcher:commit:c12e084fd519f468e7cf50f43aae763721e09ec7",
+        "type": "commit",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "docs: add interactive UNILAG Watcher field manual",
+        "occurred_at": "2026-11-12T15:41:52Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/unilag-watcher/commit/c12e084fd519f468e7cf50f43aae763721e09ec7",
+        "metadata": {
+          "sha": "c12e084fd519f468e7cf50f43aae763721e09ec7"
+        }
+      },
+      {
+        "id": "michaelkage/unilag-watcher:pull_request:35787818176",
+        "type": "pull_request",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "Add targeted priority deep-polling for older UNILAG posts",
+        "occurred_at": "2026-11-11T10:42:07Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/unilag-watcher/pull/1",
+        "metadata": {
+          "number": 1,
+          "action": "Ready For Review"
+        }
+      },
+      {
+        "id": "michaelkage/unilag-watcher:commit:fcb30a6c8b8333995e4519dd006868735ae190d1",
+        "type": "commit",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "schedule: add 7th minute fallback to guard lost runs",
+        "occurred_at": "2026-10-03T08:30:42Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/unilag-watcher/commit/fcb30a6c8b8333995e4519dd006868735ae190d1",
+        "metadata": {
+          "sha": "fcb30a6c8b8333995e4519dd006868735ae190d1"
+        }
+      },
+      {
+        "id": "michaelkage/unilag-watcher:commit:c7536b108c3bdc55bec74157747fea80ba276475",
+        "type": "commit",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "docs: add workflow status badge",
+        "occurred_at": "2026-10-03T07:57:39Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/unilag-watcher/commit/c7536b108c3bdc55bec74157747fea80ba276475",
+        "metadata": {
+          "sha": "c7536b108c3bdc55bec74157747fea80ba276475"
+        }
+      },
+      {
+        "id": "michaelkage/unilag-watcher:commit:f984b9472be345410dacb8d0a3491576fbe05bc7",
+        "type": "commit",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "test: cover delta logic; prune stale state; skip runs while unconfigured",
+        "occurred_at": "2026-10-02T20:46:49Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/unilag-watcher/commit/f984b9472be345410dacb8d0a3491576fbe05bc7",
+        "metadata": {
+          "sha": "f984b9472be345410dacb8d0a3491576fbe05bc7"
+        }
+      },
+      {
+        "id": "michaelkage/unilag-watcher:commit:b028ddf89e7514b39e59c6b4d38c3b1ef9e077cc",
+        "type": "commit",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "feat: add UNILAG news and timetable watcher",
+        "occurred_at": "2026-10-02T20:08:39Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/unilag-watcher/commit/b028ddf89e7514b39e59c6b4d38c3b1ef9e077cc",
+        "metadata": {
+          "sha": "b028ddf89e7514b39e59c6b4d38c3b1ef9e077cc"
+        }
+      },
+      {
+        "id": "michaelkage/unilag-watcher:commit:318b3fc7d21bcdc5089751c829e616cf9534df5b",
+        "type": "commit",
+        "repository": "michaelkage/unilag-watcher",
+        "owner": "michaelkage",
+        "title": "Initial commit",
+        "occurred_at": "2026-10-02T19:30:55Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/unilag-watcher/commit/318b3fc7d21bcdc5089751c829e616cf9534df5b",
+        "metadata": {
+          "sha": "318b3fc7d21bcdc5089751c829e616cf9534df5b"
+        }
+      }
+    ]
+  },
+  "trend": null,
+  "weekly": [
+    {
+      "start": "2026-09-28",
+      "end": "2026-10-04",
+      "count": 5,
+      "by_type": {
+        "commit": 5,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-05",
+      "end": "2026-10-11",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-18",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "count": 3,
+      "by_type": {
+        "commit": 2,
+        "pull_request": 1,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ],
+  "monthly": [
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    },
+    {
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "count": 5,
+      "by_type": {
+        "commit": 5,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "count": 3,
+      "by_type": {
+        "commit": 2,
+        "pull_request": 1,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ]
+}

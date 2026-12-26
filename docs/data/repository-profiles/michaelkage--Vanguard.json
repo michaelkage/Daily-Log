@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T10:23:48.083Z",
+  "window": {
+    "days": 90,
+    "from": "2026-09-28",
+    "to": "2026-12-26",
+    "timezone": "Africa/Lagos"
+  },
+  "data_quality": {
+    "status": "healthy",
+    "freshness": "fresh",
+    "latest_snapshot_at": "2026-12-26T10:23:39.887Z",
+    "snapshot_age_hours": 0,
+    "freshness_threshold_hours": 36,
+    "expected_days": 90,
+    "available_days": 90,
+    "coverage_percent": 100,
+    "missing_dates": [],
+    "partial_dates": [],
+    "failed_repository_scans": 0
+  },
+  "repository": {
+    "repository": "michaelkage/Vanguard",
+    "total_events": 32,
+    "events": [
+      {
+        "id": "michaelkage/Vanguard:commit:13a44c33577975d821205a8bdcd6abc98865f798",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Add Android instrumentation tests for RoomEventRepository",
+        "occurred_at": "2026-11-18T17:49:46Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/13a44c33577975d821205a8bdcd6abc98865f798",
+        "metadata": {
+          "sha": "13a44c33577975d821205a8bdcd6abc98865f798"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:16698f5f67282be618eae830fb2f631e599b5b52",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Implement Android Keystore-backed EventSigner",
+        "occurred_at": "2026-11-17T17:35:30Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/16698f5f67282be618eae830fb2f631e599b5b52",
+        "metadata": {
+          "sha": "16698f5f67282be618eae830fb2f631e599b5b52"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:839a062c9777405522c663365a85fabcc31aa958",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Add .gitignore to prevent local build clutter",
+        "occurred_at": "2026-11-17T17:10:11Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/839a062c9777405522c663365a85fabcc31aa958",
+        "metadata": {
+          "sha": "839a062c9777405522c663365a85fabcc31aa958"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:17b85656fffb2386265ef6580b6a4460317d80af",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Merge branch 'main' of https://github.com/michaelkage/Vanguard",
+        "occurred_at": "2026-11-17T16:39:14Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/17b85656fffb2386265ef6580b6a4460317d80af",
+        "metadata": {
+          "sha": "17b85656fffb2386265ef6580b6a4460317d80af"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:74abce61f7f3ba8c4b3f02030c80949ee83c4641",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Initial commit",
+        "occurred_at": "2026-11-17T15:34:03Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/74abce61f7f3ba8c4b3f02030c80949ee83c4641",
+        "metadata": {
+          "sha": "74abce61f7f3ba8c4b3f02030c80949ee83c4641"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:73295afe0247383e1d31b8b17b9e9b8b142b67fa",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Fix repository detection for GitHub URLs",
+        "occurred_at": "2026-11-12T15:35:12Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/73295afe0247383e1d31b8b17b9e9b8b142b67fa",
+        "metadata": {
+          "sha": "73295afe0247383e1d31b8b17b9e9b8b142b67fa"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:56d2d76d8aea99d41a46fcc6c466f558bc2664d6",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Deploy docs to GitHub Pages",
+        "occurred_at": "2026-11-12T15:34:50Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/56d2d76d8aea99d41a46fcc6c466f558bc2664d6",
+        "metadata": {
+          "sha": "56d2d76d8aea99d41a46fcc6c466f558bc2664d6"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:08f0ea9ce8ea5a8e38f05777e97f8be9be52ee7e",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Add interactive Vanguard protocol field manual",
+        "occurred_at": "2026-11-12T15:34:47Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/08f0ea9ce8ea5a8e38f05777e97f8be9be52ee7e",
+        "metadata": {
+          "sha": "08f0ea9ce8ea5a8e38f05777e97f8be9be52ee7e"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:pull_request:35927417704",
+        "type": "pull_request",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(protocol): add durable Android peer replay protection",
+        "occurred_at": "2026-11-12T15:12:13Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Vanguard/pull/2",
+        "metadata": {
+          "number": 2,
+          "action": "Ready For Review"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:pull_request:35913677435",
+        "type": "pull_request",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "ci: add field manual quality gates and publish active branch",
+        "occurred_at": "2026-11-12T12:56:06Z",
+        "actor": "michaelkage",
+        "url": "https://github.com/michaelkage/Vanguard/pull/1",
+        "metadata": {
+          "number": 1,
+          "action": "Merged"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:2797ea3ff992173bff4e1a4ea0d9abc7c8c3a6e9",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "docs(security): disclose Android database encryption gap",
+        "occurred_at": "2026-11-09T20:57:42Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/2797ea3ff992173bff4e1a4ea0d9abc7c8c3a6e9",
+        "metadata": {
+          "sha": "2797ea3ff992173bff4e1a4ea0d9abc7c8c3a6e9"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:06e7a7ec7eaa6e5f27b67a5fd4c404aa2530a6e7",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "fix(android): reuse the Room database instance",
+        "occurred_at": "2026-11-09T20:57:38Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/06e7a7ec7eaa6e5f27b67a5fd4c404aa2530a6e7",
+        "metadata": {
+          "sha": "06e7a7ec7eaa6e5f27b67a5fd4c404aa2530a6e7"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:3bb4c82723d775e67aaef62214ea0368771f28ea",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "build: configure Android Gradle plugin repositories",
+        "occurred_at": "2026-11-09T20:57:13Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/3bb4c82723d775e67aaef62214ea0368771f28ea",
+        "metadata": {
+          "sha": "3bb4c82723d775e67aaef62214ea0368771f28ea"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:3b6653646c8e701a9ebbf78ee5d116ad1d7afe9d",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "ci: test protocol and build Android runtime",
+        "occurred_at": "2026-11-09T20:56:54Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/3b6653646c8e701a9ebbf78ee5d116ad1d7afe9d",
+        "metadata": {
+          "sha": "3b6653646c8e701a9ebbf78ee5d116ad1d7afe9d"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:d3ca75c3f0d45efe564c37e5b3c049469c6db01c",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "build: enable AndroidX",
+        "occurred_at": "2026-11-09T20:56:52Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/d3ca75c3f0d45efe564c37e5b3c049469c6db01c",
+        "metadata": {
+          "sha": "d3ca75c3f0d45efe564c37e5b3c049469c6db01c"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:aa57dd459c0462196841b2b5a6a987e2371b630a",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "docs: update Android foundation progress",
+        "occurred_at": "2026-11-09T20:56:49Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/aa57dd459c0462196841b2b5a6a987e2371b630a",
+        "metadata": {
+          "sha": "aa57dd459c0462196841b2b5a6a987e2371b630a"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:6ad1cafafa3e87c1d620ba80bf240c63f19bfa70",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "docs: describe Android storage foundation",
+        "occurred_at": "2026-11-09T20:56:47Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/6ad1cafafa3e87c1d620ba80bf240c63f19bfa70",
+        "metadata": {
+          "sha": "6ad1cafafa3e87c1d620ba80bf240c63f19bfa70"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:fab279cf142ece03d36c0b21021120c7695b46c5",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "build(android): export Room database schema",
+        "occurred_at": "2026-11-09T20:56:32Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/fab279cf142ece03d36c0b21021120c7695b46c5",
+        "metadata": {
+          "sha": "fab279cf142ece03d36c0b21021120c7695b46c5"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:c9d4c0240a656e25477697f84f816771715a0a20",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:25Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/c9d4c0240a656e25477697f84f816771715a0a20",
+        "metadata": {
+          "sha": "c9d4c0240a656e25477697f84f816771715a0a20"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:c94566b595d10d6743de0a048ad9c8fe9d918ce2",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:24Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/c94566b595d10d6743de0a048ad9c8fe9d918ce2",
+        "metadata": {
+          "sha": "c94566b595d10d6743de0a048ad9c8fe9d918ce2"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:841571dd134b4d74ec16cdcd375012dd7b5c3f48",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:22Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/841571dd134b4d74ec16cdcd375012dd7b5c3f48",
+        "metadata": {
+          "sha": "841571dd134b4d74ec16cdcd375012dd7b5c3f48"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:4b43c2db1268b4b93db6303affe0d0aa2861602f",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:20Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/4b43c2db1268b4b93db6303affe0d0aa2861602f",
+        "metadata": {
+          "sha": "4b43c2db1268b4b93db6303affe0d0aa2861602f"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:ee230b0be7c795f606f37745b6d1a17fa0286db4",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:17Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/ee230b0be7c795f606f37745b6d1a17fa0286db4",
+        "metadata": {
+          "sha": "ee230b0be7c795f606f37745b6d1a17fa0286db4"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:ec1b379fb12c88a1f4edbd4789a9e71d239c8bd1",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:15Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/ec1b379fb12c88a1f4edbd4789a9e71d239c8bd1",
+        "metadata": {
+          "sha": "ec1b379fb12c88a1f4edbd4789a9e71d239c8bd1"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:8f6afb33664e585eab1635af0e3832e1f61a93eb",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:13Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/8f6afb33664e585eab1635af0e3832e1f61a93eb",
+        "metadata": {
+          "sha": "8f6afb33664e585eab1635af0e3832e1f61a93eb"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:10b76439e92b35d52df6d5ee5f5de6a513956bcb",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:11Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/10b76439e92b35d52df6d5ee5f5de6a513956bcb",
+        "metadata": {
+          "sha": "10b76439e92b35d52df6d5ee5f5de6a513956bcb"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:b59d1f69ef098eb02301c0a5f97965a83e8ebf34",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat(android): add Room-backed event and relay storage",
+        "occurred_at": "2026-11-09T20:56:09Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/b59d1f69ef098eb02301c0a5f97965a83e8ebf34",
+        "metadata": {
+          "sha": "b59d1f69ef098eb02301c0a5f97965a83e8ebf34"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:06f3fca8684c184d5f9d6f94cc837f587ab2999a",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "build: configure Android library and KSP plugins",
+        "occurred_at": "2026-11-09T20:55:59Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/06f3fca8684c184d5f9d6f94cc837f587ab2999a",
+        "metadata": {
+          "sha": "06f3fca8684c184d5f9d6f94cc837f587ab2999a"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:016ce281520ef97edf45b02dd7ece18f28d53fb6",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "build: include Android runtime module",
+        "occurred_at": "2026-11-09T20:55:57Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/016ce281520ef97edf45b02dd7ece18f28d53fb6",
+        "metadata": {
+          "sha": "016ce281520ef97edf45b02dd7ece18f28d53fb6"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:739d81354752e6782850ea79a93b574d93cf151e",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "ci: run protocol core tests on pull requests and pushes",
+        "occurred_at": "2026-11-09T20:53:43Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/739d81354752e6782850ea79a93b574d93cf151e",
+        "metadata": {
+          "sha": "739d81354752e6782850ea79a93b574d93cf151e"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:7f06b13dc8e2fd043c89c6bd614ad4d1ee0b2aa4",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "feat: add Vanguard protocol core v1",
+        "occurred_at": "2026-11-09T20:53:26Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/7f06b13dc8e2fd043c89c6bd614ad4d1ee0b2aa4",
+        "metadata": {
+          "sha": "7f06b13dc8e2fd043c89c6bd614ad4d1ee0b2aa4"
+        }
+      },
+      {
+        "id": "michaelkage/Vanguard:commit:a34ba1eaea8867d767f3fd1e6220e0f2b524523e",
+        "type": "commit",
+        "repository": "michaelkage/Vanguard",
+        "owner": "michaelkage",
+        "title": "Initial commit",
+        "occurred_at": "2026-11-09T20:38:28Z",
+        "actor": "Michael Kage",
+        "url": "https://github.com/michaelkage/Vanguard/commit/a34ba1eaea8867d767f3fd1e6220e0f2b524523e",
+        "metadata": {
+          "sha": "a34ba1eaea8867d767f3fd1e6220e0f2b524523e"
+        }
+      }
+    ]
+  },
+  "trend": null,
+  "weekly": [
+    {
+      "start": "2026-09-28",
+      "end": "2026-10-04",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-05",
+      "end": "2026-10-11",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-18",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "count": 27,
+      "by_type": {
+        "commit": 25,
+        "pull_request": 2,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "count": 5,
+      "by_type": {
+        "commit": 5,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ],
+  "monthly": [
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    },
+    {
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "count": 32,
+      "by_type": {
+        "commit": 30,
+        "pull_request": 2,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": true
+    },
+    {
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "count": 0,
+      "by_type": {
+        "commit": 0,
+        "pull_request": 0,
+        "issue": 0,
+        "release": 0
+      },
+      "complete": false
+    }
+  ]
+}
