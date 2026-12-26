@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:23:48.083Z",
+  "generated_at": "2026-12-26T10:24:32.412Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11338,
-    "commit": 10738,
+    "total": 11349,
+    "commit": 10749,
     "pull_request": 598,
     "issue": 0,
     "release": 2
@@ -26,7 +26,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2021
+      "count": 2030
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 242
+      "count": 244
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -98,6 +98,149 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:bcc8e9d7060b5b9184e28bab5f8971f651007436",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: minimize per-repository activity payloads",
+      "occurred_at": "2026-12-26T10:24:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bcc8e9d7060b5b9184e28bab5f8971f651007436",
+      "metadata": {
+        "sha": "bcc8e9d7060b5b9184e28bab5f8971f651007436"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:d5916347be569679b3d6e633b737dd8c7bbb597a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:18Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/d5916347be569679b3d6e633b737dd8c7bbb597a",
+      "metadata": {
+        "sha": "d5916347be569679b3d6e633b737dd8c7bbb597a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3f801980ea480a28153262caf21c0db292d229d5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3f801980ea480a28153262caf21c0db292d229d5",
+      "metadata": {
+        "sha": "3f801980ea480a28153262caf21c0db292d229d5"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:5200d570758fb1d9a6482e87ee0ae5125c0ab647",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:12Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/5200d570758fb1d9a6482e87ee0ae5125c0ab647",
+      "metadata": {
+        "sha": "5200d570758fb1d9a6482e87ee0ae5125c0ab647"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:007f728834dfc5da4e6d7b14db48dc8377f7d964",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:09Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/007f728834dfc5da4e6d7b14db48dc8377f7d964",
+      "metadata": {
+        "sha": "007f728834dfc5da4e6d7b14db48dc8377f7d964"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:3cd0f0985abda47370482ea9caeff8d266ef8883",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/3cd0f0985abda47370482ea9caeff8d266ef8883",
+      "metadata": {
+        "sha": "3cd0f0985abda47370482ea9caeff8d266ef8883"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:c9f5d2ac23bdd2af28636829a1cd67e8d1de6735",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/c9f5d2ac23bdd2af28636829a1cd67e8d1de6735",
+      "metadata": {
+        "sha": "c9f5d2ac23bdd2af28636829a1cd67e8d1de6735"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:eddd4f8f5f24a804de133f6df2a8f3d95437a192",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: cover split repository profile datasets",
+      "occurred_at": "2026-12-26T10:24:03Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/eddd4f8f5f24a804de133f6df2a8f3d95437a192",
+      "metadata": {
+        "sha": "eddd4f8f5f24a804de133f6df2a8f3d95437a192"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:45dd65f68f3557eb4b7933b59856f7818bcff29f",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Use unified app and system reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/45dd65f68f3557eb4b7933b59856f7818bcff29f",
+      "metadata": {
+        "sha": "45dd65f68f3557eb4b7933b59856f7818bcff29f"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9f186e7ca554828b4be5060ef11b56f38181921a",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Respect app-level and operating-system reduced-motion preferences",
+      "occurred_at": "2026-12-26T10:23:54Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9f186e7ca554828b4be5060ef11b56f38181921a",
+      "metadata": {
+        "sha": "9f186e7ca554828b4be5060ef11b56f38181921a"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:8b2fee59d33c1181bd2e6ef3dba9abac7694e5df",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Refine menu motion and preserve two-column mobile destination grid",
+      "occurred_at": "2026-12-26T10:23:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/8b2fee59d33c1181bd2e6ef3dba9abac7694e5df",
+      "metadata": {
+        "sha": "8b2fee59d33c1181bd2e6ef3dba9abac7694e5df"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:b0f3617d32c00c1be1f0f9d21993aa88438aabef",
       "type": "commit",
@@ -6552,156 +6695,12 @@
       "metadata": {
         "sha": "68d754bbad3f739c95559e7dad4aec13d5d6387d"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:85e499847d3e987c8ce1827329889ebe4b002075",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "types(services): add service escrow and dispute schemas",
-      "occurred_at": "2026-12-23T13:04:35Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/85e499847d3e987c8ce1827329889ebe4b002075",
-      "metadata": {
-        "sha": "85e499847d3e987c8ce1827329889ebe4b002075"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:f4fb12a46b708d48ce7a98f2cd203d4ebf7455e1",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(services): integrate wallet escrow booking journey",
-      "occurred_at": "2026-12-23T13:04:32Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/f4fb12a46b708d48ce7a98f2cd203d4ebf7455e1",
-      "metadata": {
-        "sha": "f4fb12a46b708d48ce7a98f2cd203d4ebf7455e1"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:ed81991f23819975c132484c00e1d05f7d03e6b2",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(services): add quote funding delivery and dispute controls",
-      "occurred_at": "2026-12-23T13:04:28Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/ed81991f23819975c132484c00e1d05f7d03e6b2",
-      "metadata": {
-        "sha": "ed81991f23819975c132484c00e1d05f7d03e6b2"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:fd4d748c93e4d887a2f8e15cd7969ab48e49ac2f",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(services): add Campus Wallet service booking escrow",
-      "occurred_at": "2026-12-23T13:04:25Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/fd4d748c93e4d887a2f8e15cd7969ab48e49ac2f",
-      "metadata": {
-        "sha": "fd4d748c93e4d887a2f8e15cd7969ab48e49ac2f"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:40428421536",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(inventory): add seller listing management and lifecycle guards",
-      "occurred_at": "2026-12-23T13:02:20Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/110",
-      "metadata": {
-        "number": 110,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:8d73cc94aed80a5da0d0ae9b8af05bfb39e128ce",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(marketplace): include archived listing status in schema checks",
-      "occurred_at": "2026-12-23T13:02:14Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/8d73cc94aed80a5da0d0ae9b8af05bfb39e128ce",
-      "metadata": {
-        "sha": "8d73cc94aed80a5da0d0ae9b8af05bfb39e128ce"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:f056d289256e7a9969977a28f3f0e2762ce30682",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "types(marketplace): complete listing search and rental fields",
-      "occurred_at": "2026-12-23T13:02:12Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/f056d289256e7a9969977a28f3f0e2762ce30682",
-      "metadata": {
-        "sha": "f056d289256e7a9969977a28f3f0e2762ce30682"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:3f213737793cf9c3b5f5b888fd9b5b619480f6df",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(marketplace): run seller inventory regression in platform suite",
-      "occurred_at": "2026-12-23T13:01:49Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/3f213737793cf9c3b5f5b888fd9b5b619480f6df",
-      "metadata": {
-        "sha": "3f213737793cf9c3b5f5b888fd9b5b619480f6df"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4874866d93ac429e34abc58ee5696a0a5c4ef90e",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "types(marketplace): include archived listing state",
-      "occurred_at": "2026-12-23T13:01:45Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4874866d93ac429e34abc58ee5696a0a5c4ef90e",
-      "metadata": {
-        "sha": "4874866d93ac429e34abc58ee5696a0a5c4ef90e"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:dc85a47c8bf224aeaf35cadce02291c70372a34e",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(profile): show seller inventory tools on own profile",
-      "occurred_at": "2026-12-23T13:01:43Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/dc85a47c8bf224aeaf35cadce02291c70372a34e",
-      "metadata": {
-        "sha": "dc85a47c8bf224aeaf35cadce02291c70372a34e"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:b529e289eeb22a4a12ca4a0d87d7ee87fe99582c",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(security): add seller inventory lifecycle regression",
-      "occurred_at": "2026-12-23T13:01:40Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/b529e289eeb22a4a12ca4a0d87d7ee87fe99582c",
-      "metadata": {
-        "sha": "b529e289eeb22a4a12ca4a0d87d7ee87fe99582c"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T10:23:39.887Z",
+    "latest_snapshot_at": "2026-12-26T10:24:23.751Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
