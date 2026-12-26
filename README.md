@@ -1,8 +1,8 @@
 <!-- START -->
 ## 📊 Engineering Dashboard
 
-![Total logs](https://img.shields.io/badge/logs-82-2563eb?style=flat-square)
-![Current streak](https://img.shields.io/badge/current%20streak-0%20days-16a34a?style=flat-square)
+![Total logs](https://img.shields.io/badge/logs-83-2563eb?style=flat-square)
+![Current streak](https://img.shields.io/badge/current%20streak-1%20days-16a34a?style=flat-square)
 
 Public engineering journal — experiments, shipped work, lessons, and next steps.
 
@@ -12,6 +12,7 @@ Automated activity capture runs daily at 23:55 Africa/Lagos, grouping events by 
 
 | Date (Africa/Lagos) | Highlight | Tags |
 |---|---|---|
+| [2026-12-26](logs/2026/12/2026-12-26.md) | 3 repositories active · 14 events | — |
 | [2026-12-24](logs/2026/12/2026-12-24.md) | 4 repositories active · 289 events | — |
 | [2026-12-23](logs/2026/12/2026-12-23.md) | 2 repositories active · 228 events | — |
 | [2026-12-22](logs/2026/12/2026-12-22.md) | 3 repositories active · 28 events | `#8` |
@@ -21,7 +22,6 @@ Automated activity capture runs daily at 23:55 Africa/Lagos, grouping events by 
 | [2026-12-16](logs/2026/12/2026-12-16.md) | 2 repositories active · 20 events | — |
 | [2026-12-15](logs/2026/12/2026-12-15.md) | No GitHub activity recorded | — |
 | [2026-12-14](logs/2026/12/2026-12-14.md) | No GitHub activity recorded | — |
-| [2026-12-13](logs/2026/12/2026-12-13.md) | 1 repositories active · 17 events | — |
 
 ### Archive
 
