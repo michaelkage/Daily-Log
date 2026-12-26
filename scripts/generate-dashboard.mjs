@@ -221,13 +221,13 @@ const repositoryFiles = byRepository.map((item) => {
     repository: {
       repository,
       total_events: item.count,
-      events: eventsForRepository,
+      events: eventsForRepository.map(({ type, occurred_at, title, actor, url }) => ({ type, occurred_at, title, actor, url })),
     },
     trend: lifecycle,
     weekly,
     monthly,
   };
-  return { path: "docs/data/repository-profiles/" + filename, content: JSON.stringify(payload, null, 2) + "\n" };
+  return { path: "docs/data/repository-profiles/" + filename, content: JSON.stringify(payload) + "\n" };
 });
 await putFiles(repositoryFiles, "docs: publish individual repository profiles");
 
