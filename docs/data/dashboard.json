@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:26:36.589Z",
+  "generated_at": "2026-12-26T10:27:12.213Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11361,
-    "commit": 10761,
+    "total": 11365,
+    "commit": 10765,
     "pull_request": 598,
     "issue": 0,
     "release": 2
@@ -26,7 +26,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2037
+      "count": 2039
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -46,7 +46,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 249
+      "count": 251
     },
     {
       "repository": "michaelkage/ForgeOS",
@@ -98,6 +98,58 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/campus-plug67:commit:55264a8abded363952c1d38bcf0a9e8ef389fce1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Type the motion preference subscription for strict TypeScript",
+      "occurred_at": "2026-12-26T10:26:47Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/55264a8abded363952c1d38bcf0a9e8ef389fce1",
+      "metadata": {
+        "sha": "55264a8abded363952c1d38bcf0a9e8ef389fce1"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:94440c4eaa9c94071756ff58eae9a8610b21d03c",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: verify repository index publishes atomically",
+      "occurred_at": "2026-12-26T10:26:43Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/94440c4eaa9c94071756ff58eae9a8610b21d03c",
+      "metadata": {
+        "sha": "94440c4eaa9c94071756ff58eae9a8610b21d03c"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:3518bdcdabefb98287911d49ccb1b3607225ca9e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix: publish repository index with its profiles atomically",
+      "occurred_at": "2026-12-26T10:26:38Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/3518bdcdabefb98287911d49ccb1b3607225ca9e",
+      "metadata": {
+        "sha": "3518bdcdabefb98287911d49ccb1b3607225ca9e"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:49e1fa967d6bdd21e143305559a434abb15b4bcc",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Keep ambient grid motion on a composited transform layer",
+      "occurred_at": "2026-12-26T10:26:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/49e1fa967d6bdd21e143305559a434abb15b4bcc",
+      "metadata": {
+        "sha": "49e1fa967d6bdd21e143305559a434abb15b4bcc"
+      }
+    },
     {
       "id": "michaelkage/campus-plug67:commit:0cf2166ec6f0299d485a34abb552408ff15fc5f3",
       "type": "commit",
@@ -6643,64 +6695,12 @@
       "metadata": {
         "sha": "c9848a9a18ef319507de3b730c6422451309530b"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:9a9ebad6e4f4d8d1c1ac4c5ba41aa2b3396c297d",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(notifications): cover exact unread counts and read receipts",
-      "occurred_at": "2026-12-23T13:09:33Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/9a9ebad6e4f4d8d1c1ac4c5ba41aa2b3396c297d",
-      "metadata": {
-        "sha": "9a9ebad6e4f4d8d1c1ac4c5ba41aa2b3396c297d"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:529bf05b1f9a75f59b1d8274f5f2148ec916f8c0",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(notifications): forward realtime read-state updates",
-      "occurred_at": "2026-12-23T13:09:12Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/529bf05b1f9a75f59b1d8274f5f2148ec916f8c0",
-      "metadata": {
-        "sha": "529bf05b1f9a75f59b1d8274f5f2148ec916f8c0"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4bd6f3f837e055c99bf52695e6683ed0d4be0704",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(notifications): add realtime unread badge synchronization",
-      "occurred_at": "2026-12-23T13:09:09Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4bd6f3f837e055c99bf52695e6683ed0d4be0704",
-      "metadata": {
-        "sha": "4bd6f3f837e055c99bf52695e6683ed0d4be0704"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:82b32f157f1a9ac4bf19909ea3c5c9385a4b0f01",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(chat): enforce durable read receipts and exact inbox counts",
-      "occurred_at": "2026-12-23T13:07:55Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/82b32f157f1a9ac4bf19909ea3c5c9385a4b0f01",
-      "metadata": {
-        "sha": "82b32f157f1a9ac4bf19909ea3c5c9385a4b0f01"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T10:26:28.776Z",
+    "latest_snapshot_at": "2026-12-26T10:27:03.749Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
