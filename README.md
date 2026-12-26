@@ -2,7 +2,7 @@
 ## 📊 Engineering Dashboard
 
 ![Total logs](https://img.shields.io/badge/logs-82-2563eb?style=flat-square)
-![Current streak](https://img.shields.io/badge/current%20streak-4%20days-16a34a?style=flat-square)
+![Current streak](https://img.shields.io/badge/current%20streak-0%20days-16a34a?style=flat-square)
 
 Public engineering journal — experiments, shipped work, lessons, and next steps.
 
