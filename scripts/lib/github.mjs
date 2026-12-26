@@ -123,6 +123,43 @@ export async function putFile(path, content, message, sha) {
     method: "PUT", body: JSON.stringify(body),
   });
 }
+
+// Publish a related set of generated files as one atomic Git commit.
+export async function putFiles(files, message) {
+  if (!Array.isArray(files) || files.length === 0) return null;
+  const repository = await api("/repos/" + owner + "/" + repo);
+  const branch = repository.default_branch;
+  const ref = await api("/repos/" + owner + "/" + repo + "/git/ref/heads/" + encodeURIComponent(branch));
+  const parent = await api("/repos/" + owner + "/" + repo + "/git/commits/" + ref.object.sha);
+  const blobs = [];
+  for (let offset = 0; offset < files.length; offset += 8) {
+    const batch = files.slice(offset, offset + 8);
+    const created = await Promise.all(batch.map(async (file) => {
+      if (!file.path || file.path.startsWith("/") || file.path.split("/").includes("..")) {
+        throw new Error("Refusing to publish an unsafe generated path.");
+      }
+      const blob = await api("/repos/" + owner + "/" + repo + "/git/blobs", {
+        method: "POST",
+        body: JSON.stringify({ content: file.content, encoding: "utf-8" }),
+      });
+      return { path: file.path, mode: "100644", type: "blob", sha: blob.sha };
+    }));
+    blobs.push(...created);
+  }
+  const tree = await api("/repos/" + owner + "/" + repo + "/git/trees", {
+    method: "POST",
+    body: JSON.stringify({ base_tree: parent.tree.sha, tree: blobs }),
+  });
+  const commit = await api("/repos/" + owner + "/" + repo + "/git/commits", {
+    method: "POST",
+    body: JSON.stringify({ message, tree: tree.sha, parents: [parent.sha] }),
+  });
+  await api("/repos/" + owner + "/" + repo + "/git/refs/heads/" + encodeURIComponent(branch), {
+    method: "PATCH",
+    body: JSON.stringify({ sha: commit.sha, force: false }),
+  });
+  return commit.sha;
+}
 export async function deleteFile(path, sha, message) {
   return api("/repos/" + owner + "/" + repo + "/contents/" + encodePath(path), {
     method: "DELETE", body: JSON.stringify({ message, sha }),
