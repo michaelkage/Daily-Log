@@ -43,7 +43,7 @@ test("repository explorer and analytics pages use generated datasets", () => {
   const analytics = readFileSync(new URL("../../docs/analytics.html", import.meta.url), "utf8");
   assert.match(repositories, /data\/repositories-index\.json/);
   assert.match(repository, /data\/repositories-index\.json/);
-  assert.match(repository, /fetch\\(entry\\.path/);
+  assert.match(repository, /fetch\(entry\.path/);
   assert.match(repository, /Project activity pulse/);
   assert.match(repository, /pulse-direction/);
   assert.match(repository, /pulse-weeks/);
