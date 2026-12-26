@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:41:00.822Z",
+  "generated_at": "2026-12-26T10:23:03.274Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,8 +9,8 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11317,
-    "commit": 10717,
+    "total": 11331,
+    "commit": 10731,
     "pull_request": 598,
     "issue": 0,
     "release": 2
@@ -26,7 +26,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2013
+      "count": 2018
     },
     {
       "repository": "michaelkage/OmniRoute",
@@ -42,7 +42,7 @@
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 477
+      "count": 482
     },
     {
       "repository": "michaelkage/ForgeOS",
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 234
+      "count": 238
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -98,6 +98,188 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:d0db5351bbc828d7673783b0e09a935eb9689366",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: use compact repository index",
+      "occurred_at": "2026-12-26T10:22:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d0db5351bbc828d7673783b0e09a935eb9689366",
+      "metadata": {
+        "sha": "d0db5351bbc828d7673783b0e09a935eb9689366"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ef6a0acfcd29660a6486d9a84fb84d5defbcd87f",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: load only selected repository profile",
+      "occurred_at": "2026-12-26T10:22:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ef6a0acfcd29660a6486d9a84fb84d5defbcd87f",
+      "metadata": {
+        "sha": "ef6a0acfcd29660a6486d9a84fb84d5defbcd87f"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:80fac741c2b336e83a43862ab47d7cb91d6049f9",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: split repository activity profiles",
+      "occurred_at": "2026-12-26T10:22:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/80fac741c2b336e83a43862ab47d7cb91d6049f9",
+      "metadata": {
+        "sha": "80fac741c2b336e83a43862ab47d7cb91d6049f9"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:128611ad2d986c567e9197447dc7027f6d7337d5",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat: add atomic generated data publishing",
+      "occurred_at": "2026-12-26T10:22:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/128611ad2d986c567e9197447dc7027f6d7337d5",
+      "metadata": {
+        "sha": "128611ad2d986c567e9197447dc7027f6d7337d5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:7119379c002b0454e8dad16f3161fe99180d6add",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "test: load the action schema before validating it",
+      "occurred_at": "2026-12-26T09:59:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/7119379c002b0454e8dad16f3161fe99180d6add",
+      "metadata": {
+        "sha": "7119379c002b0454e8dad16f3161fe99180d6add"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:dd6080fe4485438672524855635e286fb81f2234",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: normalize Web Crypto buffers for Deno type safety",
+      "occurred_at": "2026-12-26T09:58:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/dd6080fe4485438672524855635e286fb81f2234",
+      "metadata": {
+        "sha": "dd6080fe4485438672524855635e286fb81f2234"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b25f8c7ce78f0e57c7a3c3920c6323284ae45f6e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: restore action encryption and update PWA smoke coverage",
+      "occurred_at": "2026-12-26T09:58:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b25f8c7ce78f0e57c7a3c3920c6323284ae45f6e",
+      "metadata": {
+        "sha": "b25f8c7ce78f0e57c7a3c3920c6323284ae45f6e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:5d7f426f8e58549bfe4888b27088ad346e65d6fa",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "ci: enable Deno npm dependency resolution for action function",
+      "occurred_at": "2026-12-26T09:57:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/5d7f426f8e58549bfe4888b27088ad346e65d6fa",
+      "metadata": {
+        "sha": "5d7f426f8e58549bfe4888b27088ad346e65d6fa"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:fe91f22b04943b9a999d3f049eff5470ce8846e4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: build provider-neutral Omni AI financial action engine",
+      "occurred_at": "2026-12-26T09:56:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/fe91f22b04943b9a999d3f049eff5470ce8846e4",
+      "metadata": {
+        "sha": "fe91f22b04943b9a999d3f049eff5470ce8846e4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9323e47d51f86b51bc1f7d8496300c2f81e14890",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Document academic message scanning and clarify attendance privacy",
+      "occurred_at": "2026-12-26T09:45:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9323e47d51f86b51bc1f7d8496300c2f81e14890",
+      "metadata": {
+        "sha": "9323e47d51f86b51bc1f7d8496300c2f81e14890"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:66cf46a08033cc0e962fa5ff2949c715b5cd348c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct inferred morning and afternoon class time ranges",
+      "occurred_at": "2026-12-26T09:45:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/66cf46a08033cc0e962fa5ff2949c715b5cd348c",
+      "metadata": {
+        "sha": "66cf46a08033cc0e962fa5ff2949c715b5cd348c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6fd61cf0307818476e4a5f1e2e78fc47daf87252",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add group-chat parsing to timetable admin editor",
+      "occurred_at": "2026-12-26T09:45:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6fd61cf0307818476e4a5f1e2e78fc47daf87252",
+      "metadata": {
+        "sha": "6fd61cf0307818476e4a5f1e2e78fc47daf87252"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:974cdfbccb9b771b46d3905d8e490937c0be8678",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Test academic group-message parsing",
+      "occurred_at": "2026-12-26T09:45:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/974cdfbccb9b771b46d3905d8e490937c0be8678",
+      "metadata": {
+        "sha": "974cdfbccb9b771b46d3905d8e490937c0be8678"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4667f1013907786f961e20412af28ef7678e5db3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add conservative academic group-message parser",
+      "occurred_at": "2026-12-26T09:45:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4667f1013907786f961e20412af28ef7678e5db3",
+      "metadata": {
+        "sha": "4667f1013907786f961e20412af28ef7678e5db3"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:61df2f0e4eef459f05c75baa4bca771588d7662f",
       "type": "commit",
@@ -6516,196 +6698,12 @@
       "metadata": {
         "sha": "42f1e4e99b00a359f3194856f75fce52986caa72"
       }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:ab6b607f35c5ef0fadb124dbe78c66f86e65cf5e",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): use bounded server-side search and realtime cache",
-      "occurred_at": "2026-12-23T12:59:28Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/ab6b607f35c5ef0fadb124dbe78c66f86e65cf5e",
-      "metadata": {
-        "sha": "ab6b607f35c5ef0fadb124dbe78c66f86e65cf5e"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:6ea42252b48eb14a80a098e755e87d44f9a87b1b",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): add useMarketplaceListings.ts data layer",
-      "occurred_at": "2026-12-23T12:59:25Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/6ea42252b48eb14a80a098e755e87d44f9a87b1b",
-      "metadata": {
-        "sha": "6ea42252b48eb14a80a098e755e87d44f9a87b1b"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:4f0e42485a3ca94b6fbfecad4bab8cec0dd9774b",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): add listingSearch.test.ts data layer",
-      "occurred_at": "2026-12-23T12:59:24Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/4f0e42485a3ca94b6fbfecad4bab8cec0dd9774b",
-      "metadata": {
-        "sha": "4f0e42485a3ca94b6fbfecad4bab8cec0dd9774b"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:5783e21e1a6b4006f281283ff783770b2c179e8f",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): add searchUtils.ts data layer",
-      "occurred_at": "2026-12-23T12:59:21Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/5783e21e1a6b4006f281283ff783770b2c179e8f",
-      "metadata": {
-        "sha": "5783e21e1a6b4006f281283ff783770b2c179e8f"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:8ecc0c01cb05c24f2c3cb79f14021d65de0073ca",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): add listingRepository.test.ts data layer",
-      "occurred_at": "2026-12-23T12:59:19Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/8ecc0c01cb05c24f2c3cb79f14021d65de0073ca",
-      "metadata": {
-        "sha": "8ecc0c01cb05c24f2c3cb79f14021d65de0073ca"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:05ac02e1fdf07b9589faa696408abc7dacf2490b",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): add listingRepository.ts data layer",
-      "occurred_at": "2026-12-23T12:59:17Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/05ac02e1fdf07b9589faa696408abc7dacf2490b",
-      "metadata": {
-        "sha": "05ac02e1fdf07b9589faa696408abc7dacf2490b"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:faf7e5eefdb80bc1074facf9b3953479f8083839",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(marketplace): add listingCache.ts data layer",
-      "occurred_at": "2026-12-23T12:59:15Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/faf7e5eefdb80bc1074facf9b3953479f8083839",
-      "metadata": {
-        "sha": "faf7e5eefdb80bc1074facf9b3953479f8083839"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:40427770363",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(finance): bridge PlugCredit movements into financial journal",
-      "occurred_at": "2026-12-23T12:57:00Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/107",
-      "metadata": {
-        "number": 107,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:218edc6570f3adfacb7a8270f3e1b5d4efe022c9",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(escrow): align migration vocabulary with legacy terminal state",
-      "occurred_at": "2026-12-23T12:56:54Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/218edc6570f3adfacb7a8270f3e1b5d4efe022c9",
-      "metadata": {
-        "sha": "218edc6570f3adfacb7a8270f3e1b5d4efe022c9"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:02978a7f455cda4995ac7f1dcd5cdde87d34ea5d",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "fix(escrow): allow legacy completed status in database constraint",
-      "occurred_at": "2026-12-23T12:56:42Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/02978a7f455cda4995ac7f1dcd5cdde87d34ea5d",
-      "metadata": {
-        "sha": "02978a7f455cda4995ac7f1dcd5cdde87d34ea5d"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:pull_request:40427646942",
-      "type": "pull_request",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(escrow): add role-aware transaction command policy",
-      "occurred_at": "2026-12-23T12:56:00Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/campus-plug67/pull/106",
-      "metadata": {
-        "number": 106,
-        "action": "Closed"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:8a30dc9243b8ead77b7d7977ba4121466b64ce2f",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(escrow): cover role-aware transaction command policy",
-      "occurred_at": "2026-12-23T12:55:52Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/8a30dc9243b8ead77b7d7977ba4121466b64ce2f",
-      "metadata": {
-        "sha": "8a30dc9243b8ead77b7d7977ba4121466b64ce2f"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:72bffd1088739ea87a2ab0ae13ce34d177252d70",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "feat(escrow): add role-aware transaction command policy",
-      "occurred_at": "2026-12-23T12:55:50Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/72bffd1088739ea87a2ab0ae13ce34d177252d70",
-      "metadata": {
-        "sha": "72bffd1088739ea87a2ab0ae13ce34d177252d70"
-      }
-    },
-    {
-      "id": "michaelkage/campus-plug67:commit:b8a1dc5320617870e3e575581189a3fd660fd1d0",
-      "type": "commit",
-      "repository": "michaelkage/campus-plug67",
-      "owner": "michaelkage",
-      "title": "test(escrow): cover legacy completed transaction rows",
-      "occurred_at": "2026-12-23T12:55:48Z",
-      "actor": "Michael Kage",
-      "url": "https://github.com/michaelkage/campus-plug67/commit/b8a1dc5320617870e3e575581189a3fd660fd1d0",
-      "metadata": {
-        "sha": "b8a1dc5320617870e3e575581189a3fd660fd1d0"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T02:40:52.901Z",
+    "latest_snapshot_at": "2026-12-26T10:22:54.306Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
