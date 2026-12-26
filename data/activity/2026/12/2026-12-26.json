@@ -1,14 +1,92 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:24:23.751Z",
+  "generated_at": "2026-12-26T10:24:59.981Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-25T23:00:00.000Z",
-    "until": "2026-12-26T10:24:21.140Z",
+    "until": "2026-12-26T10:24:57.115Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 32,
+  "total_events": 38,
   "events": [
+    {
+      "id": "michaelkage/campus-plug67:commit:48c86adc51630a73df27c0ef99b6ee7813acc336",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add selected theme state styling",
+      "occurred_at": "2026-12-26T10:24:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/48c86adc51630a73df27c0ef99b6ee7813acc336",
+      "metadata": {
+        "sha": "48c86adc51630a73df27c0ef99b6ee7813acc336"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:dc44355e2afc97460f57c58a0def7ba36c2fb8d6",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Ensure mobile menu item motion follows reduced-motion preference",
+      "occurred_at": "2026-12-26T10:24:48Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/dc44355e2afc97460f57c58a0def7ba36c2fb8d6",
+      "metadata": {
+        "sha": "dc44355e2afc97460f57c58a0def7ba36c2fb8d6"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9f514107028cdf2b15ef9f12e43219d1e0e367c1",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Expose all supported display themes in settings",
+      "occurred_at": "2026-12-26T10:24:40Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9f514107028cdf2b15ef9f12e43219d1e0e367c1",
+      "metadata": {
+        "sha": "9f514107028cdf2b15ef9f12e43219d1e0e367c1"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:81354c3c612a287f9f3805eb16950831e707ff25",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: remove obsolete monolithic repository dataset",
+      "occurred_at": "2026-12-26T10:24:28Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/81354c3c612a287f9f3805eb16950831e707ff25",
+      "metadata": {
+        "sha": "81354c3c612a287f9f3805eb16950831e707ff25"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:083a5cfd05341cde6a2cbbbbfee8f001b625cda5",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Extend design regression for app-level reduced-motion support",
+      "occurred_at": "2026-12-26T10:24:25Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/083a5cfd05341cde6a2cbbbbfee8f001b625cda5",
+      "metadata": {
+        "sha": "083a5cfd05341cde6a2cbbbbfee8f001b625cda5"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:bf2b0029f5ac15a65d5d28105940aa7d4b30dd4e",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test: enforce compact repository activity payloads",
+      "occurred_at": "2026-12-26T10:24:21Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/bf2b0029f5ac15a65d5d28105940aa7d4b30dd4e",
+      "metadata": {
+        "sha": "bf2b0029f5ac15a65d5d28105940aa7d4b30dd4e"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:bcc8e9d7060b5b9184e28bab5f8971f651007436",
       "type": "commit",
