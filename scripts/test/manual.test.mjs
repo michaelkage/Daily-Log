@@ -97,7 +97,7 @@ test("GitHub API ETag caching stores and reuses the response body safely", () =>
   assert.doesNotMatch(githubClient, /\betags\.(?:get|set)\(|\bcached\.data/);
   assert.match(githubClient, /currentSha = latest\?\.sha/);
   assert.match(githubClient, /attempt < 4/);
-  assert.match(githubClient, /Update is not a fast forward/);
+  assert.match(githubClient, /GitHub API 422/);
 });
 
 test("scheduled activity collector wires the authenticated API and respects concurrency limits", () => {
