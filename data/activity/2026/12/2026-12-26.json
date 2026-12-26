@@ -1,17 +1,200 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:40:52.901Z",
+  "generated_at": "2026-12-26T10:22:54.306Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-25T23:00:00.000Z",
-    "until": "2026-12-26T02:40:49.859Z",
+    "until": "2026-12-26T10:22:51.144Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 0,
-  "events": [],
+  "total_events": 14,
+  "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:d0db5351bbc828d7673783b0e09a935eb9689366",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: use compact repository index",
+      "occurred_at": "2026-12-26T10:22:24Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/d0db5351bbc828d7673783b0e09a935eb9689366",
+      "metadata": {
+        "sha": "d0db5351bbc828d7673783b0e09a935eb9689366"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:ef6a0acfcd29660a6486d9a84fb84d5defbcd87f",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: load only selected repository profile",
+      "occurred_at": "2026-12-26T10:22:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/ef6a0acfcd29660a6486d9a84fb84d5defbcd87f",
+      "metadata": {
+        "sha": "ef6a0acfcd29660a6486d9a84fb84d5defbcd87f"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:80fac741c2b336e83a43862ab47d7cb91d6049f9",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "perf: split repository activity profiles",
+      "occurred_at": "2026-12-26T10:22:20Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/80fac741c2b336e83a43862ab47d7cb91d6049f9",
+      "metadata": {
+        "sha": "80fac741c2b336e83a43862ab47d7cb91d6049f9"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:128611ad2d986c567e9197447dc7027f6d7337d5",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat: add atomic generated data publishing",
+      "occurred_at": "2026-12-26T10:22:17Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/128611ad2d986c567e9197447dc7027f6d7337d5",
+      "metadata": {
+        "sha": "128611ad2d986c567e9197447dc7027f6d7337d5"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:7119379c002b0454e8dad16f3161fe99180d6add",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "test: load the action schema before validating it",
+      "occurred_at": "2026-12-26T09:59:30Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/7119379c002b0454e8dad16f3161fe99180d6add",
+      "metadata": {
+        "sha": "7119379c002b0454e8dad16f3161fe99180d6add"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:dd6080fe4485438672524855635e286fb81f2234",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: normalize Web Crypto buffers for Deno type safety",
+      "occurred_at": "2026-12-26T09:58:49Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/dd6080fe4485438672524855635e286fb81f2234",
+      "metadata": {
+        "sha": "dd6080fe4485438672524855635e286fb81f2234"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:b25f8c7ce78f0e57c7a3c3920c6323284ae45f6e",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "fix: restore action encryption and update PWA smoke coverage",
+      "occurred_at": "2026-12-26T09:58:05Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/b25f8c7ce78f0e57c7a3c3920c6323284ae45f6e",
+      "metadata": {
+        "sha": "b25f8c7ce78f0e57c7a3c3920c6323284ae45f6e"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:5d7f426f8e58549bfe4888b27088ad346e65d6fa",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "ci: enable Deno npm dependency resolution for action function",
+      "occurred_at": "2026-12-26T09:57:13Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/5d7f426f8e58549bfe4888b27088ad346e65d6fa",
+      "metadata": {
+        "sha": "5d7f426f8e58549bfe4888b27088ad346e65d6fa"
+      }
+    },
+    {
+      "id": "michaelkage/OmniPocket:commit:fe91f22b04943b9a999d3f049eff5470ce8846e4",
+      "type": "commit",
+      "repository": "michaelkage/OmniPocket",
+      "owner": "michaelkage",
+      "title": "feat: build provider-neutral Omni AI financial action engine",
+      "occurred_at": "2026-12-26T09:56:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/OmniPocket/commit/fe91f22b04943b9a999d3f049eff5470ce8846e4",
+      "metadata": {
+        "sha": "fe91f22b04943b9a999d3f049eff5470ce8846e4"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:9323e47d51f86b51bc1f7d8496300c2f81e14890",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Document academic message scanning and clarify attendance privacy",
+      "occurred_at": "2026-12-26T09:45:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/9323e47d51f86b51bc1f7d8496300c2f81e14890",
+      "metadata": {
+        "sha": "9323e47d51f86b51bc1f7d8496300c2f81e14890"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:66cf46a08033cc0e962fa5ff2949c715b5cd348c",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Correct inferred morning and afternoon class time ranges",
+      "occurred_at": "2026-12-26T09:45:36Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/66cf46a08033cc0e962fa5ff2949c715b5cd348c",
+      "metadata": {
+        "sha": "66cf46a08033cc0e962fa5ff2949c715b5cd348c"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:6fd61cf0307818476e4a5f1e2e78fc47daf87252",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add group-chat parsing to timetable admin editor",
+      "occurred_at": "2026-12-26T09:45:22Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/6fd61cf0307818476e4a5f1e2e78fc47daf87252",
+      "metadata": {
+        "sha": "6fd61cf0307818476e4a5f1e2e78fc47daf87252"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:974cdfbccb9b771b46d3905d8e490937c0be8678",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Test academic group-message parsing",
+      "occurred_at": "2026-12-26T09:45:04Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/974cdfbccb9b771b46d3905d8e490937c0be8678",
+      "metadata": {
+        "sha": "974cdfbccb9b771b46d3905d8e490937c0be8678"
+      }
+    },
+    {
+      "id": "michaelkage/campus-plug67:commit:4667f1013907786f961e20412af28ef7678e5db3",
+      "type": "commit",
+      "repository": "michaelkage/campus-plug67",
+      "owner": "michaelkage",
+      "title": "Add conservative academic group-message parser",
+      "occurred_at": "2026-12-26T09:45:02Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/campus-plug67/commit/4667f1013907786f961e20412af28ef7678e5db3",
+      "metadata": {
+        "sha": "4667f1013907786f961e20412af28ef7678e5db3"
+      }
+    }
+  ],
   "collection": {
     "repositories_scanned": 30,
-    "repositories_with_activity": 0,
+    "repositories_with_activity": 3,
     "failures": []
   }
 }
