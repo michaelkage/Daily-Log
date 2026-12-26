@@ -51,6 +51,9 @@ test("repository explorer and analytics pages use generated datasets", () => {
   assert.match(analytics, /data\/analytics\.json/);
   assert.match(analytics, /portfolio-readout/);
   assert.match(analytics, /Top-three concentration/);
+  assert.match(analytics, /project-heatmap/);
+  assert.match(analytics, /completeWeeks/);
+  assert.match(analytics, /current partial week is excluded/);
   assert.match(analytics, /comparison coverage is incomplete/);
 });
 
