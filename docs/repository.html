@@ -9,58 +9,44 @@
  const params=new URLSearchParams(location.search),name=params.get("repo")||"";
  const title=document.getElementById("title"),list=document.getElementById("events"),count=document.getElementById("count");
  const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
- if(!/^[^/]+\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
+ if(!/^[^/]+\\/[^/]+$/.test(name)){title.textContent="Repository not found";list.textContent="Choose a repository from the explorer.";return}
  try{
-  const [repositoryResponse,dashboardResponse,analyticsResponse]=await Promise.all([fetch("./data/repositories.json"),fetch("./data/dashboard.json"),fetch("./data/analytics.json")]);
-  if(!repositoryResponse.ok||!dashboardResponse.ok||!analyticsResponse.ok)throw new Error("Repository activity data unavailable");
-  const [repositories,dashboard,analytics]=await Promise.all([repositoryResponse.json(),dashboardResponse.json(),analyticsResponse.json()]);
-  const repository=repositories[name];
-  if(!repository){title.textContent=name;list.textContent="No activity is available for this repository in the current history window.";return}
-  const events=Array.isArray(repository.events)?repository.events:[];
+  const indexResponse=await fetch("./data/repositories-index.json",{cache:"no-store"});
+  if(!indexResponse.ok)throw new Error("Repository index unavailable");
+  const index=await indexResponse.json(),entry=index.repositories?.[name];
+  if(!entry){title.textContent=name;list.textContent="No activity is available for this repository in the current history window.";return}
+  const response=await fetch(entry.path,{cache:"no-store"});
+  if(!response.ok)throw new Error("Repository profile unavailable");
+  const payload=await response.json(),repository=payload.repository;
+  if(payload.schema_version!==1||repository?.repository!==name||!Array.isArray(repository.events))throw new Error("Repository profile has an unsupported format");
+  const events=repository.events;
   title.textContent=repository.repository;title.append(document.createTextNode("."));
   count.textContent=repository.total_events+" events";
   const types=[...new Set(events.map(event=>event.type))];
-  document.getElementById("event-total").textContent=repository.total_events;
+  document.getElementById("event-total").textContent=Number(repository.total_events).toLocaleString();
   document.getElementById("event-types").textContent=types.length;
   document.getElementById("latest-event").textContent=events[0]?.occurred_at?new Date(events[0].occurred_at).toLocaleDateString():"—";
-  document.getElementById("history-window").textContent=(dashboard.window?.days??"—")+" days";
-  const quality=dashboard.data_quality||{};
+  document.getElementById("history-window").textContent=(payload.window?.days??"—")+" days";
+  const quality=payload.data_quality||{};
   document.getElementById("quality-note").textContent="Collection health: "+(quality.status||"unknown")+" · snapshot freshness: "+(quality.freshness||"unknown")+" · coverage: "+(quality.coverage_percent??"—")+"%. These indicators describe the shared collection window, not repository-specific uptime.";
-  const trends=analytics.historical_trends||{};
-  const lifecycle=trends.project_lifecycle||{};
-  const trend=lifecycle.profiles?.find(item=>item.repository===name);
-  const trendDetail=document.getElementById("trend-detail");
-  if(!lifecycle.available)trendDetail.textContent="Five complete weeks are needed before a repository trend can be estimated.";
-  else if(!trend)trendDetail.textContent="No activity in the five-week classification window.";
-  else {
+  const trend=payload.trend,trendDetail=document.getElementById("trend-detail");
+  if(!trend)trendDetail.textContent="No activity in the five-week classification window.";
+  else{
    const labels={growing:"Growing",declining:"Declining",stable:"Stable",new_activity:"New activity",insufficient_signal:"Insufficient activity signal"};
    const change=trend.change_percent===null?"no prior baseline":(trend.change_percent>0?"+":"")+trend.change_percent+"%";
-   trendDetail.textContent=labels[trend.status]+": "+trend.previous_window_events+" events in the earlier two-week window vs "+trend.current_window_events+" in the latest two complete weeks ("+change+"). This is a GitHub activity signal, not a measure of project quality.";
+   trendDetail.textContent=(labels[trend.status]||"Activity trend")+": "+trend.previous_window_events+" events in the earlier two-week window vs "+trend.current_window_events+" in the latest two complete weeks ("+change+"). This is a GitHub activity signal, not a measure of project quality.";
   }
-  const weekly=trends.repository_weekly?.find(item=>item.repository===name)?.periods||[];
-  const monthly=trends.repository_monthly?.find(item=>item.repository===name)?.periods||[];
   const renderPeriods=(id,periods,format)=>{const root=document.getElementById(id);if(!periods.length){root.innerHTML='<p class="empty">No historical periods available yet.</p>';return}const max=Math.max(1,...periods.map(period=>period.count));root.className="profile-bars";root.innerHTML=periods.map(period=>'<div class="profile-bar"><span>'+esc(format(period))+(period.complete?'':' *')+'</span><div class="profile-track" role="img" aria-label="'+esc(period.count+' recorded events')+'"><div class="profile-fill" style="width:'+Math.max(0,period.count/max*100)+'%"></div></div><b>'+esc(period.count)+'</b></div>').join('')+'<p class="period-note">* Partial period</p>'};
-  renderPeriods("repo-weekly",weekly,period=>period.start.slice(5));
-  renderPeriods("repo-monthly",monthly,period=>period.start.slice(0,7));
+  renderPeriods("repo-weekly",payload.weekly||[],period=>period.start.slice(5));
+  renderPeriods("repo-monthly",payload.monthly||[],period=>period.start.slice(0,7));
   const eventTypes=["commit","pull_request","issue","release"].map(type=>({type,count:events.filter(event=>event.type===type).length})).filter(item=>item.count>0);
   const typeRoot=document.getElementById("repo-event-types");
   if(!eventTypes.length)typeRoot.innerHTML='<p class="empty">No event composition data available.</p>';
-  else {const max=Math.max(...eventTypes.map(item=>item.count));typeRoot.className="profile-bars";typeRoot.innerHTML=eventTypes.map(item=>'<div class="profile-bar"><span>'+esc(item.type.replaceAll("_"," "))+'</span><div class="profile-track" role="img" aria-label="'+esc(item.count+' recorded events')+'"><div class="profile-fill" style="width:'+(item.count/max*100)+'%"></div></div><b>'+esc(item.count)+'</b></div>').join('')}
-  const mixRoot=document.getElementById("repo-type-history");
-  const mixTypes=["commit","pull_request","issue","release"];
-  const mixPeriods=weekly.filter(period=>period.count>0);
+  else{const max=Math.max(...eventTypes.map(item=>item.count));typeRoot.className="profile-bars";typeRoot.innerHTML=eventTypes.map(item=>'<div class="profile-bar"><span>'+esc(item.type.replaceAll("_"," "))+'</span><div class="profile-track" role="img" aria-label="'+esc(item.count+' recorded events')+'"><div class="profile-fill" style="width:'+(item.count/max*100)+'%"></div></div><b>'+esc(item.count)+'</b></div>').join("")}
+  const mixRoot=document.getElementById("repo-type-history"),mixTypes=["commit","pull_request","issue","release"],mixPeriods=(payload.weekly||[]).filter(period=>period.count>0);
   if(!mixPeriods.length)mixRoot.innerHTML='<p class="empty">No weekly event composition available yet.</p>';
-  else mixRoot.innerHTML=mixPeriods.map(period=>{
-   const segments=mixTypes.map(type=>({type,count:period.by_type?.[type]||0})).filter(item=>item.count>0);
-   const total=segments.reduce((sum,item)=>sum+item.count,0);
-   return '<div class="mix-row"><span>'+esc(period.start.slice(5))+(period.complete?'':' *')+'</span><div class="mix-track" role="img" aria-label="'+esc(segments.map(item=>item.type.replaceAll("_"," ")+": "+item.count).join(", "))+'">'+segments.map(item=>'<span class="mix-segment type-'+item.type+'" style="width:'+(item.count/Math.max(1,total)*100)+'%" title="'+esc(item.type.replaceAll("_"," ")+": "+item.count)+'"></span>').join('')+'</div><b>'+esc(total)+'</b></div>';
-  }).join('')+'<p class="period-note">* Partial period</p>';
-  list.innerHTML=events.map(event=>{
-   const safeUrl=/^https:\/\//i.test(event.url||"")?event.url:"#";
-   const date=new Date(event.occurred_at);
-   const when=Number.isNaN(date.valueOf())?"Date unavailable":date.toLocaleString();
-   return '<li><time>'+esc(when)+'</time><div class="event-title"><a href="'+esc(safeUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled event")+'</a><span class="event-meta">'+esc(String(event.type||"event").replaceAll("_"," "))+' · '+esc(event.actor||"Unknown actor")+'</span></div></li>';
-  }).join("")||'<li class="empty">No recorded events.</li>';
- }catch(error){list.textContent=error.message}
+  else mixRoot.innerHTML=mixPeriods.map(period=>{const segments=mixTypes.map(type=>({type,count:period.by_type?.[type]||0})).filter(item=>item.count>0),total=segments.reduce((sum,item)=>sum+item.count,0);return '<div class="mix-row"><span>'+esc(period.start.slice(5))+(period.complete?'':' *')+'</span><div class="mix-track" role="img" aria-label="'+esc(segments.map(item=>item.type.replaceAll("_"," ")+": "+item.count).join(", "))+'">'+segments.map(item=>'<span class="mix-segment type-'+item.type+'" style="width:'+(item.count/Math.max(1,total)*100)+'%" title="'+esc(item.type.replaceAll("_"," ")+": "+item.count)+'"></span>').join("")+'</div><b>'+esc(total)+'</b></div>'}).join("")+'<p class="period-note">* Partial period</p>';
+  list.innerHTML=events.map(event=>{const safeUrl=/^https:\\/\\//i.test(event.url||"")?event.url:"#",date=new Date(event.occurred_at),when=Number.isNaN(date.valueOf())?"Date unavailable":date.toLocaleString();return '<li><time>'+esc(when)+'</time><div class="event-title"><a href="'+esc(safeUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(event.title||"Untitled event")+'</a><span class="event-meta">'+esc(String(event.type||"event").replaceAll("_"," "))+" · "+esc(event.actor||"Unknown actor")+'</span></div></li>'}).join("")||'<li class="empty">No recorded events.</li>';
+ }catch(error){title.textContent="Repository unavailable";list.textContent=error.message}
 })();
-</script></body></html>
+</script>></body></html>
