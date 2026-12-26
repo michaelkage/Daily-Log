@@ -200,7 +200,6 @@ const analyticsPayload = {
 for (const [path, payload, message] of [
   ["docs/data/dashboard.json", dashboardPayload, "docs: publish precomputed activity dashboard data"],
   ["docs/data/analytics.json", analyticsPayload, "docs: publish engineering analytics data"],
-  ["docs/data/repositories-index.json", { schema_version: 1, generated_at: dashboardPayload.generated_at, repositories: Object.fromEntries(byRepository.map((item) => [item.repository, { path: "./data/repository-profiles/" + item.repository.replace("/", "--") + ".json", total_events: item.count }])) }, "docs: publish repository profile index"],
 ]) {
   const current = await getFile(path);
   await putFile(path, JSON.stringify(payload, null, 2) + "\n", message, current?.sha);
@@ -229,7 +228,19 @@ const repositoryFiles = byRepository.map((item) => {
   };
   return { path: "docs/data/repository-profiles/" + filename, content: JSON.stringify(payload) + "\n" };
 });
-await putFiles(repositoryFiles, "docs: publish individual repository profiles");
+const repositoryIndexPayload = {
+  schema_version: 1,
+  generated_at: dashboardPayload.generated_at,
+  repositories: Object.fromEntries(byRepository.map((item) => [item.repository, {
+    path: "./data/repository-profiles/" + item.repository.replace("/", "--") + ".json",
+    total_events: item.count,
+  }])),
+};
+repositoryFiles.push({
+  path: "docs/data/repositories-index.json",
+  content: JSON.stringify(repositoryIndexPayload) + "\n",
+});
+await putFiles(repositoryFiles, "docs: publish repository profiles and index atomically");
 
 console.log(`Dashboard updated: ${total} logs, ${streak}-day current streak.`);
 
