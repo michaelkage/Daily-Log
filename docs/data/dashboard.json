@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T11:14:28.448Z",
+  "generated_at": "2026-12-27T02:02:10.863Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
-    "from": "2026-09-28",
-    "to": "2026-12-26",
+    "from": "2026-09-29",
+    "to": "2026-12-27",
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11417,
-    "commit": 10817,
-    "pull_request": 598,
+    "total": 11348,
+    "commit": 10749,
+    "pull_request": 597,
     "issue": 0,
     "release": 2
   },
@@ -26,11 +26,11 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2054
+      "count": 2047
     },
     {
       "repository": "michaelkage/OmniRoute",
-      "count": 1662
+      "count": 1620
     },
     {
       "repository": "michaelkage/DimdianChatbot",
@@ -42,7 +42,7 @@
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 484
+      "count": 465
     },
     {
       "repository": "michaelkage/Daily-Log",
@@ -50,7 +50,7 @@
     },
     {
       "repository": "michaelkage/ForgeOS",
-      "count": 246
+      "count": 245
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -6700,7 +6700,7 @@
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-26T11:14:19.639Z",
+    "latest_snapshot_at": "2026-12-27T02:02:03.383Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
