@@ -35,8 +35,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-      - name: Collect GitHub activity
-        run: node scripts/collect-activity.mjs
+      - name: Collect GitHub activity with transient-failure retries
+        run: |
+          for attempt in 1 2 3; do
+            node scripts/collect-activity.mjs && exit 0
+            if [ "$attempt" -lt 3 ]; then
+              echo "Collection attempt $attempt failed; retrying after backoff."
+              sleep $((attempt * 20))
+            fi
+          done
+          echo "Activity collection failed after three attempts."
+          exit 1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_ACTIVITY_TOKEN: ${{ secrets.GH_ACTIVITY_TOKEN }}
