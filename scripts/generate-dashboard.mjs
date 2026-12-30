@@ -159,6 +159,7 @@ const activitySignals = summarizeActivitySignals(uniqueEvents);
 const meaningfulEvents = uniqueEvents.filter((event) => event.activity_classification.signal === "meaningful");
 const aggregates = aggregateActivity(uniqueEvents, config.timezone);
 const historicalTrends = buildHistoricalTrends(uniqueEvents, config.timezone, { from: windowStart, to: windowEnd });
+const meaningfulTrends = buildHistoricalTrends(meaningfulEvents, config.timezone, { from: windowStart, to: windowEnd });
 if (historicalTrends.portfolio_focus?.available) {
   const comparison = historicalTrends.portfolio_focus.comparison;
   const inComparedRange = (date) => date >= comparison.previous.start && date <= comparison.current.end;
@@ -203,6 +204,7 @@ const analyticsPayload = {
   activity_signals: activitySignals,
   ...aggregates,
   historical_trends: historicalTrends,
+  meaningful_trends: meaningfulTrends,
 };
 for (const [path, payload, message] of [
   ["docs/data/dashboard.json", dashboardPayload, "docs: publish precomputed activity dashboard data"],
