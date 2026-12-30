@@ -1,0 +1,51 @@
+name: Daily collection watchdog
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: daily-collection-watchdog
+  cancel-in-progress: false
+
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check latest collection and recover when needed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          latest="$(gh run list --workflow daily.yml --limit 1 --json status,conclusion,createdAt)"
+          status="$(echo "$latest" | jq -r '.[0].status // "missing"')"
+          conclusion="$(echo "$latest" | jq -r '.[0].conclusion // ""')"
+          created="$(echo "$latest" | jq -r '.[0].createdAt // ""')"
+
+          if [ "$status" = "queued" ] || [ "$status" = "in_progress" ]; then
+            echo "A collection run is already active; no recovery dispatch needed."
+            exit 0
+          fi
+
+          stale=false
+          if [ -z "$created" ]; then
+            stale=true
+          else
+            created_epoch="$(date -u -d "$created" +%s)"
+            now_epoch="$(date -u +%s)"
+            age_hours=$(( (now_epoch - created_epoch) / 3600 ))
+            [ "$age_hours" -ge 26 ] && stale=true
+          fi
+
+          if [ "$conclusion" != "success" ] || [ "$stale" = true ]; then
+            echo "Latest collection is unhealthy or stale (status=$status, conclusion=$conclusion, stale=$stale). Dispatching recovery."
+            gh workflow run daily.yml --ref main
+          else
+            echo "Latest collection succeeded recently; no action needed."
+          fi
