@@ -4,6 +4,7 @@ import { getConfig } from "./lib/config.mjs";
 import { validateActivitySnapshot } from "./lib/validate.mjs";
 import { summarizeSnapshotQuality } from "./lib/quality.mjs";
 import { aggregateActivity, buildHistoricalTrends } from "./lib/analytics.mjs";
+import { classifyActivityEvent, summarizeActivitySignals } from "./lib/classification.mjs";
 
 const config = getConfig();
 const tree = await getTree();
@@ -152,7 +153,10 @@ const events = validSnapshots.flatMap((snapshot) => snapshot.events)
     return localDate >= windowStart && localDate <= windowEnd;
   })
   .sort((a, b) => b.occurred_at.localeCompare(a.occurred_at));
-const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()];
+const uniqueEvents = [...new Map(events.map((event) => [event.id, event])).values()]
+  .map((event) => ({ ...event, activity_classification: classifyActivityEvent(event) }));
+const activitySignals = summarizeActivitySignals(uniqueEvents);
+const meaningfulEvents = uniqueEvents.filter((event) => event.activity_classification.signal === "meaningful");
 const aggregates = aggregateActivity(uniqueEvents, config.timezone);
 const historicalTrends = buildHistoricalTrends(uniqueEvents, config.timezone, { from: windowStart, to: windowEnd });
 if (historicalTrends.portfolio_focus?.available) {
@@ -183,6 +187,8 @@ const dashboardPayload = {
   owner: process.env.GITHUB_REPOSITORY?.split("/")[0] ?? "michaelkage",
   window: { days: config.dashboard.recentEntries, from: windowStart, to: windowEnd, timezone: config.timezone },
   counts: { total: uniqueEvents.length, ...byType },
+  activity_signals: activitySignals,
+  meaningful_event_count: meaningfulEvents.length,
   by_repository: byRepository,
   events: uniqueEvents.slice(0, 500),
   data_quality: dataQuality,
@@ -194,6 +200,7 @@ const analyticsPayload = {
   timezone: config.timezone,
   window: { from: windowStart, to: windowEnd },
   data_quality: dataQuality,
+  activity_signals: activitySignals,
   ...aggregates,
   historical_trends: historicalTrends,
 };
