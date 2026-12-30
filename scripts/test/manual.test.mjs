@@ -61,9 +61,13 @@ test("repository explorer and analytics pages use generated datasets", () => {
   assert.match(dashboardGenerator, /data\/repository-profiles\//);
   assert.match(dashboardGenerator, /putFiles\(repositoryFiles/);
   assert.match(dashboardGenerator, /repositoryFiles\.push\([\s\S]*?repositories-index\.json/);
-  assert.match(dashboardGenerator, /eventsForRepository\.map\(\(\{ type, occurred_at, title, actor, url \}\)/);
+  assert.match(dashboardGenerator, /eventsForRepository\.map\(\(\{ type, occurred_at, title, actor, url, activity_classification \}\)/);
   assert.match(analytics, /data\/analytics\.json/);
   assert.match(analytics, /portfolio-readout/);
+  assert.match(analytics, /activity signal quality/i);
+  assert.match(analytics, /meaningfulLifecycle/);
+  assert.match(repository, /repo-signal-quality/);
+  assert.match(dashboardGenerator, /meaningful_trends/);
   assert.match(analytics, /Top-three concentration/);
   assert.match(analytics, /project-heatmap/);
   assert.match(analytics, /completeWeeks/);
