@@ -1,7 +1,7 @@
-const BOT_SUFFIX = /(?:\\[bot\\]|bot)$/i;
+const BOT_SUFFIX = /(?:\[bot\]|bot)$/i;
 const AUTOMATION = /(?:github actions|dependabot|renovate|all-contributors|semantic-release)/i;
-const GENERATED = /(?:generated (?:file|code|docs)|lockfile|package-lock|pnpm-lock|yarn\\.lock|cargo\\.lock|poetry\\.lock|uv\\.lock|vendor\\/|dist\\/|build\\/|coverage\\/|\\.min\\.(?:js|css))/i;
-const MAINTENANCE = /^(?:chore|ci|build|deps?|refactor|style|test|docs|perf|revert)(?:\\([^)]*\\))?:/i;
+const GENERATED = /(?:generated (?:file|code|docs)|lockfile|package-lock|pnpm-lock|yarn\.lock|cargo\.lock|poetry\.lock|uv\.lock|vendor\/|dist\/|build\/|coverage\/|\.min\.(?:js|css))/i;
+const MAINTENANCE = /^(?:chore|ci|build|deps?|refactor|style|test|docs|perf|revert)(?:\([^)]*\))?:/i;
 const ADMIN = /^(?:assign|label|milestone|review requested|review request removed|unassigned|unlabeled|renamed|locked|unlocked)/i;
 
 /**
@@ -16,7 +16,7 @@ export function classifyActivityEvent(event) {
   const action = String(metadata.action ?? "");
   const lower = title.toLowerCase();
 
-  if (BOT_SUFFIX.test(actor) || AUTOMATION.test(actor) || /\\[bot\\]/i.test(title)) {
+  if (BOT_SUFFIX.test(actor) || AUTOMATION.test(actor) || /\[bot\]/i.test(title)) {
     return { category: "automation", signal: "noise", confidence: "high", reason: "bot_actor" };
   }
   if (type === "commit" && (GENERATED.test(title) || MAINTENANCE.test(title))) {
@@ -24,7 +24,7 @@ export function classifyActivityEvent(event) {
     return { category: generated ? "generated" : "maintenance", signal: "supporting", confidence: "medium", reason: generated ? "generated_artifact" : "maintenance_commit" };
   }
   if (type === "commit") {
-    if (/^(?:feat|fix|hotfix|security)(?:\\([^)]*\\))?:/i.test(title) || /\\b(?:implement|add|introduce|ship|support|resolve|repair|secure)\\b/i.test(title)) {
+    if (/^(?:feat|fix|hotfix|security)(?:\([^)]*\))?:/i.test(title) || /\b(?:implement|add|introduce|ship|support|resolve|repair|secure)\b/i.test(title)) {
       return { category: "development", signal: "meaningful", confidence: "high", reason: "feature_or_fix" };
     }
     return { category: "development", signal: "meaningful", confidence: "medium", reason: "human_commit" };
