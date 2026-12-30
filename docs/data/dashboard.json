@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:20:01.839Z",
+  "generated_at": "2026-12-30T19:20:43.897Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
@@ -9,21 +9,21 @@
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11197,
-    "commit": 10594,
+    "total": 11199,
+    "commit": 10596,
     "pull_request": 601,
     "issue": 0,
     "release": 2
   },
   "activity_signals": {
-    "total": 11197,
-    "meaningful": 9357,
-    "supporting": 1840,
+    "total": 11199,
+    "meaningful": 9358,
+    "supporting": 1841,
     "context": 0,
     "noise": 0,
     "by_category": {
-      "development": 9483,
-      "maintenance": 1449,
+      "development": 9484,
+      "maintenance": 1450,
       "generated": 23,
       "automation": 0,
       "administrative": 242,
@@ -32,7 +32,7 @@
     },
     "meaningful_share_percent": 84
   },
-  "meaningful_event_count": 9357,
+  "meaningful_event_count": 9358,
   "by_repository": [
     {
       "repository": "michaelkage/Axiom",
@@ -64,7 +64,7 @@
     },
     {
       "repository": "michaelkage/Daily-Log",
-      "count": 275
+      "count": 277
     },
     {
       "repository": "michaelkage/ForgeOS",
@@ -132,6 +132,44 @@
     }
   ],
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:69af66fad817d7f7cbc7bdc6ee0e60782031d651",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "test(ui): cover meaningful activity insights",
+      "occurred_at": "2026-12-30T19:20:16Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/69af66fad817d7f7cbc7bdc6ee0e60782031d651",
+      "metadata": {
+        "sha": "69af66fad817d7f7cbc7bdc6ee0e60782031d651"
+      },
+      "activity_classification": {
+        "category": "maintenance",
+        "signal": "supporting",
+        "confidence": "medium",
+        "reason": "maintenance_commit"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:c92449558a8aa1f34b5bc2bdccd44aadd7e92e96",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(ui): show repository activity signal quality",
+      "occurred_at": "2026-12-30T19:19:53Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/c92449558a8aa1f34b5bc2bdccd44aadd7e92e96",
+      "metadata": {
+        "sha": "c92449558a8aa1f34b5bc2bdccd44aadd7e92e96"
+      },
+      "activity_classification": {
+        "category": "development",
+        "signal": "meaningful",
+        "confidence": "high",
+        "reason": "feature_or_fix"
+      }
+    },
     {
       "id": "michaelkage/Daily-Log:commit:0f74854598abcd03879707732b94238357c1fcbd",
       "type": "commit",
@@ -9674,52 +9712,12 @@
         "confidence": "medium",
         "reason": "proposed_change"
       }
-    },
-    {
-      "id": "michaelkage/OmniPocket:pull_request:40580058312",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniPocket",
-      "owner": "michaelkage",
-      "title": "feat: port normalized IndexedDB storage foundation",
-      "occurred_at": "2026-12-24T13:18:44Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
-      "metadata": {
-        "number": 36,
-        "action": "Reopened"
-      },
-      "activity_classification": {
-        "category": "development",
-        "signal": "supporting",
-        "confidence": "medium",
-        "reason": "proposed_change"
-      }
-    },
-    {
-      "id": "michaelkage/OmniPocket:pull_request:40580012458",
-      "type": "pull_request",
-      "repository": "michaelkage/OmniPocket",
-      "owner": "michaelkage",
-      "title": "feat: port normalized IndexedDB storage foundation",
-      "occurred_at": "2026-12-24T13:18:17Z",
-      "actor": "michaelkage",
-      "url": "https://github.com/michaelkage/OmniPocket/pull/36",
-      "metadata": {
-        "number": 36,
-        "action": "Reopened"
-      },
-      "activity_classification": {
-        "category": "development",
-        "signal": "supporting",
-        "confidence": "medium",
-        "reason": "proposed_change"
-      }
     }
   ],
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-30T19:19:53.243Z",
+    "latest_snapshot_at": "2026-12-30T19:20:34.846Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
