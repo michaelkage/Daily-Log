@@ -6,7 +6,7 @@ const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&
 const date=value=>{
  if(!value)return "Date unavailable";
  const parsed=new Date(value);
- return Number.isNaN(parsed.valueOf())?"Date unavailable":new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(parsed);
+ return Number.isNaN(parsed.valueOf())?"Date unavailable":new Intl.DateTimeFormat("en-GB",{dateStyle:"medium",timeStyle:"short",timeZone:"Africa/Lagos"}).format(parsed)+" WAT";
 };
 const typeName=type=>({commit:"Commit",pull_request:"Pull request",issue:"Issue",release:"Release"}[type]||"Activity");
 const repoName=value=>String(value||"").split("/").pop()||"Unknown project";
