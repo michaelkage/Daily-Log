@@ -229,7 +229,7 @@ const repositoryFiles = byRepository.map((item) => {
     repository: {
       repository,
       total_events: item.count,
-      events: eventsForRepository.map(({ type, occurred_at, title, actor, url }) => ({ type, occurred_at, title, actor, url })),
+      events: eventsForRepository.map(({ type, occurred_at, title, actor, url, activity_classification }) => ({ type, occurred_at, title, actor, url, activity_classification })),
     },
     trend: lifecycle,
     weekly,
