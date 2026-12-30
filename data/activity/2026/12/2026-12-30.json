@@ -1,14 +1,105 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:18:32.783Z",
+  "generated_at": "2026-12-30T19:19:15.227Z",
   "owner": "michaelkage",
   "window": {
     "since": "2026-12-29T23:00:00.000Z",
-    "until": "2026-12-30T19:18:29.712Z",
+    "until": "2026-12-30T19:19:11.769Z",
     "timezone": "Africa/Lagos"
   },
-  "total_events": 125,
+  "total_events": 132,
   "events": [
+    {
+      "id": "michaelkage/Daily-Log:commit:a86813367122744a475f2815c412bf47b1a213b0",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(data): include activity classification in repository profiles",
+      "occurred_at": "2026-12-30T19:19:10Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/a86813367122744a475f2815c412bf47b1a213b0",
+      "metadata": {
+        "sha": "a86813367122744a475f2815c412bf47b1a213b0"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:793196567e3bce4bc2ba750b9b4c39a7922892b3",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "feat(ui): display activity quality and meaningful momentum",
+      "occurred_at": "2026-12-30T19:19:07Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/793196567e3bce4bc2ba750b9b4c39a7922892b3",
+      "metadata": {
+        "sha": "793196567e3bce4bc2ba750b9b4c39a7922892b3"
+      }
+    },
+    {
+      "id": "michaelkage/Phone-Intelligence:commit:896463b756e55e7be06e36039507bea1d7658512",
+      "type": "commit",
+      "repository": "michaelkage/Phone-Intelligence",
+      "owner": "michaelkage",
+      "title": "Fix dashboard refresh script line break",
+      "occurred_at": "2026-12-30T19:18:52Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Phone-Intelligence/commit/896463b756e55e7be06e36039507bea1d7658512",
+      "metadata": {
+        "sha": "896463b756e55e7be06e36039507bea1d7658512"
+      }
+    },
+    {
+      "id": "michaelkage/Phone-Intelligence:commit:ad321a6d0a82692103fc93d52c2ce470834e5269",
+      "type": "commit",
+      "repository": "michaelkage/Phone-Intelligence",
+      "owner": "michaelkage",
+      "title": "Show online/offline fleet state and refresh control data every 30 seconds",
+      "occurred_at": "2026-12-30T19:18:45Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Phone-Intelligence/commit/ad321a6d0a82692103fc93d52c2ce470834e5269",
+      "metadata": {
+        "sha": "ad321a6d0a82692103fc93d52c2ce470834e5269"
+      }
+    },
+    {
+      "id": "michaelkage/Phone-Intelligence:commit:ed7d857915914f2e610a76c7ad62118b9c7c598b",
+      "type": "commit",
+      "repository": "michaelkage/Phone-Intelligence",
+      "owner": "michaelkage",
+      "title": "Report real device connectivity state in fleet API",
+      "occurred_at": "2026-12-30T19:18:39Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Phone-Intelligence/commit/ed7d857915914f2e610a76c7ad62118b9c7c598b",
+      "metadata": {
+        "sha": "ed7d857915914f2e610a76c7ad62118b9c7c598b"
+      }
+    },
+    {
+      "id": "michaelkage/Daily-Log:commit:a2708281e9fafa30f8125b28c90df4c81c4568e2",
+      "type": "commit",
+      "repository": "michaelkage/Daily-Log",
+      "owner": "michaelkage",
+      "title": "fix(analytics): correct activity classifier patterns",
+      "occurred_at": "2026-12-30T19:18:37Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Daily-Log/commit/a2708281e9fafa30f8125b28c90df4c81c4568e2",
+      "metadata": {
+        "sha": "a2708281e9fafa30f8125b28c90df4c81c4568e2"
+      }
+    },
+    {
+      "id": "michaelkage/Phone-Intelligence:commit:23a3dc2c199a777c386f577fd23ccbb1b7659fc7",
+      "type": "commit",
+      "repository": "michaelkage/Phone-Intelligence",
+      "owner": "michaelkage",
+      "title": "Include PUT in dashboard CORS preflight methods",
+      "occurred_at": "2026-12-30T19:18:32Z",
+      "actor": "Michael Kage",
+      "url": "https://github.com/michaelkage/Phone-Intelligence/commit/23a3dc2c199a777c386f577fd23ccbb1b7659fc7",
+      "metadata": {
+        "sha": "23a3dc2c199a777c386f577fd23ccbb1b7659fc7"
+      }
+    },
     {
       "id": "michaelkage/Phone-Intelligence:commit:c3023538cd02d5f74871238712448c10ec5fb2cf",
       "type": "commit",
