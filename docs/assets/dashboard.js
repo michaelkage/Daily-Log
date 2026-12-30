@@ -60,7 +60,7 @@ function setHealth(payload){
 }
 async function load(){
  try{
-  const response=await fetch("./data/dashboard.json?v="+Date.now(),{cache:"no-store",signal:AbortSignal.timeout(12000)});
+  const response=await fetch("./data/dashboard.json",{cache:"no-cache",signal:AbortSignal.timeout(12000)});
   if(!response.ok)throw new Error("The published activity snapshot could not be reached.");
   const payload=await response.json();
   if(payload.schema_version!==1||!Array.isArray(payload.events))throw new Error("The activity snapshot has an unsupported format.");
