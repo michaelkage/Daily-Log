@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:20:43.897Z",
+  "generated_at": "2026-12-31T03:11:45.147Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
-    "from": "2026-10-02",
-    "to": "2026-12-30"
+    "from": "2026-10-03",
+    "to": "2026-12-31"
   },
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2026-12-30T19:20:34.846Z",
+    "latest_snapshot_at": "2026-12-31T03:11:36.217Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
@@ -21,15 +21,15 @@
     "failed_repository_scans": 0
   },
   "activity_signals": {
-    "total": 11199,
-    "meaningful": 9358,
-    "supporting": 1841,
+    "total": 11119,
+    "meaningful": 9290,
+    "supporting": 1829,
     "context": 0,
     "noise": 0,
     "by_category": {
-      "development": 9484,
-      "maintenance": 1450,
-      "generated": 23,
+      "development": 9416,
+      "maintenance": 1439,
+      "generated": 22,
       "automation": 0,
       "administrative": 242,
       "planning": 0,
@@ -38,7 +38,7 @@
     "meaningful_share_percent": 84
   },
   "by_type": {
-    "commit": 10596,
+    "commit": 10516,
     "pull_request": 601,
     "issue": 0,
     "release": 2
@@ -54,7 +54,7 @@
     },
     {
       "repository": "michaelkage/campus-plug67",
-      "count": 2007
+      "count": 2003
     },
     {
       "repository": "michaelkage/DimdianChatbot",
@@ -62,15 +62,15 @@
     },
     {
       "repository": "michaelkage/OmniRoute",
-      "count": 1386
+      "count": 1320
     },
     {
       "repository": "michaelkage/VibeStore",
-      "count": 624
+      "count": 623
     },
     {
       "repository": "michaelkage/OmniPocket",
-      "count": 457
+      "count": 452
     },
     {
       "repository": "michaelkage/Daily-Log",
@@ -118,15 +118,15 @@
     },
     {
       "repository": "michaelkage/autonomous-media-network",
-      "count": 19
-    },
-    {
-      "repository": "michaelkage/unilag-watcher",
-      "count": 8
+      "count": 18
     },
     {
       "repository": "michaelkage/WhatsApp",
       "count": 6
+    },
+    {
+      "repository": "michaelkage/unilag-watcher",
+      "count": 5
     },
     {
       "repository": "michaelkage/The-Vault",
@@ -142,10 +142,6 @@
     }
   ],
   "by_day": [
-    {
-      "date": "2026-10-02",
-      "count": 80
-    },
     {
       "date": "2026-10-03",
       "count": 12
@@ -422,7 +418,7 @@
     },
     {
       "weekday": "Friday",
-      "count": 741
+      "count": 661
     },
     {
       "weekday": "Saturday",
@@ -436,15 +432,15 @@
   "by_hour": [
     {
       "hour": 0,
-      "count": 78
+      "count": 75
     },
     {
       "hour": 1,
-      "count": 61
+      "count": 53
     },
     {
       "hour": 2,
-      "count": 32
+      "count": 29
     },
     {
       "hour": 3,
@@ -456,11 +452,11 @@
     },
     {
       "hour": 5,
-      "count": 109
+      "count": 95
     },
     {
       "hour": 6,
-      "count": 73
+      "count": 72
     },
     {
       "hour": 7,
@@ -476,27 +472,27 @@
     },
     {
       "hour": 10,
-      "count": 463
+      "count": 433
     },
     {
       "hour": 11,
-      "count": 544
+      "count": 543
     },
     {
       "hour": 12,
-      "count": 638
+      "count": 635
     },
     {
       "hour": 13,
-      "count": 817
+      "count": 816
     },
     {
       "hour": 14,
-      "count": 805
+      "count": 804
     },
     {
       "hour": 15,
-      "count": 955
+      "count": 953
     },
     {
       "hour": 16,
@@ -512,15 +508,15 @@
     },
     {
       "hour": 19,
-      "count": 416
+      "count": 414
     },
     {
       "hour": 20,
-      "count": 740
+      "count": 734
     },
     {
       "hour": 21,
-      "count": 714
+      "count": 709
     },
     {
       "hour": 22,
@@ -545,7 +541,7 @@
     {
       "repository": "michaelkage/campus-plug67",
       "type": "commit",
-      "count": 1776
+      "count": 1772
     },
     {
       "repository": "michaelkage/DimdianChatbot",
@@ -555,17 +551,17 @@
     {
       "repository": "michaelkage/OmniRoute",
       "type": "commit",
-      "count": 1369
+      "count": 1303
     },
     {
       "repository": "michaelkage/VibeStore",
       "type": "commit",
-      "count": 612
+      "count": 611
     },
     {
       "repository": "michaelkage/OmniPocket",
       "type": "commit",
-      "count": 342
+      "count": 337
     },
     {
       "repository": "michaelkage/Daily-Log",
@@ -663,23 +659,18 @@
       "count": 17
     },
     {
-      "repository": "michaelkage/autonomous-media-network",
-      "type": "commit",
-      "count": 12
-    },
-    {
       "repository": "michaelkage/VibeStore",
       "type": "pull_request",
       "count": 12
     },
     {
       "repository": "michaelkage/autonomous-media-network",
-      "type": "pull_request",
-      "count": 7
+      "type": "commit",
+      "count": 11
     },
     {
-      "repository": "michaelkage/unilag-watcher",
-      "type": "commit",
+      "repository": "michaelkage/autonomous-media-network",
+      "type": "pull_request",
       "count": 7
     },
     {
@@ -695,6 +686,11 @@
     {
       "repository": "michaelkage/DadPay",
       "type": "pull_request",
+      "count": 4
+    },
+    {
+      "repository": "michaelkage/unilag-watcher",
+      "type": "commit",
       "count": 4
     },
     {
@@ -758,7 +754,7 @@
       {
         "start": "2026-09-28",
         "end": "2026-10-04",
-        "count": 100,
+        "count": 20,
         "complete": false
       },
       {
@@ -844,7 +840,7 @@
       {
         "start": "2026-10-01",
         "end": "2026-10-31",
-        "count": 3308,
+        "count": 3228,
         "complete": false
       },
       {
@@ -857,7 +853,7 @@
         "start": "2026-12-01",
         "end": "2026-12-31",
         "count": 1345,
-        "complete": false
+        "complete": true
       }
     ],
     "repository_weekly": [
@@ -2770,9 +2766,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 9,
+            "count": 4,
             "by_type": {
-              "commit": 9,
+              "commit": 4,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -2943,9 +2939,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 67,
+            "count": 1,
             "by_type": {
-              "commit": 67,
+              "commit": 1,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -3808,9 +3804,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 7,
+            "count": 6,
             "by_type": {
-              "commit": 7,
+              "commit": 6,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -4154,9 +4150,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 2,
+            "count": 1,
             "by_type": {
-              "commit": 2,
+              "commit": 1,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -4327,9 +4323,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 8,
+            "count": 4,
             "by_type": {
-              "commit": 8,
+              "commit": 4,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -4846,9 +4842,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 5,
+            "count": 2,
             "by_type": {
-              "commit": 5,
+              "commit": 2,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5052,7 +5048,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5093,7 +5089,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5134,7 +5130,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5175,7 +5171,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5216,7 +5212,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5257,7 +5253,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5298,7 +5294,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5339,7 +5335,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5380,7 +5376,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5421,7 +5417,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5462,7 +5458,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5472,9 +5468,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 150,
+            "count": 145,
             "by_type": {
-              "commit": 148,
+              "commit": 143,
               "pull_request": 2,
               "issue": 0,
               "release": 0
@@ -5503,7 +5499,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5513,9 +5509,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 1361,
+            "count": 1295,
             "by_type": {
-              "commit": 1361,
+              "commit": 1295,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5544,7 +5540,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5585,7 +5581,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5626,7 +5622,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5667,7 +5663,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5708,7 +5704,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5718,9 +5714,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 239,
+            "count": 238,
             "by_type": {
-              "commit": 239,
+              "commit": 238,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5749,7 +5745,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5790,7 +5786,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5800,9 +5796,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 7,
+            "count": 6,
             "by_type": {
-              "commit": 7,
+              "commit": 6,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5831,7 +5827,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5841,9 +5837,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 343,
+            "count": 339,
             "by_type": {
-              "commit": 250,
+              "commit": 246,
               "pull_request": 93,
               "issue": 0,
               "release": 0
@@ -5872,7 +5868,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5913,7 +5909,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5954,7 +5950,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -5964,9 +5960,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 5,
+            "count": 2,
             "by_type": {
-              "commit": 5,
+              "commit": 2,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5995,7 +5991,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       }
@@ -6314,7 +6310,7 @@
       "available": true,
       "comparison": {
         "start": "2026-11-30",
-        "end": "2026-12-30",
+        "end": "2026-12-31",
         "weeks": 5
       },
       "counts": {
@@ -6335,7 +6331,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -6348,7 +6344,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -6361,7 +6357,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -6374,7 +6370,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           }
         ],
@@ -6389,7 +6385,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -6402,7 +6398,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           }
         ],
@@ -6417,7 +6413,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -6430,7 +6426,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           }
         ],
@@ -6576,7 +6572,20 @@
         "change": 594,
         "change_percent": 521
       },
-      "month": null
+      "month": {
+        "current": {
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "count": 1345
+        },
+        "previous": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "count": 6546
+        },
+        "change": -5201,
+        "change_percent": -79
+      }
     }
   },
   "meaningful_trends": {
@@ -6584,7 +6593,7 @@
       {
         "start": "2026-09-28",
         "end": "2026-10-04",
-        "count": 83,
+        "count": 15,
         "complete": false
       },
       {
@@ -6670,7 +6679,7 @@
       {
         "start": "2026-10-01",
         "end": "2026-10-31",
-        "count": 2832,
+        "count": 2764,
         "complete": false
       },
       {
@@ -6683,7 +6692,7 @@
         "start": "2026-12-01",
         "end": "2026-12-31",
         "count": 904,
-        "complete": false
+        "complete": true
       }
     ],
     "repository_weekly": [
@@ -8596,9 +8605,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 4,
+            "count": 0,
             "by_type": {
-              "commit": 4,
+              "commit": 0,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -8769,9 +8778,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 57,
+            "count": 1,
             "by_type": {
-              "commit": 57,
+              "commit": 1,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -9634,9 +9643,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 7,
+            "count": 6,
             "by_type": {
-              "commit": 7,
+              "commit": 6,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -9980,9 +9989,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 2,
+            "count": 1,
             "by_type": {
-              "commit": 2,
+              "commit": 1,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -10153,9 +10162,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 8,
+            "count": 4,
             "by_type": {
-              "commit": 8,
+              "commit": 4,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -10499,9 +10508,9 @@
           {
             "start": "2026-09-28",
             "end": "2026-10-04",
-            "count": 3,
+            "count": 1,
             "by_type": {
-              "commit": 3,
+              "commit": 1,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -10705,7 +10714,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -10746,7 +10755,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -10787,7 +10796,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -10828,7 +10837,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -10869,7 +10878,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -10910,7 +10919,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -10951,7 +10960,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -10992,7 +11001,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11033,7 +11042,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11074,7 +11083,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11115,7 +11124,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11125,9 +11134,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 136,
+            "count": 132,
             "by_type": {
-              "commit": 134,
+              "commit": 130,
               "pull_request": 2,
               "issue": 0,
               "release": 0
@@ -11156,7 +11165,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11166,9 +11175,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 1140,
+            "count": 1084,
             "by_type": {
-              "commit": 1140,
+              "commit": 1084,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -11197,7 +11206,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11238,7 +11247,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11279,7 +11288,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11320,7 +11329,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11361,7 +11370,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11371,9 +11380,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 239,
+            "count": 238,
             "by_type": {
-              "commit": 239,
+              "commit": 238,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -11402,7 +11411,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11443,7 +11452,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11453,9 +11462,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 6,
+            "count": 5,
             "by_type": {
-              "commit": 6,
+              "commit": 5,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -11484,7 +11493,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11494,9 +11503,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 268,
+            "count": 264,
             "by_type": {
-              "commit": 207,
+              "commit": 203,
               "pull_request": 61,
               "issue": 0,
               "release": 0
@@ -11525,7 +11534,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11566,7 +11575,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       },
@@ -11576,9 +11585,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 3,
+            "count": 1,
             "by_type": {
-              "commit": 3,
+              "commit": 1,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -11607,7 +11616,7 @@
               "issue": 0,
               "release": 0
             },
-            "complete": false
+            "complete": true
           }
         ]
       }
@@ -11909,7 +11918,7 @@
       "available": true,
       "comparison": {
         "start": "2026-11-30",
-        "end": "2026-12-30",
+        "end": "2026-12-31",
         "weeks": 5
       },
       "counts": {
@@ -11930,7 +11939,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -11943,7 +11952,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -11956,7 +11965,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -11969,7 +11978,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -11982,7 +11991,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           }
         ],
@@ -11997,7 +12006,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -12010,7 +12019,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           }
         ],
@@ -12025,7 +12034,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           },
           {
@@ -12038,7 +12047,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2026-12-30"
+              "end": "2026-12-31"
             }
           }
         ],
@@ -12170,7 +12179,20 @@
         "change": 365,
         "change_percent": 456
       },
-      "month": null
+      "month": {
+        "current": {
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "count": 904
+        },
+        "previous": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "count": 5622
+        },
+        "change": -4718,
+        "change_percent": -84
+      }
     }
   }
 }
