@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T03:21:10.407Z",
+  "generated_at": "2027-01-02T02:57:57.598Z",
   "owner": "michaelkage",
   "window": {
     "days": 90,
-    "from": "2026-10-04",
-    "to": "2027-01-01",
+    "from": "2026-10-05",
+    "to": "2027-01-02",
     "timezone": "Africa/Lagos"
   },
   "counts": {
-    "total": 11107,
-    "commit": 10504,
+    "total": 11099,
+    "commit": 10496,
     "pull_request": 601,
     "issue": 0,
     "release": 2
   },
   "activity_signals": {
-    "total": 11107,
-    "meaningful": 9283,
+    "total": 11099,
+    "meaningful": 9275,
     "supporting": 1824,
     "context": 0,
     "noise": 0,
     "by_category": {
-      "development": 9409,
+      "development": 9401,
       "maintenance": 1434,
       "generated": 22,
       "automation": 0,
@@ -32,7 +32,7 @@
     },
     "meaningful_share_percent": 84
   },
-  "meaningful_event_count": 9283,
+  "meaningful_event_count": 9275,
   "by_repository": [
     {
       "repository": "michaelkage/Axiom",
@@ -52,11 +52,11 @@
     },
     {
       "repository": "michaelkage/OmniRoute",
-      "count": 1320
+      "count": 1319
     },
     {
       "repository": "michaelkage/VibeStore",
-      "count": 623
+      "count": 617
     },
     {
       "repository": "michaelkage/OmniPocket",
@@ -68,7 +68,7 @@
     },
     {
       "repository": "michaelkage/ForgeOS",
-      "count": 241
+      "count": 240
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -9717,7 +9717,7 @@
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2027-01-01T03:21:01.865Z",
+    "latest_snapshot_at": "2027-01-02T02:57:50.546Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
