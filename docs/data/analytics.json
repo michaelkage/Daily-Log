@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T03:21:10.407Z",
+  "generated_at": "2027-01-02T02:57:57.598Z",
   "window_days": 90,
   "timezone": "Africa/Lagos",
   "window": {
-    "from": "2026-10-04",
-    "to": "2027-01-01"
+    "from": "2026-10-05",
+    "to": "2027-01-02"
   },
   "data_quality": {
     "status": "healthy",
     "freshness": "fresh",
-    "latest_snapshot_at": "2027-01-01T03:21:01.865Z",
+    "latest_snapshot_at": "2027-01-02T02:57:50.546Z",
     "snapshot_age_hours": 0,
     "freshness_threshold_hours": 36,
     "expected_days": 90,
@@ -21,13 +21,13 @@
     "failed_repository_scans": 0
   },
   "activity_signals": {
-    "total": 11107,
-    "meaningful": 9283,
+    "total": 11099,
+    "meaningful": 9275,
     "supporting": 1824,
     "context": 0,
     "noise": 0,
     "by_category": {
-      "development": 9409,
+      "development": 9401,
       "maintenance": 1434,
       "generated": 22,
       "automation": 0,
@@ -38,7 +38,7 @@
     "meaningful_share_percent": 84
   },
   "by_type": {
-    "commit": 10504,
+    "commit": 10496,
     "pull_request": 601,
     "issue": 0,
     "release": 2
@@ -62,11 +62,11 @@
     },
     {
       "repository": "michaelkage/OmniRoute",
-      "count": 1320
+      "count": 1319
     },
     {
       "repository": "michaelkage/VibeStore",
-      "count": 623
+      "count": 617
     },
     {
       "repository": "michaelkage/OmniPocket",
@@ -78,7 +78,7 @@
     },
     {
       "repository": "michaelkage/ForgeOS",
-      "count": 241
+      "count": 240
     },
     {
       "repository": "michaelkage/DropKeep",
@@ -142,10 +142,6 @@
     }
   ],
   "by_day": [
-    {
-      "date": "2026-10-04",
-      "count": 8
-    },
     {
       "date": "2026-10-05",
       "count": 73
@@ -422,7 +418,7 @@
     },
     {
       "weekday": "Sunday",
-      "count": 525
+      "count": 517
     }
   ],
   "by_hour": [
@@ -464,7 +460,7 @@
     },
     {
       "hour": 9,
-      "count": 480
+      "count": 479
     },
     {
       "hour": 10,
@@ -472,19 +468,19 @@
     },
     {
       "hour": 11,
-      "count": 540
+      "count": 537
     },
     {
       "hour": 12,
-      "count": 635
+      "count": 634
     },
     {
       "hour": 13,
-      "count": 816
+      "count": 814
     },
     {
       "hour": 14,
-      "count": 804
+      "count": 803
     },
     {
       "hour": 15,
@@ -547,12 +543,12 @@
     {
       "repository": "michaelkage/OmniRoute",
       "type": "commit",
-      "count": 1303
+      "count": 1302
     },
     {
       "repository": "michaelkage/VibeStore",
       "type": "commit",
-      "count": 611
+      "count": 605
     },
     {
       "repository": "michaelkage/OmniPocket",
@@ -567,7 +563,7 @@
     {
       "repository": "michaelkage/ForgeOS",
       "type": "commit",
-      "count": 236
+      "count": 235
     },
     {
       "repository": "michaelkage/campus-plug67",
@@ -748,12 +744,6 @@
   "historical_trends": {
     "weekly": [
       {
-        "start": "2026-09-28",
-        "end": "2026-10-04",
-        "count": 8,
-        "complete": false
-      },
-      {
         "start": "2026-10-05",
         "end": "2026-10-11",
         "count": 759,
@@ -836,7 +826,7 @@
       {
         "start": "2026-10-01",
         "end": "2026-10-31",
-        "count": 3216,
+        "count": 3208,
         "complete": false
       },
       {
@@ -862,18 +852,6 @@
       {
         "repository": "michaelkage/Ai-Gateway",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -1036,18 +1014,6 @@
         "repository": "michaelkage/Axiom",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -1208,18 +1174,6 @@
       {
         "repository": "michaelkage/DadPay",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -1382,18 +1336,6 @@
         "repository": "michaelkage/Daily-Log",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -1554,18 +1496,6 @@
       {
         "repository": "michaelkage/DimdianChatbot",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -1728,18 +1658,6 @@
         "repository": "michaelkage/DropKeep",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -1900,18 +1818,6 @@
       {
         "repository": "michaelkage/Fetch",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -2074,18 +1980,6 @@
         "repository": "michaelkage/ForgeOS",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 1,
-            "by_type": {
-              "commit": 1,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 3,
@@ -2246,18 +2140,6 @@
       {
         "repository": "michaelkage/Life-Itself",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -2420,18 +2302,6 @@
         "repository": "michaelkage/NETWATCH",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -2592,18 +2462,6 @@
       {
         "repository": "michaelkage/OmniLauncher",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -2766,18 +2624,6 @@
         "repository": "michaelkage/OmniPocket",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 14,
@@ -2938,18 +2784,6 @@
       {
         "repository": "michaelkage/OmniRoute",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 1,
-            "by_type": {
-              "commit": 1,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -3112,18 +2946,6 @@
         "repository": "michaelkage/Phone-Intelligence",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -3284,18 +3106,6 @@
       {
         "repository": "michaelkage/Remote-control",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -3458,18 +3268,6 @@
         "repository": "michaelkage/The-Vault",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -3630,18 +3428,6 @@
       {
         "repository": "michaelkage/Vanguard",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -3804,18 +3590,6 @@
         "repository": "michaelkage/VibeStore",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 6,
-            "by_type": {
-              "commit": 6,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 1,
@@ -3976,18 +3750,6 @@
       {
         "repository": "michaelkage/WhatsApp",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -4150,18 +3912,6 @@
         "repository": "michaelkage/autonomous-media-network",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 5,
@@ -4322,18 +4072,6 @@
       {
         "repository": "michaelkage/campus-plug67",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -4496,18 +4234,6 @@
         "repository": "michaelkage/michaelkage",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -4669,18 +4395,6 @@
         "repository": "michaelkage/michaelkage.github.io",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -4841,18 +4555,6 @@
       {
         "repository": "michaelkage/unilag-watcher",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -5390,9 +5092,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 10,
+            "count": 9,
             "by_type": {
-              "commit": 10,
+              "commit": 9,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5655,9 +5357,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 1295,
+            "count": 1294,
             "by_type": {
-              "commit": 1295,
+              "commit": 1294,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -5920,9 +5622,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 238,
+            "count": 232,
             "by_type": {
-              "commit": 238,
+              "commit": 232,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -6600,7 +6302,7 @@
       "available": true,
       "comparison": {
         "start": "2026-11-30",
-        "end": "2027-01-01",
+        "end": "2027-01-02",
         "weeks": 5
       },
       "counts": {
@@ -6621,7 +6323,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -6634,7 +6336,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -6647,7 +6349,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -6660,7 +6362,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           }
         ],
@@ -6675,7 +6377,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -6688,7 +6390,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           }
         ],
@@ -6703,7 +6405,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -6716,7 +6418,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           }
         ],
@@ -6881,12 +6583,6 @@
   "meaningful_trends": {
     "weekly": [
       {
-        "start": "2026-09-28",
-        "end": "2026-10-04",
-        "count": 8,
-        "complete": false
-      },
-      {
         "start": "2026-10-05",
         "end": "2026-10-11",
         "count": 613,
@@ -6969,7 +6665,7 @@
       {
         "start": "2026-10-01",
         "end": "2026-10-31",
-        "count": 2757,
+        "count": 2749,
         "complete": false
       },
       {
@@ -6995,18 +6691,6 @@
       {
         "repository": "michaelkage/Ai-Gateway",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -7169,18 +6853,6 @@
         "repository": "michaelkage/Axiom",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -7341,18 +7013,6 @@
       {
         "repository": "michaelkage/DadPay",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -7515,18 +7175,6 @@
         "repository": "michaelkage/Daily-Log",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -7687,18 +7335,6 @@
       {
         "repository": "michaelkage/DimdianChatbot",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -7861,18 +7497,6 @@
         "repository": "michaelkage/DropKeep",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -8033,18 +7657,6 @@
       {
         "repository": "michaelkage/Fetch",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -8207,18 +7819,6 @@
         "repository": "michaelkage/ForgeOS",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 1,
-            "by_type": {
-              "commit": 1,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 3,
@@ -8379,18 +7979,6 @@
       {
         "repository": "michaelkage/Life-Itself",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -8553,18 +8141,6 @@
         "repository": "michaelkage/NETWATCH",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -8725,18 +8301,6 @@
       {
         "repository": "michaelkage/OmniLauncher",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -8899,18 +8463,6 @@
         "repository": "michaelkage/OmniPocket",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 9,
@@ -9071,18 +8623,6 @@
       {
         "repository": "michaelkage/OmniRoute",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 1,
-            "by_type": {
-              "commit": 1,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -9245,18 +8785,6 @@
         "repository": "michaelkage/Phone-Intelligence",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -9417,18 +8945,6 @@
       {
         "repository": "michaelkage/Remote-control",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -9591,18 +9107,6 @@
         "repository": "michaelkage/The-Vault",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 0,
@@ -9763,18 +9267,6 @@
       {
         "repository": "michaelkage/Vanguard",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -9937,18 +9429,6 @@
         "repository": "michaelkage/VibeStore",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 6,
-            "by_type": {
-              "commit": 6,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 1,
@@ -10109,18 +9589,6 @@
       {
         "repository": "michaelkage/WhatsApp",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -10283,18 +9751,6 @@
         "repository": "michaelkage/autonomous-media-network",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 4,
@@ -10456,18 +9912,6 @@
         "repository": "michaelkage/campus-plug67",
         "periods": [
           {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
-          {
             "start": "2026-10-05",
             "end": "2026-10-11",
             "count": 63,
@@ -10628,18 +10072,6 @@
       {
         "repository": "michaelkage/michaelkage.github.io",
         "periods": [
-          {
-            "start": "2026-09-28",
-            "end": "2026-10-04",
-            "count": 0,
-            "by_type": {
-              "commit": 0,
-              "pull_request": 0,
-              "issue": 0,
-              "release": 0
-            },
-            "complete": false
-          },
           {
             "start": "2026-10-05",
             "end": "2026-10-11",
@@ -11177,9 +10609,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 10,
+            "count": 9,
             "by_type": {
-              "commit": 10,
+              "commit": 9,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -11442,9 +10874,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 1084,
+            "count": 1083,
             "by_type": {
-              "commit": 1084,
+              "commit": 1083,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -11707,9 +11139,9 @@
           {
             "start": "2026-10-01",
             "end": "2026-10-31",
-            "count": 238,
+            "count": 232,
             "by_type": {
-              "commit": 238,
+              "commit": 232,
               "pull_request": 0,
               "issue": 0,
               "release": 0
@@ -12253,7 +11685,7 @@
       "available": true,
       "comparison": {
         "start": "2026-11-30",
-        "end": "2027-01-01",
+        "end": "2027-01-02",
         "weeks": 5
       },
       "counts": {
@@ -12274,7 +11706,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -12287,7 +11719,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -12300,7 +11732,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -12313,7 +11745,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -12326,7 +11758,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           }
         ],
@@ -12341,7 +11773,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -12354,7 +11786,7 @@
             "weeks_since_activity": 0,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           }
         ],
@@ -12369,7 +11801,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           },
           {
@@ -12382,7 +11814,7 @@
             "weeks_since_activity": 3,
             "window": {
               "start": "2026-11-30",
-              "end": "2027-01-01"
+              "end": "2027-01-02"
             }
           }
         ],
